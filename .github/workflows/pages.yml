@@ -1,4 +1,4 @@
-name: Build and publish PDF
+name: Build and publish the book
 
 on:
   push:
@@ -43,12 +43,20 @@ jobs:
           python3 scripts/check-extract-labels.py build/examples.aux build/TRENCH_DIFFEQ_BV.aux
           python3 scripts/check-extract-labels.py build/theorems.aux build/TRENCH_DIFFEQ_BV.aux
 
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - name: Build web pages
+        run: make html
+
       - name: Assemble site
         run: |
           mkdir -p site/chapters
           cp pages/index.html site/
           cp build/TRENCH_DIFFEQ_BV.pdf build/examples.pdf build/theorems.pdf site/
           cp build/chapters/*.pdf site/chapters/
+          cp -r build/html site/html
 
       - uses: actions/upload-pages-artifact@v5
         with:

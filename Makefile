@@ -8,7 +8,7 @@ SOURCES := $(wildcard $(SOURCE_DIR)/*.tex) \
            $(wildcard $(SOURCE_DIR)/figures/*) \
            $(wildcard $(SOURCE_DIR)/chapters/*/*.tex)
 
-.PHONY: all book chapters clean
+.PHONY: all book chapters html clean
 
 all: book chapters
 book: $(BUILD_DIR)/TRENCH_DIFFEQ_BV.pdf
@@ -20,6 +20,13 @@ $(BUILD_DIR)/%.pdf: $(SOURCE_DIR)/%.tex $(SOURCES) texlive.sh
 
 $(CHAPTER_PDFS) &: $(BUILD_DIR)/TRENCH_DIFFEQ_BV.pdf scripts/split-chapter-pdfs.py texlive.sh
 	python3 scripts/split-chapter-pdfs.py $< $(BUILD_DIR)/chapters
+
+html: web/node_modules
+	node web/src/build.ts
+
+web/node_modules: web/package-lock.json
+	cd web && npm ci --silent
+	touch $@
 
 clean:
 	rm -rf $(BUILD_DIR)

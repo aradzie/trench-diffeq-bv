@@ -1,0 +1,11 @@
+{
+  "name": "trench-diffeq-web",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "dependencies": {
+    "katex": "0.19.1"
+  }
+}

@@ -14,9 +14,21 @@ All TeX runs inside a pinned TeX Live container through `texlive.sh` (podman); t
 - `make chapters` splits the book PDF into `build/chapters/NN.pdf` via `scripts/split-chapter-pdfs.py`, which finds chapter boundaries from the `chapter.N` PDF destinations and the `integrals` hypertarget. Keep both when changing headings.
 - `make all` does both; `make clean` removes `build/` (git-ignored).
 - `book/examples.tex` and `book/theorems.tex` are generated from the section sources, so do not edit them by hand. After changing the sections, regenerate them with `uv run scripts/extract-examples.py` and `uv run scripts/extract-theorems.py`, then run `make build/examples.pdf build/theorems.pdf`. `uv run scripts/check-extract-labels.py build/examples.aux build/TRENCH_DIFFEQ_BV.aux` (and the same for `theorems.aux`) checks that the extracts number their labels as the book does. Also check the two logs for `Reference ... undefined`, `multiply defined` and `Missing character`.
+- `make html` builds the book as web pages in `build/html/`, except for the preface and the index. It needs only the sources, Node.js 26 or later and `npm` on the host, and the TeX container to convert new or changed figures. See "Web pages" below.
 - The pipeline is `latex` -> `dvips` -> PDF (`latexmk -pdfps`), with EPS figures in `book/figures/`. `SOURCE_DATE_EPOCH=0` keeps output reproducible.
 - If latexmk reports a stale error after a fix, delete `build/TRENCH_DIFFEQ_BV.fdb_latexmk`.
 - The Makefile does not use `-f`; any LaTeX error fails the build, but undefined references and overfull boxes only appear in `build/TRENCH_DIFFEQ_BV.log`. Check the log for `Reference ... undefined`, `multiply defined` and `Missing character` after a build.
+
+## Web pages (`web/`)
+
+`web/src/` is a TeX parser written for this book only, in TypeScript that Node.js runs directly (so only erasable syntax). It stops on any command, environment, formula or reference that it doesn't understand.
+
+- `tokenizer.ts` splits a source into tokens (a formula is a single token), and `parser.ts` builds the syntax tree. Commands are never expanded: `commands.ts` lists every command and environment with its arguments. A new macro in the text of the book must be added there, and to `render.ts`.
+- `numbers.ts` numbers equations, theorems, figures and exercises as LaTeX does; the PDF isn't needed.
+- `math.ts` renders formulas with KaTeX. It reads the "Math shorthands" of `macros.tex` (parsed by `macros.ts`), and defines or replaces the other commands that KaTeX doesn't have (`\label`, `\eqref`, `\intertext`, ...).
+- `render.ts` turns the tree into HTML, and `build.ts` assembles the pages and checks labels, equation numbers and links.
+- `source.ts` cleans up the TeX of each formula (no book macros, labels or comments) for the `data-tex` attribute, which `web/formulas.js` copies in the browser. A new macro for formulas in `math.ts` may need a definition there too.
+- `node web/src/check.ts` lists all that the parser rejects in the sources, in about a second.
 
 ## Verifying changes
 

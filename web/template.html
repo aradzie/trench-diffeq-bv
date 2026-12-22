@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>$title</title>
+    <link rel="stylesheet" href="katex.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="formulas.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <nav class="sidebar" aria-label="Contents">
+      <details class="contents" open>
+        <summary>Contents</summary>
+        <p class="book-title">
+          <a href="index.html">Elementary Differential Equations with Boundary Value Problems</a>
+        </p>
+        $toc
+      </details>
+    </nav>
+    <main id="content">
+      <article>
+        <header class="section-header">
+          <p class="chapter-name">$chapter</p>
+          <h1>$number$heading</h1>
+        </header>
+        $body
+      </article>
+      <nav class="neighbours" aria-label="Previous and next pages">$neighbours</nav>
+      <footer>
+        Derived from the book by William F. Trench
+        (<a href="https://digitalcommons.trinity.edu/mono/9/">original sources</a>), with a changed
+        style and corrections. Shared under
+        <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>.
+        Selected formulas are copied as TeX; Ctrl+click a formula to copy it alone.
+      </footer>
+    </main>
+    <script>
+      // On narrow screens the contents start collapsed above the text.
+      if (matchMedia("(max-width: 60rem)").matches) {
+        document.querySelector(".contents").open = false;
+      }
+    </script>
+  </body>
+</html>

@@ -13,15 +13,16 @@ to the prose, to mathematical errors in the text, theorems and examples, and to
 the answers to the exercises. Every correction is recorded, section by section,
 in the proofreading ledger [`PROOFREADING.yaml`](PROOFREADING.yaml).
 
-## Download
+## Read and download
 
-The PDFs are built from this repository on every push to `master` and
+The book is built from this repository on every push to `master` and
 published at <https://aradzie.github.io/trench-diffeq-bv/>:
 
-- [The full book](https://aradzie.github.io/trench-diffeq-bv/TRENCH_DIFFEQ_BV.pdf)
-- [All theorems](https://aradzie.github.io/trench-diffeq-bv/theorems.pdf)
-- [All examples](https://aradzie.github.io/trench-diffeq-bv/examples.pdf)
-- Individual chapters, from
+- [Read the book online](https://aradzie.github.io/trench-diffeq-bv/html/index.html)
+- [The full book (PDF)](https://aradzie.github.io/trench-diffeq-bv/TRENCH_DIFFEQ_BV.pdf)
+- [All theorems (PDF)](https://aradzie.github.io/trench-diffeq-bv/theorems.pdf)
+- [All examples (PDF)](https://aradzie.github.io/trench-diffeq-bv/examples.pdf)
+- Individual chapters (PDF), from
   [Chapter 1](https://aradzie.github.io/trench-diffeq-bv/chapters/01.pdf) to
   [Chapter 13](https://aradzie.github.io/trench-diffeq-bv/chapters/13.pdf), are linked
   from the site.

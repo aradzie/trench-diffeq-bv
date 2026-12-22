@@ -28,8 +28,22 @@ const WEB = join(ROOT, "web");
 const OUT = join(ROOT, "build/html");
 const BOOK_TITLE = "Elementary Differential Equations with Boundary Value Problems";
 
-/** A page: the introduction of a chapter ("2"), a section ("2.1") or "integrals". */
-type Page = { name: string; title: Node[]; body: Node[]; file: string; numbers: Numbers };
+/**
+ * A page: the introduction of a chapter ("2"), a section ("2.1"), the exercises of a section
+ * ("2.1-exercises") or "integrals".
+ */
+type Page = {
+  name: string;
+  title: Node[];
+  body: Node[];
+  file: string;
+  /** The numbers of the whole section, also on the page of its exercises. */
+  numbers: Numbers;
+  /** The page of the exercises of this section. */
+  exercises?: Page;
+  /** The section of these exercises. */
+  section?: Page;
+};
 type Chapter = { page: Page; sections: Page[] };
 
 const problems: string[] = [];
@@ -70,6 +84,22 @@ function readPage(name: string, file: string): Page {
   return { name, title: heading.args[0] as Node[], body, file, numbers };
 }
 
+/** Read a section, and move its exercises to a page of their own. */
+function readSection(name: string, file: string): Page {
+  const page = readPage(name, file);
+  const start = page.body.findIndex((node) => isCommand(node, "exercises"));
+  if (start < 0) return page;
+  const section: Page = { ...page, body: page.body.slice(0, start) };
+  section.exercises = {
+    ...page,
+    name: `${name}-exercises`,
+    title: [{ type: "text", text: "Exercises", pos: 0 }],
+    body: page.body.slice(start + 1),
+    section,
+  };
+  return section;
+}
+
 function readBook(): Chapter[] {
   return globSync(join(BOOK, "chapters/*/chapter.tex"))
     .sort()
@@ -79,7 +109,7 @@ function readBook(): Chapter[] {
         .filter((node) => isCommand(node, "input"))
         .map((node) => {
           const path = (node as Node & { type: "command" }).args[0] as string;
-          return readPage(basename(path), join(BOOK, `${path}.tex`));
+          return readSection(basename(path), join(BOOK, `${path}.tex`));
         }),
     }));
 }
@@ -88,7 +118,7 @@ function readBook(): Chapter[] {
 function readAnswers(page: Page): { file: string; answers: Map<string, Node[]> } {
   const file = page.file.replace(/\.tex$/, "-answers.tex");
   const answers = new Map<string, Node[]>();
-  if (page.name.includes(".") && existsSync(file)) {
+  if (page.section && existsSync(file)) {
     for (const node of parse(file).filter(isContent)) {
       if (node.type === "environment" && node.name === "answer") {
         const key = node.args[0];
@@ -118,17 +148,25 @@ class Site {
   private math = new MathRenderer(mathMacros());
   private source = new SourceCleaner(mathMacros());
   private figures = new Set<string>();
+  /** The headings of the sections built so far. */
+  private headings = new Map<string, PageRenderer["headings"]>();
   private template = readFileSync(join(WEB, "template.html"), "utf8");
 
   constructor() {
     for (const { page, sections } of this.chapters) {
       for (const section of sections) {
+        const own = new Numbers(section.name, section.body).labels;
         for (const [label, number] of section.numbers.labels) {
           if (this.labels.has(label)) problems.push(`label ${label} defined twice`);
-          this.labels.set(label, { number, page: section.name });
+          const { name } = own.has(label) ? section : section.exercises!;
+          this.labels.set(label, { number, page: name });
         }
       }
-      for (const each of [page, ...sections]) this.pages.set(each.name, each);
+      this.pages.set(page.name, page);
+      for (const section of sections) {
+        this.pages.set(section.name, section);
+        if (section.exercises) this.pages.set(section.exercises.name, section.exercises);
+      }
     }
     this.pages.set("integrals", readPage("integrals", join(BOOK, "integrals.tex")));
   }
@@ -180,16 +218,30 @@ class Site {
       const here = page.name === current ? ' aria-current="page"' : "";
       return `<a class="entry" href="${page.name}.html"${here}>${text}</a>`;
     };
-    // Copied, since the titles rendered here are not headings of the page.
-    const headings = renderer.headings
-      .map(({ id, html }) => `<li><a href="#${id}">${html}</a></li>`)
-      .join("");
+    /** The headings of the current section, and its exercises. */
+    const subsections = ({ name, exercises }: Page) => {
+      const file = name === current ? "" : `${name}.html`;
+      const items = this.headings
+        .get(name)!
+        .map(({ id, html }) => `<li><a href="${file}#${id}">${html}</a></li>`);
+      if (exercises) {
+        const here = exercises.name === current ? ' aria-current="page"' : "";
+        items.push(`<li><a href="${exercises.name}.html"${here}>Exercises</a></li>`);
+      }
+      return `<ol class="subsections">${items.join("")}</ol>`;
+    };
     const chapters = this.chapters.map(({ page, sections }) => {
       const open = current.split(".")[0] === page.name;
       const items = sections.map((section) => {
-        const inner =
-          section.name === current ? `<ol class="subsections">${headings}</ol>` : "";
-        return `<li>${entry(section, section.name)}${inner}</li>`;
+        const inside = [section.name, section.exercises?.name].includes(current);
+        const inner = inside ? subsections(section) : "";
+        // The name of the section is for screen readers, which can list the links alone.
+        const exercises =
+          full && section.exercises
+            ? ` <span class="to-exercises">(<a href="${section.exercises.name}.html"` +
+              ` aria-label="Exercises ${section.name}">Exercises</a>)</span>`
+            : "";
+        return `<li>${entry(section, section.name)}${exercises}${inner}</li>`;
       });
       return (
         `<li class="chapter${open ? " current" : ""}">${entry(page, page.name)}` +
@@ -206,7 +258,7 @@ class Site {
     const index = pages.findIndex((page) => page.name === current);
     const link = (page: Page | undefined, name: string, text: string) => {
       if (!page) return "";
-      const number = /^\d/.test(page.name) ? `${page.name} ` : "";
+      const number = pageNumber(page.name) && `${pageNumber(page.name)} `;
       return (
         `<a class="${name}" rel="${name}" href="${page.name}.html">` +
         `<span>${text}</span> ${number}${renderer.inlines(page.title)}</a>`
@@ -216,7 +268,7 @@ class Site {
   }
 
   private fill(name: string, renderer: PageRenderer, chapter: string, title: Node[], body: string) {
-    const number = /^\d/.test(name) ? name : "";
+    const number = pageNumber(name);
     const values: Record<string, string> = {
       title: escapeHtml(`${number} ${plainTitle(title)}`.trim()),
       chapter,
@@ -237,10 +289,14 @@ class Site {
     for (const key of answers.keys()) {
       if (!renderer.usedAnswers.has(key)) problems.push(`${file}: no exercise ${key}`);
     }
+    this.headings.set(page.name, renderer.headings);
     let overline = /^\d+$/.test(page.name) ? "Chapter" : "";
     const chapter = this.chapters.find(({ sections }) => sections.includes(page));
     if (chapter) {
       overline = `Chapter ${chapter.page.name}. ${renderer.inlines(chapter.page.title)}`;
+    } else if (page.section) {
+      const { name, title } = page.section;
+      overline = `<a href="${name}.html">Section ${name}. ${renderer.inlines(title)}</a>`;
     }
     return this.fill(page.name, renderer, overline, page.title, body);
   }
@@ -292,7 +348,7 @@ class Site {
   }
 
   /**
-   * Every label must be an anchor in its section, once, every numbered equation must show its
+   * Every label must be an anchor in its page, once, every numbered equation must show its
    * number, and every local link must resolve.
    */
   private check(html: Map<string, string>) {
@@ -312,7 +368,7 @@ class Site {
       }
     }
     for (const [name, text] of html) {
-      const links = text.matchAll(/<a [^>]*href="(?!https:)(?:([\w.]+)\.html)?(?:#([^"]*))?"/g);
+      const links = text.matchAll(/<a [^>]*href="(?!https:)(?:([\w.-]+)\.html)?(?:#([^"]*))?"/g);
       for (const [, page = name, anchor] of links) {
         if (!html.has(page) || (anchor && !ids.get(page)!.has(anchor))) {
           problems.push(`${name}: broken link: ${page}#${anchor}`);
@@ -321,6 +377,9 @@ class Site {
     }
   }
 }
+
+/** The number in the heading of a page: "2.1" for the section and for its exercises. */
+const pageNumber = (name: string) => /^[\d.]+/.exec(name)?.[0] ?? "";
 
 /** A title for the browser tab, where formulas are plain text. */
 function plainTitle(nodes: Node[]): string {

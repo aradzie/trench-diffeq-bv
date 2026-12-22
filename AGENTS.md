@@ -26,7 +26,7 @@ All TeX runs inside a pinned TeX Live container through `texlive.sh` (podman); t
 - `tokenizer.ts` splits a source into tokens (a formula is a single token), and `parser.ts` builds the syntax tree. Commands are never expanded: `commands.ts` lists every command and environment with its arguments. A new macro in the text of the book must be added there, and to `render.ts`.
 - `numbers.ts` numbers equations, theorems, figures and exercises as LaTeX does; the PDF isn't needed.
 - `math.ts` renders formulas with KaTeX. It reads the "Math shorthands" of `macros.tex` (parsed by `macros.ts`), and defines or replaces the other commands that KaTeX doesn't have (`\label`, `\eqref`, `\intertext`, ...).
-- `render.ts` turns the tree into HTML, and `build.ts` assembles the pages and checks labels, equation numbers and links.
+- `render.ts` turns the tree into HTML, and `build.ts` assembles the pages (the exercises of a section get their own, such as `2.1-exercises.html`) and checks labels, equation numbers and links.
 - `source.ts` cleans up the TeX of each formula (no book macros, labels or comments) for the `data-tex` attribute, which `web/formulas.js` copies in the browser. A new macro for formulas in `math.ts` may need a definition there too.
 - `node web/src/check.ts` lists all that the parser rejects in the sources, in about a second.
 

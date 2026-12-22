@@ -309,8 +309,6 @@ export class PageRenderer {
     switch (node.name) {
       case "boxit":
         return this.heading(this.content(arg), plainText(arg as Node[]));
-      case "exercises":
-        return this.heading("Exercises", "Exercises");
       case "exercisetext":
         return `<div class="exercise-text">${this.blocks(arg as Node[])}</div>`;
       case "remark":

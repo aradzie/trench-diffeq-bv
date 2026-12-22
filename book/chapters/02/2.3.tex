@@ -10,8 +10,7 @@ illustrate it with examples.
 \vspace*{-15pt}
 \begin{figure}[H]
   \centering
-  \scalebox{.9}{
-  \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020301}}
+  \drawing[.9]{fig020301}
   \vspace*{-35pt}
   \caption{An open rectangle}
   \label{figure:2.3.1}
@@ -246,7 +245,7 @@ you identify the other two?
 
 \begin{figure}[tbp]
   \centering
-  \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020302}
+  \drawing{fig020302}
   \caption{Two solutions ($y=0$ and $y=x^{10/3}$) of \eqref{eq:2.3.9} that differ on every interval containing $x_{0}=0$}
   \label{figure:2.3.2}
 \end{figure}
@@ -287,22 +286,16 @@ larger than $(-1,1)$. One such solution is
 \end{examplesolution}
 
 \begin{figure}[htbp]
-  \begin{minipage}[b]{0.5\linewidth}
-    \centering
-    \scalebox{.65}{
-    \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020303}}
+  \begin{halffigure}
+    \drawing[.65]{fig020303}
     \caption{Two solutions of \eqref{eq:2.3.12} on $(-\infty,\infty)$ that coincide on $(-1,1)$, but on no larger open interval}
     \label{figure:2.3.3}
-  \end{minipage}
-  \hspace{0.6cm}
-  \begin{minipage}[b]{0.5\linewidth}
-    \centering
-    \scalebox{.65}{
-    \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020304}
-    }
+  \end{halffigure}
+  \begin{halffigure}
+    \drawing[.65]{fig020304}
     \caption{The unique solution of \eqref{eq:2.3.14}}
     \label{figure:2.3.4}
-  \end{minipage}
+  \end{halffigure}
 \end{figure}
 
 \begin{example}

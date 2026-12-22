@@ -91,6 +91,17 @@ TECHNOLOGY}\par}
 \newcommand{\Lex}{\fbox{\textcolor{red}{L}}\, }
 
 % ---------------------------------------------------------------------------
+% Figures
+% ---------------------------------------------------------------------------
+
+% \drawing[scale]{name}: a figure from figures/.
+\newcommand{\drawing}[2][1]{\scalebox{#1}{%
+  \includegraphics[width=5.67in, height=3.66in, keepaspectratio]{#2}}}
+
+% One of two drawings that share a figure, with its own caption.
+\newenvironment{halffigure}{\begin{minipage}[b]{0.5\linewidth}\centering}{\end{minipage}}
+
+% ---------------------------------------------------------------------------
 % Math shorthands
 % ---------------------------------------------------------------------------
 \newcommand{\dst}{\displaystyle}

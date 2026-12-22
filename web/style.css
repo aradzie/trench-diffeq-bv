@@ -6,8 +6,7 @@
   --panel: #f5f6f8;
   --blue: #1a3fc4;
   --target: #fff3c4;
-  --serif: serif;
-  --sans: system-ui, sans-serif;
+  --font: Stix, serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -36,7 +35,7 @@ body {
   margin: 0;
   color: var(--text);
   background: var(--page);
-  font: 1.125rem/1.6 var(--serif);
+  font: 1.125rem/1.6 var(--font);
 }
 
 a {
@@ -75,7 +74,7 @@ a:hover {
   overflow-y: auto;
   padding: 1.5rem;
   background: var(--panel);
-  font: 0.875rem/1.4 var(--sans);
+  font: 0.875rem/1.4 var(--font);
 }
 
 .contents > summary {
@@ -164,7 +163,6 @@ main {
 
 h1,
 h2 {
-  font-family: var(--sans);
   line-height: 1.25;
   text-wrap: balance;
 }
@@ -188,7 +186,7 @@ h2 {
 .chapter-name {
   margin: 0 0 0.25rem;
   color: var(--muted);
-  font: 0.95rem var(--sans);
+  font: 0.95rem var(--font);
 }
 
 p,
@@ -286,7 +284,7 @@ td.left {
   border-radius: 0.25rem;
   background: CanvasText;
   color: Canvas;
-  font: 0.8rem sans-serif;
+  font: 0.8rem var(--font);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.15s;
@@ -312,7 +310,7 @@ td.left {
 }
 
 .katex .after {
-  font-family: var(--serif);
+  font-family: var(--font);
 }
 
 .equation .katex-display {
@@ -351,7 +349,8 @@ figure:target {
 /* Examples, theorems, remarks */
 
 .label {
-  font: 600 0.95em var(--sans);
+  font-style: normal;
+  font-weight: 600;
 }
 
 .example,
@@ -489,7 +488,7 @@ figcaption {
 .technology {
   padding: 0 0.3em;
   border: 1px solid currentColor;
-  font: 0.75em var(--sans);
+  font: 0.75em var(--font);
 }
 
 .partstwo,
@@ -522,7 +521,7 @@ figcaption {
 .answer > summary {
   width: fit-content;
   color: var(--muted);
-  font: 0.85rem var(--sans);
+  font: 0.85rem var(--font);
   cursor: pointer;
 }
 
@@ -560,7 +559,7 @@ figcaption {
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
   margin-top: 4rem;
-  font: 0.95rem/1.4 var(--sans);
+  font: 0.95rem/1.4 var(--font);
 }
 
 .neighbours span {
@@ -579,7 +578,7 @@ footer {
   padding-top: 1rem;
   border-top: 1px solid var(--rule);
   color: var(--muted);
-  font: 0.85rem/1.5 var(--sans);
+  font: 0.85rem/1.5 var(--font);
 }
 
 @media (max-width: 60rem) {

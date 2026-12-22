@@ -14,7 +14,7 @@ export type Node = { pos: number } & (
   | { type: "table"; name: string; args: string[]; rows: Node[][][] }
 );
 export type Arg = string | Node[];
-/** An item of a list; or, with `loose`, what stands between the items, such as \exercisetext. */
+/** An item of a list; or, with `loose`, what stands between the items, such as a row of exercises. */
 export type ListItem = { pos: number; loose: boolean; body: Node[] };
 
 type Where = "document" | "group" | "optional" | "environment" | "cell";
@@ -208,12 +208,11 @@ export class Parser {
       const { pos } = this.token;
       const body: Node[] = [];
       while (!this.atEnd("environment")) {
-        // Text and rows of exercises stand between the items, not in the last one.
+        // Rows of exercises stand between the items, not in the last one.
         const nodes = this.node("environment");
         const [node] = nodes;
         const between =
-          (node?.type === "command" && node.name === "exercisetext") ||
-          (node?.type === "table" && node.name === "columns" && startsWithItem(node.rows));
+          node?.type === "table" && node.name === "columns" && startsWithItem(node.rows);
         if (between) {
           if (body.some(isContent)) items.push({ pos, loose, body: body.splice(0) });
           items.push({ pos: node.pos, loose: true, body: nodes });

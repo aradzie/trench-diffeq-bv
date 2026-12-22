@@ -328,10 +328,9 @@ an interval $[a,b]$ such that $a<x_{0}<b$ (Exercises~\ref{exer:3.3.26} and \ref{
 
 \exercises Most of the following numerical exercises involve initial value problems considered in the exercises in Sections~3.2. You'll find it instructive to compare the results that you obtain here with the corresponding results that you obtained in those sections.
 
-\noindent
-\emph{In Exercises~\ref{exer:3.3.1}--\ref{exer:3.3.5} use the Runge-Kutta method to find approximate
-values of the solution of the given initial value problem at the points $x_{i}=x_{0}+ih$, where
-$x_{0}$ is the point where the initial condition is imposed and $i=1$, $2$.}
+\exercisetext{In Exercises~\ref{exer:3.3.1}--\ref{exer:3.3.5} use the Runge-Kutta method to find
+approximate values of the solution of the given initial value problem at the points
+$x_{i}=x_{0}+ih$, where $x_{0}$ is the point where the initial condition is imposed and $i=1$, $2$.}
 
 \begin{exerciselist}
   \item\label{exer:3.3.1} \Cex $y'=2x^{2}+3y^{2}-2,\quad y(2)=1;\quad h=0.05$
@@ -437,13 +436,15 @@ $x_{0}$ is the point where the initial condition is imposed and $i=1$, $2$.}
   at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the values of
   the exact solution $y=-e^{-3x}(3-x+2x^{2}-x^{3}+x^{4})$, which can be obtained by the method of
   Section~2.1. Do you notice anything special about the results? Explain.
+\end{exerciselist}
 
-  \exercisetext{The linear initial value problems in Exercises~\ref{exer:3.3.14}--\ref{exer:3.3.19}
-  can't be solved exactly in terms of known elementary functions. In each exercise use the
-  Runge-Kutta and the Runge-Kutta semilinear methods with the indicated step sizes to find
-  approximate values of the solution of the given initial value problem at $11$ equally spaced
-  points (including the endpoints) in the interval.}
+\exercisetext{The linear initial value problems in Exercises~\ref{exer:3.3.14}--\ref{exer:3.3.19}
+can't be solved exactly in terms of known elementary functions. In each exercise use the Runge-Kutta
+and the Runge-Kutta semilinear methods with the indicated step sizes to find approximate values of
+the solution of the given initial value problem at $11$ equally spaced points (including the
+endpoints) in the interval.}
 
+\begin{exerciselist}[resume]
   \item\label{exer:3.3.14} \Cex $y'-2y=\dst\frac{1}{1+x^{2}},\quad y(2)=2$; \, $h=0.1,0.05,0.025$ on
         $[2,3]$
 
@@ -462,12 +463,14 @@ $x_{0}$ is the point where the initial condition is imposed and $i=1$, $2$.}
 
   \item\label{exer:3.3.19} \Cex $xy'+(x+1)y=e^{x^{2}},\quad y(1)=2$;\quad $h=0.05,0.025,0.0125$ on
         $[1,1.5]$ (Exercise~2.1.~\hspace*{-3pt}\ref{exer:2.1.42})
+\end{exerciselist}
 
-  \exercisetext{In Exercises~\ref{exer:3.3.20}--\ref{exer:3.3.22} use the Runge-Kutta method and the
-  Runge-Kutta semilinear method with the indicated step sizes to find approximate values of the
-  solution of the given initial value problem at $11$ equally spaced points (including the
-  endpoints) in the interval.}
+\exercisetext{In Exercises~\ref{exer:3.3.20}--\ref{exer:3.3.22} use the Runge-Kutta method and the
+Runge-Kutta semilinear method with the indicated step sizes to find approximate values of the
+solution of the given initial value problem at $11$ equally spaced points (including the endpoints)
+in the interval.}
 
+\begin{exerciselist}[resume]
   \item\label{exer:3.3.20} \Cex $y'+3y=xy^{2}(y+1),\quad y(0)=1$; \, $h=0.1,0.05,0.025$ on $[0,1]$
 
   \item\label{exer:3.3.21} \Cex $\dst{y'-4y=\frac{x}{y^{2}(y+1)},\quad y(0)=1}$; \,

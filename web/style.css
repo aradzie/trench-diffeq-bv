@@ -454,6 +454,15 @@ figcaption {
   font-style: italic;
 }
 
+.exercises > .exercise-text:first-child {
+  margin-top: 0;
+}
+
+/* With the gap of the grid, the same space as between other figures. */
+.exercises > figure {
+  margin-block: 0.5rem;
+}
+
 .exercise-text p {
   margin: 0;
 }

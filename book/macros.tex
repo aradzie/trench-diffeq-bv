@@ -59,7 +59,7 @@ TECHNOLOGY}\par}
 % Lists
 % ---------------------------------------------------------------------------
 \newlist{exerciselist}{enumerate}{1}
-\setlist[exerciselist]{label=\textbf{\arabic*.},ref=\arabic*}
+\setlist[exerciselist]{label=\textbf{\arabic*.},ref=\arabic*,partopsep=0pt}
 \newlist{alist}{enumerate}{1}
 \setlist[alist]{label=\textbf{(\alph*)},ref=\alph*}
 \newlist{rmlist}{enumerate}{1}
@@ -76,8 +76,9 @@ TECHNOLOGY}\par}
 % Exercises, or parts of one, side by side in the given number of columns, separated by &.
 \newenvironment{columns}[1]{\begin{tabular}[t]{*{#1}{@{}p{\dimexpr 336pt/#1\relax}}}}{\end{tabular}}
 
-% Interrupt an exercise list with a line of text; numbering continues.
-\newcommand{\exercisetext}[1]{\end{exerciselist}{\itshape #1}\begin{exerciselist}[resume]}
+% Instructions for the exercises that follow, between lists of exercises or before the first one. A
+% list after the first needs [resume] to continue the numbering.
+\newcommand{\exercisetext}[1]{\noindent{\itshape #1}\par}
 
 % ---------------------------------------------------------------------------
 % Exercises and solutions

@@ -27,6 +27,10 @@ export class Numbers {
 
   private setLabel(label: string, number: string, pos: number) {
     if (this.labels.has(label)) throw new TexError(`label ${label} defined twice`, pos);
+    // The label of an exercise has its number, so this finds a list without [resume].
+    if (label.startsWith("exer:") && label.split(".").at(-1) !== number.split(".").at(-1)) {
+      throw new TexError(`label ${label} on exercise ${number}`, pos);
+    }
     this.labels.set(label, number);
   }
 
@@ -56,8 +60,10 @@ export class Numbers {
         }
         case "list": {
           const exercises = node.name === "exerciselist";
-          const start = /^start=(\d+)$/.exec(node.args[0] ?? "");
-          if (exercises && start) this.counters.set("exercise", Number(start[1]) - 1);
+          if (exercises && node.args[0] !== "resume") {
+            const start = /^start=(\d+)$/.exec(node.args[0] ?? "");
+            this.counters.set("exercise", start ? Number(start[1]) - 1 : 0);
+          }
           for (const item of node.items) {
             this.visit(item.body, exercises && !item.loose ? this.next("exercise") : current);
           }

@@ -5,7 +5,13 @@
 % Defined terms, bodies of theorems, remarks and highlighted passages.
 \colorlet{accent}{blue}
 
+% A term where it is defined, or a phrase with the same emphasis.
+\newcommand{\term}[1]{\textit{\color{accent}#1}}
+
 \newenvironment{highlight}{\par\color{accent}}{\par}
+
+% A highlighted passage that reads like a theorem.
+\newenvironment{statement}{\highlight\itshape}{\endhighlight}
 
 % ---------------------------------------------------------------------------
 % Theorem-like environments

@@ -14,9 +14,8 @@ We'll see that \eqref{eq:7.5.1} always has at least one solution of the form
 \]
 where $a_{0}\ne0$ and $r$ is a suitably chosen number. The method we will use to find solutions of
 this form and other forms that we'll encounter in the next two sections is called
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Frobenius/}{\color{blue}
-\it the method of Frobenius}, and we'll call them
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Frobenius/}{\it Frobenius solutions\/}.
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Frobenius/}{\emph{the method of Frobenius}}, and we'll call them
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Frobenius/}{\emph{Frobenius solutions}}.
 
 It can be shown that the power series $\sum_{n=0}^{\infty}a_{n}x^{n}$ in a Frobenius solution of
 \eqref{eq:7.5.1} converges on some open interval $(-\rho,\rho)$, where $0<\rho\le\infty$. However,
@@ -35,7 +34,7 @@ equations that arise in applications can be written this way. Some examples are
   \alpha x^{2}y''+\beta xy'+\gamma y & = & 0\mbox{\quad(Euler's equation)},   \\
   x^{2}y''+xy'+(x^{2}-\nu^{2})y      & = & 0\mbox{\quad (Bessel's equation)}, \\
   \arraytext{and}                                                             \\
-  xy''+(1-x)y'+\lambda y             & = & 0,\mbox{\quad\href{https://mathshistory.st-andrews.ac.uk/Biographies/Laguerre/}{(}{\color{blue}Laguerre's equation})},
+  xy''+(1-x)y'+\lambda y             & = & 0,\mbox{\quad(\href{https://mathshistory.st-andrews.ac.uk/Biographies/Laguerre/}{Laguerre's equation})},
 \end{eqnarray*}
 where we would multiply the last equation through by $x$ to put it in the form \eqref{eq:7.5.2}.
 However, the method of Frobenius can be extended to the case where $A$, $B$, and $C$ are functions
@@ -198,8 +197,8 @@ the indicial polynomial
   p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}.
 \]
 Since \eqref{eq:7.5.14} implies that this is also true for the solutions of $Ly=0$, we'll also say
-that $p_{0}$ is the {\color{blue}\it indicial polynomial\/} of \eqref{eq:7.5.2}, and that
-$p_{0}(r)=0$ is the {\color{blue}\it indicial equation\/} of $Ly=0$. We'll consider only cases where
+that $p_{0}$ is the \term{indicial polynomial} of \eqref{eq:7.5.2}, and that
+$p_{0}(r)=0$ is the \term{indicial equation} of $Ly=0$. We'll consider only cases where
 the indicial equation has real roots $r_{1}$ and $r_{2}$, with $r_{1}\ge r_{2}$.
 
 \begin{theorem}
@@ -482,7 +481,7 @@ solutions.
 \remark{ Thus far, we considered only the case where the indicial equation has real roots that don't
 differ by an integer, which allows us to apply Theorem~\ref{thmtype:7.5.3}. However, for equations
 of the form \eqref{eq:7.5.23}, the sequence $\{a_{2m}(r)\}$ in \eqref{eq:7.5.24} is defined for
-$r=r_{2}$ if $r_{1}-r_{2}$ isn't an {\color{blue}\it even\/} integer. It can be shown
+$r=r_{2}$ if $r_{1}-r_{2}$ isn't an \term{even} integer. It can be shown
 (Exercise~\ref{exer:7.5.56}) that in this
 case \[y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{2m}(r_{1})x^{2m}\quad\mbox{ and }\quad
 y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}a_{2m}(r_{2})x^{2m}\] form a fundamental set Frobenius solutions
@@ -514,12 +513,12 @@ We can't do that here, since in general we can't prescribe arbitrary initial val
 a differential equation at a singular point. Therefore, motivated by Theorem~\ref{thmtype:7.5.2}
 (specifically, \eqref{eq:7.5.14}), we suggest the following procedure.
 
-\begin{highlight}
+\begin{statement}
 \begin{center}
-  {\bf Verification Procedure}
+  \textbf{Verification Procedure}
 \end{center}
 
-\itshape Let $L$ and $Y_{n}(x;r_{i})$ be defined by \[Ly=
+Let $L$ and $Y_{n}(x;r_{i})$ be defined by \[Ly=
 x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y'
 +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y\]
 and \[y_{N}(x;r_{i})=x^{r_{i}}\sum_{n=0}^{N}a_{n}(r_{i})x^{n},\] where the coefficients
@@ -528,7 +527,7 @@ Compute the
 error \begin{equation}\label{eq:7.5.27}E_{N}(x;r_{i})=x^{-r_{i}}Ly_{N}(x;r_{i})/\alpha_{0}\end{equation}
 for various values of $N$ and various values of $x$ in the interval $(0,\rho)$, with $\rho$ as
 defined in Theorem~\ref{thmtype:7.5.2}.
-\end{highlight}
+\end{statement}
 
 \medskip
 
@@ -555,7 +554,7 @@ Exercises~\ref{exer:7.5.1}--\ref{exer:7.5.10}, \ref{exer:7.5.14}-\ref{exer:7.5.2
 \exercises This set contains exercises specifically identified by \Lex that ask you to implement the verification procedure. These particular exercises were chosen arbitrarily you can just as well formulate such laboratory problems for any of the equations in Exercises~\ref{exer:7.5.1}--\ref{exer:7.5.10}, \ref{exer:7.5.14}-\ref{exer:7.5.25}, and \ref{exer:7.5.28}--\ref{exer:7.5.51}.
 
 \noindent
-{\it In Exercises~\ref{exer:7.5.1}--\ref{exer:7.5.10} find a fundamental set of Frobenius solutions.
+\emph{In Exercises~\ref{exer:7.5.1}--\ref{exer:7.5.10} find a fundamental set of Frobenius solutions.
 Compute $a_{0}$, $a_{1}$ \dots, $a_{N}$ for $N$ at least $7$ in each solution.}
 \begin{exerciselist}
   \item\label{exer:7.5.1} \Cex $2x^{2}(1+x+x^{2})y''+x(3+3x+5x^{2})y'-y=0$
@@ -730,12 +729,10 @@ Compute $a_{0}$, $a_{1}$ \dots, $a_{N}$ for $N$ at least $7$ in each solution.}
   \begin{equation}
     \label{eq:7.5.{exer:7.5.53}A}x^{2}y''+xy'+(x^{2}-\nu^{2})y=0
   \end{equation}
-  is \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\color{blue}
-  \it Bessel's equation of order~$\nu$\/}. (Here $\nu$ is a parameter, and this use of ``order''
+  is \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel's equation of order~$\nu$}}. (Here $\nu$ is a parameter, and this use of ``order''
   should not be confused with its usual use as in ``the order of the equation.'') The solutions of
   \eqref{eq:7.5.{exer:7.5.53}A} are
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\color{blue}
-  \it Bessel functions of order\/} $\nu$.
+  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel functions of order}} $\nu$.
   \begin{alist}
     \item % (a)
     Assuming that $\nu$ isn't an integer, find a fundamental set of Frobenius solutions of

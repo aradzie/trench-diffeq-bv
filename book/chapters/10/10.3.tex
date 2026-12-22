@@ -8,36 +8,36 @@ considered in Sections~2.1, 5.1, and 9.1.
 
 Whenever we refer to solutions of ${\bf y}'=A(t){\bf y}$ we'll mean solutions on $(a,b)$. Since
 ${\bf y}\equiv{\bf0}$ is obviously a solution of ${\bf y}'=A(t){\bf y}$, we call it the
-{\color{blue}\it trivial\/} solution. Any other solution is {\color{blue}\it nontrivial\/}.
+\term{trivial} solution. Any other solution is \term{nontrivial}.
 
 If ${\bf y}_{1}$, ${\bf y}_{2}$, \dots, ${\bf y}_{n}$ are vector functions defined on an interval
 $(a,b)$ and $c_{1}$, $c_{2}$, \dots, $c_{n}$ are constants, then
 \begin{equation}
   \label{eq:10.3.1}{\bf y}=c_{1}{\bf y}_{1}+c_{2}{\bf y}_{2}+\cdots+c_{n}{\bf y}_{n}
 \end{equation}
-is a {\color{blue}\it linear combination of\/} ${\bf y}_{1}$, ${\bf y}_{2}$, \ldots,${\bf y}_{n}$.
+is a \term{linear combination of} ${\bf y}_{1}$, ${\bf y}_{2}$, \ldots,${\bf y}_{n}$.
 It's easy to show that if ${\bf y}_{1}$, ${\bf y}_{2}$, \dots,${\bf y}_{n}$ are solutions of
 ${\bf y}'=A(t){\bf y}$ on $(a,b)$, then so is any linear combination of ${\bf y}_{1}$,
 ${\bf y}_{2}$, \dots, ${\bf y}_{n}$ (Exercise~\ref{exer:10.3.1}). We say that
-$\{{\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}\}$ is a {\color{blue}\it fundamental set of solutions
-of ${\bf y}'=A(t){\bf y}$ on\/} $(a,b)$ if every solution of ${\bf y}'=A(t){\bf y}$ on $(a,b)$
+$\{{\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}\}$ is a \term{fundamental set of solutions
+of ${\bf y}'=A(t){\bf y}$ on} $(a,b)$ if every solution of ${\bf y}'=A(t){\bf y}$ on $(a,b)$
 can be written as a linear combination of ${\bf y}_{1}$, ${\bf y}_{2}$, \dots, ${\bf y}_{n}$, as in
-\eqref{eq:10.3.1}. In this case we say that \eqref{eq:10.3.1} is the {\color{blue}\it general
-solution of ${\bf y}'=A(t){\bf y}$ on\/} $(a,b)$.
+\eqref{eq:10.3.1}. In this case we say that \eqref{eq:10.3.1} is the \term{general
+solution of ${\bf y}'=A(t){\bf y}$ on} $(a,b)$.
 
 It can be shown that if $A$ is continuous on $(a,b)$ then ${\bf y}'=A(t){\bf y}$ has infinitely many
 fundamental sets of solutions on $(a,b)$ (Exercises~\ref{exer:10.3.15} and \ref{exer:10.3.16}). The
 next definition will help to characterize fundamental sets of solutions of ${\bf y}'=A(t){\bf y}$.
 
 We say that a set $\{{\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}\}$ of $n$-vector functions is
-{\color{blue}\it linearly independent\/} on $(a,b)$ if the only constants $c_{1}$, $c_{2}$, \dots,
+\term{linearly independent} on $(a,b)$ if the only constants $c_{1}$, $c_{2}$, \dots,
 $c_{n}$ such that
 \begin{equation}
   \label{eq:10.3.2}c_{1}{\bf y}_{1}(t)+c_{2}{\bf y}_{2}(t)+\cdots+c_{n}{\bf y}_{n}(t)=0,\quad a<t<b,
 \end{equation}
 are $c_{1}=c_{2}=\cdots=c_{n}=0$. If \eqref{eq:10.3.2} holds for some set of constants $c_{1}$,
 $c_{2}$, \dots, $c_{n}$ that are not all zero, then $\{{\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}\}$
-is {\color{blue}\it linearly dependent\/} on $(a,b)$.
+is \term{linearly dependent} on $(a,b)$.
 The next theorem is analogous to Theorems~\ref{thmtype:5.1.3} and \ref{thmtype:9.1.2}.
 
 \begin{theorem}
@@ -239,8 +239,7 @@ The determinant of $Y$,
   \end{array}\right|
 \end{equation}
 is called the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Wronski/}{\color{blue}
-\it Wronskian\/}
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Wronski/}{\emph{Wronskian}}
 of $\{{\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}\}$. It can be shown (Exercises~\ref{exer:10.3.2} and
 \ref{exer:10.3.3}) that this definition is analogous to definitions of the Wronskian of scalar
 functions given in Sections~5.1 and 9.1. The next theorem is analogous to
@@ -258,8 +257,7 @@ Exercise~\ref{exer:10.3.4} for $n=2$ and in Exercise~\ref{exer:10.3.5} for gener
   Therefore, either $W$ has no zeros in $(a,b)$ or $W\equiv0$ on $(a,b)$.
 \end{theorem}
 
-\remark{ The sum of the diagonal entries of a square matrix $A$ is called the {\color{blue}\it
-trace\/} of $A$, denoted by tr$(A)$. Thus, for an $n\times n$ matrix
+\remark{ The sum of the diagonal entries of a square matrix $A$ is called the \term{trace} of $A$, denoted by tr$(A)$. Thus, for an $n\times n$ matrix
 $A$, \[\mbox{tr}(A)=a_{11}+a_{22}+\cdots+a_{nn},\] and \eqref{eq:10.3.6} can be written
 as \[W(t)=W(t_{0})\exp\left( \int^{t}_{t_{0}}\mbox{tr}(A(s))\, ds\right),\quad a<t<b.\]}
 
@@ -293,8 +291,8 @@ The next theorem is analogous to Theorems~\ref{thmtype:5.1.6} and \ref{thmtype:9
   \end{alist}
 \end{theorem}
 
-We say that $Y$ in \eqref{eq:10.3.4} is a {\color{blue}\it fundamental matrix\/} for
-${\bf y}'=A(t){\bf y}$ if any (and therefore all) of the statements ({\bf a})-({\bf e}) of
+We say that $Y$ in \eqref{eq:10.3.4} is a \term{fundamental matrix} for
+${\bf y}'=A(t){\bf y}$ if any (and therefore all) of the statements (\textbf{a})-(\textbf{e}) of
 Theorem~\ref{thmtype:10.3.3} are true for the columns of $Y$. In this case, \eqref{eq:10.3.3}
 implies that the general solution of ${\bf y}'=A(t){\bf y}$ can be written as ${\bf y}=Y{\bf c}$,
 where ${\bf c}$ is an arbitrary constant $n$-vector.

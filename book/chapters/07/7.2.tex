@@ -11,8 +11,8 @@ be expressed in terms of familiar elementary functions. Therefore we'll consider
 representing solutions of \eqref{eq:7.2.1} with series.
 
 We assume throughout that $P_{0}$, $P_{1}$ and $P_{2}$ have no common factors. Then we say that
-$x_{0}$ is an {\color{blue}\it ordinary point\/} of \eqref{eq:7.2.1} if $P_{0}(x_{0})\ne0$, or a
-{\color{blue}\it singular point\/} if $P_{0}(x_{0})=0$. For Legendre's equation,
+$x_{0}$ is an \term{ordinary point} of \eqref{eq:7.2.1} if $P_{0}(x_{0})\ne0$, or a
+\term{singular point} if $P_{0}(x_{0})=0$. For Legendre's equation,
 \begin{equation}
   \label{eq:7.2.2}(1-x^{2})y''-2xy'+\alpha(\alpha+1)y=0,
 \end{equation}
@@ -63,7 +63,7 @@ We state the next theorem without proof.
   $\rho=\infty$ and $(x_{0}-\rho,x_{0}+\rho)=(-\infty,\infty)$.)
 \end{theorem}
 
-We call \eqref{eq:7.2.6} a {\color{blue}\it power series solution in $x-x_{0}$\/} of
+We call \eqref{eq:7.2.6} a \term{power series solution in $x-x_{0}$} of
 \eqref{eq:7.2.5}. We'll now develop a method for finding power series solutions of \eqref{eq:7.2.5}.
 For this purpose we write \eqref{eq:7.2.5} as $Ly=0$, where
 \begin{equation}
@@ -104,7 +104,7 @@ in powers of $x-x_{0}$. Since \eqref{eq:7.2.8} and \part{b} of Theorem~\ref{thmt
 that $Ly=0$ if and only if $b_{n}=0$ for $n\ge0$, all power series solutions in $x-x_{0}$ of $Ly=0$
 can be obtained by choosing $a_{0}$ and $a_{1}$ arbitrarily and computing $a_{2}$, $a_{3}$, \dots,
 successively so that $b_{n}=0$ for $n\ge0$. For simplicity, we call the power series obtained this
-way {\color{blue}\it the power series in $x-x_{0}$ for the general solution\/} of $Ly=0$, without
+way \term{the power series in $x-x_{0}$ for the general solution} of $Ly=0$, without
 explicitly identifying the open interval of convergence of the series.
 
 \begin{example}
@@ -193,8 +193,8 @@ which should look familiar. \bbox
 
 Equations like \eqref{eq:7.2.10}, \eqref{eq:7.2.11}, and \eqref{eq:7.2.12}, which define a given
 coefficient in the sequence $\{a_{n}\}$ in terms of one or more coefficients with lesser indices are
-called {\color{blue}\it recurrence relations\/}. When we use a recurrence relation to compute terms
-of a sequence we're computing {\color{blue}\it recursively\/}.
+called \term{recurrence relations}. When we use a recurrence relation to compute terms
+of a sequence we're computing \term{recursively}.
 
 In the remainder of this section we consider the problem of finding power series solutions in
 $x-x_{0}$ for equations of the form
@@ -202,13 +202,11 @@ $x-x_{0}$ for equations of the form
   \label{eq:7.2.16}\left(1+\alpha(x-x_{0})^{2}\right)y''+\beta(x-x_{0})y'+\gamma y=0.
 \end{equation}
 Many important equations that arise in applications are of this form with $x_{0}=0$, including
-Legendre's equation \eqref{eq:7.2.2}, \href{https://mathshistory.st-andrews.ac.uk/Biographies/Chebyshev/}{\color{blue}
-\it Chebyshev's equation\/},
+Legendre's equation \eqref{eq:7.2.2}, \href{https://mathshistory.st-andrews.ac.uk/Biographies/Chebyshev/}{\emph{Chebyshev's equation}},
 \[
   (1-x^{2})y''-xy'+\alpha^{2}y=0,
 \]
-and \href{https://mathshistory.st-andrews.ac.uk/Biographies/Hermite/}{\color{blue}
-\it Hermite's equation},
+and \href{https://mathshistory.st-andrews.ac.uk/Biographies/Hermite/}{\emph{Hermite's equation}},
 \[
   y''-2xy'+2\alpha y=0.
 \]
@@ -726,8 +724,7 @@ accurate for the problem at hand.
     \[
       \int_{-1}^{1}(1-x^{2})^{b-1}P_{m}(x)P_{n}(x)\,dx=0.
     \]
-    (We say that $P_{m}$ and $P_{n}$ are {\color{blue}\it orthogonal on\/} $(-1,1)$ {\color{blue}\it
-    with respect to the weighting function\/}
+    (We say that $P_{m}$ and $P_{n}$ are \term{orthogonal on} $(-1,1)$ \term{with respect to the weighting function}
     \newline
     $(1-x^{2})^{b-1}$.)
   \end{alist}
@@ -771,8 +768,8 @@ accurate for the problem at hand.
     \[
       \int_{-\infty}^{\infty}e^{-x^{2}}P_{m}(x)P_{n}(x)\,dx=0.
     \]
-    (We say that $P_{m}$ and $P_{n}$ are {\color{blue}\it orthogonal on\/} $(-\infty,\infty)$
-    {\color{blue}\it with respect to the weighting function\/} $e^{-x^{2}}$.)
+    (We say that $P_{m}$ and $P_{n}$ are \term{orthogonal on} $(-\infty,\infty)$
+    \term{with respect to the weighting function} $e^{-x^{2}}$.)
   \end{alist}
 
   \item\label{exer:7.2.32} Consider the equation

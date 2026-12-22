@@ -5,20 +5,19 @@
 
 \noindent
 To define the Laplace transform, we first recall the definition of an improper integral. If $g$ is
-integrable over the interval $[a,T]$ for every $T>a$, then the {\color{blue}\it improper integral of
-$g$ over\/} $[a,\infty)$ is defined as
+integrable over the interval $[a,T]$ for every $T>a$, then the \term{improper integral of
+$g$ over} $[a,\infty)$ is defined as
 \begin{equation}
   \label{eq:8.1.1}\int^{\infty}_{a}g(t)\,dt=\lim_{T\to\infty}\int^{T}_{a}g(t)\,dt.
 \end{equation}
-We say that the improper integral {\color{blue}\it converges\/} if the limit in \eqref{eq:8.1.1}
-exists; otherwise, we say that the improper integral {\color{blue}\it diverges\/} or
-{\color{blue}\it does not exist\/}. Here's the definition of the Laplace transform of a function
+We say that the improper integral \term{converges} if the limit in \eqref{eq:8.1.1}
+exists; otherwise, we say that the improper integral \term{diverges} or
+\term{does not exist}. Here's the definition of the Laplace transform of a function
 $f$.
 
 \begin{definition}
   \label{thmtype:8.1.1} Let $f$ be defined for $t\ge0$ and let $s$ be a real number. Then the
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/}{\color{blue}
-  \it Laplace transform} of $f$ is the function $F$ defined by
+  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/}{\emph{Laplace transform}} of $f$ is the function $F$ defined by
   \begin{equation}
     \label{eq:8.1.2}F(s)=\int_{0}^{\infty}e^{-st}f(t)\,dt,
   \end{equation}
@@ -34,7 +33,7 @@ into the function $F=F(s)$. Thus, \eqref{eq:8.1.2} can be expressed as
 \[
   F={\cal L}(f).
 \]
-The functions $f$ and $F$ form a {\color{blue}\it transform pair\/}, which we'll sometimes denote by
+The functions $f$ and $F$ form a \term{transform pair}, which we'll sometimes denote by
 \[
   f(t)\leftrightarrow F(s).
 \]
@@ -279,7 +278,7 @@ results of this kind, see Exercises~\ref{exer:8.1.6} and \ref{exer:8.1.13}.)
   $e^{at}f(t)$ for $s>s_{0}+a$.
 \end{theorem}
 
-{\sc Proof.} Replacing $s$ by $s-a$ in \eqref{eq:8.1.10} yields
+\textsc{Proof.} Replacing $s$ by $s-a$ in \eqref{eq:8.1.10} yields
 \begin{equation}
   \label{eq:8.1.11}F(s-a)=\int_{0}^{\infty}e^{-(s-a)t}f(t)\,dt
 \end{equation}
@@ -358,11 +357,11 @@ so \eqref{eq:8.1.12} can be expressed as
   f(t_{0}+)=f(t_{0}-)=f(t_{0}).
 \]
 If $f(t_{0}+)$ and $f(t_{0}-)$ have finite but distinct values, we say that $f$ has a
-{\color{blue}\it jump discontinuity\/} at $t_{0}$, and
+\term{jump discontinuity} at $t_{0}$, and
 \[
   f(t_{0}+)-f(t_{0}-)
 \]
-is called the {\color{blue}\it jump} in $f$ at $t_{0}$ (Figure~\ref{figure:8.1.1}).
+is called the \term{jump} in $f$ at $t_{0}$ (Figure~\ref{figure:8.1.1}).
 
 \
 
@@ -378,7 +377,7 @@ defined but
 \[
   f(t_{0})\ne f(t_{0}+)=f(t_{0}-),
 \]
-we say that $f$ has a {\color{blue}\it removable discontinuity\/} at $t_{0}$
+we say that $f$ has a \term{removable discontinuity} at $t_{0}$
 (Figure~\ref{figure:8.1.2}). This terminology is appropriate since a function $f$ with a removable
 discontinuity at $t_{0}$ can be made continuous at $t_{0}$ by defining (or redefining)
 \[
@@ -410,13 +409,13 @@ removable discontinuities does not change ${\cal L}(f)$.}
   \label{thmtype:8.1.4} \mbox{}
   \begin{rmlist}
     \item % (i)
-    A function $f$ is said to be {\color{blue}\it piecewise continuous} on a finite closed interval
+    A function $f$ is said to be \term{piecewise continuous} on a finite closed interval
     $[0,T]$ if $f(0+)$ and $f(T-)$ are finite and $f$ is continuous on the open interval $(0,T)$
     except possibly at finitely many points, where $f$ may have jump discontinuities or removable
     discontinuities.
 
     \item % (ii)
-    A function $f$ is said to be {\color{blue}\it piecewise continuous} on the infinite interval
+    A function $f$ is said to be \term{piecewise continuous} on the infinite interval
     $[0,\infty)$ if it's piecewise continuous on $[0,T]$ for every $T>0$.
   \end{rmlist}
 \end{definition}
@@ -441,13 +440,13 @@ growth of a function that guarantees convergence of its Laplace transform for $s
 $(s_{0},\infty)$ .
 
 \begin{definition}
-  \label{thmtype:8.1.5} A function $f$ is said to be {\color{blue}\it of exponential order\/}
+  \label{thmtype:8.1.5} A function $f$ is said to be \term{of exponential order}
   $s_{0}$ if there are constants $M$ and $t_{0}$ such that
   \begin{equation}
     \label{eq:8.1.14}|f(t)|\le Me^{s_{0}t},\quad t\ge t_{0}.
   \end{equation}
   In situations where the specific value of $s_{0}$ is irrelevant we say simply that $f$ is
-  {\color{blue}\it of exponential order\/}.
+  \term{of exponential order}.
 \end{definition}
 
 The next theorem gives useful sufficient conditions for a function $f$ to have a Laplace transform.
@@ -459,7 +458,7 @@ The proof is sketched in Exercise~\ref{exer:8.1.10}.
 \end{theorem}
 
 \remark{ We emphasize that the conditions of Theorem~\ref{thmtype:8.1.6} are sufficient, but
-{\color{blue}\it not necessary\/}, for $f$ to have a Laplace transform. For example,
+\term{not necessary}, for $f$ to have a Laplace transform. For example,
 Exercise~\ref{exer:8.1.14}\part{c} shows that $f$ may have a Laplace transform even though $f$ isn't
 of exponential order.}
 
@@ -631,12 +630,12 @@ piecewise continuous functions.}
 
   \item\label{exer:8.1.10} Recall the next theorem from calculus.
 
-  \begin{highlight}
-    {\sc Theorem A.} \itshape Let $g$ be integrable on $[0,T]$ for every $T>0$. Suppose there's a function
+  \begin{statement}
+    \textsc{Theorem A.} Let $g$ be integrable on $[0,T]$ for every $T>0$. Suppose there's a function
     $w$ defined on some interval $[\tau,\infty)$ (with $\tau\ge0$) such that $|g(t)|\le w(t)$ for
     $t\ge\tau$ and $\int^{\infty}_{\tau}w(t)\,dt$ converges. Then $\int_{0}^{\infty}g(t)\,dt$
     converges.
-    \end{highlight}
+\end{statement}
 
   Use Theorem A to show that if $f$ is piecewise continuous on $[0,\infty)$ and of exponential order
   $s_{0}$, then $f$ has a Laplace transform $F(s)$ defined for $s>s_{0}$.
@@ -683,7 +682,7 @@ piecewise continuous functions.}
     \part{d} $\dst{\frac{\cosh t-1}{t}}$                   & \part{e} $\dst{\frac{\sinh^{2}t}{t}}$
   \end{tabular}
 
-  \item\label{exer:8.1.16} The {\color{blue}\it gamma function} is defined by
+  \item\label{exer:8.1.16} The \term{gamma function} is defined by
   \[
     \Gamma(\alpha)=\int_{0}^{\infty}x^{\alpha-1}e^{-x}\,dx,
   \]
@@ -708,7 +707,7 @@ piecewise continuous functions.}
   \end{alist}
 
   \item\label{exer:8.1.17} Suppose $f$ is continuous on $[0,T]$ and $f(t+T)=f(t)$ for all $t\ge0$.
-        (We say in this case that $f$ is {\color{blue}\it periodic with period\/} $T$.)
+        (We say in this case that $f$ is \term{periodic with period} $T$.)
   \begin{alist}
     \item % (a)
     Conclude from Theorem~\ref{thmtype:8.1.6} that the Laplace transform of $f$ is defined for

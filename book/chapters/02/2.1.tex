@@ -1,20 +1,18 @@
 \section{Linear First Order Equations}
 
 \noindent
-A first order differential equation is said to be {\color{blue}\it linear\/} if it can be written as
+A first order differential equation is said to be \term{linear} if it can be written as
 
 \begin{equation}
   \label{eq:2.1.1}y'+p(x)y=f(x).
 \end{equation}
-A first order differential equation that can't be written like this is {\color{blue}\it
-nonlinear\/}. We say that \eqref{eq:2.1.1} is {\color{blue}\it homogeneous\/} if $f\equiv0$;
-otherwise it's {\color{blue}\it nonhomogeneous\/}. Since $y\equiv0$ is obviously a solution of the
+A first order differential equation that can't be written like this is \term{nonlinear}. We say that \eqref{eq:2.1.1} is \term{homogeneous} if $f\equiv0$;
+otherwise it's \term{nonhomogeneous}. Since $y\equiv0$ is obviously a solution of the
 homogeneous equation
 \[
   y'+p(x)y=0,
 \]
-we call it the {\color{blue}\it trivial solution\/}. Any other solution is {\color{blue}\it
-nontrivial\/}.
+we call it the \term{trivial solution}. Any other solution is \term{nontrivial}.
 
 \begin{example}
   \label{example:2.1.1} The first order equations
@@ -57,12 +55,12 @@ From calculus we know that $y$ satisfies this equation if and only if
 \begin{equation}
   \label{eq:2.1.3}y=-\frac{1}{x}+c,
 \end{equation}
-where $c$ is an arbitrary constant. We call $c$ a {\color{blue}\it parameter\/} and say that
-\eqref{eq:2.1.3} defines a {\color{blue}\it one--parameter family\/} of functions. For each real
+where $c$ is an arbitrary constant. We call $c$ a \term{parameter} and say that
+\eqref{eq:2.1.3} defines a \term{one--parameter family} of functions. For each real
 number $c$, the function defined by \eqref{eq:2.1.3} is a solution of \eqref{eq:2.1.2} on
 $(-\infty,0)$ and $(0,\infty)$; moreover, every solution of \eqref{eq:2.1.2} on either of these
 intervals is of the form \eqref{eq:2.1.3} for some choice of $c$. We say that \eqref{eq:2.1.3} is
-{\color{blue}\it the general solution\/} of~\eqref{eq:2.1.2}.
+\term{the general solution} of~\eqref{eq:2.1.2}.
 
 We'll see that a similar situation occurs in connection with any first order linear equation
 \begin{equation}
@@ -80,7 +78,7 @@ properties:
     If $y$ is a solution of \eqref{eq:2.1.4} on $(a,b)$, then $y$ can be obtained from the formula
     by choosing $c$ appropriately.
 \end{itemize}
-We'll call $y=y(x,c)$ the {\color{blue}\it general solution\/} of \eqref{eq:2.1.4}.
+We'll call $y=y(x,c)$ the \term{general solution} of \eqref{eq:2.1.4}.
 
 When this has been established, it will follow that an equation of the form
 \begin{equation}
@@ -98,7 +96,7 @@ continuous and $P_{0}$ has no zeros, if the equation is of the form \eqref{eq:2.
 you to identify these intervals in specific examples and exercises.
 
 For completeness, we point out that if $P_{0}$, $P_{1}$, and $F$ are all continuous on an open
-interval $(a,b)$, but $P_{0}$ {\color{blue}\it does\/} have a zero in $(a,b)$, then \eqref{eq:2.1.5}
+interval $(a,b)$, but $P_{0}$ \term{does} have a zero in $(a,b)$, then \eqref{eq:2.1.5}
 may fail to have a general solution on $(a,b)$ in the sense just defined. Since this isn't a major
 point that needs to be developed in depth, we won't discuss it further; however, see
 Exercise~\ref{exer:2.1.44} for an example.
@@ -155,7 +153,7 @@ where
   \end{array}\right.
 \]
 This shows that every nontrivial solution of \eqref{eq:2.1.6} is of the form $y=ce^{ax}$ for some
-nonzero constant $c$. Since setting $c=0$ yields the trivial solution, {\color{blue}\it all\/}
+nonzero constant $c$. Since setting $c=0$ yields the trivial solution, \term{all}
 solutions of \eqref{eq:2.1.6} are of the form \eqref{eq:2.1.7}. Conversely, \eqref{eq:2.1.7} is a
 solution of \eqref{eq:2.1.6} for every choice of $c$, since differentiating \eqref{eq:2.1.7} yields
 $y'=ace^{ax}=ay$.
@@ -307,7 +305,7 @@ $y=ce^{-P(x)}$, where
 \]
 
 \remark{Rewriting a first order differential equation so that one side depends only on $y$ and $y'$
-and the other depends only on $x$ is called {\color{blue}\it separation of variables\/}. We did this
+and the other depends only on $x$ is called \term{separation of variables}. We did this
 in Examples~ \ref{example:2.1.3} and \ref{example:2.1.4}, and in rewriting \eqref{eq:2.1.12} as
 \eqref{eq:2.1.15}. We'll apply this method to nonlinear equations in Section~2.2.}
 
@@ -322,12 +320,12 @@ When considering this equation we call
 \[
   y'+p(x)y=0
 \]
-the {\color{blue}\it complementary equation}.
+the \term{complementary equation}.
 
 We'll find solutions of \eqref{eq:2.1.16} in the form $y=uy_{1}$, where $y_{1}$ is a nontrivial
 solution of the complementary equation and $u$ is to be determined. This method of using a solution
 of the complementary equation to obtain solutions of a nonhomogeneous equation is a special case of
-a method called {\color{blue}\it variation of parameters\/}, which you'll encounter several times in
+a method called \term{variation of parameters}, which you'll encounter several times in
 this book. (Obviously, $u$ can't be constant, since if it were, the left side of \eqref{eq:2.1.16}
 would be zero. Recognizing this, the early users of this method viewed $u$ as a ``parameter'' that
 varies; hence, the name ``variation of parameters.'')
@@ -424,7 +422,7 @@ Integrating this yields
 \[
   \ln|y_{1}|=-\ln|\sin x|,
 \]
-where we take the constant of integration to be zero since we need only {\color{blue}\it one\/}
+where we take the constant of integration to be zero since we need only \term{one}
 function that satisfies \eqref{eq:2.1.22}. Clearly $y_{1}=1/\sin x$ is a suitable choice. Therefore
 we seek solutions of \eqref{eq:2.1.20} in the form
 \[
@@ -897,7 +895,7 @@ we see that $y(x_{0})=y_{0}$ if and only if $c=y_{0}/y_{1}(x_{0})$.
     \[
       y'+p(x)y=c_{1}f_{1}(x)+c_{2}f_{2}(x).
     \]
-    (This is the {\it principle of superposition.\/})
+    (This is the \emph{principle of superposition.})
 
     \item % (b)
     Use \part{a} to show that if $y_{1}$ and $y_{2}$ are solutions of the nonhomogeneous equation
@@ -929,11 +927,11 @@ we see that $y(x_{0})=y_{0}$ if and only if $c=y_{0}/y_{1}(x_{0})$.
 
   \vspace*{6pt}
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $(\sec^{2}y)y'-3\tan y=-1$ & {\bf (b)} $\dst{e^{y^{2}}\left(2yy'+ \frac{2}{x}\right)=\frac{1}{x^{2}}}$
+    \part{a} $(\sec^{2}y)y'-3\tan y=-1$ & \part{b} $\dst{e^{y^{2}}\left(2yy'+ \frac{2}{x}\right)=\frac{1}{x^{2}}}$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (c)} $\dst{\frac{xy'}{y}+2\ln y=4x^{2}}$ & {\bf (d)} $\dst{\frac{y'}{(1+y)^{2}}- \frac{1}{x(1+y)}=-\frac{3}{x^{2}}}$
+    \part{c} $\dst{\frac{xy'}{y}+2\ln y=4x^{2}}$ & \part{d} $\dst{\frac{y'}{(1+y)^{2}}- \frac{1}{x(1+y)}=-\frac{3}{x^{2}}}$
   \end{tabular}
 
   \item\label{exer:2.1.49} We've shown that if $p$ and $f$ are continuous on $(a,b)$ then every

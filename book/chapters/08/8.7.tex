@@ -8,25 +8,24 @@ equation
 \]
 where $f$ is continuous or piecewise continuous on $[0,\infty)$. In this section we consider initial
 value problems where $f$ represents a force that's very large for a short time and zero otherwise.
-We say that such forces are {\color{blue}\it impulsive\/}. Impulsive forces occur, for example, when
+We say that such forces are \term{impulsive}. Impulsive forces occur, for example, when
 two objects collide. Since it isn't feasible to represent such forces as continuous or piecewise
 continuous functions, we must construct a different mathematical model to deal with them.
 
 If $f$ is an integrable function and $f(t)=0$ for $t$ outside of the interval $[t_{0},t_{0}+h]$,
-then $\int_{t_{0}}^{t_{0}+h}f(t)\,dt$ is called the {\color{blue}\it total impulse\/} of $f$. We're
+then $\int_{t_{0}}^{t_{0}+h}f(t)\,dt$ is called the \term{total impulse} of $f$. We're
 interested in the idealized situation where $h$ is so small that the total impulse can be assumed to
-be applied instantaneously at $t=t_{0}$. We say in this case that $f$ is an {\color{blue}\it impulse
-function\/}. In particular, we denote by $\delta(t-t_{0})$ the impulse function with total impulse
+be applied instantaneously at $t=t_{0}$. We say in this case that $f$ is an \term{impulse
+function}. In particular, we denote by $\delta(t-t_{0})$ the impulse function with total impulse
 equal to one, applied at $t=t_{0}$. (The impulse function $\delta(t)$ obtained by setting $t_{0}=0$
-is the \href{https://mathshistory.st-andrews.ac.uk/Biographies/Dirac/}{\color{blue}
-\it Dirac $\delta$ function\/}.) It must be understood, however, that $\delta(t-t_{0})$ isn't a
+is the \href{https://mathshistory.st-andrews.ac.uk/Biographies/Dirac/}{\emph{Dirac $\delta$ function}}.) It must be understood, however, that $\delta(t-t_{0})$ isn't a
 function in the standard sense, since our ``definition'' implies that $\delta(t-t_{0})=0$ if
 $t\ne t_{0}$, while
 \[
   \int_{t_{0}}^{t_{0}}\delta(t-t_{0})\,dt=1.
 \]
 From calculus we know that no function can have these properties; nevertheless, there's a branch of
-mathematics known as the {\color{blue}\it theory of distributions\/} where the definition can be
+mathematics known as the \term{theory of distributions} where the definition can be
 made rigorous. Since the theory of distributions is beyond the scope of this book, we'll take an
 intuitive approach to impulse functions.
 
@@ -150,7 +149,7 @@ differential equation
 \[
   ay''+by'+cy=f(t),
 \]
-$w$ is called the {\color{blue}\it impulse response\/} of the device. Note that $w$ is the solution
+$w$ is called the \term{impulse response} of the device. Note that $w$ is the solution
 of the initial value problem
 \begin{equation}
   \label{eq:8.7.12}aw''+bw'+cw=0,\quad w(0)=0,\quad w'(0)=1/a,
@@ -178,8 +177,8 @@ and
 \end{equation}
 (remember that $y'_{-}(t_{0})$ and $y'_{+}(t_{0})$ are derivatives from the left and right,
 respectively) and $y'(t_{0})$ does not exist. Thus, even though we defined $y=u(t-t_{0})w(t-t_{0})$
-to be the solution of \eqref{eq:8.7.11}, this function {\color{blue}\it doesn't satisfy\/} the
-differential equation in \eqref{eq:8.7.11} {\color{blue}\it at\/} $t_{0}$, since it isn't
+to be the solution of \eqref{eq:8.7.11}, this function \term{doesn't satisfy} the
+differential equation in \eqref{eq:8.7.11} \term{at} $t_{0}$, since it isn't
 differentiable there; in fact \eqref{eq:8.7.14} indicates that an impulse causes a jump
 discontinuity in velocity. (To see that this is reasonable, think of what happens when you hit a
 ball with a bat.) This means that the initial value problem \eqref{eq:8.7.11} doesn't make sense if
@@ -431,11 +430,11 @@ or
         step functions and represents $y$ on each subinterval of $[0,\infty)$ on which the forcing
         function is zero.
 
-  {\bf (a)} $\dst{y''-y=\sum_{k=1}^{\infty}\delta(t-k),\quad y(0)=0,\quad y'(0)=1}$
+  \part{a} $\dst{y''-y=\sum_{k=1}^{\infty}\delta(t-k),\quad y(0)=0,\quad y'(0)=1}$
 
-  {\bf (b)} $\dst{y''+y=\sum_{k=1}^{\infty}\delta(t-2k\pi),\quad y(0)=0,\quad y'(0)=1}$
+  \part{b} $\dst{y''+y=\sum_{k=1}^{\infty}\delta(t-2k\pi),\quad y(0)=0,\quad y'(0)=1}$
 
-  {\bf (c)} $\dst{y''-3y'+2y=\sum_{k=1}^{\infty}\delta(t-k),\quad y(0)=0,\quad y'(0)=1}$
+  \part{c} $\dst{y''-3y'+2y=\sum_{k=1}^{\infty}\delta(t-k),\quad y(0)=0,\quad y'(0)=1}$
 
-  {\bf (d)} $\dst{y''+y=\sum_{k=1}^{\infty}\delta(t-k\pi),\quad y(0)=0,\quad y'(0)=0}$
+  \part{d} $\dst{y''+y=\sum_{k=1}^{\infty}\delta(t-k\pi),\quad y(0)=0,\quad y'(0)=0}$
 \end{exerciselist}

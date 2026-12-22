@@ -23,7 +23,7 @@ where
 Until now we haven't been interested in the factorization indicated in \eqref{eq:8.6.1}, since we
 dealt only with differential equations with specific forcing functions. Hence, we could simply do
 the indicated multiplication in \eqref{eq:8.6.1} and use the table of Laplace transforms to find
-$y={\cal L}^{-1}(Y)$. However, this isn't possible if we want a {\color{blue}\it formula} for $y$ in
+$y={\cal L}^{-1}(Y)$. However, this isn't possible if we want a \term{formula} for $y$ in
 terms of $f$, which may be unspecified.
 
 To motivate the formula for ${\cal L}^{-1}(FG)$, consider the initial value problem
@@ -78,7 +78,7 @@ in this case.
 This motivates the next definition.
 
 \begin{definition}
-  \label{thmtype:8.6.1} The {\color{blue}\it convolution\/} $f*g$ of two functions $f$ and $g$
+  \label{thmtype:8.6.1} The \term{convolution} $f*g$ of two functions $f$ and $g$
   is defined by
   \[
     (f*g)(t)=\int_{0}^{t}f(\tau)g(t-\tau)\,d\tau.
@@ -273,8 +273,7 @@ Therefore the solution of \eqref{eq:8.6.9} is
 \boxit{Evaluating Convolution Integrals}
 
 \noindent
-We'll say that an integral of the form $\int_{0}^{t}u(\tau)v(t-\tau)\,d\tau$ is a {\color{blue}\it
-convolution integral\/}. The convolution theorem provides a convenient way to evaluate convolution
+We'll say that an integral of the form $\int_{0}^{t}u(\tau)v(t-\tau)\,d\tau$ is a \term{convolution integral}. The convolution theorem provides a convenient way to evaluate convolution
 integrals.
 
 \begin{example}
@@ -340,8 +339,7 @@ An equation of the form
   \label{eq:8.6.11}y(t)=f(t)+\int_{0}^{t}k(t-\tau)y(\tau)\,d\tau
 \end{equation}
 is a
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Volterra/}{\color{blue}
-\it Volterra integral equation}. Here $f$ and $k$ are given functions and $y$ is unknown. Since the
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Volterra/}{\emph{Volterra integral equation}}. Here $f$ and $k$ are given functions and $y$ is unknown. Since the
 integral on the right is a convolution integral, the convolution theorem provides a convenient
 formula for solving \eqref{eq:8.6.11}. Taking Laplace transforms in \eqref{eq:8.6.11} yields
 \[
@@ -474,8 +472,7 @@ characteristic polynomial
 of the complementary equation have negative real parts, then $y_{1}$ and $y_{2}$ both approach zero
 as $t\to\infty$, so $\lim_{t\to\infty}v(t)=0$ for any choice of initial conditions. Moreover, the
 value of $h(t)$ is essentially independent of the values of $f(t-\tau)$ for large $\tau$, since
-$\lim_{\tau\to\infty}w(\tau)=0$. In this case we say that $v$ and $h$ are {\color{blue}\it
-transient\/} and {\color{blue}\it steady state components\/}, respectively, of the solution $y$ of
+$\lim_{\tau\to\infty}w(\tau)=0$. In this case we say that $v$ and $h$ are \term{transient} and \term{steady state components}, respectively, of the solution $y$ of
 \eqref{eq:8.6.13}. These definitions apply to the initial value problem of
 Example~\ref{example:8.6.4}, where the zeros of
 \[
@@ -496,7 +493,7 @@ polynomials in these two examples don't have negative real parts.
 
 In physical applications where the input $f$ and the output $y$ of a device are related by
 \eqref{eq:8.6.13}, the zeros of the characteristic polynomial usually do have negative real parts.
-Then $W={\cal L}(w)$ is called the {\color{blue}\it transfer function\; } of the device. Since
+Then $W={\cal L}(w)$ is called the \term{transfer function\;} of the device. Since
 \[
   H(s)=W(s)F(s),
 \]
@@ -510,8 +507,8 @@ Because of the form of
 \[
   h(t)=\int_{0}^{t}w(\tau)f(t-\tau)\,d\tau,
 \]
-$w$ is sometimes called the {\color{blue}\it weighting function} of the device, since it assigns
-weights to past values of the input $f$. It is also called the {\color{blue}\it impulse response} of
+$w$ is sometimes called the \term{weighting function} of the device, since it assigns
+weights to past values of the input $f$. It is also called the \term{impulse response} of
 the device, for reasons discussed in the next section.
 
 Formula \eqref{eq:8.6.14} is given in more detail in Exercises~\ref{exer:8.6.8}--\ref{exer:8.6.10}
@@ -713,8 +710,7 @@ complex conjugates, respectively.
     \[
       h(t)=\int_{0}^{t}w(t-\tau)f(\tau)\,d\tau.
     \]
-    Use \href{https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/}{\color{blue}
-    \it Leibniz's rule} for differentiating an integral with respect to a parameter to show that $h$
+    Use \href{https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/}{\emph{Leibniz's rule}} for differentiating an integral with respect to a parameter to show that $h$
     is the solution of
     \[
       ah''+bh'+ch=f,\quad h(0)=0,\quad h'(0)=0.

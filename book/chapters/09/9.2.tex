@@ -5,7 +5,7 @@ If $a_{0}$, $a_{1}$, \dots, $a_{n}$ are constants and $a_{0}\ne0$, then
 \[
   a_{0}y^{(n)}+a_{1}y^{(n-1)}+\cdots+a_{n}y=F(x)
 \]
-is said to be a {\color{blue}\it constant coefficient equation\/}. In this section we consider the
+is said to be a \term{constant coefficient equation}. In this section we consider the
 homogeneous constant coefficient equation
 \begin{equation}
   \label{eq:9.2.1}a_{0}y^{(n)}+a_{1}y^{(n-1)}+\cdots+a_{n}y=0.
@@ -17,7 +17,7 @@ As in Section~5.2, we call
 \begin{equation}
   \label{eq:9.2.2}p(r)=a_{0}r^{n}+a_{1}r^{n-1}+\cdots+a_{n}
 \end{equation}
-the {\color{blue}\it characteristic polynomial\/} of \eqref{eq:9.2.1}. We saw in Section~5.2 that
+the \term{characteristic polynomial} of \eqref{eq:9.2.1}. We saw in Section~5.2 that
 when $n=2$ the solutions of \eqref{eq:9.2.1} are determined by the zeros of the characteristic
 polynomial. This is also true when $n>2$, but the situation is more complicated in this case.
 Consequently, we take a different approach here than in Section~5.2.
@@ -38,7 +38,7 @@ such that
 \[
   q(D)y=(b_{0}D^{m}+b_{1}D^{m-1}+\cdots+b_{m})y=b_{0}y^{(m)}+b_{1}y^{(m-1)}+\cdots+ b_{m}y
 \]
-whenever $y$ is a function with $m$ derivatives. We call $q(D)$ a {\color{blue}\it polynomial\/}
+whenever $y$ is a function with $m$ derivatives. We call $q(D)$ a \term{polynomial}
 operator.
 
 With $p$ as in \eqref{eq:9.2.2},
@@ -161,7 +161,7 @@ polynomial operator. We begin with an example.
   \begin{equation}
     \label{eq:9.2.7}p(D)=(D-1)(D^{2}+1)=(D^{2}+1)(D-1).
   \end{equation}
-  However, before we can make this assertion we must {\color{blue}\it define\/} what we mean by
+  However, before we can make this assertion we must \term{define} what we mean by
   saying that two operators are equal, and what we mean by the products of operators in
   \eqref{eq:9.2.7}. We say that two operators are equal if they apply to the same functions and
   always produce the same result. The definition of the products in \eqref{eq:9.2.7} is this: if
@@ -331,7 +331,7 @@ where $r_{j}$ is real and $m_{j}$ is a positive integer, or
 where $\lambda_{j}$ and $\omega_{j}$ are real, $\omega_{j}\ne0$, and $m_{j}$ is a positive integer.
 If \eqref{eq:9.2.12} holds then $r_{j}$ is a real zero of $p$, while if \eqref{eq:9.2.13} holds then
 $\lambda_{j}+i\omega_{j}$ and $\lambda_{j}-i\omega_{j}$ are complex conjugate zeros of $p$. In either case, $m_{j}$
-is the {\color{blue}\it multiplicity\/} of the zero(s).
+is the \term{multiplicity} of the zero(s).
 
 By arguments similar to those used in our examples, it can be shown that
 \begin{equation}
@@ -608,15 +608,15 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
         that it's a fundamental set by evaluating its Wronskian at $x=0$.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $(D-1)^{2}(D-2)y=0$ & {\bf (b)} $(D^{2}+4)(D-3)y=0$
+    \part{a} $(D-1)^{2}(D-2)y=0$ & \part{b} $(D^{2}+4)(D-3)y=0$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (c)} $(D^{2}+2D+2)(D-1)y=0$ & {\bf (d)} $D^{3}(D-1)y=0$
+    \part{c} $(D^{2}+2D+2)(D-1)y=0$ & \part{d} $D^{3}(D-1)y=0$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (e)} $(D^{2}-1)(D^{2}+1)y=0$ & {\bf (f)} $(D^{2}-2D+2)(D^{2}+1)y=0$
+    \part{e} $(D^{2}-1)(D^{2}+1)y=0$ & \part{f} $(D^{2}-2D+2)(D^{2}+1)y=0$
   \end{tabular}
 
   \exercisetext{In Exercises~\ref{exer:9.2.29}--\ref{exer:9.2.38} find a fundamental set of
@@ -658,8 +658,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
     \end{array}\right|= \prod_{1\le i<j\le n}(a_{j}-a_{i}), \eqno{\rm(A)}
   \]
   where the left side is the
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Vandermonde/}{\color{blue}
-  \it Vandermonde determinant\/} and the right side is the product of all factors of the form
+  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Vandermonde/}{\emph{Vandermonde determinant}} and the right side is the product of all factors of the form
   $(a_{j}-a_{i})$ with $i$ and $j$ between $1$ and $n$ and $i<j$.
 
   \begin{alist}
@@ -709,7 +708,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
       p_{j}(r)=(r-r_{j})^{n_{j}}\mbox{ or }p_{j}(r)=[(r-\lambda_{j})^{2}+\omega^{2}_{j}]^{m_{j}}\quad(\omega_{j}>0)
     \]
     and no two of the polynomials $p_{1}$, $p_{2}$, \dots, $p_{k}$ have a common factor. Show that
-    we can find a fundamental set of solutions $\{y_{1},y_{2},\dots,y_{n}\}$ of {\rm(A)} by finding
+    we can find a fundamental set of solutions $\{y_{1},y_{2},\dots,y_{n}\}$ of (A) by finding
     a fundamental set of solutions of each of the equations
     \[
       p_{j}(D)y=0,\quad1\le j\le k,
@@ -831,25 +830,25 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
         solutions of the given equation.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $y'''-y=0$ & {\bf (b)} $y'''+y=0$
+    \part{a} $y'''-y=0$ & \part{b} $y'''+y=0$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (c)} $y^{(4)}+64y=0$ & {\bf (d)} $y^{(6)}-y=0$
+    \part{c} $y^{(4)}+64y=0$ & \part{d} $y^{(6)}-y=0$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (e)} $y^{(6)}+64y=0$ & {\bf (f)} $\left[(D-1)^{6}-1\right]y=0$
+    \part{e} $y^{(6)}+64y=0$ & \part{f} $\left[(D-1)^{6}-1\right]y=0$
   \end{tabular}
 
-  {\bf (g)} $y^{(5)}+y^{(4)}+y'''+y''+y'+y=0$
+  \part{g} $y^{(5)}+y^{(4)}+y'''+y''+y'+y=0$
 
   \item\label{exer:9.2.44} An equation of the form
   \[
     a_{0}x^{n}y^{(n)}+a_{1}x^{n-1}y^{(n-1)}+\cdots +a_{n-1}xy'+a_{n}y=0,\quad x>0, \eqno{\rm(A)}
   \]
-  where $a_{0}$, $a_{1}$, \dots, $a_{n}$ are constants, is an {\color{blue}\it Euler} or
-  {\color{blue}\it equidimensional} equation.
+  where $a_{0}$, $a_{1}$, \dots, $a_{n}$ are constants, is an \term{Euler} or
+  \term{equidimensional} equation.
 
   Show that if
   \[

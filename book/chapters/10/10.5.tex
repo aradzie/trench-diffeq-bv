@@ -11,7 +11,7 @@ general solution of ${\bf y}'=A{\bf y}$ is
 In this section we consider the case where $A$ has $n$ real eigenvalues, but does not have $n$
 linearly independent eigenvectors. It is shown in linear algebra that this occurs if and only if $A$
 has at least one eigenvalue of multiplicity $r>1$ such that the associated eigenspace has dimension
-less than $r$. In this case $A$ is said to be {\color{blue}\it defective\/}. Since it's beyond the
+less than $r$. In this case $A$ is said to be \term{defective}. Since it's beyond the
 scope of this book to give a complete analysis of systems with defective coefficient matrices, we
 will restrict our attention to some commonly occurring special cases.
 
@@ -313,7 +313,7 @@ Therefore the general solution of \eqref{eq:10.5.7} is
   \begin{equation}
     \label{eq:10.5.10}(A-\lambda_{1}I){\bf v}={\bf u}.
   \end{equation}
-  If ${\bf u}$ satisfies {\rm\eqref{eq:10.5.9}} and ${\bf v}$ satisfies {\rm\eqref{eq:10.5.10}},
+  If ${\bf u}$ satisfies \eqref{eq:10.5.9} and ${\bf v}$ satisfies \eqref{eq:10.5.10},
   then
   \begin{eqnarray*}
     {\bf y}_{1} & = & {\bf x}e^{\lambda_{1}t},                                      \\
@@ -458,7 +458,7 @@ linearly independent by Theorem~\ref{thmtype:10.5.2}, they form a fundamental se
   \begin{equation}
     \label{eq:10.5.13}(A-\lambda_{1}I){\bf u}={\bf x}_{3}.
   \end{equation}
-  If ${\bf u}$ satisfies {\rm\eqref{eq:10.5.13}}, then
+  If ${\bf u}$ satisfies \eqref{eq:10.5.13}, then
   \begin{eqnarray}
     {\bf y}_{1} & = & {\bf x}_{1}e^{\lambda_{1}t},\nonumber            \\
     {\bf y}_{2} & = & {\bf x}_{2}e^{\lambda_{1}t},\mbox{and }\nonumber \\
@@ -614,7 +614,7 @@ We assume that $\lambda_{1}\ne0$.
   \label{figure:10.5.1}
 \end{figure}
 
-Let $L$ denote the line through the origin parallel to ${\bf x}$. By a {\color{blue}\it half-line\/}
+Let $L$ denote the line through the origin parallel to ${\bf x}$. By a \term{half-line}
 of $L$ we mean either of the rays obtained by removing the origin from $L$. Eqn.~\eqref{eq:10.5.20}
 is a parametric equation of the half-line of $L$ in the direction of ${\bf x}$ if $c_{1}>0$, or of
 the half-line of $L$ in the direction of $-{\bf x}$ if $c_{1}<0$. The origin is the trajectory of
@@ -626,8 +626,8 @@ the trajectory of \eqref{eq:10.5.20} must lie entirely in one of the open half-p
 $L$, but does not contain any point on $L$. Since the initial point $(y_{1}(0),y_{2}(0))$ defined by
 ${\bf y}(0)=c_{1}{\bf x}+c_{2}{\bf u}$ is on the trajectory, we can determine which half-plane
 contains the trajectory from the sign of $c_{2}$, as shown in Figure~\ref{figure:10.5.1}. For
-convenience we'll call the half-plane where $c_{2}>0$ the {\color{blue}\it positive half-plane\/}.
-Similarly, the half- plane where $c_{2}<0$ is the {\color{blue}\it negative half-plane\/}. You should
+convenience we'll call the half-plane where $c_{2}>0$ the \term{positive half-plane}.
+Similarly, the half- plane where $c_{2}<0$ is the \term{negative half-plane}. You should
 convince yourself (Exercise~\ref{exer:10.5.35}) that even though there are infinitely many vectors
 ${\bf u}$ that satisfy \eqref{eq:10.5.21}, they all define the same positive and negative
 half-planes. In the figures simply regard ${\bf u}$ as an arrow pointing to the positive half-plane,
@@ -666,12 +666,13 @@ or
 there are four possible patterns for the trajectories of \eqref{eq:10.5.19}, depending upon the
 signs of $c_{2}$ and $\lambda_{1}$. Figures~\ref{figure:10.5.2}-\ref{figure:10.5.5} illustrate these
 patterns, and reveal the following principle:
-
-{\color{blue}\it If $\lambda_{1}$ and $c_{2}$ have the same sign then the direction of the trajectory
-approaches the direction of $-{\bf x}$ as $\|{\bf y}\|\to0$ and the direction of ${\bf x}$ as
-$\|{\bf y}\|\to\infty$. If $\lambda_{1}$ and $c_{2}$ have opposite signs then the direction of the
-trajectory approaches the direction of ${\bf x}$ as $\|{\bf y}\|\to0$ and the direction of
-$-{\bf x}$ as $\|{\bf y}\|\to\infty$.}
+\begin{statement}
+  If $\lambda_{1}$ and $c_{2}$ have the same sign then the direction of the trajectory
+  approaches the direction of $-{\bf x}$ as $\|{\bf y}\|\to0$ and the direction of ${\bf x}$ as
+  $\|{\bf y}\|\to\infty$. If $\lambda_{1}$ and $c_{2}$ have opposite signs then the direction of the
+  trajectory approaches the direction of ${\bf x}$ as $\|{\bf y}\|\to0$ and the direction of
+  $-{\bf x}$ as $\|{\bf y}\|\to\infty$.
+\end{statement}
 
 \begin{figure}[H]
   \begin{minipage}[b]{0.5\linewidth}

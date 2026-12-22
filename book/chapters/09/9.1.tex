@@ -1,7 +1,7 @@
 \section{Introduction to Linear Higher Order Equations}
 
 \noindent
-An $n$th order differential equation is said to be {\color{blue}\it linear} if it can be written in
+An $n$th order differential equation is said to be \term{linear} if it can be written in
 the form
 \begin{equation}
   \label{eq:9.1.1}y^{(n)}+p_{1}(x)y^{(n-1)}+\cdots+p_{n}(x)y=f(x).
@@ -22,7 +22,7 @@ chapter we'll abbreviate the left side of \eqref{eq:9.1.2} by $Ly$; that is,
 \[
   Ly=P_{0}y^{(n)}+P_{1}y^{(n-1)}+\cdots+P_{n}y.
 \]
-We say that the equation $Ly=F$ is {\color{blue}\it normal\/} on $(a,b)$ if $P_{0}$, $P_{1}$, \dots,
+We say that the equation $Ly=F$ is \term{normal} on $(a,b)$ if $P_{0}$, $P_{1}$, \dots,
 $P_{n}$ and $F$ are continuous on $(a,b)$ and $P_{0}$ has no zeros on $(a,b)$. If this is so then
 $Ly=F$ can be written as \eqref{eq:9.1.1} with $p_{1}$, \dots, $p_{n}$ and $f$ continuous on
 $(a,b)$.
@@ -41,35 +41,34 @@ The next theorem is analogous to Theorem~\ref{thmtype:5.3.1}.
 \boxit{Homogeneous Equations}
 
 \noindent
-Eqn.~\eqref{eq:9.1.2} is said to be {\color{blue}\it homogeneous} if $F\equiv0$ and {\color{blue}\it
-nonhomogeneous} otherwise. Since $y\equiv0$ is obviously a solution of $Ly=0$, we call it the
-{\color{blue}\it trivial} solution. Any other solution is {\color{blue}\it nontrivial}.
+Eqn.~\eqref{eq:9.1.2} is said to be \term{homogeneous} if $F\equiv0$ and \term{nonhomogeneous} otherwise. Since $y\equiv0$ is obviously a solution of $Ly=0$, we call it the
+\term{trivial} solution. Any other solution is \term{nontrivial}.
 
 If $y_{1}$, $y_{2}$, \dots, $y_{n}$ are defined on $(a,b)$ and $c_{1}$, $c_{2}$, \dots, $c_{n}$ are
 constants, then
 \begin{equation}
   \label{eq:9.1.3}y=c_{1}y_{1}+c_{2}y_{2}+\cdots+c_{n}y_{n}
 \end{equation}
-is a {\color{blue}\it linear combination\/} of $\{y_{1},y_{2}\dots,y_{n}\}$. It's easy to show that
+is a \term{linear combination} of $\{y_{1},y_{2}\dots,y_{n}\}$. It's easy to show that
 if $y_{1}$, $y_{2}$, \dots, $y_{n}$ are solutions of $Ly=0$ on $(a,b)$, then so is any linear
 combination of $\{y_{1},y_{2},\dots,y_{n}\}$. (See the proof of Theorem~\ref{thmtype:5.1.2}.) We say
-that $\{y_{1},y_{2},\dots,y_{n}\}$ is a {\color{blue}\it fundamental set of solutions of $Ly=0$
-on\/} $(a,b)$ if every solution of $Ly=0$ on $(a,b)$ can be written as a linear combination of
+that $\{y_{1},y_{2},\dots,y_{n}\}$ is a \term{fundamental set of solutions of $Ly=0$
+on} $(a,b)$ if every solution of $Ly=0$ on $(a,b)$ can be written as a linear combination of
 $\{y_{1},y_{2},\dots,y_{n}\}$, as in \eqref{eq:9.1.3}. In this case we say that \eqref{eq:9.1.3} is
-the {\color{blue}\it general solution of $Ly=0$ on $(a,b)$\/}.
+the \term{general solution of $Ly=0$ on $(a,b)$}.
 
 It can be shown (Exercises~\ref{exer:9.1.14} and \ref{exer:9.1.15}) that if the equation $Ly=0$ is
 normal on $(a,b)$ then it has infinitely many fundamental sets of solutions on $(a,b)$. The next
 definition will help to identify fundamental sets of solutions of $Ly=0$.
 
-We say that $\{y_{1},y_{2},\dots,y_{n}\}$ is {\color{blue}\it linearly independent\/} on $(a,b)$ if
+We say that $\{y_{1},y_{2},\dots,y_{n}\}$ is \term{linearly independent} on $(a,b)$ if
 the only constants $c_{1}$, $c_{2}$, \dots, $c_{n}$ such that
 \begin{equation}
   \label{eq:9.1.4}c_{1}y_{1}(x)+c_{2}y_{2}(x)+\cdots+c_{n}y_{n}(x)=0,\quad a<x<b,
 \end{equation}
 are $c_{1}=c_{2}=\cdots=c_{n}=0$. If \eqref{eq:9.1.4} holds for some set of constants $c_{1}$,
 $c_{2}$, \dots, $c_{n}$ that are not all zero, then $\{y_{1},y_{2},\dots,y_{n}\}$ is
-{\color{blue}\it linearly dependent\/} on $(a,b)$. The next theorem is analogous to Theorem~\ref{thmtype:5.1.3}.
+\term{linearly dependent} on $(a,b)$. The next theorem is analogous to Theorem~\ref{thmtype:5.1.3}.
 
 \begin{theorem}
   \label{thmtype:9.1.2} If $Ly=0$ is normal on $(a,b)$, then a set $\{y_{1},y_{2},\dots,y_{n}\}$ of
@@ -242,8 +241,7 @@ for $c_{1}$, $c_{2}$, \dots, $c_{n}$. For a fixed $x$, the determinant of this s
   \end{array}\right|.
 \]
 We call this determinant the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Wronski/}{\color{blue}
-\it Wronskian\/}
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Wronski/}{\emph{Wronskian}}
 of $\{y_{1},y_{2},\dots,y_{n}\}$. If $W(x)\ne0$ for some $x$ in $(a,b)$ then the system
 \eqref{eq:9.1.13} has only the trivial solution $c_{1}=c_{2}=\cdots=c_{n}=0$, and
 Theorem~\ref{thmtype:9.1.2} implies that
@@ -270,8 +268,7 @@ The next theorem generalizes Theorem~\ref{thmtype:5.1.4}. The proof is sketched 
 \end{theorem}
 
 Formula \eqref{eq:9.1.15} is
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Abel/}{\color{blue}
-\it Abel's formula\/}.
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Abel/}{\emph{Abel's formula}}.
 
 The next theorem is analogous to Theorem~\ref{thmtype:5.1.6}.
 
@@ -416,7 +413,7 @@ and Theorem~\ref{thmtype:9.1.4} implies the stated conclusion.
 \noindent
 The next theorem is analogous to Theorem~\ref{thmtype:5.3.2}. It shows how to find the general
 solution of $Ly=F$ if we know a particular solution of $Ly=F$ and a fundamental set of solutions of
-the {\color{blue}\it complementary equation\/} $Ly=0$.
+the \term{complementary equation} $Ly=0$.
 
 \begin{theorem}
   \label{thmtype:9.1.6} Suppose $Ly=F$ is normal on $(a,b)$. Let $y_{p}$ be a particular solution of

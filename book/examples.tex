@@ -340,7 +340,7 @@ where
   \end{array}\right.
 \]
 This shows that every nontrivial solution of \eqref{eq:2.1.6} is of the form $y=ce^{ax}$ for some
-nonzero constant $c$. Since setting $c=0$ yields the trivial solution, {\relax\it all\/}
+nonzero constant $c$. Since setting $c=0$ yields the trivial solution, \term{all}
 solutions of \eqref{eq:2.1.6} are of the form \eqref{eq:2.1.7}. Conversely, \eqref{eq:2.1.7} is a
 solution of \eqref{eq:2.1.6} for every choice of $c$, since differentiating \eqref{eq:2.1.7} yields
 $y'=ace^{ax}=ay$.
@@ -512,7 +512,7 @@ Integrating this yields
 \[
   \ln|y_{1}|=-\ln|\sin x|,
 \]
-where we take the constant of integration to be zero since we need only {\relax\it one\/}
+where we take the constant of integration to be zero since we need only \term{one}
 function that satisfies \eqref{eq:2.1.22}. Clearly $y_{1}=1/\sin x$ is a suitable choice. Therefore
 we seek solutions of \eqref{eq:2.1.20} in the form
 \[
@@ -736,7 +736,7 @@ condition yields $a^{2}=5$. Hence, the solution of \eqref{eq:2.2.6} is
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020201}
-  \caption{{\bf (a)} $y=\sqrt{2-x^{2}}$,\, $-\sqrt{2}<x<\sqrt{2}$; \, {\bf (b)} $y=-\sqrt{5-x^{2}}$,\, $-\sqrt{5}<x<\sqrt{5}$}
+  \caption{\part{a} $y=\sqrt{2-x^{2}}$,\, $-\sqrt{2}<x<\sqrt{2}$; \, \part{b} $y=-\sqrt{5-x^{2}}$,\, $-\sqrt{5}<x<\sqrt{5}$}
   \label{figure:2.2.1}
 \end{figure}
 \end{examplesolution}
@@ -1092,7 +1092,7 @@ that $y(\sqrt{|c|})=y(-\sqrt{|c|})=0$. In particular, taking $c=0$ in \eqref{eq:
 \]
 as a second solution of \eqref{eq:2.3.9}. Both solutions are defined on $(-\infty,\infty)$, and they
 differ on every open interval that contains $x_{0}=0$ (see Figure~\ref{figure:2.3.2}.) In fact,
-there are {\relax\it four\/} distinct solutions of \eqref{eq:2.3.9} defined on
+there are \term{four} distinct solutions of \eqref{eq:2.3.9} defined on
 $(-\infty,\infty)$ that differ from each other on every open interval that contains $x_{0}=0$. Can
 you identify the other two?
 
@@ -1477,7 +1477,7 @@ Comparing this with \eqref{eq:2.5.15} shows that
   \phi'(y)=6y^{2}.
 \]
 We integrate this with respect to $y$ and take the constant of integration to be zero because we're
-interested only in finding {\relax\it some} $F$ that satisfies \eqref{eq:2.5.14} and
+interested only in finding \term{some} $F$ that satisfies \eqref{eq:2.5.14} and
 \eqref{eq:2.5.15}. This yields
 \[
   \phi(y)=2y^{3}.
@@ -1995,7 +1995,7 @@ Euler's method. For example,
   \end{array}\right.
 \]
 Based on this scanty evidence, you might guess that the error in approximating the exact solution at
-a {\relax\it fixed value of\/} $x$ by Euler's method is roughly halved when the step size is
+a \term{fixed value of} $x$ by Euler's method is roughly halved when the step size is
 halved. You can find more evidence to support this conjecture by examining Table~\ref{table:3.1.2},
 which lists the approximate values of $y_{\mbox{\tiny exact}}-y_{\mbox{\tiny approx}}$ at $x=0.1$,
 $0.2$, \dots, $1.0$.
@@ -2034,10 +2034,7 @@ $0.2$, \dots, $1.0$.
   \end{equation}
   except in this case we can't solve \eqref{eq:3.1.7} exactly. The results in the ``Exact'' column
   were obtained by using a more accurate numerical method known as the
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Runge/}{\relax
-  \it Runge}-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Kutta/}{\it
-  \relax
-  Kutta\/} method with a small step size. They are exact to eight decimal places.\bbox
+  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Runge/}{\emph{Runge}}-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Kutta/}{\emph{Kutta}} method with a small step size. They are exact to eight decimal places.\bbox
 \end{example}
 \setcounter{table}{2}
 \begin{examplesolution}
@@ -2103,8 +2100,7 @@ $0.2$, \dots, $1.0$.
   \noindent
   because it was impossible to evaluate this integral exactly in terms of elementary functions. Use
   step sizes $h=0.2$, $h=0.1$, and $h=0.05$ to find approximate values of the solution of
-  \eqref{eq:3.1.22} at $x=0$, $0.2$, $0.4$, $0.6$, \dots, $2.0$ by {\bf (a)} Euler's method; {\bf
-  (b)} the Euler semilinear method.
+  \eqref{eq:3.1.22} at $x=0$, $0.2$, $0.4$, $0.6$, \dots, $2.0$ by \part{a} Euler's method; \part{b} the Euler semilinear method.
 \end{example}
 \setcounter{equation}{23}
 \setcounter{table}{4}
@@ -2260,7 +2256,7 @@ method.
 \setcounter{example}{5}
 \setcounter{equation}{25}
 \begin{example}
-  {\relax}\label{example:3.1.6} Applying Euler's method with step sizes $h=0.1$, $h=0.05$,
+  \label{example:3.1.6} Applying Euler's method with step sizes $h=0.1$, $h=0.05$,
   and $h=0.025$ to the initial value problem
   \begin{equation}
     \label{eq:3.1.26}y'+3x^{2}y=1+y^{2},\quad y(2)=2
@@ -2464,7 +2460,7 @@ The improved Euler method yields
   \begin{equation}
     \label{eq:3.2.6}y'-2xy=1,\quad y(0)=3
   \end{equation}
-  at $x=0$, $0.2$, $0.4$, $0.6$, \dots, $2.0$ by {\bf (a)} the improved Euler method; {\bf (b)} the
+  at $x=0$, $0.2$, $0.4$, $0.6$, \dots, $2.0$ by \part{a} the improved Euler method; \part{b} the
   improved Euler semilinear method. (We used Euler's method and the Euler semilinear method on this
   problem in~\ref{example:3.1.4}.)
 \end{example}
@@ -2947,7 +2943,7 @@ Therefore
   \lim_{t\to\infty}Q(t)=\frac{a}{k}.
 \]
 This limit depends only on $a$ and $k$, and not on $Q_{0}$. We say that $a/k$ is the
-{\relax\it steady state} value of $Q$. From \eqref{eq:4.1.12} we also see that $Q$ approaches
+\term{steady state} value of $Q$. From \eqref{eq:4.1.12} we also see that $Q$ approaches
 its steady state value from above if $Q_{0}>a/k$, or from below if $Q_{0}<a/k$. If $Q_{0}=a/k$, then
 $Q$ remains constant (Figure \ref{figure:4.1.3}).
 
@@ -3167,8 +3163,8 @@ Therefore the object was placed outside about 2 minutes and 5 seconds before 11:
 \begin{examplesolution}
 \solutionpart{a} To find a differential equation for $Q$, we must use the given information to
 derive an expression for $Q'$. But $Q'$ is the rate at which the quantity of salt in the tank
-changes with respect to time; thus, if {\relax\it rate in\/} denotes the rate at which salt
-enters the tank and {\relax\it rate out\/} denotes the rate by which it leaves, then
+changes with respect to time; thus, if \term{rate in} denotes the rate at which salt
+enters the tank and \term{rate out} denotes the rate by which it leaves, then
 \begin{equation}
   \label{eq:4.2.5}Q'=\mbox{rate in}-\mbox{rate out}.
 \end{equation}
@@ -3678,8 +3674,7 @@ various values of $v_{0}$.
   for all $t$ in $I$. Although we obtained this function by assuming that $v>0$, you can easily
   verify that $y$ satisfies \eqref{eq:4.4.9} for all values of $t$. Thus, the displacement varies
   periodically between $-R$ and $R$, with period $T=2\pi/\omega_{0}$ (Figure~4.4.4).
-  (If you've taken a course in elementary mechanics you may recognize this as {\relax\it
-  simple harmonic motion\/}.)
+  (If you've taken a course in elementary mechanics you may recognize this as \term{simple harmonic motion}.)
 \end{example}
 
 \setcounter{example}{1}
@@ -3791,7 +3786,7 @@ various values of $v_{0}$.
   (Exercise~4.4.21) .
 
   Since the dashed curves separate trajectories of whirling solutions from trajectories of
-  oscillating solutions, each of these curves is called a {\relax\it separatrix\/}.
+  oscillating solutions, each of these curves is called a \term{separatrix}.
 
   In general, if \textup{(4.4.7)} has both stable and unstable equilibria then the separatrices are
   the curves given by \textup{(4.4.8)} that pass through unstable critical points. Thus, if
@@ -3837,8 +3832,7 @@ various values of $v_{0}$.
 
   Figure~\ref{figure:4.4.10} shows typical trajectories. The dashed curve through the critical point
   $(0,0)$, obtained by setting $c=0$ in \eqref{eq:4.4.23}, separates the $y$-$v$ plane into regions
-  that contain different kinds of trajectories; again, we call this curve a {\relax\it
-  separatrix\/}. Trajectories in the region bounded by the closed loop \part{b} are closed curves,
+  that contain different kinds of trajectories; again, we call this curve a \term{separatrix}. Trajectories in the region bounded by the closed loop \part{b} are closed curves,
   so solutions associated with them are periodic. Solutions associated with other trajectories are
   not periodic. If $y$ is any such solution with trajectory not on the separatrix, let $(t_{-},t_{+})$ be its maximal interval of existence. Both endpoints are finite, and then
   \[
@@ -4022,7 +4016,7 @@ and
 \end{equation}
 Neither \eqref{eq:4.5.12} nor \eqref{eq:4.5.13} is a differential equation for the family of tangent
 lines to the parabola $y=x^{2}$. However, if each tangent line is regarded as consisting of two
-{\relax\it tangent half lines\/} joined at the point of tangency, \eqref{eq:4.5.12} is a
+\term{tangent half lines} joined at the point of tangency, \eqref{eq:4.5.12} is a
 differential equation for the family of tangent half lines on which $x$ is less than the abscissa of
 the point of tangency (Figure~\ref{figure:4.5.4}\part{a}), while \eqref{eq:4.5.13} is a differential
 equation for the family of tangent half lines on which $x$ is greater than this abscissa
@@ -4343,7 +4337,7 @@ which $h<0$ are below.
   \centering
   \scalebox{.9}{
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040513}}
-  \caption{{\bf (a)} The circles $(x-c)^{2}+y^{2}=c^{2}$ \, {\bf (b)} The circles $x^{2}+(y-h)^{2}=h^{2}$}
+  \caption{\part{a} The circles $(x-c)^{2}+y^{2}=c^{2}$ \, \part{b} The circles $x^{2}+(y-h)^{2}=h^{2}$}
   \vspace*{-40pt}
   \label{figure:4.5.13}
 \end{figure}
@@ -4571,13 +4565,13 @@ that this is equivalent to
 Solving these equations yields $c_{1}=1$ and $c_{2}=1$. Therefore $y=x^{2}+1/x^{2}$ is the unique
 solution of \eqref{eq:5.1.15} on $(-\infty,0)$. \bbox
 
-Although the {\relax\it formulas\/} for the solutions of \eqref{eq:5.1.14} and
+Although the \term{formulas} for the solutions of \eqref{eq:5.1.14} and
 \eqref{eq:5.1.15} are both $y=x^{2}+1/x^{2}$, you should not conclude that these two initial value
 problems have the same solution. Remember that a solution of an initial value problem is defined
-{\relax\it on an interval that contains the initial point\/}; therefore, the solution of
-\eqref{eq:5.1.14} is $y=x^{2}+1/x^{2}$ {\relax\it on the interval\/} $(0,\infty)$, which
+\term{on an interval that contains the initial point}; therefore, the solution of
+\eqref{eq:5.1.14} is $y=x^{2}+1/x^{2}$ \term{on the interval} $(0,\infty)$, which
 contains the initial point $x_{0}=1$, while the solution of \eqref{eq:5.1.15} is $y=x^{2}+1/x^{2}$
-{\relax\it on the interval\/} $(-\infty,0)$, which contains the initial point $x_{0}=-1$.
+\term{on the interval} $(-\infty,0)$, which contains the initial point $x_{0}=-1$.
 \end{examplesolution}
 
 \setcounter{example}{3}
@@ -4759,7 +4753,7 @@ has no other solutions of the form $e^{rx}$. We look for solutions of the form $
 where $u$ is a function that we'll now determine. (This should remind you of the method of variation
 of parameters used in Section~2.1 to solve the nonhomogeneous equation $y'+p(x)y=f(x)$, given a
 solution $y_{1}$ of the complementary equation $y'+p(x)y=0$. It's also a special case of a method
-called {\relax\it reduction of order\/} that we'll study in Section~5.6. For other ways to
+called \term{reduction of order} that we'll study in Section~5.6. For other ways to
 obtain a second solution of \eqref{eq:5.2.8} that's not a multiple of $e^{-3x}$, see
 Exercises~5.1.~\hspace*{-3pt}5.1.9, 5.1.~\hspace*{-3pt}5.1.12, and
 5.2.33.
@@ -6412,7 +6406,7 @@ From \eqref{eq:6.1.20} we can regard $y$ as a sinusoidal variation with frequenc
 $(\omega_{0}+\omega)/2$ and variable amplitude $|R(t)|$. In Figure~\ref{figure:6.1.6} the dashed
 curve above the $t$ axis is $y=|R(t)|$, the dashed curve below the $t$ axis is $y=-|R(t)|$, and the
 displacement $y$ appears as an oscillation bounded by them. The oscillation of $y$ for $t$ on an
-interval between successive zeros of $R(t)$ is called a {\relax\it beat\/}.
+interval between successive zeros of $R(t)$ is called a \term{beat}.
 
 \begin{figure}[H]
   \centering
@@ -6558,7 +6552,7 @@ problems are graphed in Figure~\ref{figure:6.2.2}.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig060202}
-  \caption{{\bf(a)}\, $y=e^{-8t}(1+28t)$\quad {\bf (b)}\, $y=e^{-8t}(1-12t)$}
+  \caption{\part{a}\, $y=e^{-8t}(1+28t)$\quad \part{b}\, $y=e^{-8t}(1-12t)$}
   \label{figure:6.2.2}
 \end{figure}
 \end{examplesolution}
@@ -8881,7 +8875,7 @@ and write
 \end{example}
 \setcounter{equation}{1}
 \begin{examplesolution}
-\solution ({\sc Method 1}) Factoring the denominator in \eqref{eq:8.2.1} yields
+\solution (\textsc{Method 1}) Factoring the denominator in \eqref{eq:8.2.1} yields
 \begin{equation}
   \label{eq:8.2.2}F(s)=\frac{3s+2}{(s-1)(s-2)}.
 \end{equation}
@@ -8902,7 +8896,7 @@ and
   {\cal L}^{-1}(F)=-5{\cal L}^{-1}\left(\frac{1}{s-1}\right) +8{\cal L}^{-1}\left(\frac{1}{s-2}\right)=-5e^{t}+8e^{2t}.
 \]
 
-\solution ({\sc Method 2}) We don't really have to multiply \eqref{eq:8.2.3} by $(s-1)(s-2)$ to
+\solution (\textsc{Method 2}) We don't really have to multiply \eqref{eq:8.2.3} by $(s-1)(s-2)$ to
 compute $A$ and $B$. We can obtain $A$ by simply ignoring the factor $s-1$ in the denominator of
 \eqref{eq:8.2.2} and setting $s=1$ elsewhere; thus,
 \begin{equation}
@@ -10522,7 +10516,7 @@ The solution of this system is $c_{1}=4$, $c_{2}=-1$, $c_{3}=1$. Therefore the s
   \begin{equation}
     \label{eq:9.2.7}p(D)=(D-1)(D^{2}+1)=(D^{2}+1)(D-1).
   \end{equation}
-  However, before we can make this assertion we must {\relax\it define\/} what we mean by
+  However, before we can make this assertion we must \term{define} what we mean by
   saying that two operators are equal, and what we mean by the products of operators in
   \eqref{eq:9.2.7}. We say that two operators are equal if they apply to the same functions and
   always produce the same result. The definition of the products in \eqref{eq:9.2.7} is this: if
@@ -11287,7 +11281,7 @@ is the general solution of \eqref{eq:9.4.10} on $(-\infty,0)$ and $(0,\infty)$.
 \end{example}
 \setcounter{equation}{0}
 \begin{examplesolution}
-\solution As in Section~4.2, let {\relax\it rate in\/} and {\relax\it rate out\/} denote
+\solution As in Section~4.2, let \term{rate in} and \term{rate out} denote
 the rates (lb/min) at which salt enters and leaves a tank; thus,
 \begin{eqnarray*}
   Q_{1}' & = & (\mbox{rate in})_{1}-(\mbox{rate out})_{1}, \\[2\jot]
@@ -11340,8 +11334,8 @@ Eqns.~\eqref{eq:10.1.4} and \eqref{eq:10.1.5} imply that
   \label{eq:10.1.6}Q_{2}'=8+\frac{1}{50}Q_{1}-\frac{1}{50}Q_{2}.
 \end{equation}
 
-We say that \eqref{eq:10.1.3} and \eqref{eq:10.1.6} form a {\relax\it system of two first
-order equations in two unknowns\/}, and write them together as
+We say that \eqref{eq:10.1.3} and \eqref{eq:10.1.6} form a \term{system of two first
+order equations in two unknowns}, and write them together as
 \begin{eqnarray*}
   Q_{1}' & = & \dst{5-\frac{2}{25}Q_{1}+\frac{1}{100}Q_{2}} \\
   Q_{2}' & = & \dst{8+\frac{1}{50}Q_{1}-\frac{1}{50}Q_{2}}.\quad\bbox
@@ -11509,7 +11503,7 @@ Therefore $\{y_{1},y_{2},v_{1},v_{2}\}$ satisfies the $4\times4$ first order sys
 \end{equation}
 
 \remark{ The difference in form between \textup{(10.1.15)} and \eqref{eq:10.1.17}, due to the way in
-which the unknowns are {\relax\it denoted} in the two systems, isn't important;
+which the unknowns are \term{denoted} in the two systems, isn't important;
 \eqref{eq:10.1.17} is a first order system, in that each equation in \eqref{eq:10.1.17} expresses
 the first derivative of one of the unknown functions in a way that does not involve derivatives of
 any of the other unknowns.}

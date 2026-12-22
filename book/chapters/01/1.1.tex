@@ -2,11 +2,11 @@
 
 \noindent
 In order to apply mathematical methods to a physical or ``real life'' problem, we must formulate the
-problem in mathematical terms; that is, we must construct a {\color{blue}\it mathematical model\/}
+problem in mathematical terms; that is, we must construct a \term{mathematical model}
 for the problem. Many physical problems concern relationships between changing quantities. Since
 rates of change are represented mathematically by derivatives, mathematical models often involve
 equations relating an unknown function and one or more of its derivatives. Such equations are
-{\color{blue}\it differential equations}. They are the subject of this book.
+\term{differential equations}. They are the subject of this book.
 
 Much of calculus is devoted to learning mathematical techniques that are applied in later courses in
 mathematics and the sciences; you wouldn't have time to learn much calculus if you insisted on
@@ -59,8 +59,7 @@ the form
 \end{equation}
 where $a$ is a continuous function of $P$ that represents the rate of change of population per unit
 time per individual. In the
-\href{https://en.wikipedia.org/wiki/Thomas_Robert_Malthus}{\color{blue}
-\it Malthusian model}, it is assumed that $a(P)$ is a constant, so \eqref{eq:1.1.1} becomes
+\href{https://en.wikipedia.org/wiki/Thomas_Robert_Malthus}{\emph{Malthusian model}}, it is assumed that $a(P)$ is a constant, so \eqref{eq:1.1.1} becomes
 \begin{equation}
   \label{eq:1.1.2}P'=aP.
 \end{equation}
@@ -68,8 +67,8 @@ time per individual. In the
   (When you see a name in blue italics, just click on it for information about the person.)
 \end{highlight}
 This model assumes that the numbers of births and deaths per unit time are both proportional to the
-population. The constants of proportionality are the {\color{blue}\it birth rate\/} (births per unit
-time per individual) and the {\color{blue}\it death rate\/} (deaths per unit time per individual);
+population. The constants of proportionality are the \term{birth rate} (births per unit
+time per individual) and the \term{death rate} (deaths per unit time per individual);
 $a$ is the birth rate minus the death rate. You learned in calculus that if $c$ is any constant then
 \begin{equation}
   \label{eq:1.1.3}P=ce^{at}
@@ -103,8 +102,7 @@ enough space for the predicted population!)
 This flaw in the Malthusian model suggests the need for a model that accounts for limitations of
 space and resources that tend to oppose the rate of population growth as the population increases.
 Perhaps the most famous model of this kind is the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Verhulst/}{\color{blue}
-\it Verhulst model\/}, where \eqref{eq:1.1.2} is replaced by
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Verhulst/}{\emph{Verhulst model}}, where \eqref{eq:1.1.2} is replaced by
 \begin{equation}
   \label{eq:1.1.4}P'=aP(1-\alpha P),
 \end{equation}
@@ -112,7 +110,7 @@ where $\alpha$ is a positive constant. As long as $P$ is small compared to $1/\a
 $P'/P$ is approximately equal to $a$. Therefore the growth is approximately exponential; however, as
 $P$ increases, the ratio $P'/P$ decreases as opposing factors become significant.
 
-Equation~\eqref{eq:1.1.4} is the {\color{blue}\it logistic equation\/}. You will learn how to solve
+Equation~\eqref{eq:1.1.4} is the \term{logistic equation}. You will learn how to solve
 it in Section~2.2. (See Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.28}.) The solution is
 \[
   P=\frac{P_{0}}{\alpha P_{0}+(1-\alpha P_{0})e^{-at}},
@@ -131,8 +129,7 @@ Figure~\ref{figure:1.1.1} shows typical graphs of $P$ versus $t$ for various val
 \boxit{Newton's Law of Cooling}
 
 \noindent
-According to \href{https://mathshistory.st-andrews.ac.uk/Biographies/Newton/}{\color{blue}
-\it Newton's law of cooling}, the temperature of a body changes at a rate proportional to the
+According to \href{https://mathshistory.st-andrews.ac.uk/Biographies/Newton/}{\emph{Newton's law of cooling}}, the temperature of a body changes at a rate proportional to the
 difference between the temperature of the body and the temperature of the surrounding medium. Thus,
 if $T_{m}$ is the temperature of the medium and $T=T(t)$ is the temperature of the body at time $t$,
 then
@@ -244,8 +241,7 @@ susceptible people eventually become infected.
 \noindent
 
 According to
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Newton/}{\color{blue}
-\it Newton's second law of motion}, the instantaneous acceleration $a$ of an object with constant
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Newton/}{\emph{Newton's second law of motion}}, the instantaneous acceleration $a$ of an object with constant
 mass $m$ is related to the force $F$ acting on the object by the equation $F=ma$. For simplicity,
 let's assume that $m=1$ and the motion of the object is along a vertical line. Let $y$ be the
 displacement of the object from some reference point on Earth's surface, measured positive upward.
@@ -275,7 +271,7 @@ which is usually rewritten as
   y''+q(y,y')y'+p(y)=f(t).
 \]
 Since the second (and no higher) order derivative of $y$ occurs in this equation, we say that it is
-a {\color{blue}\it second order differential equation\/}.
+a \term{second order differential equation}.
 
 \boxit{Interacting Species: Competition}
 

@@ -1,13 +1,13 @@
 \section{Separable Equations}
 
 \noindent
-A first order differential equation is {\color{blue}\it separable} if it can be written as
+A first order differential equation is \term{separable} if it can be written as
 \begin{equation}
   \label{eq:2.2.1}h(y)y'=g(x),
 \end{equation}
 where the left side is a product of $y'$ and a function of $y$ and the right side is a function of
-$x$. Rewriting a separable differential equation in this form is called {\color{blue}\it separation
-of variables.\/} In Section~2.1 we used separation of variables to solve homogeneous linear
+$x$. Rewriting a separable differential equation in this form is called \term{separation
+of variables.} In Section~2.1 we used separation of variables to solve homogeneous linear
 equations. In this section we'll apply this method to nonlinear equations.
 
 To see how to solve \eqref{eq:2.2.1}, let's first assume that $y$ is a solution. Let $G(x)$ and
@@ -132,7 +132,7 @@ condition yields $a^{2}=5$. Hence, the solution of \eqref{eq:2.2.6} is
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020201}
-  \caption{{\bf (a)} $y=\sqrt{2-x^{2}}$,\, $-\sqrt{2}<x<\sqrt{2}$; \, {\bf (b)} $y=-\sqrt{5-x^{2}}$,\, $-\sqrt{5}<x<\sqrt{5}$}
+  \caption{\part{a} $y=\sqrt{2-x^{2}}$,\, $-\sqrt{2}<x<\sqrt{2}$; \, \part{b} $y=-\sqrt{5-x^{2}}$,\, $-\sqrt{5}<x<\sqrt{5}$}
   \label{figure:2.2.1}
 \end{figure}
 \end{examplesolution}
@@ -144,7 +144,7 @@ In Examples~\ref{example:2.2.1} and \ref{example:2.2.2} we were able to solve th
 $H(y)=G(x)+c$ to obtain explicit formulas for solutions of the given separable differential
 equations. As we'll see in the next example, this isn't always possible. In this situation we must
 broaden our definition of a solution of a separable equation. The next theorem provides the basis
-for this modification. We omit the proof, which requires a result from advanced calculus called the {\color{blue}\it implicit function theorem\/}.
+for this modification. We omit the proof, which requires a result from advanced calculus called the \term{implicit function theorem}.
 
 \begin{theorem}
   ~\label{thmtype:2.2.1} Suppose $g=g(x)$ is continuous on $(a,b)$ and $h=h(y)$ is continuous on
@@ -165,10 +165,10 @@ for this modification. We omit the proof, which requires a result from advanced 
   \end{equation}
 \end{theorem}
 
-It's convenient to say that \eqref{eq:2.2.11} with $c$ arbitrary is an {\color{blue}\it implicit
-solution\/} of $h(y)y'=g(x)$. Curves defined by \eqref{eq:2.2.11} are integral curves of
+It's convenient to say that \eqref{eq:2.2.11} with $c$ arbitrary is an \term{implicit
+solution} of $h(y)y'=g(x)$. Curves defined by \eqref{eq:2.2.11} are integral curves of
 $h(y)y'=g(x)$. If $c$ satisfies \eqref{eq:2.2.10}, we'll say that \eqref{eq:2.2.11} is an
-{\color{blue}\it implicit solution of the initial value problem\/} \eqref{eq:2.2.12}. However, keep
+\term{implicit solution of the initial value problem} \eqref{eq:2.2.12}. However, keep
 these points in mind:
 \begin{itemize}
   \item For some choices of $c$ there may not be any differentiable functions $y$ that satisfy
@@ -548,7 +548,7 @@ $(-1/\sqrt{y_{0}},1/\sqrt{y_{0}})$.
     why there are three cases. Take it from there!
 
     Because of its role in the transition between these three cases, $q_{0}=a^{2}/4b$ is called a
-    {\color{blue}\it bifurcation value\/} of $q$. In general, if $q$ is a parameter in any
+    \term{bifurcation value} of $q$. In general, if $q$ is a parameter in any
     differential equation, $q_{0}$ is said to be a bifurcation value of $q$ if the nature of the
     solutions of the equation with $q<q_{0}$ is qualitatively different from the nature of the
     solutions with $q>q_{0}$.
@@ -597,8 +597,8 @@ $(-1/\sqrt{y_{0}},1/\sqrt{y_{0}})$.
         $u'=g(x)p(u)$. Find $y_{1}$ and $g$ for each equation.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $xy'+y=h(x)p(xy)$                                      & {\bf (b)} $\dst{xy'-y=h(x)p\left(\frac{y}{x}\right)}$ \\[2\jot]
-    {\bf (c)} $y'+y=h(x)p(e^{x}y)$                                   & {\bf (d)} $xy'+ry=h(x)p(x^{r}y)$                      \\[2\jot]
-    {\bf (e)} $\dst{y'+\frac{v'(x)}{v(x)}y=h(x) p\left(v(x)y\right)}$
+    \part{a} $xy'+y=h(x)p(xy)$                                      & \part{b} $\dst{xy'-y=h(x)p\left(\frac{y}{x}\right)}$ \\[2\jot]
+    \part{c} $y'+y=h(x)p(e^{x}y)$                                   & \part{d} $xy'+ry=h(x)p(x^{r}y)$                      \\[2\jot]
+    \part{e} $\dst{y'+\frac{v'(x)}{v(x)}y=h(x) p\left(v(x)y\right)}$
   \end{tabular}
 \end{exerciselist}

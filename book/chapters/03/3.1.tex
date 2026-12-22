@@ -22,17 +22,17 @@ $y_{n}$; thus, $y_{i}$ is an approximation to $y(x_{i})$. We'll call
 \[
   e_{i}=y(x_{i})-y_{i}
 \]
-the {\color{blue}\it error at the $i$th step.\/} Because of the initial condition $y(x_{0})=y_{0}$,
+the \term{error at the $i$th step.} Because of the initial condition $y(x_{0})=y_{0}$,
 we'll always have $e_{0}=0$. However, in general $e_{i}\ne0$ if $i>0$.
 
 We encounter two sources of error in applying a numerical method to solve an initial value problem:
 \begin{itemize}
   \item The formulas defining the method are based on some sort of approximation. Errors due to the
-        inaccuracy of the approximation are called {\color{blue}\it truncation errors\/}.
+        inaccuracy of the approximation are called \term{truncation errors}.
 
   \item Computers do arithmetic with a fixed number of digits, and therefore make errors in
         evaluating the formulas defining the numerical methods. Errors due to the computer's
-        inability to do exact arithmetic are called {\color{blue}\it roundoff errors.\/}
+        inability to do exact arithmetic are called \term{roundoff errors.}
 \end{itemize}
 
 Since a careful analysis of roundoff error is beyond the scope of this book, we'll consider only
@@ -42,8 +42,7 @@ truncation errors.
 
 \noindent
 The simplest numerical method for solving \eqref{eq:3.1.1} is
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\color{blue}
-\it Euler's method\/}. This method is so crude that it is seldom used in practice; however, its
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\emph{Euler's method}}. This method is so crude that it is seldom used in practice; however, its
 simplicity makes it useful for illustrative purposes.
 
 Euler's method is based on the assumption that the tangent line to the integral curve of
@@ -68,7 +67,7 @@ However, setting $i=1$ in \eqref{eq:3.1.3} yields
 \[
   y_{2}=y(x_{1})+hf(x_{1},y(x_{1})),
 \]
-which isn't useful, since we {\color{blue}\it don't know\/} $y(x_{1})$. Therefore we replace
+which isn't useful, since we \term{don't know} $y(x_{1})$. Therefore we replace
 $y(x_{1})$ by its approximate value $y_{1}$ and redefine
 \[
   y_{2}=y_{1}+hf(x_{1},y_{1}).
@@ -179,7 +178,7 @@ Euler's method. For example,
   \end{array}\right.
 \]
 Based on this scanty evidence, you might guess that the error in approximating the exact solution at
-a {\color{blue}\it fixed value of\/} $x$ by Euler's method is roughly halved when the step size is
+a \term{fixed value of} $x$ by Euler's method is roughly halved when the step size is
 halved. You can find more evidence to support this conjecture by examining Table~\ref{table:3.1.2},
 which lists the approximate values of $y_{\mbox{\tiny exact}}-y_{\mbox{\tiny approx}}$ at $x=0.1$,
 $0.2$, \dots, $1.0$.
@@ -216,10 +215,7 @@ $0.2$, \dots, $1.0$.
   \end{equation}
   except in this case we can't solve \eqref{eq:3.1.7} exactly. The results in the ``Exact'' column
   were obtained by using a more accurate numerical method known as the
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Runge/}{\color{blue}
-  \it Runge}-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Kutta/}{\it
-  \color{blue}
-  Kutta\/} method with a small step size. They are exact to eight decimal places.\bbox
+  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Runge/}{\emph{Runge}}-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Kutta/}{\emph{Kutta}} method with a small step size. They are exact to eight decimal places.\bbox
 \end{example}
 
 Since we think it's important in evaluating the accuracy of the numerical methods that we'll be
@@ -305,14 +301,13 @@ There are two sources of error (not counting roundoff) in Euler's method:
 \end{numberlist}
 
 Euler's method assumes that $y_{i+1}$ defined in \eqref{eq:3.1.3} is an approximation to
-$y(x_{i+1})$. We call the error in this approximation the {\color{blue}\it local truncation error at
-the $i$th step\/}, and denote it by $T_{i}$; thus,
+$y(x_{i+1})$. We call the error in this approximation the \term{local truncation error at
+the $i$th step}, and denote it by $T_{i}$; thus,
 \begin{equation}
   \label{eq:3.1.8}T_{i}=y(x_{i+1})-y(x_{i})-hf(x_{i},y(x_{i})).
 \end{equation}
 We'll now use
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/}{\color{blue}
-\it Taylor's theorem\/}
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/}{\emph{Taylor's theorem}}
 to estimate $T_{i}$, assuming for simplicity that $f$, $f_{x}$, and $f_{y}$ are continuous and
 bounded for all $(x,y)$. Then $y''$ exists and is bounded on $[x_{0},b]$. To see this, we
 differentiate
@@ -355,7 +350,7 @@ Recalling \eqref{eq:3.1.9}, we can establish the bound
 \end{equation}
 Although it may be difficult to determine the constant $M$, what is important is that there's an $M$
 such that \eqref{eq:3.1.10} holds. We say that the local truncation error of Euler's method is
-{\color{blue}\it of order\/} $h^{2}$, which we write as $O(h^{2})$.
+\term{of order} $h^{2}$, which we write as $O(h^{2})$.
 
 Note that the magnitude of the local truncation error in Euler's method is determined by the second
 derivative $y''$ of the solution of the initial value problem. Therefore the local truncation error
@@ -382,7 +377,7 @@ Subtracting \eqref{eq:3.1.12} from \eqref{eq:3.1.11} yields
   \label{eq:3.1.13}e_{i+1}=e_{i}+h\left[f(x_{i},y(x_{i}))-f(x_{i},y_{i})\right]+T_{i}.
 \end{equation}
 The last term on the right is the local truncation error at the $i$th step. The other terms reflect
-the way errors made at {\color{blue}\it previous steps\/} affect $e_{i+1}$. Since
+the way errors made at \term{previous steps} affect $e_{i+1}$. Since
 $|T_{i}|\le Mh^{2}/2$, we see from \eqref{eq:3.1.13} that
 \begin{equation}
   \label{eq:3.1.14}|e_{i+1}|\le|e_{i}|+h|f(x_{i},y(x_{i}))-f(x_{i},y_{i})|+\frac{Mh^{2}}{2}.
@@ -434,8 +429,7 @@ with
   K=M\frac{e^{R(b-x_{0})}-1}{2R}.
 \]
 Because of \eqref{eq:3.1.18} we say that the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\color{blue}
-\it global truncation error of Euler's method is of order\/}
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\emph{global truncation error of Euler's method is of order}}
 $h$, which we write as $O(h)$.
 
 \boxit{Semilinear Equations and Variation of Parameters}
@@ -445,7 +439,7 @@ An equation that can be written in the form
 \begin{equation}
   \label{eq:3.1.19}y'+p(x)y=h(x,y)
 \end{equation}
-with $p\not\equiv0$ is said to be {\color{blue}\it semilinear\/}. (Of course, \eqref{eq:3.1.19} is
+with $p\not\equiv0$ is said to be \term{semilinear}. (Of course, \eqref{eq:3.1.19} is
 linear if $h$ is independent of $y$.) One way to apply Euler's method to an initial value problem
 \begin{equation}
   \label{eq:3.1.20}y'+p(x)y=h(x,y),\quad y(x_{0})=y_{0}
@@ -471,8 +465,7 @@ initial value problem, and then take
   y_{i}=u_{i}y_{1}(x_{i})
 \]
 as approximate values of the solution of \eqref{eq:3.1.20}. We'll call this procedure the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\color{blue}
-\it Euler semilinear method\/}.
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\emph{Euler semilinear method}}.
 
 The next two examples show that the Euler and Euler semilinear methods may yield drastically
 different results.
@@ -490,8 +483,7 @@ different results.
   \noindent
   because it was impossible to evaluate this integral exactly in terms of elementary functions. Use
   step sizes $h=0.2$, $h=0.1$, and $h=0.05$ to find approximate values of the solution of
-  \eqref{eq:3.1.22} at $x=0$, $0.2$, $0.4$, $0.6$, \dots, $2.0$ by {\bf (a)} Euler's method; {\bf
-  (b)} the Euler semilinear method.
+  \eqref{eq:3.1.22} at $x=0$, $0.2$, $0.4$, $0.6$, \dots, $2.0$ by \part{a} Euler's method; \part{b} the Euler semilinear method.
 \end{example}
 
 \begin{examplesolution}
@@ -651,7 +643,7 @@ obtained by the method for which the approximations change less as the step size
 \end{examplesolution}
 
 \begin{example}
-  {\color{blue}}\label{example:3.1.6} Applying Euler's method with step sizes $h=0.1$, $h=0.05$,
+  \label{example:3.1.6} Applying Euler's method with step sizes $h=0.1$, $h=0.05$,
   and $h=0.025$ to the initial value problem
   \begin{equation}
     \label{eq:3.1.26}y'+3x^{2}y=1+y^{2},\quad y(2)=2
@@ -721,27 +713,15 @@ obtained by the method for which the approximations change less as the step size
 
 In the next two sections we'll study other numerical methods for solving initial value problems,
 called the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\color{blue}
-\it improved Euler method\/}, the {\color{blue}\it midpoint method\/},
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Heun/}{\color{blue}
-\it Heun's method}
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\emph{improved Euler method}}, the \term{midpoint method},
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Heun/}{\emph{Heun's method}}
 and the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Runge/}{\color{blue}
-\it Runge}-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Kutta/}{\it
-\color{blue}
-Kutta method\/}. If the initial value problem is semilinear as in \eqref{eq:3.1.19}, we also have
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Runge/}{\emph{Runge}}-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Kutta/}{\emph{Kutta method}}. If the initial value problem is semilinear as in \eqref{eq:3.1.19}, we also have
 the option of using variation of parameters and then applying the given numerical method to the
 initial value problem \eqref{eq:3.1.21} for $u$. By analogy with the terminology used here, we'll
 call the resulting procedure
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\color{blue}
-\it the improved Euler semilinear method}, the \emph{\color{blue}
-midpoint semilinear method}, \href{https://mathshistory.st-andrews.ac.uk/Biographies/Heun/}{\it
-\color{blue}
-Heun's semilinear method} or
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Runge/}{\color{blue}
-\it the Runge}-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Kutta/}{\it
-\color{blue}
-Kutta semilinear method\/}, as the case may be.
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\emph{the improved Euler semilinear method}}, the \term{midpoint semilinear method}, \href{https://mathshistory.st-andrews.ac.uk/Biographies/Heun/}{\emph{Heun's semilinear method}} or
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Runge/}{\emph{the Runge}}-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Kutta/}{\emph{Kutta semilinear method}}, as the case may be.
 
 \exercises You may want to save the results of these exercises, since we'll revisit in the next two sections. In Exercises~\ref{exer:3.1.1}--\ref{exer:3.1.5} use Euler's method to find approximate values of the solution of the given initial value problem at the points $x_{i}=x_{0}+ih$, where $x_{0}$ is the point where the initial condition is imposed and $i=1$, $2$, $3$. The purpose of these exercises is to familiarize you with the computational procedure of Euler's method.
 
@@ -888,7 +868,7 @@ Kutta semilinear method\/}, as the case may be.
   \item\label{exer:3.1.22} \Cex $\dst{y'+2y=\frac{x^{2}}{1+y^{2}},\quad y(2)=1}$; \;
         $h=0.1,0.05,0.025$ on $[2,3]$
 
-  \item\label{exer:3.1.23} {\sc Numerical Quadrature.} The fundamental theorem of calculus says that
+  \item\label{exer:3.1.23} \textsc{Numerical Quadrature.} The fundamental theorem of calculus says that
         if $f$ is continuous on a closed interval $[a,b]$ then it has an antiderivative $F$ such
         that $F'(x)=f(x)$ on $[a,b]$ and
   \[
@@ -897,13 +877,13 @@ Kutta semilinear method\/}, as the case may be.
   This solves the problem of evaluating a definite integral if the integrand $f$ has an
   antiderivative that can be found and evaluated easily. However, if $f$ doesn't have this property,
   (A) doesn't provide a useful way to evaluate the definite integral. In this case we must resort to
-  approximate methods. There's a class of such methods called {\color{blue}\it numerical
-  quadrature\/}, where the approximation takes the form
+  approximate methods. There's a class of such methods called \term{numerical
+  quadrature}, where the approximation takes the form
   \[
     \int_{a}^{b}f(x)\,dx\approx\sum_{i=0}^{n}c_{i}f(x_{i}), \eqno{\rm(B)}
   \]
   where $a=x_{0}<x_{1}<\cdots<x_{n}=b$ are suitably chosen points and $c_{0}$, $c_{1}$, \dots,
-  $c_{n}$ are suitably chosen constants. We call (B) a {\color{blue}\it quadrature formula\/}.
+  $c_{n}$ are suitably chosen constants. We call (B) a \term{quadrature formula}.
   \begin{alist}
     \item % (a)
     Derive the quadrature formula
@@ -916,7 +896,7 @@ Kutta semilinear method\/}, as the case may be.
     \]
 
     \item % (b)
-    The quadrature formula (C) is sometimes called {\color{blue}\it the left rectangle rule\/}. Draw
+    The quadrature formula (C) is sometimes called \term{the left rectangle rule}. Draw
     a figure that justifies this terminology.
 
     \item % (c)

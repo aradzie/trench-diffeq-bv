@@ -1,15 +1,15 @@
 \section{Homogeneous Linear Equations}
 
 \noindent
-A second order differential equation is said to be {\color{blue}\it linear\/} if it can be written
+A second order differential equation is said to be \term{linear} if it can be written
 as
 \begin{equation}
   \label{eq:5.1.1}y''+p(x)y'+q(x)y=f(x).
 \end{equation}
-We call the function $f$ on the right a {\color{blue}\it forcing function\/}, since in physical
+We call the function $f$ on the right a \term{forcing function}, since in physical
 applications it's often related to a force acting on some system modeled by the differential
-equation. We say that \eqref{eq:5.1.1} is {\color{blue}\it homogeneous\/} if $f\equiv0$ or
-{\color{blue}\it nonhomogeneous\/} if $f\not\equiv0$. Since these definitions are like the
+equation. We say that \eqref{eq:5.1.1} is \term{homogeneous} if $f\equiv0$ or
+\term{nonhomogeneous} if $f\not\equiv0$. Since these definitions are like the
 corresponding definitions in Section~2.1 for the linear first order equation
 \begin{equation}
   \label{eq:5.1.2}y'+p(x)y=f(x),
@@ -44,8 +44,7 @@ value problems for \eqref{eq:5.1.3}. We omit the proof.
   has a unique solution on $(a,b)$.
 \end{theorem}
 
-Since $y\equiv0$ is obviously a solution of \eqref{eq:5.1.3} we call it the {\color{blue}\it
-trivial} solution. Any other solution is {\color{blue}\it nontrivial}. Under the assumptions of
+Since $y\equiv0$ is obviously a solution of \eqref{eq:5.1.3} we call it the \term{trivial} solution. Any other solution is \term{nontrivial}. Under the assumptions of
 Theorem~\ref{thmtype:5.1.1}, the only solution of the initial value problem
 \[
   y''+p(x)y'+q(x)y=0,\ y(x_{0})=0,\ y'(x_{0})=0
@@ -53,7 +52,7 @@ Theorem~\ref{thmtype:5.1.1}, the only solution of the initial value problem
 on $(a,b)$ is the trivial solution (Exercise~\ref{exer:5.1.24}).
 
 The next three examples illustrate concepts that we'll develop later in this section. You shouldn't
-be concerned with how to {\color{blue}\it find\/} the given solutions of the equations in these
+be concerned with how to \term{find} the given solutions of the equations in these
 examples. This will be explained in later sections.
 
 \begin{example}
@@ -279,13 +278,13 @@ that this is equivalent to
 Solving these equations yields $c_{1}=1$ and $c_{2}=1$. Therefore $y=x^{2}+1/x^{2}$ is the unique
 solution of \eqref{eq:5.1.15} on $(-\infty,0)$. \bbox
 
-Although the {\color{blue}\it formulas\/} for the solutions of \eqref{eq:5.1.14} and
+Although the \term{formulas} for the solutions of \eqref{eq:5.1.14} and
 \eqref{eq:5.1.15} are both $y=x^{2}+1/x^{2}$, you should not conclude that these two initial value
 problems have the same solution. Remember that a solution of an initial value problem is defined
-{\color{blue}\it on an interval that contains the initial point\/}; therefore, the solution of
-\eqref{eq:5.1.14} is $y=x^{2}+1/x^{2}$ {\color{blue}\it on the interval\/} $(0,\infty)$, which
+\term{on an interval that contains the initial point}; therefore, the solution of
+\eqref{eq:5.1.14} is $y=x^{2}+1/x^{2}$ \term{on the interval} $(0,\infty)$, which
 contains the initial point $x_{0}=1$, while the solution of \eqref{eq:5.1.15} is $y=x^{2}+1/x^{2}$
-{\color{blue}\it on the interval\/} $(-\infty,0)$, which contains the initial point $x_{0}=-1$.
+\term{on the interval} $(-\infty,0)$, which contains the initial point $x_{0}=-1$.
 \end{examplesolution}
 
 \boxit{The General Solution of a Homogeneous Linear Second Order Equation}
@@ -296,7 +295,7 @@ then
 \[
   y=c_{1}y_{1}+c_{2}y_{2}
 \]
-is a {\color{blue}\it linear combination of $y_{1}$ and $y_{2}$\/}. For example, $y=2\cos x+7\sin x$
+is a \term{linear combination of $y_{1}$ and $y_{2}$}. For example, $y=2\cos x+7\sin x$
 is a linear combination of $y_{1}= \cos x$ and $y_{2}=\sin x$, with $c_{1}=2$ and $c_{2}=7$.
 
 The next theorem states a fact that we've already verified in Examples~\ref{example:5.1.1},
@@ -330,10 +329,10 @@ Therefore
 \end{eqnarray*}
 since $y_{1}$ and $y_{2}$ are solutions of \eqref{eq:5.1.18}. \bbox
 
-We say that $\{y_{1},y_{2}\}$ is a {\color{blue}\it fundamental set of solutions of
-\eqref{eq:5.1.18} on \/} $(a,b)$ if every solution of \eqref{eq:5.1.18} on $(a,b)$ can be written
+We say that $\{y_{1},y_{2}\}$ is a \term{fundamental set of solutions of
+\eqref{eq:5.1.18} on} $(a,b)$ if every solution of \eqref{eq:5.1.18} on $(a,b)$ can be written
 as a linear combination of $y_{1}$ and $y_{2}$ as in \eqref{eq:5.1.19}. In this case we say that
-\eqref{eq:5.1.19} is {\color{blue}\it general solution of \eqref{eq:5.1.18} on\/} $(a,b)$.
+\eqref{eq:5.1.19} is \term{general solution of \eqref{eq:5.1.18} on} $(a,b)$.
 
 \boxit{Linear Independence}
 
@@ -342,11 +341,10 @@ We need a way to determine whether a given set $\{y_{1},y_{2}\}$ of solutions of
 is a fundamental set. The next definition will enable us to state necessary and sufficient
 conditions for this.
 
-We say that two functions $y_{1}$ and $y_{2}$ defined on an interval $(a,b)$ are {\color{blue}\it
-linearly independent on\/} $(a,b)$ if neither is a constant multiple of the other on $(a,b)$. (In
+We say that two functions $y_{1}$ and $y_{2}$ defined on an interval $(a,b)$ are \term{linearly independent on} $(a,b)$ if neither is a constant multiple of the other on $(a,b)$. (In
 particular, this means that neither can be the trivial solution of \eqref{eq:5.1.18}, since, for
 example, if $y_{1}\equiv0$ we could write $y_{1}=0y_{2}$.) We'll also say that the set
-$\{y_{1},y_{2}\}$ {\color{blue}\it is linearly independent on\/} $(a,b)$.
+$\{y_{1},y_{2}\}$ \term{is linearly independent on} $(a,b)$.
 
 \begin{theorem}
   \label{thmtype:5.1.3} Suppose $p$ and $q$ are continuous on $(a,b)$. Then a set $\{y_{1},y_{2}\}$
@@ -495,10 +493,8 @@ never zero. On the other hand, if $W(x_{0})=0$, \eqref{eq:5.1.29} implies that $
 in $(a,b)$.\bbox
 
 The function $W$ defined in \eqref{eq:5.1.28} is the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Wronski/}{\color{blue}
-\it Wronskian of $\{y_{1},y_{2}\}$}. Formula \eqref{eq:5.1.29} is
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Abel/}{\color{blue}
-\it Abel's formula}.
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Wronski/}{\emph{Wronskian of $\{y_{1},y_{2}\}$}}. Formula \eqref{eq:5.1.29} is
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Abel/}{\emph{Abel's formula}}.
 
 The Wronskian of $\{y_{1},y_{2}\}$ is usually written as the determinant
 \[
@@ -522,8 +518,7 @@ as
   \end{array}\right|.
 \]
 If you've taken linear algebra you may recognize this as
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Cramer/}{\color{blue}
-\it Cramer's rule}.
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Cramer/}{\emph{Cramer's rule}}.
 
 \begin{example}
   \label{example:5.1.5} Verify Abel's formula for the following differential equations and the
@@ -802,16 +797,16 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \item\label{exer:5.1.5} Compute the Wronskians of the given sets of functions.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $\{1,e^{x}\}$ & {\bf (b)} $\{e^{x},e^{x}\sin x\}$
+    \part{a} $\{1,e^{x}\}$ & \part{b} $\{e^{x},e^{x}\sin x\}$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (c)} $\{x+1,x^{2}+2\}$ & {\bf (d)} $\{x^{1/2},x^{-1/3}\}$
+    \part{c} $\{x+1,x^{2}+2\}$ & \part{d} $\{x^{1/2},x^{-1/3}\}$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (e)} $\left\{\dst\frac{\sin x}{x},\frac{\cos x}{x}\right\}$ & {\bf (f)} $\{x\ln|x|,x^{2}\ln|x|\}$ \\
-    {\bf (g)} $\{e^{x}\cos\sqrt{x},e^{x}\sin\sqrt{x}\}$              &
+    \part{e} $\left\{\dst\frac{\sin x}{x},\frac{\cos x}{x}\right\}$ & \part{f} $\{x\ln|x|,x^{2}\ln|x|\}$ \\
+    \part{g} $\{e^{x}\cos\sqrt{x},e^{x}\sin\sqrt{x}\}$              &
   \end{tabular}
 
   \item\label{exer:5.1.6} Find the Wronskian of a given set $\{y_{1},y_{2}\}$ of solutions of
@@ -825,16 +820,14 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     (1-x^{2})y''-2xy'+\alpha(\alpha+1)y=0,
   \]
   given that $W(0)=1$. (This is
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Legendre/}{\color{blue}
-  \it Legendre's equation}.)
+  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Legendre/}{\emph{Legendre's equation}}.)
 
   \item\label{exer:5.1.8} Find the Wronskian of a given set $\{y_{1},y_{2}\}$ of solutions of
   \[
     x^{2}y''+xy'+(x^{2}-\nu^{2})y=0,
   \]
   given that $W(1)=1$. (This is
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\color{blue}
-  \it Bessel's equation}.)
+  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel's equation}}.)
 
   \item\label{exer:5.1.9} %\exerciseabel
   (This exercise shows that if you know one nontrivial solution of $y''+p(x)y'+q(x)y=0$, you can use
@@ -1032,15 +1025,15 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
         some interval.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $e^{x}\cos2x,\quad e^{x}\sin2x$ & {\bf (b)} $x,\quad e^{2x}$
+    \part{a} $e^{x}\cos2x,\quad e^{x}\sin2x$ & \part{b} $x,\quad e^{2x}$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (c)} $x,\quad x\ln x$ & {\bf (d)} $\cos(\ln x),\quad\sin(\ln x)$
+    \part{c} $x,\quad x\ln x$ & \part{d} $\cos(\ln x),\quad\sin(\ln x)$
   \end{tabular}
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (e)} $\cosh x,\quad\sinh x$ & {\bf (f)} $x^{2}-1,\quad x^{2}+1$
+    \part{e} $\cosh x,\quad\sinh x$ & \part{f} $x^{2}-1,\quad x^{2}+1$
   \end{tabular}
 
   \item\label{exer:5.1.36} Suppose $p$ and $q$ are continuous on $(a,b)$ and $\{y_{1},y_{2}\}$ is a
@@ -1083,7 +1076,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \[
     y_{1}(x_{0})=1,\quad y'_{1}(x_{0})=0\mbox{\quad and \quad}y_{2}(x_{0})=0, \quad y'_{2}(x_{0})=1.
   \]
-  Then use Exercise~\ref{exer:5.1.37}~{\bf (c)} to write the solution of the initial value problem
+  Then use Exercise~\ref{exer:5.1.37}~\part{c} to write the solution of the initial value problem
   \[
     y''=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}
   \]
@@ -1095,7 +1088,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \[
     y_{1}(x_{0})=1,\quad y'_{1}(x_{0})=0\mbox{\quad and \quad}y_{2}(x_{0})=0,\;y'_{2}(x_{0})=1.
   \]
-  Then use Exercise~\ref{exer:5.1.37}~{\bf (c)} to write the solution of the initial value problem
+  Then use Exercise~\ref{exer:5.1.37}~\part{c} to write the solution of the initial value problem
   \[
     y''-y=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}
   \]
@@ -1107,7 +1100,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \[
     y_{1}(x_{0})=1,\quad y'_{1}(x_{0})=0\mbox{\quad and \quad}y_{2}(x_{0})=0,\;y'_{2}(x_{0})=1.
   \]
-  Then use Exercise~\ref{exer:5.1.37}~{\bf (c)} to write the solution of the initial value problem
+  Then use Exercise~\ref{exer:5.1.37}~\part{c} to write the solution of the initial value problem
   \[
     y''+\omega^{2}y=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}
   \]
@@ -1127,7 +1120,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \[
     y_{1}(0)=1,\quad y'_{1}(0)=0\mbox{\quad and \quad}y_{2}(0)=0,\;y'_{2}(0)=1.
   \]
-  Then use Exercise~\ref{exer:5.1.37}~{\bf (c)} to write the solution of initial value problem
+  Then use Exercise~\ref{exer:5.1.37}~\part{c} to write the solution of initial value problem
   \[
     (x^{2}-1)y''+4xy'+2y=0,\quad y(0)=k_{0},\quad y'(0)=k_{1}
   \]

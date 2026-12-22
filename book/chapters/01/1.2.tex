@@ -1,13 +1,13 @@
 \section{Basic Concepts}
 
 \noindent
-A {\color{blue}\it differential equation} is an equation that contains one or more derivatives of an
-unknown function. The {\color{blue}\it order\/} of a differential equation is the order of the
-highest derivative that it contains. A differential equation is an {\color{blue}\it ordinary
-differential equation\/} if it involves an unknown function of only one variable, or a
-{\color{blue}\it partial differential equation\/} if it involves partial derivatives of a function
+A \term{differential equation} is an equation that contains one or more derivatives of an
+unknown function. The \term{order} of a differential equation is the order of the
+highest derivative that it contains. A differential equation is an \term{ordinary
+differential equation} if it involves an unknown function of only one variable, or a
+\term{partial differential equation} if it involves partial derivatives of a function
 of more than one variable. For now we'll consider only ordinary differential equations, and we'll
-just call them {\color{blue}\it differential equations.\/}
+just call them \term{differential equations.}
 
 Throughout this text, all variables and constants are real unless it's stated otherwise. We'll
 usually use $x$ for the independent variable unless the independent variable is time; then we'll use
@@ -49,8 +49,7 @@ Here are some examples:
     y^{(n)}+xy'+3y                                 & = & x      & \mbox{ ($n$-th order)}.
   \end{array}
 \]
-Although none of these equations is written as in \eqref{eq:1.2.2}, all of them {\color{blue}\it
-can\/} be written in this form:
+Although none of these equations is written as in \eqref{eq:1.2.2}, all of them \term{can} be written in this form:
 \[
   \begin{array}{rcl}
     y'      & = & x^{2},                      \\
@@ -64,14 +63,14 @@ can\/} be written in this form:
 \boxit{Solutions of Differential Equations}
 
 \noindent
-A {\color{blue}\it solution\/} of a differential equation is a function that satisfies the
+A \term{solution} of a differential equation is a function that satisfies the
 differential equation on some open interval; thus, $y$ is a solution of \eqref{eq:1.2.2} if $y$ is
 $n$ times differentiable and
 \[
   y^{(n)}(x)=f(x,y(x),y'(x),\dots,y^{(n-1)}(x))
 \]
-for all $x$ in some open interval $(a,b)$. In this case, we also say that $y$ {\color{blue}\it is a
-solution of \eqref{eq:1.2.2} on\/} $(a,b)$. Functions that satisfy a differential equation at
+for all $x$ in some open interval $(a,b)$. In this case, we also say that $y$ \term{is a
+solution of \eqref{eq:1.2.2} on} $(a,b)$. Functions that satisfy a differential equation at
 isolated points are not interesting. For example, $y=x^{2}$ satisfies
 \[
   xy'+x^{2}=3x
@@ -79,8 +78,8 @@ isolated points are not interesting. For example, $y=x^{2}$ satisfies
 if and only if $x=0$ or $x=1$, but it's not a solution of this differential equation because it does
 not satisfy the equation on an open interval.
 
-The graph of a solution of a differential equation is a {\color{blue}\it solution curve\/}. More
-generally, a curve $C$ is said to be an {\color{blue}\it integral curve\/} of a differential
+The graph of a solution of a differential equation is a \term{solution curve}. More
+generally, a curve $C$ is said to be an \term{integral curve} of a differential
 equation if every function $y=y(x)$ whose graph is a segment of $C$ is a solution of the
 differential equation. Thus, any solution curve of a differential equation is an integral curve, but
 an integral curve need not be a solution curve.
@@ -254,8 +253,8 @@ We can rewrite the problem considered in Example~\ref{example:1.2.5} more briefl
 \[
   y'=x^{3},\quad y(1)=2.
 \]
-We call this an {\color{blue}\it initial value problem\/}. The requirement $y(1)=2$ is an
-{\color{blue}\it initial condition}. Initial value problems can also be posed for higher order
+We call this an \term{initial value problem}. The requirement $y(1)=2$ is an
+\term{initial condition}. Initial value problems can also be posed for higher order
 differential equations. For example,
 \begin{equation}
   \label{eq:1.2.11}y''-2y'+3y=e^{x},\quad y(0)=1,\quad y'(0)=2
@@ -263,7 +262,7 @@ differential equations. For example,
 is an initial value problem for a second order differential equation where $y$ and $y'$ are required
 to have specified values at $x=0$. In general, an initial value problem for an $n$-th order
 differential equation requires $y$ and its first $n-1$ derivatives to have specified values at some
-point $x_{0}$. These requirements are the {\color{blue}\it initial conditions\/}.
+point $x_{0}$. These requirements are the \term{initial conditions}.
 
 \begin{figure}[H]
   \centering
@@ -286,7 +285,7 @@ $y$ is $n$ times differentiable and
 \]
 for all $x$ in some open interval $(a,b)$ that contains $x_{0}$, and $y$ satisfies the initial
 conditions in \eqref{eq:1.2.12}. The largest open interval that contains $x_{0}$ on which $y$ is
-defined and satisfies the differential equation is the {\color{blue}\it interval of validity} of
+defined and satisfies the differential equation is the \term{interval of validity} of
 $y$.
 
 \begin{example}
@@ -332,7 +331,7 @@ $y$.
 \boxit{Free Fall Under Constant Gravity}
 
 \noindent
-The term {\color{blue}\it initial value problem} originated in problems of motion where the
+The term \term{initial value problem} originated in problems of motion where the
 independent variable is $t$ (representing elapsed time), and the initial conditions are the position
 and velocity of an object at the initial (starting) time of an experiment.
 
@@ -382,8 +381,8 @@ $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value pro
   \item\label{exer:1.2.1} Find the order of the equation.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)}\  $\dst\frac{d^{2}y}{dx^{2}}+2{\frac{dy}{dx}}\ {\frac{d^{3}y}{dx^{3}}}+x=0$ & {\bf (b)}\  $y''-3y'+2y=x^{7}$ \\[9pt]
-    {\bf (c)}\  $y'-y^{7}=0$                                                              & {\bf (d)}\  $y''y-(y')^{2}=2$
+    \part{a}\  $\dst\frac{d^{2}y}{dx^{2}}+2{\frac{dy}{dx}}\ {\frac{d^{3}y}{dx^{3}}}+x=0$ & \part{b}\  $y''-3y'+2y=x^{7}$ \\[9pt]
+    \part{c}\  $y'-y^{7}=0$                                                              & \part{d}\  $y''y-(y')^{2}=2$
   \end{tabular}
 
   \item\label{exer:1.2.2} Verify that the function is a solution of the differential equation on
@@ -420,11 +419,11 @@ $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value pro
   \item\label{exer:1.2.3} Find all solutions of the equation.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)}\quad $y'=-x$        & {\bf (b)}\quad $y'=-x\sin x$         \\
-    {\bf (c)}\quad $y'=x\ln x$    & {\bf (d)}\quad $y''=x\cos x$         \\
-    {\bf (e)}\quad $y''=2xe^{x}$  & {\bf (f)}\quad $y''=2x+\sin x+e^{x}$ \\
-    {\bf (g)}\quad $y'''=-\cos x$ & {\bf (h)}\quad $y'''=-x^{2}+e^{x}$   \\
-    {\bf (i)}\quad $y'''=7e^{4x}$ &
+    \part{a}\quad $y'=-x$        & \part{b}\quad $y'=-x\sin x$         \\
+    \part{c}\quad $y'=x\ln x$    & \part{d}\quad $y''=x\cos x$         \\
+    \part{e}\quad $y''=2xe^{x}$  & \part{f}\quad $y''=2x+\sin x+e^{x}$ \\
+    \part{g}\quad $y'''=-\cos x$ & \part{h}\quad $y'''=-x^{2}+e^{x}$   \\
+    \part{i}\quad $y'''=7e^{4x}$ &
   \end{tabular}
 
   \item\label{exer:1.2.4} Solve the initial value problem.

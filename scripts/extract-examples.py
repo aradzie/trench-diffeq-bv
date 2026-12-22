@@ -155,7 +155,6 @@ def main():
                 matches = re.findall(pattern, block)
                 if matches:
                     parts.append(rf"\setcounter{{{counter}}}{{{int(matches[0]) - 1}}}")
-            block = block.replace(r"\color{blue}", r"\relax")
             block = FLOAT_PLACEMENT.sub(lambda match: rf"\begin{{{match.group(1)}}}[H]", block)
             parts.append(REFERENCE.sub(resolve_external, block))
 

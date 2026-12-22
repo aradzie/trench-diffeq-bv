@@ -14,12 +14,12 @@ any standard calculus text.
     \label{eq:7.1.1}\sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n},
   \end{equation}
   where $x_{0}$ and $a_{0}$, $a_{1}$, \dots, $a_{n}$, \dots are constants, is called a
-  {\color{blue}\it power series in\/} $x-x_{0}$. We say that the power series \eqref{eq:7.1.1}
-  {\color{blue}\it converges\/} for a given $x$ if the limit
+  \term{power series in} $x-x_{0}$. We say that the power series \eqref{eq:7.1.1}
+  \term{converges} for a given $x$ if the limit
   \[
     \lim_{N\to\infty}\sum_{n=0}^{N}a_{n}(x-x_{0})^{n}
   \]
-  exists; otherwise, we say that the power series {\color{blue}\it diverges\/} for the given $x$.
+  exists; otherwise, we say that the power series \term{diverges} for the given $x$.
 \end{definition}
 
 A power series in $x-x_{0}$ must converge if $x=x_{0}$, since the positive powers of $x-x_{0}$ are
@@ -46,9 +46,9 @@ set of all values of $x$ for which it converges forms an interval.
   \end{rmlist}
 \end{theorem}
 
-In case~(iii) we say that $R$ is the {\color{blue}\it radius of convergence\/} of the power series.
+In case~(iii) we say that $R$ is the \term{radius of convergence} of the power series.
 For convenience, we include the other two cases in this definition by defining $R=0$ in case~(i) and
-$R=\infty$ in case~(ii). We define the {\color{blue}\it open interval of convergence\/} of
+$R=\infty$ in case~(ii). We define the \term{open interval of convergence} of
 $\sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}$ to be
 \[
   (x_{0}-R,x_{0}+R)\quad\mbox{ if }\quad0<R<\infty,\quad\mbox{ or }\quad(-\infty,\infty)\quad\mbox{ if }\quad R=\infty.
@@ -58,7 +58,7 @@ $x=x_{0}\pm R$ of the open interval of convergence; the series may converge at o
 or diverge at both.
 
 Recall from calculus that a series of constants $\sum_{n=0}^{\infty}\alpha_{n}$ is said to
-{\color{blue}\it converge absolutely\/} if the series of absolute values
+\term{converge absolutely} if the series of absolute values
 $\sum_{n=0}^{\infty}|\alpha_{n}|$ converges. It can be shown that a power series
 $\sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}$ with a positive radius of convergence $R$ converges
 absolutely in its open interval of convergence; that is, the series
@@ -112,15 +112,13 @@ Hence, $R=1/2$.
 
 \noindent
 If a function $f$ has derivatives of all orders at a point $x=x_{0}$, then the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/}{\color{blue}
-\it Taylor series of $f$ about\/}
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/}{\emph{Taylor series of $f$ about}}
 $x_{0}$ is defined by
 \[
   \sum_{n=0}^{\infty}\frac{f^{(n)}(x_{0})}{n!}(x-x_{0})^{n}.
 \]
 In the special case where $x_{0}=0$, this series is also called the
-\href{https://mathshistory.st-andrews.ac.uk/Biographies/Maclaurin/}{\color{blue}
-\it Maclaurin series of\/} $f$.
+\href{https://mathshistory.st-andrews.ac.uk/Biographies/Maclaurin/}{\emph{Maclaurin series of}} $f$.
 
 Taylor series for most of the common elementary functions converge to the functions on their open
 intervals of convergence. For example, you are probably familiar with the following Maclaurin
@@ -138,10 +136,10 @@ A power series with a positive radius of convergence defines a function
 \[
   f(x)=\sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}
 \]
-on its open interval of convergence. We say that the series {\color{blue}\it represents\/} $f$ on
+on its open interval of convergence. We say that the series \term{represents} $f$ on
 the open interval of convergence. A function $f$ represented by a power series may be a familiar
 elementary function as in \eqref{eq:7.1.2}--\eqref{eq:7.1.5}; however, it often happens that $f$
-isn't a familiar function, so the series actually {\color{blue}\it defines\/} $f$.
+isn't a familiar function, so the series actually \term{defines} $f$.
 
 The next theorem shows that a function represented by a power series has derivatives of all orders
 on the open interval of convergence of the power series, and provides power series representations
@@ -180,7 +178,7 @@ of the derivatives.
 \boxit{Uniqueness of Power Series}
 
 \noindent
-The next theorem shows that if $f$ is {\color{blue}\it defined\/} by a power series in $x-x_{0}$
+The next theorem shows that if $f$ is \term{defined} by a power series in $x-x_{0}$
 with a positive radius of convergence, then the power series is the Taylor series of $f$ about
 $x_{0}$.
 
@@ -245,8 +243,7 @@ If $f$ has $N$ derivatives at a point $x_{0}$, we say that
 \[
   T_{N}(x)=\sum_{n=0}^{N}\frac{f^{(n)}(x_{0})}{n!}(x-x_{0})^{n}
 \]
-is the \href{https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/}{\color{blue}
-\it $N$-th Taylor polynomial of $f$ about $x_{0}$\/}. This definition and
+is the \href{https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/}{\emph{$N$-th Taylor polynomial of $f$ about $x_{0}$}}. This definition and
 Theorem~\ref{thmtype:7.1.5} imply that if
 \[
   f(x)=\sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n},
@@ -302,7 +299,7 @@ It isn't really necessary to introduce the intermediate summation index $k$. We 
 use the following procedure for shifting indices.
 
 \bigbox{%\figspace{-25pt}
-\begin{center}{\bf Shifting the Summation Index in a Power Series}\end{center} For any integer $k$,
+\begin{center}\textbf{Shifting the Summation Index in a Power Series}\end{center} For any integer $k$,
 the power series \[\sum_{n=n_{0}}^{\infty}b_{n}(x-x_{0})^{n-k}\] can be rewritten
 as \[\sum_{n=n_{0}-k}^{\infty}b_{n+k}(x-x_{0})^{n};\] that is, replacing $n$ by $n+k$ in the general
 term and subtracting $k$ from the lower limit of summation leaves the series unchanged.}
@@ -536,9 +533,9 @@ since the summation in \eqref{eq:7.1.22} begins with $n=1$, while those in \eqre
         of convergence $R$. If $R>0$, find the open interval of convergence.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $\dst{\sum_{n=1}^{\infty}\frac{(-1)^{n}}{2^{n}n}(x-1)^{n}}$ & {\bf (b)} $\dst{\sum_{n=0}^{\infty}2^{n}n(x-2)^{n}}$                         \\
-    {\bf (c)} $\dst{\sum_{n=0}^{\infty}\frac{n!}{9^{n}}x^{n}}$            & {\bf (d)} $\dst{\sum_{n=0}^{\infty}\frac{n(n+1)}{16^{n}}(x-2)^{n}}$          \\
-    {\bf (e)} $\dst{\sum_{n=0}^{\infty}(-1)^{n}\frac{7^{n}}{n!}x^{n}}$    & {\bf (f)} $\dst{\sum_{n=0}^{\infty}\frac{3^{n}}{4^{n+1}(n+1)^{2}}(x+7)^{n}}$
+    \part{a} $\dst{\sum_{n=1}^{\infty}\frac{(-1)^{n}}{2^{n}n}(x-1)^{n}}$ & \part{b} $\dst{\sum_{n=0}^{\infty}2^{n}n(x-2)^{n}}$                         \\
+    \part{c} $\dst{\sum_{n=0}^{\infty}\frac{n!}{9^{n}}x^{n}}$            & \part{d} $\dst{\sum_{n=0}^{\infty}\frac{n(n+1)}{16^{n}}(x-2)^{n}}$          \\
+    \part{e} $\dst{\sum_{n=0}^{\infty}(-1)^{n}\frac{7^{n}}{n!}x^{n}}$    & \part{f} $\dst{\sum_{n=0}^{\infty}\frac{3^{n}}{4^{n+1}(n+1)^{2}}(x+7)^{n}}$
   \end{tabular}
 
   \item\label{exer:7.1.2} Suppose there's an integer $M$ such that $b_{m}\ne0$ for $m\ge M$, and
@@ -557,9 +554,9 @@ since the summation in \eqref{eq:7.1.22} begins with $n=1$, while those in \eqre
         the radius of convergence $R$. If $R>0$, find the open interval of convergence.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $\dst{\sum_{m=0}^{\infty}(-1)^{m}(3m+1)(x-1)^{2m+1}}$           & {\bf (b)} $\dst{\sum_{m=0}^{\infty} (-1)^{m}\frac{m(2m+1)}{2^{m}}(x+2)^{2m}}$ \\
-    {\bf (c)} $\dst{\sum_{m=0}^{\infty}\frac{m!}{(2m)!}(x-1)^{2m}}$           & {\bf (d)} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{m!}{9^{m}}(x+8)^{2m}}$       \\
-    {\bf (e)} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{(2m-1)}{3^{m}}x^{2m+1}}$ & {\bf (f)} $\dst{\sum_{m=0}^{\infty}(x-1)^{2m}}$
+    \part{a} $\dst{\sum_{m=0}^{\infty}(-1)^{m}(3m+1)(x-1)^{2m+1}}$           & \part{b} $\dst{\sum_{m=0}^{\infty} (-1)^{m}\frac{m(2m+1)}{2^{m}}(x+2)^{2m}}$ \\
+    \part{c} $\dst{\sum_{m=0}^{\infty}\frac{m!}{(2m)!}(x-1)^{2m}}$           & \part{d} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{m!}{9^{m}}(x+8)^{2m}}$       \\
+    \part{e} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{(2m-1)}{3^{m}}x^{2m+1}}$ & \part{f} $\dst{\sum_{m=0}^{\infty}(x-1)^{2m}}$
   \end{tabular}
 
   \item\label{exer:7.1.4} Suppose there's an integer $M$ such that $b_{m}\ne0$ for $m\ge M$, and
@@ -578,9 +575,9 @@ since the summation in \eqref{eq:7.1.22} begins with $n=1$, while those in \eqre
         the radius of convergence $R$. If $R>0$, find the open interval of convergence.
 
   \begin{tabular}[t]{@{}p{168pt}@{}p{168pt}}
-    {\bf (a)} $\dst{\sum_{m=0}^{\infty}\frac{(-1)^{m}}{(27)^{m}}(x-3)^{3m+2}}$ & {\bf (b)} $\dst{\sum_{m=1}^{\infty}\frac{x^{7m+6}}{m}}$                       \\
-    {\bf (c)} $\dst{\sum_{m=0}^{\infty}\frac{9^{m}(m+1)}{(m+2)}(x-3)^{4m+2}}$  & {\bf (d)} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{2^{m}}{m!}x^{4m+3}}$         \\
-    {\bf (e)} $\dst{\sum_{m=0}^{\infty}\frac{m!}{(26)^{m}}(x+1)^{4m+3}}$       & {\bf (f)} $\dst{\sum_{m=1}^{\infty}\frac{(-1)^{m}}{8^{m}m(m+1)}(x-1)^{3m+1}}$
+    \part{a} $\dst{\sum_{m=0}^{\infty}\frac{(-1)^{m}}{(27)^{m}}(x-3)^{3m+2}}$ & \part{b} $\dst{\sum_{m=1}^{\infty}\frac{x^{7m+6}}{m}}$                       \\
+    \part{c} $\dst{\sum_{m=0}^{\infty}\frac{9^{m}(m+1)}{(m+2)}(x-3)^{4m+2}}$  & \part{d} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{2^{m}}{m!}x^{4m+3}}$         \\
+    \part{e} $\dst{\sum_{m=0}^{\infty}\frac{m!}{(26)^{m}}(x+1)^{4m+3}}$       & \part{f} $\dst{\sum_{m=1}^{\infty}\frac{(-1)^{m}}{8^{m}m(m+1)}(x-1)^{3m+1}}$
   \end{tabular}
 
   \item\label{exer:7.1.6} \Lex Graph $y=\sin x$ and the Taylor polynomial

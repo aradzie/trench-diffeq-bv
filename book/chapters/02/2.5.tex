@@ -84,7 +84,7 @@ theorem, which we'll prove by using implicit differentiation, as in Example~\ref
 \begin{theorem}
   \label{thmtype:2.5.1} If $F=F(x,y)$ has continuous partial derivatives $F_{x}$ and $F_{y}$, then
   \begin{equation}
-    \label{eq:2.5.6}F(x,y)=c\qquad\mbox{{\rm(}$c$=constant\mbox{)}},
+    \label{eq:2.5.6}F(x,y)=c\qquad\mbox{($c$=constant)},
   \end{equation}
   is an implicit solution of the differential equation
   \begin{equation}
@@ -109,7 +109,7 @@ We'll say that the equation
 \begin{equation}
   \label{eq:2.5.8}M(x,y)\,dx+N(x,y)\,dy=0
 \end{equation}
-is {\color{blue}\it exact} on an open rectangle $R$ if there's a function $F=F(x,y)$ such that $F_{x}$
+is \term{exact} on an open rectangle $R$ if there's a function $F=F(x,y)$ such that $F_{x}$
 and $F_{y}$ are continuous, and
 \begin{equation}
   \label{eq:2.5.9}F_{x}(x,y)=M(x,y)\mbox{\quad and \quad}F_{y}(x,y)=N(x,y)
@@ -120,15 +120,15 @@ expression
   F_{x}(x,y)\,dx+F_{y}(x,y)\,dy
 \]
 (obtained by substituting \eqref{eq:2.5.9} into the left side of \eqref{eq:2.5.8}) is the
-{\color{blue}\it exact differential of\/} $F$.
+\term{exact differential of} $F$.
 
 Example~\ref{example:2.5.1} shows that it's easy to solve \eqref{eq:2.5.8} if it's exact
-{\color{blue}\it and} we know a function $F$ that satisfies \eqref{eq:2.5.9}. The important
+\term{and} we know a function $F$ that satisfies \eqref{eq:2.5.9}. The important
 questions are:
 
-{\sc Question 1.} Given an equation \eqref{eq:2.5.8}, how can we determine whether it's exact?
+\textsc{Question 1.} Given an equation \eqref{eq:2.5.8}, how can we determine whether it's exact?
 
-{\sc Question 2.} If \eqref{eq:2.5.8} is exact, how do we find a function $F$ satisfying
+\textsc{Question 2.} If \eqref{eq:2.5.8} is exact, how do we find a function $F$ satisfying
 \eqref{eq:2.5.9}?
 
 To discover the answer to Question~1, assume that there's a function $F$ that satisfies
@@ -228,7 +228,7 @@ Comparing this with \eqref{eq:2.5.15} shows that
   \phi'(y)=6y^{2}.
 \]
 We integrate this with respect to $y$ and take the constant of integration to be zero because we're
-interested only in finding {\color{blue}\it some} $F$ that satisfies \eqref{eq:2.5.14} and
+interested only in finding \term{some} $F$ that satisfies \eqref{eq:2.5.14} and
 \eqref{eq:2.5.15}. This yields
 \[
   \phi(y)=2y^{3}.
@@ -282,17 +282,17 @@ used in Method~2.
 \smallskip
 \begin{highlight}
   \begin{center}
-    {\bf Procedure For Solving An Exact Equation}
+    \textbf{Procedure For Solving An Exact Equation}
   \end{center}
 
   \begin{description}
-    \item {\bf Step 1.} Check that the equation
+    \item \textbf{Step 1.} Check that the equation
       \begin{equation}
         \label{eq:2.5.19}M(x,y)\,dx+N(x,y)\,dy=0
       \end{equation}
       satisfies the exactness condition $M_{y}=N_{x}$. If not, don't go further with this procedure.
 
-    \item {\bf Step 2.} Integrate
+    \item \textbf{Step 2.} Integrate
       \[
         \frac{\partial F(x,y)}{\partial x}=M(x,y)
       \]
@@ -303,20 +303,20 @@ used in Method~2.
       where $G$ is an antiderivative of $M$ with respect to $x$, and $\phi$ is an unknown function of
       $y$.
 
-    \item {\bf Step 3.} Differentiate \eqref{eq:2.5.20} with respect to $y$ to obtain
+    \item \textbf{Step 3.} Differentiate \eqref{eq:2.5.20} with respect to $y$ to obtain
       \[
         \frac{\partial F(x,y)}{\partial y}=\frac{\partial G(x,y)}{\partial y}+\phi'(y).
       \]
 
-    \item {\bf Step 4.} Equate the right side of this equation to $N$ and solve for $\phi'$; thus,
+    \item \textbf{Step 4.} Equate the right side of this equation to $N$ and solve for $\phi'$; thus,
       \[
         \frac{\partial G(x,y)}{\partial y}+\phi'(y)=N(x,y),\mbox{\quad so \quad }\phi'(y)=N(x,y)-\frac{\partial G(x,y)}{\partial y}.
       \]
 
-    \item {\bf Step 5.} Integrate $\phi'$ with respect to $y$, taking the constant of integration to
+    \item \textbf{Step 5.} Integrate $\phi'$ with respect to $y$, taking the constant of integration to
           be zero, and substitute the result in \eqref{eq:2.5.20} to obtain $F(x,y)$.
 
-    \item {\bf Step 6.} Set $F(x,y)=c$ to obtain an implicit solution of \eqref{eq:2.5.19}. If
+    \item \textbf{Step 6.} Set $F(x,y)=c$ to obtain an implicit solution of \eqref{eq:2.5.19}. If
           possible, solve for $y$ explicitly as a function of $x$.
   \end{description}
 \end{highlight}
@@ -657,16 +657,16 @@ This is a contradiction, since $\phi'$ must be independent of $x$. Therefore the
 
   \item\label{exer:2.5.43} Suppose all second partial derivatives of $F=F(x,y)$ are continuous and
         $F_{xx}+F_{yy}=0$ on an open rectangle $R$. (A function with these properties is said to be
-        {\color{blue}\it harmonic\/}; see also Exercise~\ref{exer:2.5.42}.) Show that
+        \term{harmonic}; see also Exercise~\ref{exer:2.5.42}.) Show that
         $-F_{y}\,dx+F_{x}\,dy=0$ is exact on $R$, and therefore there's a function $G$ such that
         $G_{x}=-F_{y}$ and $G_{y}=F_{x}$ in $R$. (A function $G$ with this property is said to be a
-        {\color{blue}\it harmonic conjugate\/} of $F$.)
+        \term{harmonic conjugate} of $F$.)
 
   \item\label{exer:2.5.44} Verify that the following functions are harmonic, and find all their
         harmonic conjugates. (See Exercise~\ref{exer:2.5.43}.)
 
   \begin{tabular}[t]{@{}p{112pt}@{}p{112pt}p{112pt}}
-    {\bf (a)}\  $x^{2}-y^{2}$   & {\bf (b)}\  $e^{x}\cos y$   & {\bf (c)}\  $x^{3}-3xy^{2}$ \\
-    {\bf (d)}\  $\cos x\cosh y$ & {\bf (e)}\  $\sin x\cosh y$ &
+    \part{a}\  $x^{2}-y^{2}$   & \part{b}\  $e^{x}\cos y$   & \part{c}\  $x^{3}-3xy^{2}$ \\
+    \part{d}\  $\cos x\cosh y$ & \part{e}\  $\sin x\cosh y$ &
   \end{tabular}
 \end{exerciselist}

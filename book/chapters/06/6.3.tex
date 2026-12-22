@@ -1,19 +1,19 @@
 \section{The $RLC$ Circuit}
 
 \noindent
-In this section we consider the {\color{blue}\it $RLC$ circuit\/}, shown schematically in
+In this section we consider the \term{$RLC$ circuit}, shown schematically in
 Figure~\ref{figure:6.3.1}. As we'll see, the $RLC$ circuit is an electrical analog of a spring-mass
 system with damping.
 
 Nothing happens while the switch is open (dashed line). When the switch is closed (solid line) we
-say that the {\color{blue}\it circuit is closed\/}. Differences in electrical potential in a closed
+say that the \term{circuit is closed}. Differences in electrical potential in a closed
 circuit cause current to flow in the circuit. The battery or generator in Figure~\ref{figure:6.3.1}
 creates a difference in electrical potential $E=E(t)$ between its two terminals, which we've marked
 arbitrarily as positive and negative. (We could just as well interchange the markings.) We'll say
 that $E(t)>0$ if the potential at the positive terminal is greater than the potential at the
 negative terminal, $E(t)<0$ if the potential at the positive terminal is less than the potential at
 the negative terminal, and $E(t)=0$ if the potential is the same at the two terminals. We call $E$
-the {\color{blue}\it impressed voltage\/}.
+the \term{impressed voltage}.
 
 \begin{figure}[H]
   \centering
@@ -30,7 +30,7 @@ current flows at time $t$.
 
 Differences in potential occur at the resistor, induction coil, and capacitor in
 Figure~\ref{figure:6.3.1}. Note that the two sides of each of these components are also identified
-as positive and negative. The {\color{blue}\it voltage drop across\/} each component is defined to
+as positive and negative. The \term{voltage drop across} each component is defined to
 be the potential on the positive side of the component minus the potential on the negative side.
 This terminology is somewhat misleading, since ``drop'' suggests a decrease even though changes in
 potential are signed quantities and therefore may be increases. Nevertheless, we'll go along with
@@ -39,12 +39,12 @@ Figure~\ref{figure:6.3.1} is given by
 \begin{equation}
   \label{eq:6.3.1}V_{R}=IR,
 \end{equation}
-where $I$ is current and $R$ is a positive constant, the {\color{blue}\it resistance\/} of the
+where $I$ is current and $R$ is a positive constant, the \term{resistance} of the
 resistor. The voltage drop across the induction coil is given by
 \begin{equation}
   \label{eq:6.3.2}V_{I}=L\frac{dI}{dt}=LI',
 \end{equation}
-where $L$ is a positive constant, the {\color{blue}\it inductance\/} of the coil.
+where $L$ is a positive constant, the \term{inductance} of the coil.
 
 A capacitor stores electrical charge $Q=Q(t)$, which is related to the current in the circuit by the
 equation
@@ -56,7 +56,7 @@ by
 \begin{equation}
   \label{eq:6.3.4}V_{C}=\frac{Q}{C},
 \end{equation}
-where $C$ is a positive constant, the {\color{blue}\it capacitance\/} of the capacitor.
+where $C$ is a positive constant, the \term{capacitance} of the capacitor.
 
 Table~\ref{table:6.3.1} names the units for the quantities that we've discussed. The units are
 defined so that
@@ -74,7 +74,7 @@ defined so that
   \begin{center}
     \begin{tabular}{|c|c|c|}
       \hline
-      {\bf Symbol} & {\bf Name}        & {\bf Unit} \\
+      \textbf{Symbol} & \textbf{Name}        & \textbf{Unit} \\
       \hline
       $E$          & Impressed Voltage & volt       \\
       \hline
@@ -92,8 +92,7 @@ defined so that
   \end{center}
 \end{newtable}
 
-According to \href{https://mathshistory.st-andrews.ac.uk/Biographies/Kirchhoff/}{\color{blue}
-\it Kirchhoff's law\/}, the sum of the voltage drops in a closed $RLC$ circuit equals the impressed
+According to \href{https://mathshistory.st-andrews.ac.uk/Biographies/Kirchhoff/}{\emph{Kirchhoff's law}}, the sum of the voltage drops in a closed $RLC$ circuit equals the impressed
 voltage. Therefore, from (\ref{eq:6.3.1}), (\ref{eq:6.3.2}), and (\ref{eq:6.3.4}),
 \begin{equation}
   \label{eq:6.3.5}LI'+RI+\frac{1}{C}Q=E(t).
@@ -115,7 +114,7 @@ in connection with spring-mass systems. Except for notation this equation is the
 (\ref{eq:6.3.6}). The correspondence between electrical and mechanical quantities connected with
 (\ref{eq:6.3.6}) and (\ref{eq:6.3.7}) is shown in Table~\ref{table:6.3.2}.
 
-\blankbox{ \medskip \begin{newtable}\label{table:6.3.2} Electrical and Mechanical Units \begin{center}\begin{tabular}{|lc|lc|}\hline \multicolumn{2}{|c|}{\bf Electrical}& \multicolumn{2}{c|}{\bf Mechanical}\\\hline charge& $Q$& displacement&$y$\\\hline current&$I$&velocity&$y'$\\\hline impressed voltage&$E(t)$&external force&$F(t)$\\\hline inductance&$L$&Mass&$m$\\\hline resistance&$R$&damping&$c$\\\hline 1/capacitance&$1/C$&spring constant&$k$\\\hline\end{tabular}\end{center}\end{newtable}}
+\blankbox{ \medskip \begin{newtable}\label{table:6.3.2} Electrical and Mechanical Units \begin{center}\begin{tabular}{|lc|lc|}\hline \multicolumn{2}{|c|}\textbf{Electrical}& \multicolumn{2}{c|}\textbf{Mechanical}\\\hline charge& $Q$& displacement&$y$\\\hline current&$I$&velocity&$y'$\\\hline impressed voltage&$E(t)$&external force&$F(t)$\\\hline inductance&$L$&Mass&$m$\\\hline resistance&$R$&damping&$c$\\\hline 1/capacitance&$1/C$&spring constant&$k$\\\hline\end{tabular}\end{center}\end{newtable}}
 
 \medskip
 The equivalence between (\ref{eq:6.3.6}) and (\ref{eq:6.3.7}) is an example of how mathematics
@@ -127,7 +126,7 @@ Table~\ref{table:6.3.2}.
 \boxit{Free Oscillations}
 
 \noindent
-We say that an $RLC$ circuit is in {\color{blue}\it free oscillation\/} if $E(t)=0$ for $t>0$, so
+We say that an $RLC$ circuit is in \term{free oscillation} if $E(t)=0$ for $t>0$, so
 that (\ref{eq:6.3.6}) becomes
 \begin{equation}
   \label{eq:6.3.8}LQ''+RQ'+\frac{1}{C}Q=0.
@@ -143,7 +142,7 @@ with roots
 There are three cases to consider, all analogous to the cases considered in Section~6.2 for free
 vibrations of a damped spring-mass system.
 
-{\sc Case 1.} The oscillation is {\color{blue}\it underdamped\/} if $R<\sqrt{4L/C}$. In this case,
+\textsc{Case 1.} The oscillation is \term{underdamped} if $R<\sqrt{4L/C}$. In this case,
 $r_{1}$ and $r_{2}$ in (\ref{eq:6.3.9}) are complex conjugates, which we write as
 \[
   r_{1}=-\frac{R}{2L}+i\omega_{1}\mbox{\quad and \quad}r_{2}=-\frac{R}{2L}-i\omega_{1},
@@ -174,14 +173,14 @@ vibration.
 Actual $RLC$ circuits are usually underdamped, so the case we've just considered is the most
 important. However, for completeness we'll consider the other two possibilities.
 
-{\sc Case 2.} The oscillation is {\color{blue}\it overdamped\/} if $R>\sqrt{4L/C}$. In this case,
+\textsc{Case 2.} The oscillation is \term{overdamped} if $R>\sqrt{4L/C}$. In this case,
 the zeros $r_{1}$ and $r_{2}$ of the characteristic polynomial are real, with $r_{1}<r_{2}<0$ (see
 (\ref{eq:6.3.9})), and the general solution of (\ref{eq:6.3.8}) is
 \begin{equation}
   \label{eq:6.3.11}Q=c_{1}e^{r_{1}t}+c_{2}e^{r_{2}t}.
 \end{equation}
 
-{\sc Case 3.} The oscillation is {\color{blue}\it critically damped\/} if $R=\sqrt{4L/C}$. In this
+\textsc{Case 3.} The oscillation is \term{critically damped} if $R=\sqrt{4L/C}$. In this
 case, $r_{1}=r_{2}=-R/2L$ and the general solution of (\ref{eq:6.3.8}) is
 \begin{equation}
   \label{eq:6.3.12}Q=e^{-Rt/2L}(c_{1}+c_{2}t).
@@ -192,8 +191,7 @@ negative, so the solution of any homogeneous initial value problem
 \[
   LQ''+RQ'+\frac{1}{C}Q=0,\quad Q(0)=Q_{0},\quad Q'(0)=I_{0},
 \]
-approaches zero exponentially as $t\to\infty$. Thus, all such solutions are {\color{blue}\it
-transient\/}, in the sense defined Section~6.2 in the discussion of forced vibrations of a
+approaches zero exponentially as $t\to\infty$. Thus, all such solutions are \term{transient}, in the sense defined Section~6.2 in the discussion of forced vibrations of a
 spring-mass system with damping.
 
 \begin{example}
@@ -258,10 +256,10 @@ transient. If $E\not\equiv0$, we know that the solution of (\ref{eq:6.3.17}) has
 $Q=Q_{c}+Q_{p}$, where $Q_{c}$ satisfies the complementary equation, and approaches zero
 exponentially as $t\to\infty$ for any initial conditions , while $Q_{p}$ depends only on $E$ and is
 independent of the initial conditions. As in the case of forced oscillations of a spring-mass system
-with damping, we call $Q_{p}$ the {\color{blue}\it steady state\/} charge on the capacitor of the
+with damping, we call $Q_{p}$ the \term{steady state} charge on the capacitor of the
 $RLC$ circuit. Since $I=Q'=Q_{c}'+Q_{p}'$ and $Q_{c}'$ also tends to zero exponentially as
-$t\to\infty$, we say that $I_{c}=Q'_{c}$ is the {\color{blue}\it transient\/} current and
-$I_{p}=Q_{p}'$ is the {\color{blue}\it steady state\/} current. In most applications we're
+$t\to\infty$, we say that $I_{c}=Q'_{c}$ is the \term{transient} current and
+$I_{p}=Q_{p}'$ is the \term{steady state} current. In most applications we're
 interested only in the steady state charge and current.
 
 \begin{example}

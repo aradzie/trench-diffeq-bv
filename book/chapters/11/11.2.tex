@@ -58,10 +58,9 @@ Theorem~\ref{thmtype:11.2.1} motivates the next definition.
   \begin{equation}
     \label{eq:11.2.6}c_{n}=\frac{\dst\int_{a}^{b}f(x)\phi_{n}(x)\,dx}{\dst\int_{a}^{b}\phi_{n}^{2}(x)\,dx},\quad n=1,2,3,\dots.
   \end{equation}
-  Then the infinite series $\sum_{n=1}^{\infty}c_{n}\phi_{n}(x)$ is called the {\color{blue}\it
-  Fourier expansion of $f$ in terms of the orthogonal set\/} $\{\phi_{n}\}_{n=1}^{\infty}$, and
-  $c_{1}$, $c_{2}$, \dots, $c_{n}$, \dots are called the {\color{blue}\it Fourier coefficients of
-  $f$\/ with respect to\/} $\{\phi_{n}\}_{n=1}^{\infty}$. We indicate the relationship between $f$
+  Then the infinite series $\sum_{n=1}^{\infty}c_{n}\phi_{n}(x)$ is called the \term{Fourier expansion of $f$ in terms of the orthogonal set} $\{\phi_{n}\}_{n=1}^{\infty}$, and
+  $c_{1}$, $c_{2}$, \dots, $c_{n}$, \dots are called the \term{Fourier coefficients of
+  $f$ with respect to} $\{\phi_{n}\}_{n=1}^{\infty}$. We indicate the relationship between $f$
   and its Fourier expansion by
   \begin{equation}
     \label{eq:11.2.7}f(x)\sim\sum_{n=1}^{\infty}c_{n}\phi_{n}(x),\quad a\le x\le b.
@@ -86,7 +85,7 @@ We'll now study Fourier expansions in terms of the eigenfunctions
   1,\,\cos\frac{\pi x}{L},\,\sin\frac{\pi x}{L}, \,\cos\frac{2\pi x}{L},\,\sin\frac{2\pi x}{L},\dots, \cos\frac{n\pi x}{L},\,\sin\frac{n\pi x}{L},\dots.
 \]
 of Problem~5. If $f$ is integrable on $[-L,L]$, its Fourier expansion in terms of these functions is
-called the {\color{blue}\it Fourier series of $f$ on $[-L,L]$\/}. Since
+called the \term{Fourier series of $f$ on $[-L,L]$}. Since
 \[
   \int_{-L}^{L}1^{2}\,dx=2L,
 \]
@@ -124,7 +123,7 @@ of this book. However, we can state a theorem that settles this question for mos
 arise in applications.
 
 \begin{definition}
-  \label{thmtype:11.2.3} A function $f$ is said to be {\color{blue}\it piecewise smooth\/} on
+  \label{thmtype:11.2.3} A function $f$ is said to be \term{piecewise smooth} on
   $[a,b]$ if:
   \begin{alist}
     \item % (a)
@@ -145,7 +144,7 @@ arise in applications.
 
 Since $f$ and $f'$ are required to be continuous at all but finitely many points in $[a,b]$,
 $f(x_{0}+)=f(x_{0}-)$ and $f'(x_{0}+)=f'(x_{0}-)$ for all but finitely many values of $x_{0}$ in
-$(a,b)$. Recall from Section~8.1 that $f$ is said to have a {\color{blue}\it jump discontinuity\/}
+$(a,b)$. Recall from Section~8.1 that $f$ is said to have a \term{jump discontinuity}
 at $x_{0}$ if $f(x_{0}+)\ne f(x_{0}-)$.
 
 The next theorem gives sufficient conditions for convergence of a Fourier series. The proof is
@@ -185,21 +184,21 @@ for all $x$ in $[-L,L]$, you may be tempted to infer that the error
 can be made as small as we please for all $x$ in $[-L,L]$ by choosing $N$ sufficiently large.
 However, this isn't true if $f$ has a discontinuity somewhere in $(-L,L)$, or if $f(-L+)\ne f(L-)$.
 Here's the situation in this case.
+\begin{statement}
+  If $f$ has a jump discontinuity at a point $\alpha$ in $(-L,L)$, there will be
+  sequences of points $\{u_{N}\}$ and $\{v_{N}\}$ in $(-L,\alpha)$ and $(\alpha,L)$, respectively,
+  such that \[\lim_{N\to\infty}u_{N}= \lim_{N\to\infty}v_{N}=\alpha\]
+  and \[E_{N}(u_{N})\approx.09|f(\alpha-)-f(\alpha+)|\mbox{\quad and \quad}E_{N}(v_{N})\approx.09|f(\alpha-)-f(\alpha+)|.\]
+  Thus, the maximum value of the error $E_{N}(x)$ near $\alpha$ does not approach zero as
+  $N\to\infty$, but just occurs closer and closer to (and on both sides of\,) $\alpha$, and is
+  essentially independent of $N$.
 
-{\color{blue}\it If $f$ has a jump discontinuity at a point $\alpha$ in $(-L,L)$, there will be
-sequences of points $\{u_{N}\}$ and $\{v_{N}\}$ in $(-L,\alpha)$ and $(\alpha,L)$, respectively,
-such that \[\lim_{N\to\infty}u_{N}= \lim_{N\to\infty}v_{N}=\alpha\]
-and \[E_{N}(u_{N})\approx.09|f(\alpha-)-f(\alpha+)|\mbox{\quad and \quad}E_{N}(v_{N})\approx.09|f(\alpha-)-f(\alpha+)|.\]
-Thus, the maximum value of the error $E_{N}(x)$ near $\alpha$ does not approach zero as
-$N\to\infty$, but just occurs closer and closer to (and on both sides of\,) $\alpha$, and is
-essentially independent of $N$.
+  If $f(-L+)\ne f(L-)$, then there will be sequences of points $\{u_{N}\}$ and $\{v_{N}\}$ in $(-L,L)$
+  such that \[\lim_{N\to\infty}u_{N}=-L,\quad
+  \lim_{N\to\infty}v_{N}=L,\] \[E_{N}(u_{N})\approx.09|f(-L+)-f(L-)|\mbox{\quad and \quad}E_{N}(v_{N})\approx.09|f(-L+)-f(L-)|.\]
+\end{statement}
 
-If $f(-L+)\ne f(L-)$, then there will be sequences of points $\{u_{N}\}$ and $\{v_{N}\}$ in $(-L,L)$
-such that \[\lim_{N\to\infty}u_{N}=-L,\quad
-\lim_{N\to\infty}v_{N}=L,\] \[E_{N}(u_{N})\approx.09|f(-L+)-f(L-)|\mbox{\quad and \quad}E_{N}(v_{N})\approx.09|f(-L+)-f(L-)|.\]}
-
-This is the \href{https://mathshistory.st-andrews.ac.uk/Biographies/Gibbs/}{\color{blue}
-\it Gibbs phenomenon\/}. Having been alerted to it, you may see it in
+This is the \href{https://mathshistory.st-andrews.ac.uk/Biographies/Gibbs/}{\emph{Gibbs phenomenon}}. Having been alerted to it, you may see it in
 Figures~\ref{figure:11.2.2}--\ref{figure:11.2.4}, below; however, we'll give a specific example at
 the end of this section.
 
@@ -292,8 +291,8 @@ suppose that
 \[
   u(-x)=u(x)\quad\mbox{ and }\quad v(-x)=-v(x),\quad-L\le x\le L.
 \]
-Then we say that $u$ is an {\color{blue}\it even\/} function and $v$ is an {\color{blue}\it odd
-function\/}. Note that:
+Then we say that $u$ is an \term{even} function and $v$ is an \term{odd
+function}. Note that:
 \begin{itemize}
   \item The product of two even functions is even.
 
@@ -724,11 +723,10 @@ use your favorite symbolic computation software in the more difficult problems.
     \item % (b)
     Show that the conclusion of \part{a} also holds if $g$ is piecewise smooth on $[a,b]$. (This is
     a special case of
-    \href{https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/}{\color{blue}
-    \it Riemann's Lemma}).
+    \href{https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/}{\emph{Riemann's Lemma}}).
 
     \item % (c)
-    We say that a sequence $\{\alpha_{n}\}_{n=1}^{\infty}$ is {\color{blue}\it of order $n^{-k}$\/}
+    We say that a sequence $\{\alpha_{n}\}_{n=1}^{\infty}$ is \term{of order $n^{-k}$}
     and write $\alpha_{n}=O(1/n^{k})$ if there's a constant $M$ such that
     \[
       |\alpha_{n}|<\frac{M}{n^{k}},\quad n=1,2,3,\dots.
@@ -858,7 +856,7 @@ use your favorite symbolic computation software in the more difficult problems.
   \[
     P_{m}(x)=A_{0}+\sum_{n=1}^{m}\left(A_{n}\cos\frac{n\pi x}{L}+B_{n}\sin\frac{n\pi x}{L}\right)
   \]
-  is a {\color{blue}\it trigonometric polynomial of degree $\le m$\/}.
+  is a \term{trigonometric polynomial of degree $\le m$}.
 
   Now let
   \[

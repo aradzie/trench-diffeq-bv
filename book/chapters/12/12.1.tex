@@ -22,8 +22,7 @@ the partial differential equation
 \[
   u_{t}=a^{2}u_{xx},\quad0<x<L,\quad t>0,
 \]
-where $a$ is a positive constant determined by the thermal properties. This is the {\color{blue}\it
-heat equation\/}.
+where $a$ is a positive constant determined by the thermal properties. This is the \term{heat equation}.
 
 \vspace*{-.2in}
 \begin{figure}[H]
@@ -38,9 +37,8 @@ To determine $u$, we must specify the temperature at every point in the bar when
 \[
   u(x,0)=f(x),\quad0\le x\le L.
 \]
-We call this the {\color{blue}\it initial\/} condition. We must also specify {\color{blue}\it
-boundary conditions\/} that $u$ must satisfy at the ends of the bar for all $t>0$. We'll call this
-problem an {\color{blue}\it initial-boundary value problem.\/}
+We call this the \term{initial} condition. We must also specify \term{boundary conditions} that $u$ must satisfy at the ends of the bar for all $t>0$. We'll call this
+problem an \term{initial-boundary value problem.}
 
 We begin with the boundary conditions $u(0,t)=u(L,t)=0$, and write the initial-boundary value
 problem as
@@ -52,7 +50,7 @@ problem as
     u(x,0)=f(x),\quad0\le x\le L.
   \end{array}
 \end{equation}
-Our method of solving this problem is called {\color{blue}\it separation of variables\/} (not to be
+Our method of solving this problem is called \term{separation of variables} (not to be
 confused with method of separation of variables used in Section~2.2 for solving ordinary
 differential equations). We begin by looking for functions of the form
 \[
@@ -76,7 +74,7 @@ which we rewrite as
 \]
 Since the expression on the left is independent of $x$ while the one on the right is independent of
 $t$, this equation can hold for all $(x,t)$ only if the two sides equal the same constant, which we
-call a {\color{blue}\it separation constant\/}, and write it as $-\lambda$; thus,
+call a \term{separation constant}, and write it as $-\lambda$; thus,
 \[
   \frac{X''}{X}=\frac{T'}{a^{2}T}=-\lambda.
 \]
@@ -126,7 +124,7 @@ then $u_{m}$ satisfies \eqref{eq:12.1.1} with
 This motivates the next definition.
 
 \begin{definition}
-  \label{thmtype:12.1.1} The {\color{blue}\it formal solution\/} of the initial-boundary value
+  \label{thmtype:12.1.1} The \term{formal solution} of the initial-boundary value
   problem
   \begin{equation}
     \label{eq:12.1.4}
@@ -152,8 +150,8 @@ This motivates the next definition.
 
 We use the term ``formal solution'' in this definition because it's not in general true that the
 infinite series in \eqref{eq:12.1.5} actually satisfies all the requirements of the initial-boundary
-value problem \eqref{eq:12.1.4}; when it does, we say that it's an {\color{blue}\it actual
-solution\/} of \eqref{eq:12.1.4}.
+value problem \eqref{eq:12.1.4}; when it does, we say that it's an \term{actual
+solution} of \eqref{eq:12.1.4}.
 
 Because of the negative exponentials in \eqref{eq:12.1.5}, $u$ converges for all $(x,t)$ with $t>0$
 (Exercise~\ref{exer:12.1.54}). Since each term in \eqref{eq:12.1.5} satisfies the heat equation and

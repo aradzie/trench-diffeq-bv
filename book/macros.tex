@@ -67,6 +67,12 @@ TECHNOLOGY}\par}
 \newlist{numberlist}{enumerate}{1}
 \setlist[numberlist]{label=\textbf{\arabic*.},ref=\arabic*}
 
+% Steps or cases that start with their own heading.
+\newenvironment{steps}{\begin{description}}{\end{description}}
+
+% Starts the list on a new line when it comes right after the heading of an example or a theorem.
+\newcommand{\liststart}{\mbox{}\newline}
+
 % Exercises, or parts of one, side by side in the given number of columns, separated by &.
 \newenvironment{columns}[1]{\begin{tabular}[t]{*{#1}{@{}p{\dimexpr 336pt/#1\relax}}}}{\end{tabular}}
 
@@ -78,6 +84,9 @@ TECHNOLOGY}\par}
 % ---------------------------------------------------------------------------
 \renewcommand{\part}[1]{{\bf (#1)}}
 \newcommand{\answer}[1]{\;{\bf $\mathbf{#1}$ (p.~\pageref{exer:#1})}\;}
+% \answers{section}{first exercise}{last exercise}: the heading of the answers of a section.
+\newcommand{\answers}[3]{\medskip{\bf Section~#1 Answers,
+pp.~\pageref{exer:#2}--\pageref{exer:#3}}\medskip}
 \newcommand{\solution}{\vskip10pt\noindent\textbf{Solution}\ }
 \newcommand{\solutionpart}[1]{\vskip10pt\noindent\textbf{Solution (#1)}\ }
 % Marks the full worked solution of the preceding example so that scripts can collect it; prints
@@ -136,9 +145,6 @@ TECHNOLOGY}\par}
 \vbox{\noindent
 \strut\kern5pt\mbox{}\newline#1\mbox{}\newline
 \kern5pt\strut}\kern5pt\vrule}\hrule}}
-\newcommand{\blankbox}[1]{\vskip10pt\vbox{\hbox{\kern5pt
-\vbox{\noindent\strut\kern5pt\vspace*{-15pt}#1\vspace*{-20pt}
-\kern5pt\strut}\kern5pt}}}
 
 \newenvironment{newtable}{\begin{quote}
 Table\space\refstepcounter{table}\thetable.}{\end{quote}}

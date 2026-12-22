@@ -284,7 +284,7 @@ sections:
       - {kind: answer, where: "Ans 22", note: "undefined equation (A) -> explicit equation"}
       - {kind: typeset, where: "Ans 10", note: "stray asterisk before answer label removed"}
       - {kind: prose, where: "Statement 2 and worked prose", note: "punctuation, repeated words, and missing period corrected"}
-      - {kind: math, where: "Ex 13 and 15", note: "duplicate equations need author's intended replacement", open: true}
+      - {kind: math, where: "Ex 13 and 15", note: "duplicate equations; Ex 13 y''+cy'+y^3=0 -> y''+cy'+y=0 (editorial choice, inferred from the pattern of Ex 13-18)"}
     remarks:
       - "All printed answers re-derived; phase plots and numerical experiments not run."
       - "The finite-time claim follows from dt/dy proportional to |y|^(-3/2) as y tends to negative infinity."
@@ -507,7 +507,7 @@ sections:
       - {kind: prose, where: "Exercise 7.2.27(c)", note: "of of -> of"}
       - {kind: math, where: "Exercise 7.2.30(b)", note: "y_2(-x)=-y_2(-x) -> -y_2(x)"}
       - {kind: math, where: "Exercise 7.2.31(a)", note: "a_0 y_1+a_1 y_1 -> a_0 y_1+a_1 y_2"}
-      - {kind: answer, where: "Answer 7.2.23", note: "printed coefficients solve the equation with 18(x-1)y', while the exercise prints (x-1)y'; intended correction is unclear", open: true}
+      - {kind: answer, where: "Answer 7.2.23", note: "answer is right for 18(x-1)y'; exercise corrected, (x-1)y' -> 18(x-1)y'"}
       - {kind: ref, where: "Section 7.2 answers heading", note: "last exercise page reference 43 -> 44"}
     remarks:
       - "Theorem recurrences, displayed example coefficients, and supplied IVP coefficients 11-13 and 21-26 checked."
@@ -753,12 +753,12 @@ sections:
       - {kind: math, where: "Exercise 18", note: "forcing e^{2x} -> e^x to match the polynomial selected for its answer"}
       - {kind: answer, where: "Answer 52", note: "x^2 e^{-2x}(1+2x) -> 2x^3 e^{-x}"}
       - {kind: math, where: "Exercise 74", note: "5y'' -> 4y'' to match the stated IVP solution and complementary roots"}
-      - {kind: math, where: "Exercise 76(a)", note: "undefined m and missing x^m factor on sine term; the asserted form lacks its required root-multiplicity hypothesis", open: true}
-      - {kind: math, where: "Exercise 76(b)", note: "general shifted nth-order equation cannot in general become a(u''+omega^2u)", open: true}
+      - {kind: math, where: "Exercise 76(a)", note: "undefined m and missing x^m factor on sine term; the asserted form lacks its required root-multiplicity hypothesis -> m defined as the multiplicity of alpha+i*omega, x^m applied to both terms"}
+      - {kind: math, where: "Exercise 76(b)", note: "general shifted nth-order equation cannot in general become a(u''+omega^2u) -> restricted to n=2; lambda -> alpha, a -> a_0"}
     remarks:
       - "All four worked examples and Answers 1-74 checked by substitution; initial values 69-74 checked."
       - "Computer graph requests 69-74 and EPS figures not visually inspected."
-      - "Exercise 76 needs an authorial rewrite; its two claims remain open."
+      - "Exercise 76 was rewritten editorially: hypotheses added to (a), and (b) restricted to n=2."
   "9.4":
     text: done
     answers: done
@@ -1128,4 +1128,4 @@ other_files:
   chapters/13/chapter.tex: done  # doubled point and missing final period corrected; introduction and inputs checked
   book/frontmatter.tex: done  # preface cross-references and wording corrected; counts of exercises and examples verified
   book/integrals.tex: done  # doubled du removed from the arctangent and arcsine entries; all 26 formulas verified by differentiation
-  book/index.tex: todo
+  book/index.tex: done  # wrong targets, reversed ranges, lost item commands and entry wording corrected; every entry checked mechanically, only suspicious targets looked up in the text

@@ -531,7 +531,8 @@ is a particular solution of \eqref{eq:9.3.11}, so
   \item\label{exer:9.3.76} Prove:
   \begin{alist}
     \item % (a)
-    The equation
+    Suppose $\omega\ne0$, and let $m$ be the multiplicity of $\alpha+i\omega$ as a zero of $p$, with
+    $m=0$ if $p(\alpha+i\omega)\ne0$. The equation
     \[
       \begin{array}{lcl}
         a_{0}u^{(n)} & + & \dst\frac{p^{(n-1)}(\alpha)}{(n-1)!}u^{(n-1)}+ \dst\frac{p^{(n-2)}(\alpha)}{(n-2)!}u^{(n-2)}+\cdots+p(\alpha)u \\
@@ -542,13 +543,13 @@ is a particular solution of \eqref{eq:9.3.11}, so
     \]
     has a particular solution of the form
     \[
-      u_{p}=x^{m}\left(u_{0}+u_{1}x+\cdots+u_{k}x^{k}\right)\cos\omega x+ \left(v_{0}+v_{1}x+\cdots+v_{k}x^{k}\right)\sin\omega x.
+      u_{p}=x^{m}\left[\left(u_{0}+u_{1}x+\cdots+u_{k}x^{k}\right)\cos\omega x+ \left(v_{0}+v_{1}x+\cdots+v_{k}x^{k}\right)\sin\omega x\right].
     \]
 
     \item % (b)
-    If $\lambda+i\omega$ is a zero of $p$ with multiplicity $m\ge1$, then (A) can be written as
+    If $n=2$ and $\alpha+i\omega$ is a zero of $p$, then (A) can be written as
     \[
-      a(u''+\omega^{2}u)= \left(p_{0}+p_{1}x+\cdots+p_{k}x^{k}\right)\cos\omega x+ \left(q_{0}+q_{1}x+\cdots+q_{k}x^{k}\right)\sin\omega x,
+      a_{0}(u''+\omega^{2}u)= \left(p_{0}+p_{1}x+\cdots+p_{k}x^{k}\right)\cos\omega x+ \left(q_{0}+q_{1}x+\cdots+q_{k}x^{k}\right)\sin\omega x,
     \]
     which has a particular solution of the form
     \[
@@ -561,8 +562,8 @@ is a particular solution of \eqref{eq:9.3.11}, so
     and
     \[
       \begin{array}{rcl}
-        a(U''(x)+2\omega V'(x)) & = & p_{0}+p_{1}x+\cdots+p_{k}x^{k}  \\[10pt]
-        a(V''(x)-2\omega U'(x)) & = & q_{0}+q_{1}x+\cdots+q_{k}x^{k}.
+        a_{0}(U''(x)+2\omega V'(x)) & = & p_{0}+p_{1}x+\cdots+p_{k}x^{k}  \\[10pt]
+        a_{0}(V''(x)-2\omega U'(x)) & = & q_{0}+q_{1}x+\cdots+q_{k}x^{k}.
       \end{array}
     \]
   \end{alist}

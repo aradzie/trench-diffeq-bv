@@ -41,4 +41,7 @@ Use `uv` for any Python script, including throwaway checks (e.g. `uv run --with 
 - Exercise lists use the `exerciselist`/`alist`/`rmlist` environments (enumitem); `\exercisetext{...}` interrupts a list and resumes numbering.
 - `index.tex` is a hand-written `theindex` whose page numbers are `\pageref`s to labels, not `\index{}` markers.
 - Formatting follows `.editorconfig` (2 spaces, 100 columns). Sources were formatted with Prettier and mathfmt.
-- Blue text (`\color{blue}`) for defined terms and theorem bodies is intentional; red was removed.
+- Blue text (the `accent` color) for defined terms and theorem bodies is intentional; red was removed. Use `\term{...}` for a defined term, and the `highlight` or `statement` (italic) environment for a whole passage, rather than color and font switches.
+- Use `align`, `align*` and `\intertext` for aligned equations, not `eqnarray`, and `\tag{A}` for a letter in place of the number, not `\eqno`.
+- Write the title of a theorem, definition or example as an optional argument: `\begin{theorem}[Abel's Formula]`.
+- Include figures with `\drawing[scale]{name}`; `halffigure` holds each of two drawings that share a figure. `columns{n}` lays out short exercises side by side.

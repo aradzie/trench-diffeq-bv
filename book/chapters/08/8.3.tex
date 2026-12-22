@@ -9,7 +9,6 @@ constant coefficient second order equations. To do this, we must know how the La
 $f'$ is related to the Laplace transform of $f$. The next theorem answers this question.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:8.3.1} Suppose $f$ is continuous on $[0,\infty)$ and of exponential order $s_{0}$,
   and $f'$ is piecewise continuous on $[0,\infty)$. Then $f$ and $f'$ have Laplace transforms for
   $s>s_{0}$, and
@@ -52,7 +51,7 @@ Summing both sides of this equation from $i=1$ to $n$ and noting that
 yields \eqref{eq:8.3.2}, so \eqref{eq:8.3.1} follows as before.
 
 \begin{example}
-  \label{example:8.3.1}\rm In Example~\ref{example:8.1.4} we saw that
+  \label{example:8.3.1} In Example~\ref{example:8.1.4} we saw that
   \[
     {\cal L}(\cos\omega t)=\frac{s}{s^{2}+\omega^{2}}.
   \]
@@ -100,7 +99,6 @@ which agrees with the known result.
 We need the next theorem to solve second order differential equations using the Laplace transform.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:8.3.2} Suppose $f$ and $f'$ are continuous on $[0,\infty)$ and of exponential order
   $s_{0}$, and that $f''$ is piecewise continuous on $[0,\infty)$. Then $f$, $f'$, and $f''$ have
   Laplace transforms for $s >s_{0}$,
@@ -132,7 +130,7 @@ Substituting \eqref{eq:8.3.4} into this yields \eqref{eq:8.3.5}.
 We'll now use the Laplace transform to solve initial value problems for second order equations.
 
 \begin{example}
-  \label{example:8.3.2}\rm Use the Laplace transform to solve the initial value problem
+  \label{example:8.3.2} Use the Laplace transform to solve the initial value problem
   \begin{equation}
     \label{eq:8.3.6}y''-6y'+5y=3e^{2t},\quad y(0)=2,\quad y'(0)=3.
   \end{equation}
@@ -221,7 +219,7 @@ problem to this equation. You may find it easier to remember \eqref{eq:8.3.12} r
 \end{equation}
 
 \begin{example}
-  \label{example:8.3.3}\rm Use the Laplace transform to solve the initial value problem
+  \label{example:8.3.3} Use the Laplace transform to solve the initial value problem
   \begin{equation}
     \label{eq:8.3.14}2y''+3y'+y=8e^{-2t},\quad y(0)=-4,\;y'(0)=2.
   \end{equation}
@@ -255,7 +253,6 @@ so the solution of \eqref{eq:8.3.14} is
 \end{examplesolution}
 
 \begin{figure}[htbp]
-  \color{blue}
   \begin{minipage}[b]{0.5\linewidth}
     \centering
     \scalebox{.65}{
@@ -273,7 +270,7 @@ so the solution of \eqref{eq:8.3.14} is
 \end{figure}
 
 \begin{example}
-  \label{example:8.3.4}\rm Solve the initial value problem
+  \label{example:8.3.4} Solve the initial value problem
   \begin{equation}
     \label{eq:8.3.15}y''+2y'+2y=1,\quad y(0)=-3,\;y'(0)=1.
   \end{equation}
@@ -305,13 +302,11 @@ In Example~\ref{example:8.2.8} we found the inverse transform of this function t
 
 \medskip
 
-\color{blue}
 \remark{ In our examples we applied Theorems~\ref{thmtype:8.3.1} and \ref{thmtype:8.3.2} without
 verifying that the unknown function $y$ satisfies their hypotheses. This is characteristic of the
 formal manipulative way in which the Laplace transform is used to solve differential equations. Any
 doubts about the validity of the method for solving a given equation can be resolved by verifying
 that the resulting function $y$ is the solution of the given problem.}
-\color{black}
 
 \exercises In Exercises~\ref{exer:8.3.1}--\ref{exer:8.3.31} use the Laplace transform to solve the initial value problem.
 

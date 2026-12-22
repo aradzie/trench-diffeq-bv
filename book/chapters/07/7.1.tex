@@ -9,8 +9,7 @@ this section we review relevant properties of power series. We'll omit proofs, w
 any standard calculus text.
 
 \begin{definition}
-  \color{blue}
-  \label{thmtype:7.1.1} \rm An infinite series of the form
+  \label{thmtype:7.1.1} An infinite series of the form
   \begin{equation}
     \label{eq:7.1.1}\sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n},
   \end{equation}
@@ -29,7 +28,6 @@ However, the next theorem shows that if the power series converges for some $x\n
 set of all values of $x$ for which it converges forms an interval.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:7.1.2} For any power series
   \[
     \sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n},
@@ -75,7 +73,6 @@ series. It's derived in calculus by applying the ratio test to the corresponding
 values. For related theorems see Exercises~\ref{exer:7.1.2} and \ref{exer:7.1.4}.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:7.1.3} Suppose there's an integer $N$ such that $a_{n}\ne0$ if $n\ge N$ and
   \[
     \lim_{n\to\infty}\left|\frac{a_{n+1}}{a_{n}}\right|=L,
@@ -85,7 +82,7 @@ values. For related theorems see Exercises~\ref{exer:7.1.2} and \ref{exer:7.1.4}
 \end{theorem}
 
 \begin{example}
-  \label{example:7.1.1} \rm Find the radius of convergence of the series:
+  \label{example:7.1.1} Find the radius of convergence of the series:
   \[
     \mbox{\bf (a)}\quad\sum_{n=0}^{\infty}n!x^{n}\quad\mbox{\bf (b) }\quad \sum_{n=10}^{\infty}(-1)^{n}\frac{x^{n}}{n!}\quad\mbox{\bf (c) }\quad \sum_{n=0}^{\infty}2^{n}n^{2}(x-1)^{n}.
   \]
@@ -151,7 +148,6 @@ on the open interval of convergence of the power series, and provides power seri
 of the derivatives.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:7.1.4} A power series
   \[
     f(x)=\sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}
@@ -169,7 +165,7 @@ of the derivatives.
 \end{theorem}
 
 \begin{example}
-  \label{example:7.1.2} \rm Let $f(x)=\sin x$. From \eqref{eq:7.1.3},
+  \label{example:7.1.2} Let $f(x)=\sin x$. From \eqref{eq:7.1.3},
   \[
     f(x)=\sum_{n=0}^{\infty}(-1)^{n}\frac{x^{2n+1}}{(2n+1)!}.
   \]
@@ -189,7 +185,6 @@ with a positive radius of convergence, then the power series is the Taylor serie
 $x_{0}$.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:7.1.5} If the power series
   \[
     f(x)=\sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}
@@ -215,7 +210,6 @@ The next theorem lists two important properties of power series that follow from
 Theorem~\ref{thmtype:7.1.5}.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:7.1.6}\mbox{}
   \newline
   \begin{alist}
@@ -275,7 +269,6 @@ approximation of $y=e^{x}$ by its Taylor polynomial $T_{N}$ improves as $N$ incr
 
 \begin{figure}[tbp]
   \centering
-  \color{blue}
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig070101}
   \caption{Approximation of $y=e^{x}$ by Taylor polynomials about $x=0$}
   \label{figure:7.1.1}
@@ -315,7 +308,7 @@ as \[\sum_{n=n_{0}-k}^{\infty}b_{n+k}(x-x_{0})^{n};\] that is, replacing $n$ by 
 term and subtracting $k$ from the lower limit of summation leaves the series unchanged.}
 
 \begin{example}
-  \label{example:7.1.3} \rm Rewrite the following power series from \eqref{eq:7.1.7} and
+  \label{example:7.1.3} Rewrite the following power series from \eqref{eq:7.1.7} and
   \eqref{eq:7.1.8} so that the general term in each is a constant multiple of $(x-x_{0})^{n}$:
   \[
     \mbox{\bf (a)}\; \sum_{n=2}^{\infty}n(n-1)a_{n}(x-x_{0})^{n-2}\quad\mbox{\bf (b)}\; \sum_{n=k}^{\infty}n(n-1)\cdots(n-k+1)a_{n}(x-x_{0})^{n-k}.
@@ -337,7 +330,7 @@ of summation yields
 \end{examplesolution}
 
 \begin{example}
-  \label{example:7.1.4} \rm Given that
+  \label{example:7.1.4} Given that
   \[
     f(x)=\sum_{n=0}^{\infty}a_{n}x^{n},
   \]
@@ -392,7 +385,7 @@ combinations of power series can be formed term by term; for example,
 \]
 
 \begin{example}
-  \label{example:7.1.5} \rm Find the Maclaurin series for $\cosh x$ as a linear combination of the
+  \label{example:7.1.5} Find the Maclaurin series for $\cosh x$ as a linear combination of the
   Maclaurin series for $e^{x}$ and $e^{-x}$.
 \end{example}
 
@@ -426,7 +419,7 @@ Maclaurin series for $e^{x}$ and $e^{-x}$.
 \end{examplesolution}
 
 \begin{example}
-  \label{example:7.1.6} \rm Suppose
+  \label{example:7.1.6} Suppose
   \[
     y=\sum_{n=0}^{\infty}a_{n}x^{n}
   \]
@@ -486,7 +479,7 @@ satisfies \eqref{eq:7.1.13} on $I$, then \eqref{eq:7.1.18} holds.
 \end{examplesolution}
 
 \begin{example}
-  \label{example:7.1.7} \rm Suppose
+  \label{example:7.1.7} Suppose
   \[
     y=\sum_{n=0}^{\infty}a_{n}(x-1)^{n}
   \]

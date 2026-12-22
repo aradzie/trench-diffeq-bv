@@ -17,7 +17,7 @@ we call it the {\color{blue}\it trivial solution\/}. Any other solution is {\col
 nontrivial\/}.
 
 \begin{example}
-  \label{example:2.1.1}\rm The first order equations
+  \label{example:2.1.1} The first order equations
   \begin{eqnarray*}
     x^{2}y'+3y   & = & x^{2},  \\[2\jot]
     xy'-8x^{2}y  & = & \sin x, \\
@@ -35,7 +35,7 @@ nontrivial\/}.
 % no solution
 
 \begin{example}
-  \label{example:2.1.2}\rm Here are some nonlinear first order equations:
+  \label{example:2.1.2} Here are some nonlinear first order equations:
   \[
     \begin{array}{rcrc}
       xy'+3y^{2} & = & 2x & \qquad\mbox{(because $y$ is squared)},       \\[2\jot]
@@ -110,7 +110,7 @@ We begin with the problem of finding the general solution of a homogeneous linea
 equation. The next example recalls a familiar result from calculus.
 
 \begin{example}
-  \label{example:2.1.3} \rm Let $a$ be a constant.
+  \label{example:2.1.3} Let $a$ be a constant.
   \begin{alist}
     \item % (a)
     Find the general solution of
@@ -171,14 +171,13 @@ values of $a$.
 \begin{figure}[tbp]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020101}
-  \color{blue}
   \caption{Solutions of $y'-ay=0$, $y(0)=1$}
   \label{figure:2.1.1}
 \end{figure}
 \end{examplesolution}
 
 \begin{example}
-  \label{example:2.1.4}\rm
+  \label{example:2.1.4}
 
   \begin{alist}
     \item % (a)
@@ -247,7 +246,6 @@ The interval of validity of this solution is $(0,\infty)$.
 \begin{figure}[tbp]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020102}
-  \color{blue}
   \caption{Solutions of $xy'+y=0$ on $(0,\infty)$ and $(-\infty,0)$}
   \label{figure:2.1.2}
 \end{figure}
@@ -257,7 +255,6 @@ The results in Examples~\ref{example:2.1.3}\part{a} and \ref{example:2.1.4}\part
 cases of the next theorem.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:2.1.1} If $p$ is continuous on $(a,b)$, then the general solution of the
   homogeneous equation
   \begin{equation}
@@ -309,12 +306,10 @@ $y=ce^{-P(x)}$, where
   \end{array}\right.
 \]
 
-\color{blue}
 \remark{Rewriting a first order differential equation so that one side depends only on $y$ and $y'$
 and the other depends only on $x$ is called {\color{blue}\it separation of variables\/}. We did this
 in Examples~ \ref{example:2.1.3} and \ref{example:2.1.4}, and in rewriting \eqref{eq:2.1.12} as
 \eqref{eq:2.1.15}. We'll apply this method to nonlinear equations in Section~2.2.}
-\color{black}
 
 \boxit{Linear Nonhomogeneous First Order Equations}
 
@@ -363,7 +358,7 @@ get the general solution of \eqref{eq:2.1.16}. Before turning to the formal proo
 let's consider some examples.
 
 \begin{example}
-  \label{example:2.1.5}\rm Find the general solution of
+  \label{example:2.1.5} Find the general solution of
   \begin{equation}
     \label{eq:2.1.18}y'+2y=x^{3}e^{-2x}.
   \end{equation}
@@ -395,14 +390,13 @@ Figure~\ref{figure:2.1.3} shows a direction field and some integral curves for \
 \begin{figure}[tbp]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020103}
-  \color{blue}
   \caption{A direction field and integral curves for $y'+2y=x^{3}e^{-2x}$}
   \label{figure:2.1.3}
 \end{figure}
 \end{examplesolution}
 
 \begin{example}
-  \label{example:2.1.6}\rm\mbox{}%\newline
+  \label{example:2.1.6} \mbox{}%\newline
   \begin{alist}
     \item % (a)
     Find the general solution
@@ -475,19 +469,16 @@ Figure~\ref{figure:2.1.4} shows its graph.
   \centering
   \scalebox{.8}{
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020104}}
-  \color{blue}
   \caption{Solution of $y'+(\cot x)y=x\csc x$, $y(\pi/2)=1$}
   \label{figure:2.1.4}
 \end{figure}
 
-\color{blue}
 \remark{It wasn't necessary to do the computations \eqref{eq:2.1.23} and \eqref{eq:2.1.24} in
 Example~\ref{example:2.1.6}, since we showed in the discussion preceding Example~\ref{example:2.1.5}
 that if $y=uy_{1}$ where $y_{1}'+p(x)y_{1}=0$, then $y'+p(x)y=u'y_{1}$. We did these computations so
 you would see this happen in this specific example. We recommend that you include these
 ``unnecessary'' computations in doing exercises, until you're confident that you really understand
 the method. After that, omit them.}
-\color{black}
 \end{examplesolution}
 
 \medskip
@@ -500,32 +491,32 @@ We summarize the method of variation of parameters for solving
 as follows:
 
 \medskip
-\color{blue}
-\begin{alist}
-  \item % (a)
-  Find a function $y_{1}$ such that
-  \[
-    \frac{y_{1}'}{y_{1}}=-p(x).
-  \]
-  For convenience, take the constant of integration to be zero.
+\begin{highlight}
+  \begin{alist}
+    \item % (a)
+    Find a function $y_{1}$ such that
+    \[
+      \frac{y_{1}'}{y_{1}}=-p(x).
+    \]
+    For convenience, take the constant of integration to be zero.
 
-  \item % (b)
-  Write
-  \begin{equation}
-    \label{eq:2.1.27}y=uy_{1}
-  \end{equation}
-  to remind yourself of what you're doing.
+    \item % (b)
+    Write
+    \begin{equation}
+      \label{eq:2.1.27}y=uy_{1}
+    \end{equation}
+    to remind yourself of what you're doing.
 
-  \item % (c)
-  Write $u'y_{1}=f$ and solve for $u'$; thus, $u'=f/y_{1}$.
+    \item % (c)
+    Write $u'y_{1}=f$ and solve for $u'$; thus, $u'=f/y_{1}$.
 
-  \item % (d
-  Integrate $u'$ to obtain $u$, with an arbitrary constant of integration.
+    \item % (d
+    Integrate $u'$ to obtain $u$, with an arbitrary constant of integration.
 
-  \item % (e)
-  Substitute $u$ into \eqref{eq:2.1.27} to obtain $y$.
-\end{alist}
-\color{black}
+    \item % (e)
+    Substitute $u$ into \eqref{eq:2.1.27} to obtain $y$.
+  \end{alist}
+\end{highlight}
 
 \medskip
 To solve an equation written as
@@ -542,7 +533,7 @@ Sometimes the integrals that arise in solving a linear first order equation can'
 terms of elementary functions. In this case the solution must be left in terms of an integral.
 
 \begin{example}
-  \label{example:2.1.7}\rm \mbox{}
+  \label{example:2.1.7} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -605,7 +596,6 @@ shows graphs of \eqref{eq:2.1.30} for several values of $y_{0}$.
   \scalebox{.9}{
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020105}
   }
-  \color{blue}
   \caption{Solutions of $y'-2xy=1$, $y(0)=y_{0}$}
   \label{figure:2.1.5}
 \end{figure}
@@ -617,7 +607,6 @@ shows graphs of \eqref{eq:2.1.30} for several values of $y_{0}$.
 The method of variation of parameters leads to this theorem.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:2.1.2} Suppose $p$ and $f$ are continuous on an open interval $(a,b)$, and let
   $y_{1}$ be any nontrivial solution of the complementary equation
   \[

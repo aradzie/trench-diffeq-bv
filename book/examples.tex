@@ -4,6 +4,7 @@
 % printed book numbers.
 \input{preamble}
 \hypersetup{allcolors=black}
+\colorlet{accent}{black}
 \begin{document}
 
 \chapter*{All Examples}
@@ -20,7 +21,7 @@
 \setcounter{example}{0}
 \setcounter{equation}{2}
 \begin{example}
-  \label{example:1.2.1} \rm If $a$ is any positive constant, the circle
+  \label{example:1.2.1} If $a$ is any positive constant, the circle
   \begin{equation}
     \label{eq:1.2.3}x^{2}+y^{2}=a^{2}
   \end{equation}
@@ -40,7 +41,7 @@
 \setcounter{example}{1}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:1.2.2} \rm Verify that
+  \label{example:1.2.2} Verify that
   \begin{equation}
     \label{eq:1.2.5}y=\frac{x^{2}}{3}+\frac{1}{x}
   \end{equation}
@@ -71,7 +72,7 @@ graph on $(-\infty,0)$.
 \setcounter{example}{2}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:1.2.3} \rm Show that if $c_{1}$ and $c_{2}$ are constants then
+  \label{example:1.2.3} Show that if $c_{1}$ and $c_{2}$ are constants then
   \begin{equation}
     \label{eq:1.2.7}y=(c_{1}+c_{2}x)e^{-x}+2x-4
   \end{equation}
@@ -104,7 +105,7 @@ for all values of $x$. Therefore $y$ is a solution of \eqref{eq:1.2.8} on $(-\in
 \setcounter{example}{3}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:1.2.4} \rm Find all solutions of
+  \label{example:1.2.4} Find all solutions of
   \begin{equation}
     \label{eq:1.2.9}y^{(n)}=e^{2x}.
   \end{equation}
@@ -146,7 +147,7 @@ simplified if possible. You'll see examples of this throughout the text.
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:1.2.5} \rm Find a solution of
+  \label{example:1.2.5} Find a solution of
   \[
     y'=x^{3}
   \]
@@ -173,7 +174,7 @@ $y(1)=2$ is equivalent to requiring the graph of $y$ to pass through the point $
 \setcounter{example}{5}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:1.2.6} \rm In Example~\ref{example:1.2.5} we saw that
+  \label{example:1.2.6} In Example~\ref{example:1.2.5} we saw that
   \begin{equation}
     \label{eq:1.2.13}y=\frac{x^{4}+7}{4}
   \end{equation}
@@ -188,7 +189,7 @@ $y(1)=2$ is equivalent to requiring the graph of $y$ to pass through the point $
 \setcounter{example}{6}
 \setcounter{equation}{13}
 \begin{example}
-  \label{example:1.2.7} \rm In Example~\ref{example:1.2.2} we verified that
+  \label{example:1.2.7} In Example~\ref{example:1.2.2} we verified that
   \begin{equation}
     \label{eq:1.2.14}y=\frac{x^{2}}{3}+\frac{1}{x}
   \end{equation}
@@ -214,7 +215,7 @@ $y(1)=2$ is equivalent to requiring the graph of $y$ to pass through the point $
 
 \setcounter{example}{7}
 \begin{example}
-  \label{example:1.2.8} \rm An object falls under the influence of gravity near Earth's surface,
+  \label{example:1.2.8} An object falls under the influence of gravity near Earth's surface,
   where it can be assumed that the magnitude of the acceleration due to gravity is a constant $g$.
   \begin{alist}
     \item % (a)
@@ -262,7 +263,7 @@ $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value pro
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:2.1.1}\rm The first order equations
+  \label{example:2.1.1} The first order equations
   \begin{eqnarray*}
     x^{2}y'+3y   & = & x^{2},  \\[2\jot]
     xy'-8x^{2}y  & = & \sin x, \\
@@ -280,7 +281,7 @@ $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value pro
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:2.1.2}\rm Here are some nonlinear first order equations:
+  \label{example:2.1.2} Here are some nonlinear first order equations:
   \[
     \begin{array}{rcrc}
       xy'+3y^{2} & = & 2x & \qquad\mbox{(because $y$ is squared)},       \\[2\jot]
@@ -293,7 +294,7 @@ $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value pro
 \setcounter{example}{2}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:2.1.3} \rm Let $a$ be a constant.
+  \label{example:2.1.3} Let $a$ be a constant.
   \begin{alist}
     \item % (a)
     Find the general solution of
@@ -355,7 +356,6 @@ values of $a$.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020101}
-  \relax
   \caption{Solutions of $y'-ay=0$, $y(0)=1$}
   \label{figure:2.1.1}
 \end{figure}
@@ -364,7 +364,7 @@ values of $a$.
 \setcounter{example}{3}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:2.1.4}\rm
+  \label{example:2.1.4}
 
   \begin{alist}
     \item % (a)
@@ -434,7 +434,6 @@ The interval of validity of this solution is $(0,\infty)$.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020102}
-  \relax
   \caption{Solutions of $xy'+y=0$ on $(0,\infty)$ and $(-\infty,0)$}
   \label{figure:2.1.2}
 \end{figure}
@@ -443,7 +442,7 @@ The interval of validity of this solution is $(0,\infty)$.
 \setcounter{example}{4}
 \setcounter{equation}{17}
 \begin{example}
-  \label{example:2.1.5}\rm Find the general solution of
+  \label{example:2.1.5} Find the general solution of
   \begin{equation}
     \label{eq:2.1.18}y'+2y=x^{3}e^{-2x}.
   \end{equation}
@@ -476,7 +475,6 @@ Figure~\ref{figure:2.1.3} shows a direction field and some integral curves for \
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020103}
-  \relax
   \caption{A direction field and integral curves for $y'+2y=x^{3}e^{-2x}$}
   \label{figure:2.1.3}
 \end{figure}
@@ -485,7 +483,7 @@ Figure~\ref{figure:2.1.3} shows a direction field and some integral curves for \
 \setcounter{example}{5}
 \setcounter{equation}{19}
 \begin{example}
-  \label{example:2.1.6}\rm\mbox{}%\newline
+  \label{example:2.1.6} \mbox{}%\newline
   \begin{alist}
     \item % (a)
     Find the general solution
@@ -559,25 +557,22 @@ Figure~\ref{figure:2.1.4} shows its graph.
   \centering
   \scalebox{.8}{
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020104}}
-  \relax
   \caption{Solution of $y'+(\cot x)y=x\csc x$, $y(\pi/2)=1$}
   \label{figure:2.1.4}
 \end{figure}
 
-\relax
 \remark{It wasn't necessary to do the computations \eqref{eq:2.1.23} and \eqref{eq:2.1.24} in
 Example~\ref{example:2.1.6}, since we showed in the discussion preceding Example~\ref{example:2.1.5}
 that if $y=uy_{1}$ where $y_{1}'+p(x)y_{1}=0$, then $y'+p(x)y=u'y_{1}$. We did these computations so
 you would see this happen in this specific example. We recommend that you include these
 ``unnecessary'' computations in doing exercises, until you're confident that you really understand
 the method. After that, omit them.}
-\color{black}
 \end{examplesolution}
 
 \setcounter{example}{6}
 \setcounter{equation}{27}
 \begin{example}
-  \label{example:2.1.7}\rm \mbox{}
+  \label{example:2.1.7} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -641,7 +636,6 @@ shows graphs of \eqref{eq:2.1.30} for several values of $y_{0}$.
   \scalebox{.9}{
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020105}
   }
-  \relax
   \caption{Solutions of $y'-2xy=1$, $y(0)=y_{0}$}
   \label{figure:2.1.5}
 \end{figure}
@@ -653,7 +647,7 @@ shows graphs of \eqref{eq:2.1.30} for several values of $y_{0}$.
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:2.2.1}\rm Solve the equation
+  \label{example:2.2.1} Solve the equation
   \[
     y'=x(1+y^{2}).
   \]
@@ -676,7 +670,7 @@ Therefore
 \setcounter{example}{1}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:2.2.2} \rm \mbox{}
+  \label{example:2.2.2} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -742,7 +736,6 @@ condition yields $a^{2}=5$. Hence, the solution of \eqref{eq:2.2.6} is
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020201}
-  \relax
   \caption{{\bf (a)} $y=\sqrt{2-x^{2}}$,\, $-\sqrt{2}<x<\sqrt{2}$; \, {\bf (b)} $y=-\sqrt{5-x^{2}}$,\, $-\sqrt{5}<x<\sqrt{5}$}
   \label{figure:2.2.1}
 \end{figure}
@@ -751,7 +744,7 @@ condition yields $a^{2}=5$. Hence, the solution of \eqref{eq:2.2.6} is
 \setcounter{example}{2}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:2.2.3} \rm \mbox{}
+  \label{example:2.2.3} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -794,7 +787,6 @@ Figure~\ref{figure:2.2.2} shows a direction field and some integral curves for \
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020202}
-  \relax
   \caption{A direction field and integral curves for $y'=\dst{\frac{2x+1}{5y^{4}+1}}$}
   \label{figure:2.2.2}
 \end{figure}
@@ -803,7 +795,7 @@ Figure~\ref{figure:2.2.2} shows a direction field and some integral curves for \
 \setcounter{example}{3}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:2.2.4} \rm Find all solutions of
+  \label{example:2.2.4} Find all solutions of
   \begin{equation}
     \label{eq:2.2.16}y'=2xy^{2}.
   \end{equation}
@@ -838,7 +830,6 @@ solution $y\equiv0$ isn't of the form \eqref{eq:2.2.17} for any value of $c$.
 Figure~\ref{figure:2.2.3} shows a direction field and some integral curves for \eqref{eq:2.2.16}. \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020203}
-  \relax
   \caption{A direction field and integral curves for $y'=2xy^{2}$}
   \label{figure:2.2.3}
 \end{figure}
@@ -847,7 +838,7 @@ Figure~\ref{figure:2.2.3} shows a direction field and some integral curves for \
 \setcounter{example}{4}
 \setcounter{equation}{17}
 \begin{example}
-  \label{example:2.2.5} \rm Find all solutions of
+  \label{example:2.2.5} Find all solutions of
   \begin{equation}
     \label{eq:2.2.18}y'=\frac{1}{2}x(1-y^{2}).
   \end{equation}
@@ -899,7 +890,6 @@ Figure~\ref{figure:2.2.4} shows a direction field and some integral curves for \
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020204}
-  \relax
   \caption{A direction field and integral curves for $y'=\dst{\frac{x(1-y^{2})}{2}}$}
   \label{figure:2.2.4}
 \end{figure}
@@ -907,7 +897,7 @@ Figure~\ref{figure:2.2.4} shows a direction field and some integral curves for \
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:2.2.6} \rm Solve the initial value problem
+  \label{example:2.2.6} Solve the initial value problem
   \[
     y'=2xy^{2},\quad y(0)=y_{0}
   \]
@@ -937,7 +927,7 @@ $(-1/\sqrt{y_{0}},1/\sqrt{y_{0}})$.
 \setcounter{example}{0}
 \setcounter{equation}{2}
 \begin{example}
-  \label{example:2.3.1} \rm Consider the initial value problem
+  \label{example:2.3.1} Consider the initial value problem
   \begin{equation}
     \label{eq:2.3.3}y'=\frac{x^{2}-y^{2}}{1+x^{2}+y^{2}},\quad y(x_{0})=y_{0}.
   \end{equation}
@@ -953,7 +943,7 @@ $(-1/\sqrt{y_{0}},1/\sqrt{y_{0}})$.
 \setcounter{example}{1}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:2.3.2} \rm Consider the initial value problem
+  \label{example:2.3.2} Consider the initial value problem
   \begin{equation}
     \label{eq:2.3.4}y'=\frac{x^{2}-y^{2}}{x^{2}+y^{2}},\quad y(x_{0})=y_{0}.
   \end{equation}
@@ -970,7 +960,7 @@ $(-1/\sqrt{y_{0}},1/\sqrt{y_{0}})$.
 \setcounter{example}{2}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:2.3.3} \rm Consider the initial value problem
+  \label{example:2.3.3} Consider the initial value problem
   \begin{equation}
     \label{eq:2.3.5}y'=\frac{x+y}{x-y},\quad y(x_{0})=y_{0}.
   \end{equation}
@@ -987,7 +977,7 @@ $(-1/\sqrt{y_{0}},1/\sqrt{y_{0}})$.
 \setcounter{example}{3}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:2.3.4} \rm In Example~\ref{example:2.2.4} we saw that the solutions of
+  \label{example:2.3.4} In Example~\ref{example:2.2.4} we saw that the solutions of
   \begin{equation}
     \label{eq:2.3.6}y'=2xy^{2}
   \end{equation}
@@ -1021,7 +1011,7 @@ some open interval that contains $x_{0}$.
 \setcounter{example}{4}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:2.3.5} \rm Consider the initial value problem
+  \label{example:2.3.5} Consider the initial value problem
   \begin{equation}
     \label{eq:2.3.8}y'=\frac{10}{3}xy^{2/5},\quad y(x_{0})=y_{0}.
   \end{equation}
@@ -1058,7 +1048,7 @@ Theorem~2.3.1 does not apply to \eqref{eq:2.3.8} if $y_{0}=0$.
 \setcounter{example}{5}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:2.3.6} \rm Example~\ref{example:2.3.5} leaves open the possibility that the initial
+  \label{example:2.3.6} Example~\ref{example:2.3.5} leaves open the possibility that the initial
   value problem
   \begin{equation}
     \label{eq:2.3.9}y'=\frac{10}{3}xy^{2/5},\quad y(0)=0
@@ -1109,7 +1099,6 @@ you identify the other two?
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020302}
-  \relax
   \caption{Two solutions ($y=0$ and $y=x^{10/3}$) of \eqref{eq:2.3.9} that differ on every interval containing $x_{0}=0$}
   \label{figure:2.3.2}
 \end{figure}
@@ -1118,7 +1107,7 @@ you identify the other two?
 \setcounter{example}{6}
 \setcounter{equation}{11}
 \begin{example}
-  \label{example:2.3.7} \rm From Example~\ref{example:2.3.5}, the initial value problem
+  \label{example:2.3.7} From Example~\ref{example:2.3.5}, the initial value problem
   \begin{equation}
     \label{eq:2.3.12}y'=\frac{10}{3}xy^{2/5},\quad y(0)=-1
   \end{equation}
@@ -1154,7 +1143,7 @@ larger than $(-1,1)$. One such solution is
 \setcounter{example}{7}
 \setcounter{equation}{13}
 \begin{example}
-  \label{example:2.3.8} \rm From Example~\ref{example:2.3.5}, the initial value problem
+  \label{example:2.3.8} From Example~\ref{example:2.3.5}, the initial value problem
   \begin{equation}
     \label{eq:2.3.14}y'=\frac{10}{3}xy^{2/5},\quad y(0)=1
   \end{equation}
@@ -1182,7 +1171,7 @@ for $x$ in $I$. Therefore every solution of \eqref{eq:2.3.14} differs from zero 
 \setcounter{example}{0}
 \setcounter{equation}{2}
 \begin{example}
-  \label{example:2.4.1} \rm Solve the Bernoulli equation
+  \label{example:2.4.1} Solve the Bernoulli equation
   \begin{equation}
     \label{eq:2.4.3}y'-y=xy^{2}.
   \end{equation}
@@ -1216,7 +1205,6 @@ Figure~\ref{figure:2.4.1} shows a direction field and some integral curves of \e
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020401}
-  \relax
   \caption{A direction field and integral curves for $y'-y=xy^{2}$}
   \label{figure:2.4.1}
 \end{figure}
@@ -1225,7 +1213,7 @@ Figure~\ref{figure:2.4.1} shows a direction field and some integral curves of \e
 \setcounter{example}{1}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:2.4.2}\rm Solve
+  \label{example:2.4.2} Solve
   \begin{equation}
     \label{eq:2.4.8}y'=\frac{y+xe^{-y/x}}{x}.
   \end{equation}
@@ -1247,7 +1235,6 @@ Figure~\ref{figure:2.4.2} shows a direction field and integral curves for \eqref
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020402}
-  \relax
   \caption{A direction field and some integral curves for $y'=\dst{\frac{y+xe^{-y/x}}{x}}$}
   \label{figure:2.4.2}
 \end{figure}
@@ -1256,7 +1243,7 @@ Figure~\ref{figure:2.4.2} shows a direction field and integral curves for \eqref
 \setcounter{example}{2}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:2.4.3}\rm \mbox{}
+  \label{example:2.4.3} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -1316,13 +1303,11 @@ where $c$ is an arbitrary constant. Solving for $u$ yields
 \]
 
 \begin{figure}[H]
-  \relax
   \begin{minipage}[b]{0.5\linewidth}
     \centering
     \scalebox{.6}{
     \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020403}
     }
-    \relax
     \caption{A direction field and integral curves for $x^{2}y'=y^{2}+xy-x^{2}$}
     \label{figure:2.4.3}
   \end{minipage}
@@ -1403,7 +1388,7 @@ Note that these solutions coincide on $(0,\sqrt{3})$.
 \setcounter{example}{0}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:2.5.1} \rm Show that
+  \label{example:2.5.1} Show that
   \begin{equation}
     \label{eq:2.5.4}x^{4}y^{3}+x^{2}y^{5}+2xy=c
   \end{equation}
@@ -1429,7 +1414,7 @@ interpretations. \bbox
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:2.5.2} \rm Show that the equation
+  \label{example:2.5.2} Show that the equation
   \[
     3x^{2}y\,dx+4x^{3}\,dy=0
   \]
@@ -1451,7 +1436,7 @@ such that $F_{x}(x,y)=M(x,y)$ and $F_{y}(x,y)=N(x,y)$ for all $(x,y)$ on any ope
 \setcounter{example}{2}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:2.5.3} \rm Solve
+  \label{example:2.5.3} Solve
   \begin{equation}
     \label{eq:2.5.13}(4x^{3}y^{3}+3x^{2})\,dx+(3x^{4}y^{2}+6y^{2})\,dy=0.
   \end{equation}
@@ -1535,7 +1520,6 @@ Figure~\ref{figure:2.5.1} shows a direction field and some integral curves of \e
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020501}
-  \relax
   \caption{A direction field and integral curves for $(4x^{3}y^{3}+3x^{2})\,dx+(3x^{4}y^{2}+6y^{2})\,dy=0$}
   \label{figure:2.5.1}
 \end{figure}
@@ -1544,7 +1528,7 @@ Figure~\ref{figure:2.5.1} shows a direction field and some integral curves of \e
 \setcounter{example}{3}
 \setcounter{equation}{20}
 \begin{example}
-  \label{example:2.5.4} \rm Solve the equation
+  \label{example:2.5.4} Solve the equation
   \begin{equation}
     \label{eq:2.5.21}(ye^{xy}\tan x+e^{xy}\sec^{2}x)\,dx+xe^{xy}\tan x\,dy=0.
   \end{equation}
@@ -1580,7 +1564,7 @@ is an implicit solution of \eqref{eq:2.5.21}. \bbox
 \setcounter{example}{4}
 \setcounter{equation}{24}
 \begin{example}
-  \label{example:2.5.5} \rm Verify that the equation
+  \label{example:2.5.5} Verify that the equation
   \begin{equation}
     \label{eq:2.5.25}3x^{2}y^{2}\,dx+6x^{3}y\,dy=0
   \end{equation}
@@ -1627,7 +1611,7 @@ This is a contradiction, since $\phi'$ must be independent of $x$. Therefore the
 \setcounter{example}{0}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:2.6.1} \rm Find an integrating factor for the equation
+  \label{example:2.6.1} Find an integrating factor for the equation
   \begin{equation}
     \label{eq:2.6.13}(2xy^{3}-2x^{3}y^{3}-4xy^{2}+2x)\,dx+(3x^{2}y^{2}+4y)\,dy=0
   \end{equation}
@@ -1684,7 +1668,6 @@ is an implicit solution of \eqref{eq:2.6.14}. It is also an implicit solution of
 Figure~\ref{figure:2.6.1} shows a direction field and some integral curves for \eqref{eq:2.6.13}. \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020601}
-  \relax
   \caption{A direction field and integral curves for $(2xy^{3}-2x^{3}y^{3}-4xy^{2}+2x)\,dx+(3x^{2}y^{2}+4y)\,dy=0$}
   \label{figure:2.6.1}
 \end{figure}
@@ -1693,7 +1676,7 @@ Figure~\ref{figure:2.6.1} shows a direction field and some integral curves for \
 \setcounter{example}{1}
 \setcounter{equation}{17}
 \begin{example}
-  \label{example:2.6.2} \rm Find an integrating factor for
+  \label{example:2.6.2} Find an integrating factor for
   \begin{equation}
     \label{eq:2.6.18}2xy^{3}\,dx+(3x^{2}y^{2}+x^{2}y^{3}+1)\,dy=0
   \end{equation}
@@ -1756,7 +1739,6 @@ Figure~\ref{figure:2.6.2} shows a direction field and some integral curves for
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig020602}
-  \relax
   \caption{A direction field and integral curves for $2xy^{3}e^{y}\,dx+(3x^{2}y^{2}+x^{2}y^{3}+1)e^{y}\,dy=0$}
   \label{figure:2.6.2}
 \end{figure}
@@ -1765,7 +1747,7 @@ Figure~\ref{figure:2.6.2} shows a direction field and some integral curves for
 \setcounter{example}{2}
 \setcounter{equation}{22}
 \begin{example}
-  \label{example:2.6.3} \rm Find an integrating factor for
+  \label{example:2.6.3} Find an integrating factor for
   \begin{equation}
     \label{eq:2.6.23}(3xy+6y^{2})\,dx+(2x^{2}+9xy)\,dy=0
   \end{equation}
@@ -1844,7 +1826,7 @@ Figure~2.6.3 shows a direction field and integral curves for \eqref{eq:2.6.23}.
 \setcounter{example}{3}
 \setcounter{equation}{25}
 \begin{example}
-  \label{example:2.6.4} \rm The separable equation
+  \label{example:2.6.4} The separable equation
   \begin{equation}
     \label{eq:2.6.26}-y\,dx+(x+x^{6})\,dy=0
   \end{equation}
@@ -1926,7 +1908,7 @@ Figure~2.6.4 shows a direction field and some integral curves for \eqref{eq:2.6.
 \setcounter{example}{0}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:3.1.1} \rm Use Euler's method with $h=0.1$ to find approximate values for the
+  \label{example:3.1.1} Use Euler's method with $h=0.1$ to find approximate values for the
   solution of the initial value problem
   \begin{equation}
     \label{eq:3.1.5}y'+2y=x^{3}e^{-2x},\quad y(0)=1
@@ -1956,7 +1938,7 @@ Euler's method yields
 \setcounter{example}{1}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:3.1.2} \rm Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to
+  \label{example:3.1.2} Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to
   find approximate values of the solution of the initial value problem
   \[
     y'+2y=x^{3}e^{-2x},\quad y(0)=1
@@ -2045,7 +2027,7 @@ $0.2$, \dots, $1.0$.
 \setcounter{example}{2}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:3.1.3} \rm Tables~\ref{table:3.1.3} and \ref{table:3.1.4} show analogous results
+  \label{example:3.1.3} Tables~\ref{table:3.1.3} and \ref{table:3.1.4} show analogous results
   for the nonlinear initial value problem
   \begin{equation}
     \label{eq:3.1.7}y'=-2y^{2}+xy+x^{2},\ y(0)=1,
@@ -2109,7 +2091,7 @@ $0.2$, \dots, $1.0$.
 \setcounter{example}{3}
 \setcounter{equation}{21}
 \begin{example}
-  \label{example:3.1.4} \rm In Example~\ref{example:2.1.7} we had to leave the solution of the
+  \label{example:3.1.4} In Example~\ref{example:2.1.7} we had to leave the solution of the
   initial value problem
   \begin{equation}
     \label{eq:3.1.22}y'-2xy=1,\quad y(0)=3
@@ -2210,7 +2192,7 @@ method.
 \setcounter{example}{4}
 \setcounter{equation}{24}
 \begin{example}
-  \label{example:3.1.5} \rm Applying Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$
+  \label{example:3.1.5} Applying Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$
   to the initial value problem
   \begin{equation}
     \label{eq:3.1.25}y'-2y=\frac{x}{1+y^{2}},\quad y(1)=7
@@ -2278,7 +2260,7 @@ method.
 \setcounter{example}{5}
 \setcounter{equation}{25}
 \begin{example}
-  {\relax}\label{example:3.1.6} \rm Applying Euler's method with step sizes $h=0.1$, $h=0.05$,
+  {\relax}\label{example:3.1.6} Applying Euler's method with step sizes $h=0.1$, $h=0.05$,
   and $h=0.025$ to the initial value problem
   \begin{equation}
     \label{eq:3.1.26}y'+3x^{2}y=1+y^{2},\quad y(2)=2
@@ -2353,7 +2335,7 @@ method.
 \setcounter{example}{0}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:3.2.1} \rm Use the improved Euler method with $h=0.1$ to find approximate values of
+  \label{example:3.2.1} Use the improved Euler method with $h=0.1$ to find approximate values of
   the solution of the initial value problem
   \begin{equation}
     \label{eq:3.2.5}y'+2y=x^{3}e^{-2x},\quad y(0)=1
@@ -2392,7 +2374,7 @@ The improved Euler method yields
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:3.2.2} \rm Table~\ref{table:3.2.2} shows results of using the improved Euler method
+  \label{example:3.2.2} Table~\ref{table:3.2.2} shows results of using the improved Euler method
   with step sizes $h=0.1$ and $h=0.05$ to find approximate values of the solution of the initial
   value problem
   \[
@@ -2438,7 +2420,7 @@ The improved Euler method yields
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:3.2.3} \rm Table~\ref{table:3.2.3} shows analogous results for the nonlinear
+  \label{example:3.2.3} Table~\ref{table:3.2.3} shows analogous results for the nonlinear
   initial value problem
   \[
     y'=-2y^{2}+xy+x^{2},\ y(0)=1.
@@ -2477,7 +2459,7 @@ The improved Euler method yields
 \setcounter{example}{3}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:3.2.4} \rm Use step sizes $h=0.2$, $h=0.1$, and $h=0.05$ to find approximate values
+  \label{example:3.2.4} Use step sizes $h=0.2$, $h=0.1$, and $h=0.05$ to find approximate values
   of the solution of
   \begin{equation}
     \label{eq:3.2.6}y'-2xy=1,\quad y(0)=3
@@ -2558,7 +2540,7 @@ Euler method.
 \setcounter{example}{0}
 \setcounter{equation}{1}
 \begin{example}
-  \label{example:3.3.1} \rm Use the Runge-Kutta method with $h=0.1$ to find approximate values for
+  \label{example:3.3.1} Use the Runge-Kutta method with $h=0.1$ to find approximate values for
   the solution of the initial value problem
   \begin{equation}
     \label{eq:3.3.2}y'+2y=x^{3}e^{-2x},\quad y(0)=1,
@@ -2601,7 +2583,7 @@ The Runge-Kutta method yields
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:3.3.2} \rm Table~\ref{table:3.3.1} shows results of using the Runge-Kutta method
+  \label{example:3.3.2} Table~\ref{table:3.3.1} shows results of using the Runge-Kutta method
   with step sizes $h=0.1$ and $h=0.05$ to find approximate values of the solution of the initial
   value problem
   \[
@@ -2648,7 +2630,7 @@ The Runge-Kutta method yields
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:3.3.3} \rm Table~\ref{table:3.3.2} shows analogous results for the nonlinear
+  \label{example:3.3.3} Table~\ref{table:3.3.2} shows analogous results for the nonlinear
   initial value problem
   \[
     y'=-2y^{2}+xy+x^{2},\ y(0)=1.
@@ -2686,7 +2668,7 @@ The Runge-Kutta method yields
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:3.3.4} \rm Tables~\ref{table:3.3.3} and \ref{table:3.3.4} show results obtained by
+  \label{example:3.3.4} Tables~\ref{table:3.3.3} and \ref{table:3.3.4} show results obtained by
   applying the Runge-Kutta and Runge-Kutta semilinear methods to the initial value problem
   \[
     y'-2xy=1,\ y(0)=3,
@@ -2746,7 +2728,7 @@ The Runge-Kutta method yields
 \setcounter{example}{4}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:3.3.5} \rm Use the Runge-Kutta method with step size $h=0.1$ to find approximate
+  \label{example:3.3.5} Use the Runge-Kutta method with step size $h=0.1$ to find approximate
   values of the solution of
   \begin{equation}
     \label{eq:3.3.5}(y-1)^{2}y'=2x+3,\quad y(1)=4
@@ -2831,7 +2813,7 @@ the method of Section~2.2.)
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:4.1.1} \rm A radioactive substance has a half-life of 1620 years.
+  \label{example:4.1.1} A radioactive substance has a half-life of 1620 years.
   \begin{alist}
     \item % (a)
     If its mass is now 4 g (grams), how much will be left 810 years from now?
@@ -2878,7 +2860,7 @@ Since $\ln3/8=-\ln8/3$,
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:4.1.2} \rm If \$150 is deposited in a bank that pays $5{\frac{1}{2}}$\% annual
+  \label{example:4.1.2} If \$150 is deposited in a bank that pays $5{\frac{1}{2}}$\% annual
   interest compounded continuously, the value of the account after $t$ years is
   \[
     Q(t)=150e^{.055t}
@@ -2892,7 +2874,7 @@ Since $\ln3/8=-\ln8/3$,
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:4.1.3} \rm We wish to accumulate \$10,000 in 10 years by making a single deposit in
+  \label{example:4.1.3} We wish to accumulate \$10,000 in 10 years by making a single deposit in
   a savings account bearing $5{\frac{1}{2}}$\% annual interest compounded continuously. How much
   must we deposit in the account?
 \end{example}
@@ -2915,7 +2897,7 @@ $Q_{0}$ yields
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:4.1.4} \rm A radioactive substance with decay constant $k$ is produced at a
+  \label{example:4.1.4} A radioactive substance with decay constant $k$ is produced at a
   constant rate of $a$ units of mass per unit time.
   \begin{alist}
     \item % (a)
@@ -2972,7 +2954,6 @@ $Q$ remains constant (Figure \ref{figure:4.1.3}).
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040103}
-  \relax
   \caption{$Q(t)$ approaches the steady state value $\dst\frac{a}{k}$ as $t\to\infty$}
   \label{figure:4.1.3}
 \end{figure}
@@ -2980,7 +2961,7 @@ $Q$ remains constant (Figure \ref{figure:4.1.3}).
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:4.1.5} \rm An archaeologist investigating the site of an ancient village finds a
+  \label{example:4.1.5} An archaeologist investigating the site of an ancient village finds a
   burial ground where the amount of carbon-14 present in individual remains is between 42 and 44\%
   of the amount present in live individuals. Estimate the age of the village and the length of time
   for which it survived.
@@ -3016,7 +2997,7 @@ and lasted for about 400 years.
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:4.1.6} \rm A person opens a savings account with an initial deposit of \$1000 and
+  \label{example:4.1.6} A person opens a savings account with an initial deposit of \$1000 and
   subsequently deposits \$50 per week. Find the value $Q(t)$ of the account at time $t>0$, assuming
   that the bank pays 6\% interest compounded continuously.
 \end{example}
@@ -3063,7 +3044,7 @@ weekly deposits. \bbox
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:4.2.1}\rm A ceramic insulator is baked at $400^{\circ}$C and cooled in a room in
+  \label{example:4.2.1} A ceramic insulator is baked at $400^{\circ}$C and cooled in a room in
   which the temperature is $25^{\circ}$C. After 4 minutes the temperature of the insulator is
   $200^{\circ}$C. What is its temperature after 8 minutes?
 \end{example}
@@ -3101,7 +3082,6 @@ Substituting this into \eqref{eq:4.2.3} yields
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040201}
-  \relax
   \caption{$T=25+375e^{-(t/4)\ln(15/7)}$}
   \label{figure:4.2.1}
 \end{figure}
@@ -3109,7 +3089,7 @@ Substituting this into \eqref{eq:4.2.3} yields
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:4.2.2}\rm An object with temperature $72^{\circ}$F is placed outside, where the
+  \label{example:4.2.2} An object with temperature $72^{\circ}$F is placed outside, where the
   temperature is $-20^{\circ}$F. At 11:05 the temperature of the object is $60^{\circ}$F and at
   11:07 its temperature is $50^{\circ}$F. At what time was the object placed outside?
 \end{example}
@@ -3163,7 +3143,6 @@ Therefore the object was placed outside about 2 minutes and 5 seconds before 11:
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040202}
-  \relax
   \caption{$T=-20+80e^{-\frac{t}{2}\ln\frac{8}{7}}$}
   \label{figure:4.2.2}
 \end{figure}
@@ -3171,7 +3150,7 @@ Therefore the object was placed outside about 2 minutes and 5 seconds before 11:
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:4.2.3} \rm A tank initially contains 40 pounds of salt dissolved in 600 gallons of
+  \label{example:4.2.3} A tank initially contains 40 pounds of salt dissolved in 600 gallons of
   water. Starting at $t_{0}=0$, water that contains 1/2 pound of salt per gallon is poured into the
   tank at the rate of 4 gal/min and the mixture is drained from the tank at the same rate
   (Figure~4.2.3).
@@ -3239,7 +3218,7 @@ per gallon and there are always 600 gallons of water in the tank. \quad
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:4.2.4} \rm A 500-liter tank initially contains 10 g of salt dissolved in 200 liters
+  \label{example:4.2.4} A 500-liter tank initially contains 10 g of salt dissolved in 200 liters
   of water. Starting at $t_{0}=0$, water that contains 1/4 g of salt per liter is poured into the
   tank at the rate of 4 liters/min and the mixture is drained from the tank at the rate of 2
   liters/min (Figure~4.2.5). Find a differential equation for the quantity $Q(t)$ of
@@ -3322,7 +3301,6 @@ Now let $K(t)$ be the concentration of salt at time $t$. Then
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040206}
-  \relax
   \caption{$K(t)=\dst{\frac{1}{4}-\frac{2000}{(t+100)^{2}}}$}
   \label{figure:4.2.6}
 \end{figure}
@@ -3334,7 +3312,7 @@ Now let $K(t)$ be the concentration of salt at time $t$. Then
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:4.3.1} \rm An object with mass $m$ moves under constant gravitational force through
+  \label{example:4.3.1} An object with mass $m$ moves under constant gravitational force through
   a medium that exerts a resistance with magnitude proportional to the speed of the object. (Recall
   that the speed of an object is $|v|$, the absolute value of its velocity $v$.) Find the velocity
   of the object as a function of $t$, and find the terminal velocity. Assume that the initial
@@ -3367,7 +3345,6 @@ regardless of the sign of the velocity.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040301}
-  \relax
   \caption{Resistive forces}
   \label{figure:4.3.1}
 \end{figure}
@@ -3414,7 +3391,6 @@ which is independent of the initial velocity $v_{0}$ (Figure~\ref{figure:4.3.2})
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040302}
-  \relax
   \caption{Solutions of $mv'=-mg-kv$}
   \label{figure:4.3.2}
 \end{figure}
@@ -3422,7 +3398,7 @@ which is independent of the initial velocity $v_{0}$ (Figure~\ref{figure:4.3.2})
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:4.3.2} \rm A 960-lb object is given an initial upward velocity of 60 ft/s near the
+  \label{example:4.3.2} A 960-lb object is given an initial upward velocity of 60 ft/s near the
   surface of Earth. The atmosphere resists the motion with a force of 3 lb for each ft/s of speed.
   Assuming that the only other force acting on the object is constant gravity, find its velocity $v$
   as a function of $t$, and find its terminal velocity.
@@ -3464,7 +3440,7 @@ The terminal velocity is
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:4.3.3} \rm A 10 kg mass is given an initial velocity $v_{0}\le0$ near Earth's
+  \label{example:4.3.3} A 10 kg mass is given an initial velocity $v_{0}\le0$ near Earth's
   surface. The only forces acting on it are gravity and atmospheric resistance proportional to the
   square of the speed. Assuming that the resistance is 8 N if the speed is 2 m/s, find the velocity
   of the object as a function of $t$, and find the terminal velocity.
@@ -3539,7 +3515,6 @@ any solution of (\ref{eq:4.3.9}) such that $v_{0}\le0$ then
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040303}
-  \relax
   \caption{Solutions of $mv'=-mg+kv^{2}$, $v(0)=v_{0}\le0$}
   \label{figure:4.3.3}
 \end{figure}
@@ -3547,7 +3522,7 @@ any solution of (\ref{eq:4.3.9}) such that $v_{0}\le0$ then
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:4.3.4} \rm A 10-kg mass is launched vertically upward from Earth's surface with an
+  \label{example:4.3.4} A 10-kg mass is launched vertically upward from Earth's surface with an
   initial velocity of $v_{0}$ m/s. The only forces acting on the mass are gravity and atmospheric
   resistance proportional to the square of the speed. Assuming that the atmospheric resistance is 8
   N if the speed is 2 m/s, find the time $T$ required for the mass to reach maximum altitude.
@@ -3613,7 +3588,6 @@ various values of $v_{0}$.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040304}
-  \relax
   \caption{Solutions of (\ref{eq:4.3.15}) for various $v_{0}>0$}
   \label{figure:4.3.4}
 \end{figure}
@@ -3626,15 +3600,14 @@ various values of $v_{0}$.
 \setcounter{example}{0}
 \setcounter{equation}{8}
 \setcounter{figure}{1}
-\begin{example}
-  $[$The Undamped Spring - Mass System$]\,$\label{example:4.4.1}\rm Consider an object with mass $m$
+\begin{example}[The Undamped Spring - Mass System]
+  \label{example:4.4.1} Consider an object with mass $m$
   suspended from a spring and moving vertically. Let $y$ be the displacement of the object from the
   position it occupies when suspended at rest from the spring (Figure~\ref{figure:4.4.2}).
 
   \begin{figure}[H]
     \centering
     \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040402}
-    \relax
     \caption{\,\part{a} $y>0$ \, \part{b} $y=0$ \, \part{c} $y<0$}
     \label{figure:4.4.2}
   \end{figure}
@@ -3667,7 +3640,6 @@ various values of $v_{0}$.
   \begin{figure}[H]
     \centering
     \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040403}
-    \relax
     \caption{Trajectories of $my''+ky=0$}
     \label{figure:4.4.3}
   \end{figure}
@@ -3713,8 +3685,8 @@ various values of $v_{0}$.
 \setcounter{example}{1}
 \setcounter{equation}{12}
 \setcounter{figure}{4}
-\begin{example}
-  $[$The Undamped Pendulum$]$\label{example:4.4.2}\rm \, Now we consider the motion of a pendulum
+\begin{example}[The Undamped Pendulum]
+  \label{example:4.4.2} Now we consider the motion of a pendulum
   with mass $m$, attached to the end of a weightless rod with length $L$ that rotates on a
   frictionless axle (Figure~\ref{figure:4.4.5}). We assume that there's no air resistance.
 
@@ -3735,7 +3707,6 @@ various values of $v_{0}$.
     \scalebox{.5}{
     \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040405}
     }
-    \relax
     \caption{The undamped pendulum}
     \label{figure:4.4.5}
   \end{figure}
@@ -3752,7 +3723,6 @@ various values of $v_{0}$.
     \scalebox{.5}{
     \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040406}
     }
-    \relax
     \caption{\part{a}\, Stable equilibrium \, \part{b}\, Unstable equilibrium}
     \label{figure:4.4.6}
   \end{figure}
@@ -3836,7 +3806,7 @@ various values of $v_{0}$.
 \setcounter{equation}{21}
 \setcounter{figure}{9}
 \begin{example}
-  \label{example:4.4.3}\rm The equation
+  \label{example:4.4.3} The equation
   \begin{equation}
     \label{eq:4.4.22}y''+y(y-1)=0
   \end{equation}
@@ -3880,7 +3850,6 @@ various values of $v_{0}$.
 
   \begin{figure}[H]
     \centering
-    \relax
     \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040410}
     \caption{Trajectories of $y''+y(y-1)=0$}
     \label{figure:4.4.10}
@@ -3906,7 +3875,7 @@ various values of $v_{0}$.
 \setcounter{example}{3}
 \setcounter{equation}{28}
 \begin{example}[The Damped Pendulum]
-  \label{example:4.4.5} \rm Now we return to the pendulum. If we assume that some mechanism (for
+  \label{example:4.4.5} Now we return to the pendulum. If we assume that some mechanism (for
   example, friction in the axle or atmospheric resistance) opposes the motion of the pendulum with a
   force proportional to its angular velocity, Newton's second law of motion implies that
   \begin{equation}
@@ -3931,7 +3900,7 @@ various values of $v_{0}$.
 \setcounter{example}{0}
 \setcounter{equation}{0}
 \begin{example}
-  \label{example:4.5.1} \rm For each value of the parameter $c$, the equation
+  \label{example:4.5.1} For each value of the parameter $c$, the equation
   \begin{equation}
     \label{eq:4.5.1}y-cx^{2}=0
   \end{equation}
@@ -3943,7 +3912,7 @@ various values of $v_{0}$.
 \setcounter{example}{1}
 \setcounter{equation}{1}
 \begin{example}
-  \label{example:4.5.2} \rm For each value of the parameter $c$ the equation
+  \label{example:4.5.2} For each value of the parameter $c$ the equation
   \begin{equation}
     \label{eq:4.5.2}y=x+c
   \end{equation}
@@ -3953,7 +3922,7 @@ various values of $v_{0}$.
 \setcounter{example}{2}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:4.5.3} \rm If $c>0$, the graph of the equation
+  \label{example:4.5.3} If $c>0$, the graph of the equation
   \begin{equation}
     \label{eq:4.5.4}x^{2}+y^{2}-c=0
   \end{equation}
@@ -3965,7 +3934,7 @@ various values of $v_{0}$.
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:4.5.4} \rm The equation
+  \label{example:4.5.4} The equation
   \[
     x^{2}+y^{2}+c^{2}=0
   \]
@@ -3976,7 +3945,7 @@ various values of $v_{0}$.
 \setcounter{example}{4}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:4.5.5} \rm Find a differential equation for the family of curves defined by
+  \label{example:4.5.5} Find a differential equation for the family of curves defined by
   \begin{equation}
     \label{eq:4.5.8}y=cx^{2}.
   \end{equation}
@@ -3996,7 +3965,7 @@ function of the form $y=cx^{2}$ is an integral curve of this equation. \bbox
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:4.5.6} \rm \mbox{}
+  \label{example:4.5.6} \mbox{}
   \begin{alist}
     \item % (a)
     Try to find a differential equation for the family of lines tangent to the parabola $y=x^{2}$.
@@ -4063,7 +4032,6 @@ equation for the family of tangent half lines on which $x$ is greater than this 
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040504}
-  \relax
   \caption{}
   \label{figure:4.5.4}
 \end{figure}
@@ -4101,7 +4069,7 @@ Figure~\ref{figure:4.5.5}.
 
 \setcounter{example}{6}
 \begin{example}
-  \label{example:4.5.7} \rm Find curves $y=y(x)$ such that every point $(x_{0},y(x_{0}))$ on the
+  \label{example:4.5.7} Find curves $y=y(x)$ such that every point $(x_{0},y(x_{0}))$ on the
   curve is the midpoint of the line segment with endpoints on the coordinate axes and tangent to the
   curve at $(x_{0},y(x_{0}))$ (Figure~\ref{figure:4.5.6}).
 \end{example}
@@ -4144,7 +4112,6 @@ the problem; thus, $c\ne0$, and the solutions define a family of hyperbolas
 (Figure~\ref{figure:4.5.7}).
 
 \begin{figure}[H]
-  \relax
   \begin{minipage}[b]{0.5\linewidth}
     \centering
     \scalebox{.65}{
@@ -4166,7 +4133,7 @@ the problem; thus, $c\ne0$, and the solutions define a family of hyperbolas
 
 \setcounter{example}{7}
 \begin{example}
-  \label{example:4.5.8}\rm Find curves $y=y(x)$ such that the tangent line to the curve at any point
+  \label{example:4.5.8} Find curves $y=y(x)$ such that the tangent line to the curve at any point
   $(x_{0},y(x_{0}))$ intersects the $x$-axis at $(x^{2}_{0},0)$. Figure~4.5.8
   illustrates the situation in the case where the curve is in the first quadrant and $0<x<1$.
 \end{example}
@@ -4203,7 +4170,7 @@ $c\ne0$.
 \setcounter{example}{8}
 \setcounter{equation}{16}
 \begin{example}
-  \label{example:4.5.9} \rm Find the orthogonal trajectories of the family of circles
+  \label{example:4.5.9} Find the orthogonal trajectories of the family of circles
   \begin{equation}
     \label{eq:4.5.17}x^{2}+y^{2}=c^{2}\quad(c>0).
   \end{equation}
@@ -4238,7 +4205,7 @@ perpendicular.
 \setcounter{example}{9}
 \setcounter{equation}{17}
 \begin{example}
-  \label{example:4.5.10} \rm Find the orthogonal trajectories of the family of hyperbolas
+  \label{example:4.5.10} Find the orthogonal trajectories of the family of hyperbolas
   \begin{equation}
     \label{eq:4.5.18}xy=c\quad(c\ne0)
   \end{equation}
@@ -4272,7 +4239,6 @@ which is the equation of a hyperbola if $k\ne0$, or of the lines $y=x$ and $y=-x
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040512}
-  \relax
   \caption{Orthogonal trajectories of the hyperbolas $xy=c$}
   \label{figure:4.5.12}
 \end{figure}
@@ -4281,7 +4247,7 @@ which is the equation of a hyperbola if $k\ne0$, or of the lines $y=x$ and $y=-x
 \setcounter{example}{10}
 \setcounter{equation}{18}
 \begin{example}
-  \rm Find the orthogonal trajectories of the family of circles defined by
+  Find the orthogonal trajectories of the family of circles defined by
   \begin{equation}
     \label{eq:4.5.19}(x-c)^{2}+y^{2}=c^{2}\quad(c\ne0).
   \end{equation}
@@ -4377,7 +4343,6 @@ which $h<0$ are below.
   \centering
   \scalebox{.9}{
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig040513}}
-  \relax
   \caption{{\bf (a)} The circles $(x-c)^{2}+y^{2}=c^{2}$ \, {\bf (b)} The circles $x^{2}+(y-h)^{2}=h^{2}$}
   \vspace*{-40pt}
   \label{figure:4.5.13}
@@ -4393,7 +4358,7 @@ which $h<0$ are below.
 \setcounter{example}{0}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:5.1.1} \rm The coefficients of $y'$ and $y$ in
+  \label{example:5.1.1} The coefficients of $y'$ and $y$ in
   \begin{equation}
     \label{eq:5.1.4}y''-y=0
   \end{equation}
@@ -4456,7 +4421,7 @@ solution of \eqref{eq:5.1.5} on $(-\infty,\infty)$.
 \setcounter{example}{1}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:5.1.2} \rm %\newcommand{\exampletrig}
+  \label{example:5.1.2} %\newcommand{\exampletrig}
   Let $\omega$ be a positive constant. The coefficients of $y'$ and $y$ in
   \begin{equation}
     \label{eq:5.1.8}y''+\omega^{2}y=0
@@ -4519,7 +4484,7 @@ is the unique solution of \eqref{eq:5.1.9} on $(-\infty,\infty)$. \bbox
 \setcounter{example}{2}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:5.1.3} \rm The equation
+  \label{example:5.1.3} The equation
   \begin{equation}
     \label{eq:5.1.13}x^{2}y''+xy'-4y=0
   \end{equation}
@@ -4617,7 +4582,7 @@ contains the initial point $x_{0}=1$, while the solution of \eqref{eq:5.1.15} is
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:5.1.4} \rm \mbox{}
+  \label{example:5.1.4} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -4638,7 +4603,7 @@ contains the initial point $x_{0}=1$, while the solution of \eqref{eq:5.1.15} is
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:5.1.5} \rm Verify Abel's formula for the following differential equations and the
+  \label{example:5.1.5} Verify Abel's formula for the following differential equations and the
   corresponding solutions, from Examples~\ref{example:5.1.1}, \ref{example:5.1.2}, and
   \ref{example:5.1.3}:
   \begin{alist}
@@ -4705,7 +4670,7 @@ which is consistent with \eqref{eq:5.1.31}.\bbox
 \setcounter{example}{0}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:5.2.1}\rm \mbox{}
+  \label{example:5.2.1} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -4757,7 +4722,6 @@ Figure~\ref{figure:5.2.1} is a graph of this solution.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig050201}
-  \relax
   \caption{$y=\dst{\frac{7}{2}e^{-x}-\frac{1}{2}e^{-5x}}$ }
   \label{figure:5.2.1}
 \end{figure}
@@ -4766,7 +4730,7 @@ Figure~\ref{figure:5.2.1} is a graph of this solution.
 \setcounter{example}{1}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:5.2.2}\rm \mbox{}
+  \label{example:5.2.2} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -4834,7 +4798,6 @@ Figure~\ref{figure:5.2.2} is a graph of this solution.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig050202}
-  \relax
   \vspace*{-10pt}
   \caption{$y=e^{-3x}(3+8x)$}
   \label{figure:5.2.2}
@@ -4844,7 +4807,7 @@ Figure~\ref{figure:5.2.2} is a graph of this solution.
 \setcounter{example}{2}
 \setcounter{equation}{13}
 \begin{example}
-  \label{example:5.2.3}\rm \mbox{}
+  \label{example:5.2.3} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -4919,7 +4882,6 @@ Figure~\ref{figure:5.2.3} is a graph of this function. \bbox
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig050203}
   \caption{$\dst{y=e^{-2x}(2\cos3x+\frac{1}{3}\sin3x)}$}
   \label{figure:5.2.3}
@@ -4933,7 +4895,7 @@ Figure~\ref{figure:5.2.3} is a graph of this function. \bbox
 \setcounter{example}{0}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:5.3.1} \rm \mbox{}
+  \label{example:5.3.1} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -4976,7 +4938,6 @@ Figure~\ref{figure:5.3.1} is a graph of this function.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig050301}
-  \relax
   \caption{$y=1+\cos x+7\sin x$}
   \label{figure:5.3.1}
 \end{figure}
@@ -4985,7 +4946,7 @@ Figure~\ref{figure:5.3.1} is a graph of this function.
 \setcounter{example}{1}
 \setcounter{equation}{9}
 \begin{example}
-  \label{example:5.3.2} \rm \mbox{}
+  \label{example:5.3.2} \mbox{}
   \newline %\examplepoly
   \begin{alist}
     \item % (a)
@@ -5050,7 +5011,6 @@ Figure~\ref{figure:5.3.2} is a graph of this solution.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig050302}
-  \relax
   \caption{$y=1+3x+x^{2}-e^{x}(3-x)$}
   \label{figure:5.3.2}
 \end{figure}
@@ -5059,7 +5019,7 @@ Figure~\ref{figure:5.3.2} is a graph of this solution.
 \setcounter{example}{2}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:5.3.3} \rm Find the general solution of
+  \label{example:5.3.3} Find the general solution of
   \begin{equation}
     \label{eq:5.3.13}x^{2}y''+xy'-4y=2x^{4}
   \end{equation}
@@ -5089,7 +5049,7 @@ $(-\infty,\infty)$. Theorem~5.3.2 implies that the general solution of
 \setcounter{example}{3}
 \setcounter{equation}{14}
 \begin{example}
-  \label{example:5.3.4} \rm The function $y_{p_{1}}=x^{4}/15$ is a particular solution of
+  \label{example:5.3.4} The function $y_{p_{1}}=x^{4}/15$ is a particular solution of
   \begin{equation}
     \label{eq:5.3.15}x^{2}y''+4xy'+2y=2x^{4}
   \end{equation}
@@ -5122,7 +5082,7 @@ is a particular solution of \eqref{eq:5.3.17}.
 \setcounter{example}{0}
 \setcounter{equation}{1}
 \begin{example}
-  \label{example:5.4.1} \rm Find a particular solution of
+  \label{example:5.4.1} Find a particular solution of
   \begin{equation}
     \label{eq:5.4.2}y''-7y'+12y=4e^{2x}.
   \end{equation}
@@ -5151,7 +5111,7 @@ is $p(r)=r^{2}-7r+12=(r-3)(r-4)$, so $\{e^{3x},e^{4x}\}$ is a fundamental set of
 \setcounter{example}{1}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:5.4.2} \rm Find a particular solution of
+  \label{example:5.4.2} Find a particular solution of
   \begin{equation}
     \label{eq:5.4.4}y''-7y'+12y=5e^{4x}.
   \end{equation}
@@ -5193,7 +5153,7 @@ is the general solution.
 \setcounter{example}{2}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:5.4.3} \rm Find a particular solution of
+  \label{example:5.4.3} Find a particular solution of
   \begin{equation}
     \label{eq:5.4.6}y''-8y'+16y=2e^{4x}.
   \end{equation}
@@ -5228,7 +5188,7 @@ is the general solution. \bbox
 \setcounter{example}{3}
 \setcounter{equation}{9}
 \begin{example}
-  \label{example:5.4.4} \rm Find a particular solution of
+  \label{example:5.4.4} Find a particular solution of
   \begin{equation}
     \label{eq:5.4.10}y''-3y'+2y=e^{3x}(-1+2x+x^{2}).
   \end{equation}
@@ -5282,7 +5242,7 @@ is a particular solution of (\ref{eq:5.4.10}).
 \setcounter{example}{4}
 \setcounter{equation}{11}
 \begin{example}
-  \label{example:5.4.5} \rm Find a particular solution of
+  \label{example:5.4.5} Find a particular solution of
   \begin{equation}
     \label{eq:5.4.12}y''-4y'+3y=e^{3x}(6+8x+12x^{2}).
   \end{equation}
@@ -5342,7 +5302,7 @@ is a particular solution of (\ref{eq:5.4.12}).
 \setcounter{example}{5}
 \setcounter{equation}{13}
 \begin{example}
-  \label{example:5.4.6} \rm Find a particular solution of
+  \label{example:5.4.6} Find a particular solution of
   \begin{equation}
     \label{eq:5.4.14}4y''+4y'+y=e^{-x/2}(-8+48x+144x^{2}).
   \end{equation}
@@ -5377,7 +5337,7 @@ is a particular solution of (\ref{eq:5.4.14}).
 \setcounter{example}{6}
 \setcounter{equation}{16}
 \begin{example}
-  \label{example:5.4.7} \rm Find a particular solution of
+  \label{example:5.4.7} Find a particular solution of
   \begin{equation}
     \label{eq:5.4.17}y''-7y'+12y=4e^{2x}+5e^{4x}.
   \end{equation}
@@ -5403,7 +5363,7 @@ solution of (\ref{eq:5.4.17}).
 \setcounter{example}{0}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:5.5.1} \rm Find a particular solution of
+  \label{example:5.5.1} Find a particular solution of
   \begin{equation}
     \label{eq:5.5.4}y''-2y'+y=5\cos2x+10\sin2x.
   \end{equation}
@@ -5441,7 +5401,7 @@ is a particular solution of \eqref{eq:5.5.4}.
 \setcounter{example}{1}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:5.5.2} \rm Find a particular solution of
+  \label{example:5.5.2} Find a particular solution of
   \begin{equation}
     \label{eq:5.5.5}y''+4y=8\cos2x+12\sin2x.
   \end{equation}
@@ -5483,7 +5443,7 @@ is a particular solution of \eqref{eq:5.5.5}.
 \setcounter{example}{2}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:5.5.3} \rm Find a particular solution of
+  \label{example:5.5.3} Find a particular solution of
   \begin{equation}
     \label{eq:5.5.7}y''+3y'+2y=(16+20x)\cos x+10\sin x.
   \end{equation}
@@ -5540,7 +5500,7 @@ is a particular solution of \eqref{eq:5.5.7}.
 \setcounter{example}{3}
 \setcounter{equation}{11}
 \begin{example}
-  \label{example:5.5.4} \rm Find a particular solution of
+  \label{example:5.5.4} Find a particular solution of
   \begin{equation}
     \label{eq:5.5.12}y''+y=(8-4x)\cos x-(8+8x)\sin x.
   \end{equation}
@@ -5598,7 +5558,7 @@ is a particular solution of \eqref{eq:5.5.12}.
 \setcounter{example}{4}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:5.5.5} \rm Find a particular solution of
+  \label{example:5.5.5} Find a particular solution of
   \begin{equation}
     \label{eq:5.5.16}y''-3y'+2y=e^{-2x}\left[2\cos3x-(34-150x)\sin3x\right].
   \end{equation}
@@ -5667,7 +5627,7 @@ is a particular solution of \eqref{eq:5.5.16}.
 \setcounter{example}{5}
 \setcounter{equation}{19}
 \begin{example}
-  \label{example:5.5.6} \rm Find a particular solution of
+  \label{example:5.5.6} Find a particular solution of
   \begin{equation}
     \label{eq:5.5.20}y''+2y'+5y=e^{-x}\left[(6-16x)\cos2x-(8+8x)\sin2x\right].
   \end{equation}
@@ -5749,7 +5709,7 @@ the way we did it in Example~\ref{example:5.5.6}.
 \setcounter{example}{0}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:5.6.1} \rm \mbox{}
+  \label{example:5.6.1} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -5834,7 +5794,7 @@ answers to the exercises.
 \setcounter{example}{1}
 \setcounter{equation}{10}
 \begin{example}
-  \label{example:5.6.2}\rm \mbox{}
+  \label{example:5.6.2} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -5925,7 +5885,7 @@ Solving these equations yields $c_{1}=-1/2$, $c_{2}=19/6$. Therefore the solutio
 \setcounter{example}{2}
 \setcounter{equation}{17}
 \begin{example}
-  \label{example:5.6.3} \rm Find the general solution and a fundamental set of solutions of
+  \label{example:5.6.3} Find the general solution and a fundamental set of solutions of
   \begin{equation}
     \label{eq:5.6.18}x^{2}y''-3xy'+3y=0,
   \end{equation}
@@ -5971,7 +5931,7 @@ Therefore $\{x,x^{3}\}$ is a fundamental set of solutions of \eqref{eq:5.6.18}.
 \setcounter{example}{0}
 \setcounter{equation}{14}
 \begin{example}
-  \label{example:5.7.1} \rm Find a particular solution $y_{p}$ of
+  \label{example:5.7.1} Find a particular solution $y_{p}$ of
   \begin{equation}
     \label{eq:5.7.15}x^{2}y''-2xy'+2y=x^{9/2},
   \end{equation}
@@ -6010,7 +5970,7 @@ and the general solution of \eqref{eq:5.7.15} is
 \setcounter{example}{1}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:5.7.2} \rm Find a particular solution $y_{p}$ of
+  \label{example:5.7.2} Find a particular solution $y_{p}$ of
   \begin{equation}
     \label{eq:5.7.16}(x-1)y''-xy'+y=(x-1)^{2},
   \end{equation}
@@ -6055,7 +6015,7 @@ appearance of this result by renaming the constant and writing the general solut
 \setcounter{example}{2}
 \setcounter{equation}{18}
 \begin{example}
-  \label{example:5.7.3} \rm Find a particular solution of
+  \label{example:5.7.3} Find a particular solution of
   \begin{equation}
     \label{eq:5.7.19}y''+3y'+2y=\frac{1}{1+e^{x}}.
   \end{equation}
@@ -6119,7 +6079,7 @@ The general solution of \eqref{eq:5.7.19} is
 \setcounter{example}{3}
 \setcounter{equation}{20}
 \begin{example}
-  \label{example:5.7.4} \rm Solve the initial value problem
+  \label{example:5.7.4} Solve the initial value problem
   \begin{equation}
     \label{eq:5.7.21}(x^{2}-1)y''+4xy'+2y=\frac{2}{x+1},\quad y(0)=-1,\quad y'(0)=-5,
   \end{equation}
@@ -6207,7 +6167,6 @@ as the solution of \eqref{eq:5.7.21}. Figure~\ref{figure:5.7.1} is a graph of th
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig050701}
-  \relax
   \caption{$y=\dst\frac{2\ln(x+1)}{x-1}+\frac{3x+1}{x^{2}-1}$}
   \label{figure:5.7.1}
 \end{figure}
@@ -6221,7 +6180,7 @@ as the solution of \eqref{eq:5.7.21}. Figure~\ref{figure:5.7.1} is a graph of th
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:6.1.1}\rm An object stretches a spring 6 inches in equilibrium.
+  \label{example:6.1.1} An object stretches a spring 6 inches in equilibrium.
   \begin{alist}
     \item % (a)
     Set up the equation of motion and find its general solution.
@@ -6281,7 +6240,6 @@ where $y$ is in feet (Figure~\ref{figure:6.1.4}).
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig060104}
-  \relax
   \caption{$y=\dst{}{\frac{3}{2}}\cos8t-\frac{3}{8}\sin8t$}
   \label{figure:6.1.4}
 \end{figure}
@@ -6289,7 +6247,7 @@ where $y$ is in feet (Figure~\ref{figure:6.1.4}).
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:6.1.2}\rm We found the displacement of the object in Example~\ref{example:6.1.1} to
+  \label{example:6.1.2} We found the displacement of the object in Example~\ref{example:6.1.1} to
   be
   \[
     y=\frac{3}{2}\cos8t-\frac{3}{8}\sin8t.
@@ -6323,7 +6281,7 @@ Since $\sin\phi<0$ (see \eqref{eq:6.1.12}), the minus sign applies here; that is
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:6.1.3}\rm The natural length of a spring is 1 m. An object is attached to it and
+  \label{example:6.1.3} The natural length of a spring is 1 m. An object is attached to it and
   the length of the spring increases to 102 cm when the object is in equilibrium. Then the object is
   initially displaced downward 1 cm and given an upward velocity of 14 cm/s. Find the displacement
   for $t>0$. Also, find the natural frequency, period, amplitude, and phase angle of the resulting
@@ -6365,7 +6323,7 @@ Therefore $\phi$ is in the second quadrant and
 \setcounter{example}{3}
 \setcounter{equation}{13}
 \begin{example}
-  \label{example:6.1.4}\rm Solve the initial value problem
+  \label{example:6.1.4} Solve the initial value problem
   \begin{equation}
     \label{eq:6.1.14}y''+\omega_{0}^{2}y=\frac{F_{0}}{m}\cos\omega t,\quad y(0)=0,\quad y'(0)=0,
   \end{equation}
@@ -6459,7 +6417,6 @@ interval between successive zeros of $R(t)$ is called a {\relax\it beat\/}.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig060106}
-  \relax
   \caption{Undamped oscillation with beats}
   \label{figure:6.1.6}
 \end{figure}
@@ -6478,7 +6435,7 @@ $\omega=\omega_{0}$.
 \setcounter{example}{4}
 \setcounter{equation}{21}
 \begin{example}
-  \label{example:6.1.5}\rm Find the general solution of
+  \label{example:6.1.5} Find the general solution of
   \begin{equation}
     \label{eq:6.1.22}y''+\omega_{0}^{2}y=\frac{F_{0}}{m}\cos\omega_{0}t.
   \end{equation}
@@ -6529,7 +6486,7 @@ spring must eventually fail to obey Hooke's law or break.\bbox
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:6.2.1}\rm Suppose a 64 lb weight stretches a spring 6 inches in equilibrium and a
+  \label{example:6.2.1} Suppose a 64 lb weight stretches a spring 6 inches in equilibrium and a
   dashpot provides a damping force of $c$ lb for each ft/sec of velocity.
   \begin{alist}
     \item % (a)
@@ -6601,7 +6558,6 @@ problems are graphed in Figure~\ref{figure:6.2.2}.
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig060202}
-  \relax
   \caption{{\bf(a)}\, $y=e^{-8t}(1+28t)$\quad {\bf (b)}\, $y=e^{-8t}(1-12t)$}
   \label{figure:6.2.2}
 \end{figure}
@@ -6609,7 +6565,7 @@ problems are graphed in Figure~\ref{figure:6.2.2}.
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:6.2.2}\rm Find the displacement of the object in Example~\ref{example:6.2.1} if the
+  \label{example:6.2.2} Find the displacement of the object in Example~\ref{example:6.2.1} if the
   damping constant is $c=4$ lb--sec/ft and the initial conditions are $y(0)=1.5$ ft and $y'(0)=-3$
   ft/sec.
 \end{example}
@@ -6657,7 +6613,7 @@ Therefore $\phi\cong-.125$ radians.
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:6.2.3}\rm Let the damping constant in Example 1 be $c=40$ lb--sec/ft. Find the
+  \label{example:6.2.3} Let the damping constant in Example 1 be $c=40$ lb--sec/ft. Find the
   displacement $y$ for $t>0$ if $y(0)=1$ and $y'(0)=1$.
 \end{example}
 \setcounter{equation}{8}
@@ -6696,7 +6652,6 @@ as the solution of the given initial value problem (Figure~\ref{figure:6.2.3}).
 \begin{figure}[H]
   \centering
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig060203}
-  \relax
   \caption{$y=\dst{\frac{17}{12}e^{-4t}-\frac{5}{12}e^{-16t}}$}
   \label{figure:6.2.3}
 \end{figure}
@@ -6708,7 +6663,7 @@ as the solution of the given initial value problem (Figure~\ref{figure:6.2.3}).
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:6.3.1} \rm At $t=0$ a current of 2 amperes flows in an $RLC$ circuit with
+  \label{example:6.3.1} At $t=0$ a current of 2 amperes flows in an $RLC$ circuit with
   resistance $R=40$ ohms, inductance $L=.2$ henrys, and capacitance $C=10^{-5}$ farads. Find the
   current flowing in the circuit at $t>0$ if the initial charge on the capacitor is 1 coulomb.
   Assume that $E(t)=0$ for $t>0$.
@@ -6758,7 +6713,7 @@ is the solution of (\ref{eq:6.3.14}). Differentiating this yields
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:6.3.2} \rm Find the amplitude-phase form of the steady state current in the $RLC$
+  \label{example:6.3.2} Find the amplitude-phase form of the steady state current in the $RLC$
   circuit in Figure~6.3.1 if the impressed voltage, provided by an alternating current
   generator, is $E(t)=E_{0}\cos\omega t$.
 \end{example}
@@ -6803,7 +6758,7 @@ Therefore the steady state current in the circuit is
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:7.1.1} \rm Find the radius of convergence of the series:
+  \label{example:7.1.1} Find the radius of convergence of the series:
   \[
     \mbox{\bf (a)}\quad\sum_{n=0}^{\infty}n!x^{n}\quad\mbox{\bf (b) }\quad \sum_{n=10}^{\infty}(-1)^{n}\frac{x^{n}}{n!}\quad\mbox{\bf (c) }\quad \sum_{n=0}^{\infty}2^{n}n^{2}(x-1)^{n}.
   \]
@@ -6830,7 +6785,7 @@ Hence, $R=1/2$.
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:7.1.2} \rm Let $f(x)=\sin x$. From \textup{(7.1.3)},
+  \label{example:7.1.2} Let $f(x)=\sin x$. From \textup{(7.1.3)},
   \[
     f(x)=\sum_{n=0}^{\infty}(-1)^{n}\frac{x^{2n+1}}{(2n+1)!}.
   \]
@@ -6843,7 +6798,7 @@ Hence, $R=1/2$.
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:7.1.3} \rm Rewrite the following power series from \textup{(7.1.7)} and
+  \label{example:7.1.3} Rewrite the following power series from \textup{(7.1.7)} and
   \textup{(7.1.8)} so that the general term in each is a constant multiple of $(x-x_{0})^{n}$:
   \[
     \mbox{\bf (a)}\; \sum_{n=2}^{\infty}n(n-1)a_{n}(x-x_{0})^{n-2}\quad\mbox{\bf (b)}\; \sum_{n=k}^{\infty}n(n-1)\cdots(n-k+1)a_{n}(x-x_{0})^{n-k}.
@@ -6865,7 +6820,7 @@ of summation yields
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:7.1.4} \rm Given that
+  \label{example:7.1.4} Given that
   \[
     f(x)=\sum_{n=0}^{\infty}a_{n}x^{n},
   \]
@@ -6896,7 +6851,7 @@ include zero terms at the beginning of a series.)
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:7.1.5} \rm Find the Maclaurin series for $\cosh x$ as a linear combination of the
+  \label{example:7.1.5} Find the Maclaurin series for $\cosh x$ as a linear combination of the
   Maclaurin series for $e^{x}$ and $e^{-x}$.
 \end{example}
 \setcounter{equation}{11}
@@ -6932,7 +6887,7 @@ Maclaurin series for $e^{x}$ and $e^{-x}$.
 \setcounter{example}{5}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:7.1.6} \rm Suppose
+  \label{example:7.1.6} Suppose
   \[
     y=\sum_{n=0}^{\infty}a_{n}x^{n}
   \]
@@ -6994,7 +6949,7 @@ satisfies \eqref{eq:7.1.13} on $I$, then \eqref{eq:7.1.18} holds.
 \setcounter{example}{6}
 \setcounter{equation}{18}
 \begin{example}
-  \label{example:7.1.7} \rm Suppose
+  \label{example:7.1.7} Suppose
   \[
     y=\sum_{n=0}^{\infty}a_{n}(x-1)^{n}
   \]
@@ -7052,7 +7007,7 @@ since the summation in \eqref{eq:7.1.22} begins with $n=1$, while those in \eqre
 \setcounter{example}{0}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:7.2.1}\rm Let $x_{0}$ be an arbitrary real number. Find the power series in
+  \label{example:7.2.1} Let $x_{0}$ be an arbitrary real number. Find the power series in
   $x-x_{0}$ for the general solution of
   \begin{equation}
     \label{eq:7.2.9}y''+y=0.
@@ -7138,7 +7093,7 @@ which should look familiar. \bbox
 \setcounter{example}{1}
 \setcounter{equation}{16}
 \begin{example}
-  \label{example:7.2.2}\rm Find the power series in $x$ for the general solution of
+  \label{example:7.2.2} Find the power series in $x$ for the general solution of
   \begin{equation}
     \label{eq:7.2.17}(1+2x^{2})y''+6xy'+2y=0.
   \end{equation}
@@ -7219,7 +7174,7 @@ and $a_{1}$.
 \setcounter{example}{2}
 \setcounter{equation}{27}
 \begin{example}
-  \label{example:7.2.3}\rm Find the power series in $x-1$ for the general solution of
+  \label{example:7.2.3} Find the power series in $x-1$ for the general solution of
   \begin{equation}
     \label{eq:7.2.28}(2+4x-2x^{2})y''-12(x-1)y'-12y=0.
   \end{equation}
@@ -7265,7 +7220,7 @@ which implies that the power series in $x-1$ for the general solution of \eqref{
 \setcounter{example}{3}
 \setcounter{equation}{28}
 \begin{example}
-  \label{example:7.2.4}\rm Compute $a_{0}$, $a_{1}$, \dots, $a_{7}$ in the series solution
+  \label{example:7.2.4} Compute $a_{0}$, $a_{1}$, \dots, $a_{7}$ in the series solution
   $y=\sum_{n=0}^{\infty}a_{n}x^{n}$ of the initial value problem
   \begin{equation}
     \label{eq:7.2.29}(1+2x^{2})y''+10xy'+8y=0,\quad y(0)=2,\quad y'(0)=-3.
@@ -7312,7 +7267,7 @@ Therefore the solution of \eqref{eq:7.2.29} is
 \setcounter{example}{0}
 \setcounter{equation}{1}
 \begin{example}
-  \label{example:7.3.1} \rm Find the coefficients $a_{0}$, \dots, $a_{7}$ in the series solution
+  \label{example:7.3.1} Find the coefficients $a_{0}$, \dots, $a_{7}$ in the series solution
   $y=\sum^{\infty}_{n=0}a_{n}x^{n}$ of the initial value problem
   \begin{equation}
     \label{eq:7.3.2}(1+x+2x^{2})y''+(1+7x)y'+2y=0,\quad y(0)=-1,\quad y'(0)=-2.
@@ -7368,7 +7323,7 @@ $(-1/\sqrt{2},1/\sqrt{2})$.
 \setcounter{example}{1}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:7.3.2} \rm Find the coefficients $a_{0}$, \dots, $a_{5}$ in the series solution
+  \label{example:7.3.2} Find the coefficients $a_{0}$, \dots, $a_{5}$ in the series solution
   \[
     y=\sum^{\infty}_{n=0}a_{n}(x+1)^{n}
   \]
@@ -7430,7 +7385,7 @@ interval of convergence of the power series solution.
 \setcounter{example}{2}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:7.3.3} \rm Find the coefficients $a_{0}$, \dots, $a_{5}$ in the series solution
+  \label{example:7.3.3} Find the coefficients $a_{0}$, \dots, $a_{5}$ in the series solution
   $y=\sum^{\infty}_{n=0}a_{n}x^{n}$ of the initial value problem
   \begin{equation}
     \label{eq:7.3.7}y''+3xy'+(4+2x^{2})y=0,\quad y(0)=2,\quad y'(0)=-3.
@@ -7487,7 +7442,7 @@ interval of convergence of the power series solution.
 \setcounter{example}{0}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:7.4.1} \rm Bessel's equation,
+  \label{example:7.4.1} Bessel's equation,
   \begin{equation}
     \label{eq:7.4.4}x^{2}y''+xy'+(x^{2}-\nu^{2})y=0,
   \end{equation}
@@ -7499,7 +7454,7 @@ interval of convergence of the power series solution.
 \setcounter{example}{1}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:7.4.2} \rm Legendre's equation,
+  \label{example:7.4.2} Legendre's equation,
   \begin{equation}
     \label{eq:7.4.5}(1-x^{2})y''-2xy'+\alpha(\alpha+1)y=0,
   \end{equation}
@@ -7515,7 +7470,7 @@ interval of convergence of the power series solution.
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:7.4.3} \rm The equation
+  \label{example:7.4.3} The equation
   \[
     x^{3}y''+xy'+y=0
   \]
@@ -7525,7 +7480,7 @@ interval of convergence of the power series solution.
 \setcounter{example}{3}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:7.4.4} \rm Find the general solution of
+  \label{example:7.4.4} Find the general solution of
   \begin{equation}
     \label{eq:7.4.8}x^{2}y''-xy'-8y=0
   \end{equation}
@@ -7546,7 +7501,7 @@ its general solution on $(0,\infty)$ is
 \setcounter{example}{4}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:7.4.5} \rm Find the general solution of
+  \label{example:7.4.5} Find the general solution of
   \begin{equation}
     \label{eq:7.4.9}6x^{2}y''+5xy'-y=0
   \end{equation}
@@ -7566,7 +7521,7 @@ Therefore the general solution of \eqref{eq:7.4.9} on $(0,\infty)$ is
 \setcounter{example}{5}
 \setcounter{equation}{14}
 \begin{example}
-  \label{example:7.4.6} \rm Find the general solution of
+  \label{example:7.4.6} Find the general solution of
   \begin{equation}
     \label{eq:7.4.15}x^{2}y''-5xy'+9y=0
   \end{equation}
@@ -7586,7 +7541,7 @@ Therefore the general solution of \eqref{eq:7.4.15} on $(0,\infty)$ is
 \setcounter{example}{6}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:7.4.7} \rm Find the general solution of
+  \label{example:7.4.7} Find the general solution of
   \begin{equation}
     \label{eq:7.4.16}x^{2}y''+3xy'+2y=0
   \end{equation}
@@ -7611,7 +7566,7 @@ $(0,\infty)$ is
 \setcounter{example}{0}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:7.5.1}\rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.5.1} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.5.16}2x^{2}(1+x+x^{2})y''+x(9+11x+11x^{2})y'+(6+10x+7x^{2})y=0.
   \end{equation}
@@ -7671,7 +7626,7 @@ Calculating with \eqref{eq:7.5.18} and \eqref{eq:7.5.19} and substituting the re
 \setcounter{example}{1}
 \setcounter{equation}{20}
 \begin{example}
-  \label{example:7.5.2}\rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.5.2} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.5.21}x^{2}(3+x)y''+5x(1+x)y'-(1-4x)y=0.
   \end{equation}
@@ -7740,7 +7695,7 @@ solutions. \bbox
 \setcounter{example}{2}
 \setcounter{equation}{24}
 \begin{example}
-  \label{example:7.5.3}\rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.5.3} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.5.25}x^{2}(2-x^{2})y''-x(3+4x^{2})y'+(2-2x^{2})y=0.
   \end{equation}
@@ -7811,7 +7766,7 @@ solutions.
 \setcounter{example}{0}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:7.6.1} \rm Find a fundamental set of solutions of
+  \label{example:7.6.1} Find a fundamental set of solutions of
   \begin{equation}
     \label{eq:7.6.9}x^{2}(1-2x+x^{2})y''-x(3+x)y'+(4+x)y=0.
   \end{equation}
@@ -7893,7 +7848,7 @@ and
 \setcounter{example}{1}
 \setcounter{equation}{14}
 \begin{example}
-  \label{example:7.6.2} \rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.6.2} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.6.15}2x^{2}(2+x)y''+5x^{2}y'+(1+x)y=0.
   \end{equation}
@@ -7983,7 +7938,7 @@ Therefore, from \eqref{eq:7.6.17},
 \setcounter{example}{2}
 \setcounter{equation}{20}
 \begin{example}
-  \label{example:7.6.3} \rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.6.3} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.6.21}x^{2}(2-x^{2})y''-2x(1+2x^{2})y'+(2-2x^{2})y=0.
   \end{equation}
@@ -8069,7 +8024,7 @@ Substituting this into \eqref{eq:7.6.23} yields
 \setcounter{example}{3}
 \setcounter{equation}{26}
 \begin{example}
-  \label{example:7.6.4} \rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.6.4} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.6.27}x^{2}y''-x(5-x)y'+(9-4x)y=0.
   \end{equation}
@@ -8178,7 +8133,7 @@ Substituting this and \eqref{eq:7.6.32} into \eqref{eq:7.6.29} yields
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:7.7.1} \rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.7.1} Find a fundamental set of Frobenius solutions of
   \[
     2x^{2}(2+x)y''-x(4-7x)y'-(5-3x)y=0.
   \]
@@ -8279,7 +8234,7 @@ Substituting this into \eqref{eq:7.7.16} yields
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:7.7.2} \rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.7.2} Find a fundamental set of Frobenius solutions of
   \[
     x^{2}(1-2x)y''+x(8-9x)y'+(6-3x)y=0.
   \]
@@ -8357,7 +8312,7 @@ Therefore \eqref{eq:7.7.19} reduces to
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:7.7.3} \rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.7.3} Find a fundamental set of Frobenius solutions of
   \[
     x^{2}(1+x^{2})y''+x(3+10x^{2})y'-(15-14x^{2})y=0.
   \]
@@ -8458,7 +8413,7 @@ Substituting this into \eqref{eq:7.7.29} yields
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:7.7.4} \rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.7.4} Find a fundamental set of Frobenius solutions of
   \[
     x^{2}(1-2x^{2})y''+x(7-13x^{2})y'-14x^{2}y=0.
   \]
@@ -8531,7 +8486,7 @@ reduces to
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:8.1.1}\rm Find the Laplace transform of $f(t)=1$.
+  \label{example:8.1.1} Find the Laplace transform of $f(t)=1$.
 \end{example}
 \setcounter{equation}{2}
 \begin{examplesolution}
@@ -8568,14 +8523,12 @@ or as the transform pair
   1\leftrightarrow\frac{1}{s},\quad s>0.
 \]
 
-\relax
 \remark{ It is convenient to combine the steps of integrating from $0$ to $T$ and letting $T\to\infty$. Therefore, instead of writing \eqref{eq:8.1.3} and \eqref{eq:8.1.4} as separate steps we write \[\int_{0}^{\infty}e^{-st}dt=-\frac{1}{s}e^{-st}\Big|_{0}^{\infty}= \left\{\begin{array}{rr}\dst\frac{1}{s},&s>0,\\\infty,&s< 0.\end{array}\right.\] We'll follow this practice throughout this chapter.}
-\color{black}
 \end{examplesolution}
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:8.1.2}\rm Find the Laplace transform of $f(t)=t$.
+  \label{example:8.1.2} Find the Laplace transform of $f(t)=t$.
 \end{example}
 \setcounter{equation}{4}
 \begin{examplesolution}
@@ -8611,7 +8564,7 @@ or as the transform pair
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:8.1.3}\rm Find the Laplace transform of $f(t)=e^{at}$, where $a$ is a constant.
+  \label{example:8.1.3} Find the Laplace transform of $f(t)=e^{at}$, where $a$ is a constant.
 \end{example}
 \begin{examplesolution}
 \solution From \textup{(8.1.2)} with $f(t)=e^{at}$,
@@ -8638,7 +8591,7 @@ This can also be written as
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:8.1.4}\rm Find the Laplace transforms of $f(t)=\sin\omega t$ and
+  \label{example:8.1.4} Find the Laplace transforms of $f(t)=\sin\omega t$ and
   $g(t)=\cos\omega t$, where $\omega$ is a constant.
 \end{example}
 \setcounter{equation}{5}
@@ -8683,7 +8636,7 @@ This and \eqref{eq:8.1.8} imply that
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:8.1.5}\rm Use the table of Laplace transforms to find ${\cal L}(t^{3}e^{4t})$.
+  \label{example:8.1.5} Use the table of Laplace transforms to find ${\cal L}(t^{3}e^{4t})$.
 \end{example}
 \begin{examplesolution}
 \solution The table includes the transform pair
@@ -8698,7 +8651,7 @@ Setting $n=3$ and $a=4$ here yields
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:8.1.6}\rm Use Theorem~8.1.2 and the known Laplace transform
+  \label{example:8.1.6} Use Theorem~8.1.2 and the known Laplace transform
   \[
     {\cal L}(e^{at})=\frac{1}{s-a}
   \]
@@ -8728,7 +8681,7 @@ are defined for $s>|b|$. Simplifying the last expression in \eqref{eq:8.1.9} yie
 
 \setcounter{example}{6}
 \begin{example}
-  \label{example:8.1.7}\rm Use Theorem~8.1.3 and the known Laplace transforms of $1$,
+  \label{example:8.1.7} Use Theorem~8.1.3 and the known Laplace transforms of $1$,
   $t$, $\cos\omega t$, and $\sin\omega t$ to find
   \[
     {\cal L}(e^{at}),\quad{\cal L}(te^{at}),\quad{\cal L}(e^{\lambda t}\sin \omega t),\mbox{and }{\cal L}(e^{\lambda t}\cos\omega t).
@@ -8755,7 +8708,7 @@ transform pairs listed on the right are obtained by applying Theorem~8.1.3.
 
 \setcounter{example}{7}
 \begin{example}
-  \label{example:8.1.8}\rm If $f$ is bounded on some interval $[t_{0},\infty)$, say
+  \label{example:8.1.8} If $f$ is bounded on some interval $[t_{0},\infty)$, say
   \[
     |f(t)|\le M,\quad t\ge t_{0},
   \]
@@ -8767,7 +8720,7 @@ transform pairs listed on the right are obtained by applying Theorem~8.1.3.
 
 \setcounter{example}{8}
 \begin{example}
-  \label{example:8.1.9}\rm It can be shown that if $\lim_{t\to\infty}e^{-s_{0}t}f(t)$ exists and is
+  \label{example:8.1.9} It can be shown that if $\lim_{t\to\infty}e^{-s_{0}t}f(t)$ exists and is
   finite then $f$ is of exponential order $s_{0}$ (Exercise~8.1.9). If $\alpha$ is any
   real number and $s_{0}>0$ then $f(t)=t^{\alpha}$ is of exponential order $s_{0}$, since
   \[
@@ -8782,7 +8735,7 @@ transform pairs listed on the right are obtained by applying Theorem~8.1.3.
 
 \setcounter{example}{9}
 \begin{example}
-  \label{example:8.1.10}\rm Find the Laplace transform of the piecewise continuous function
+  \label{example:8.1.10} Find the Laplace transform of the piecewise continuous function
   \[
     f(t)=\left\{
     \begin{array}{cl}
@@ -8825,7 +8778,7 @@ and therefore $f$ is of exponential order $s_{0}=-1$.
 
 \setcounter{example}{10}
 \begin{example}
-  \label{example:8.1.11}\rm We stated earlier that
+  \label{example:8.1.11} We stated earlier that
   \[
     \int_{0}^{\infty}e^{-st}e^{t^{2}}dt=\infty
   \]
@@ -8848,7 +8801,7 @@ and therefore $f$ is of exponential order $s_{0}=-1$.
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:8.2.1}\rm Use the table of Laplace transforms to find
+  \label{example:8.2.1} Use the table of Laplace transforms to find
   \[
     \mbox{\part{a}
     }{\cal L}^{-1}\left(\frac{1}{s^{2}-1}\right) \mbox{\quad and \quad \part{b} }{\cal L}^{-1}\left(\frac{s}{s^{2}+9}\right).
@@ -8876,7 +8829,7 @@ shows that
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:8.2.2}\rm Find
+  \label{example:8.2.2} Find
   \[
     {\cal L}^{-1}\left(\frac{8}{s+5}+\frac{7}{s^{2}+3}\right).
   \]
@@ -8896,7 +8849,7 @@ Theorem~8.2.1 with $a=-5$ and $\omega=\sqrt{3}$ yields
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:8.2.3}\rm Find
+  \label{example:8.2.3} Find
   \[
     {\cal L}^{-1}\left(\frac{3s+8}{s^{2}+2s+5}\right).
   \]
@@ -8921,7 +8874,7 @@ and write
 \setcounter{example}{3}
 \setcounter{equation}{0}
 \begin{example}
-  \label{example:8.2.4}\rm Find the inverse Laplace transform of
+  \label{example:8.2.4} Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.1}F(s)=\frac{3s+2}{s^{2}-3s+2}.
   \end{equation}
@@ -8976,7 +8929,7 @@ wrote them only to justify the shortcut procedure indicated in \eqref{eq:8.2.4} 
 \setcounter{example}{4}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:8.2.5}\rm Find the inverse Laplace transform of
+  \label{example:8.2.5} Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.7}F(s)=\frac{6+(s+1)(s^{2}-5s+11)}{s(s-1)(s-2)(s+1)}.
   \end{equation}
@@ -9013,16 +8966,14 @@ and
                    & = & \frac{17}{2}-10e^{t}+\frac{7}{2}e^{2t}-e^{-t}.
 \end{eqnarray*}
 
-\relax
 \remark{We didn't ``multiply out'' the numerator in \eqref{eq:8.2.7} before computing the
 coefficients in \eqref{eq:8.2.8}, since it wouldn't simplify the computations.}
-\color{black}
 \end{examplesolution}
 
 \setcounter{example}{5}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:8.2.6}\rm Find the inverse Laplace transform of
+  \label{example:8.2.6} Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.9}F(s)=\frac{8-(s+2)(4s+10)}{(s+1)(s+2)^{2}}.
   \end{equation}
@@ -9061,7 +9012,7 @@ and
 
 \setcounter{example}{6}
 \begin{example}
-  \label{example:8.2.7}\rm Find the inverse Laplace transform of
+  \label{example:8.2.7} Find the inverse Laplace transform of
   \[
     F(s)=\frac{s^{2}-5s+7}{(s+2)^{3}}.
   \]
@@ -9091,7 +9042,7 @@ and
 \setcounter{example}{7}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:8.2.8}\rm %\exampleinverse
+  \label{example:8.2.8} %\exampleinverse
   Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.13}F(s)=\frac{1-s(5+3s)}{s\left[(s+1)^{2}+1\right]}.
@@ -9151,7 +9102,7 @@ Therefore
 \setcounter{example}{8}
 \setcounter{equation}{16}
 \begin{example}
-  \label{example:8.2.9}\rm Find the inverse Laplace transform of
+  \label{example:8.2.9} Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.17}F(s)=\frac{8+3s}{(s^{2}+1)(s^{2}+4)}.
   \end{equation}
@@ -9191,7 +9142,7 @@ Therefore
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:8.3.1}\rm In Example~\ref{example:8.1.4} we saw that
+  \label{example:8.3.1} In Example~\ref{example:8.1.4} we saw that
   \[
     {\cal L}(\cos\omega t)=\frac{s}{s^{2}+\omega^{2}}.
   \]
@@ -9209,7 +9160,7 @@ Therefore
 \setcounter{example}{1}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:8.3.2}\rm Use the Laplace transform to solve the initial value problem
+  \label{example:8.3.2} Use the Laplace transform to solve the initial value problem
   \begin{equation}
     \label{eq:8.3.6}y''-6y'+5y=3e^{2t},\quad y(0)=2,\quad y'(0)=3.
   \end{equation}
@@ -9264,7 +9215,7 @@ as the solution of \eqref{eq:8.3.6}.\bbox
 \setcounter{example}{2}
 \setcounter{equation}{13}
 \begin{example}
-  \label{example:8.3.3}\rm Use the Laplace transform to solve the initial value problem
+  \label{example:8.3.3} Use the Laplace transform to solve the initial value problem
   \begin{equation}
     \label{eq:8.3.14}2y''+3y'+y=8e^{-2t},\quad y(0)=-4,\;y'(0)=2.
   \end{equation}
@@ -9300,7 +9251,7 @@ so the solution of \eqref{eq:8.3.14} is
 \setcounter{example}{3}
 \setcounter{equation}{14}
 \begin{example}
-  \label{example:8.3.4}\rm Solve the initial value problem
+  \label{example:8.3.4} Solve the initial value problem
   \begin{equation}
     \label{eq:8.3.15}y''+2y'+2y=1,\quad y(0)=-3,\;y'(0)=1.
   \end{equation}
@@ -9336,7 +9287,7 @@ In Example~\ref{example:8.2.8} we found the inverse transform of this function t
 \setcounter{example}{0}
 \setcounter{equation}{0}
 \begin{example}
-  \label{example:8.4.1}\rm Use the table of Laplace transforms to find the Laplace transform of
+  \label{example:8.4.1} Use the table of Laplace transforms to find the Laplace transform of
   \begin{equation}
     \label{eq:8.4.1}f(t)=\left\{
     \begin{array}{cl}
@@ -9392,7 +9343,7 @@ Now we can use the table of Laplace transforms to find that
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:8.4.2}\rm Find
+  \label{example:8.4.2} Find
   \[
     {\cal L}\left(u(t-1)(t^{2}+1)\right).
   \]
@@ -9414,7 +9365,7 @@ Theorem~8.4.1 implies that
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:8.4.3}\rm Use Theorem~8.4.1 to find the Laplace transform of the
+  \label{example:8.4.3} Use Theorem~8.4.1 to find the Laplace transform of the
   function
   \[
     f(t)=\left\{
@@ -9442,7 +9393,7 @@ which is the result obtained in Example~\ref{example:8.4.1}.\bbox
 \setcounter{example}{3}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:8.4.4}\rm Find the Laplace transform of
+  \label{example:8.4.4} Find the Laplace transform of
   \begin{equation}
     \label{eq:8.4.7}f(t)=\left\{
     \begin{array}{cl}
@@ -9475,7 +9426,7 @@ Now Theorem~8.4.1 implies that
 \setcounter{example}{4}
 \setcounter{equation}{9}
 \begin{example}
-  \label{example:8.4.5}\rm Find the Laplace transform of
+  \label{example:8.4.5} Find the Laplace transform of
   \begin{equation}
     \label{eq:8.4.10}f(t)=\left\{
     \begin{array}{cl}
@@ -9517,7 +9468,7 @@ we see from \eqref{eq:8.4.11} that
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:8.4.6}\rm Use \textup{(8.4.12)} to find
+  \label{example:8.4.6} Use \textup{(8.4.12)} to find
   \[
     {\cal L}^{-1}\left(\frac{e^{-2s}}{s^{2}}\right).
   \]
@@ -9532,7 +9483,7 @@ we see from \eqref{eq:8.4.11} that
 
 \setcounter{example}{6}
 \begin{example}
-  \label{example:8.4.7}\rm Find the inverse Laplace transform $h$ of
+  \label{example:8.4.7} Find the inverse Laplace transform $h$ of
   \[
     H(s)=\frac{1}{s^{2}}-e^{-s}\left(\frac{1}{s^{2}}+\frac{2}{s}\right)+ e^{-4s}\left(\frac{4}{s^{3}}+\frac{1}{s}\right),
   \]
@@ -9566,7 +9517,7 @@ which can also be written as
 
 \setcounter{example}{7}
 \begin{example}
-  \label{example:8.4.8}\rm Find the inverse transform of
+  \label{example:8.4.8} Find the inverse transform of
   \[
     H(s)=\frac{2s}{s^{2}+4}-e^{-\frac{\pi}{2}s}\frac{3s+1}{s^{2}+9}+e^{-\pi s}\frac{s+1}{s^{2}+6s+10}.
   \]
@@ -9607,7 +9558,6 @@ Using the trigonometric identities \textup{(8.4.8)} and \textup{(8.4.9)}, we can
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig080405}
   \caption{The piecewise continuous function \eqref{eq:8.4.13}}
   \label{figure:8.4.5}
@@ -9621,7 +9571,7 @@ Using the trigonometric identities \textup{(8.4.8)} and \textup{(8.4.9)}, we can
 \setcounter{example}{0}
 \setcounter{equation}{2}
 \begin{example}
-  \label{example:8.5.1}\rm Solve the initial value problem
+  \label{example:8.5.1} Solve the initial value problem
   \begin{equation}
     \label{eq:8.5.3}y''+y=f(t), \quad y(0)=2,\;y'(0)=-1,
   \end{equation}
@@ -9665,7 +9615,6 @@ Hence, the solution of \eqref{eq:8.5.3} is
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig080501}
   \caption{Graph of \eqref{eq:8.5.4}}
   \label{figure:8.5.1}
@@ -9675,7 +9624,7 @@ Hence, the solution of \eqref{eq:8.5.3} is
 \setcounter{example}{1}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:8.5.2}\rm \space Use the Laplace transform to solve the initial value problem
+  \label{example:8.5.2} \space Use the Laplace transform to solve the initial value problem
   \begin{equation}
     \label{eq:8.5.5}y''+y=f(t),\quad y(0)=2,\;y'(0)=-1,
   \end{equation}
@@ -9753,7 +9702,7 @@ which is the result obtained in Example~\ref{example:8.5.1}.
 \setcounter{example}{2}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:8.5.3}\rm \space Solve the initial value problem
+  \label{example:8.5.3} \space Solve the initial value problem
   \begin{equation}
     \label{eq:8.5.8}y''-y=f(t),\quad y(0)=-1,\;y'(0)=2,
   \end{equation}
@@ -9813,7 +9762,7 @@ and left at $t_{1}=1$.
 \setcounter{example}{3}
 \setcounter{equation}{11}
 \begin{example}
-  \label{example:8.5.4}\rm Solve the initial value problem
+  \label{example:8.5.4} Solve the initial value problem
   \begin{equation}
     \label{eq:8.5.12}y''+y=f(t),\quad y(0)=0,\;y'(0)=0,
   \end{equation}
@@ -9897,7 +9846,6 @@ and left at $t_{1}=\pi/4$ and $t_{2}=\pi$ (Figure~\ref{figure:8.5.2}).
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig080502}
   \caption{Graph of \eqref{eq:8.5.16}}
   \label{figure:8.5.2}
@@ -9910,7 +9858,7 @@ and left at $t_{1}=\pi/4$ and $t_{2}=\pi$ (Figure~\ref{figure:8.5.2}).
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:8.6.1}\rm Let
+  \label{example:8.6.1} Let
   \[
     f(t)=e^{at}\mbox{\quad and \quad}g(t)=e^{bt}\qquad(a\ne b).
   \]
@@ -9940,7 +9888,7 @@ it follows that
 \setcounter{example}{1}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:8.6.2}\rm Find a formula for the solution of the initial value problem
+  \label{example:8.6.2} Find a formula for the solution of the initial value problem
   \begin{equation}
     \label{eq:8.6.7}y''-2y'+y=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1}.
   \end{equation}
@@ -9976,7 +9924,7 @@ Therefore the solution of \eqref{eq:8.6.7} is
 \setcounter{example}{2}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:8.6.3}\rm Find a formula for the solution of the initial value problem
+  \label{example:8.6.3} Find a formula for the solution of the initial value problem
   \begin{equation}
     \label{eq:8.6.8}y''+4y=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1}.
   \end{equation}
@@ -10011,7 +9959,7 @@ Therefore the solution of \eqref{eq:8.6.8} is
 \setcounter{example}{3}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:8.6.4}\rm Find a formula for the solution of the initial value problem
+  \label{example:8.6.4} Find a formula for the solution of the initial value problem
   \begin{equation}
     \label{eq:8.6.9}y''+2y'+2y=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1}.
   \end{equation}
@@ -10047,7 +9995,7 @@ Therefore the solution of \eqref{eq:8.6.9} is
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:8.6.5}\rm Evaluate the convolution integral
+  \label{example:8.6.5} Evaluate the convolution integral
   \[
     h(t)=\int_{0}^{t}(t-\tau)^{5}\tau^{7}d\tau.
   \]
@@ -10075,7 +10023,7 @@ Hence,
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:8.6.6}\rm Use the convolution theorem and a partial fraction expansion to evaluate
+  \label{example:8.6.6} Use the convolution theorem and a partial fraction expansion to evaluate
   the convolution integral
   \[
     h(t)=\int_{0}^{t}\sin a(t-\tau)\cos b\tau\,d\tau\quad(|a|\ne|b|).
@@ -10103,7 +10051,7 @@ Therefore
 \setcounter{example}{6}
 \setcounter{equation}{11}
 \begin{example}
-  \label{example:8.6.7}\rm Solve the integral equation
+  \label{example:8.6.7} Solve the integral equation
   \begin{equation}
     \label{eq:8.6.12}y(t)=1+2\int_{0}^{t}e^{-2(t-\tau)}y(\tau)\,d\tau.
   \end{equation}
@@ -10130,7 +10078,7 @@ Hence,
 \setcounter{example}{0}
 \setcounter{equation}{14}
 \begin{example}
-  \label{example:8.7.1} \rm Find the solution of the initial value problem
+  \label{example:8.7.1} Find the solution of the initial value problem
   \begin{equation}
     \label{eq:8.7.15}y''-2y'+y=\delta(t-t_{0}),\quad y(0)=0,\quad y'(0)=0,
   \end{equation}
@@ -10157,7 +10105,6 @@ The graph of $y=u(t-t_{0})(t-t_{0})e^{t-t_{0}}$ is shown in Figure~\ref{figure:8
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[ width=5.67in, height=3.66in, keepaspectratio]{fig080703}
   \caption{$y=u(t-t_{0})(t-t_{0})e^{t-t_{0}}$}
   \label{figure:8.7.3}
@@ -10167,7 +10114,7 @@ The graph of $y=u(t-t_{0})(t-t_{0})e^{t-t_{0}}$ is shown in Figure~\ref{figure:8
 \setcounter{example}{1}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:8.7.2} \rm Solve the initial value problem
+  \label{example:8.7.2} Solve the initial value problem
   \begin{equation}
     \label{eq:8.7.16}y''+6y'+5y=3e^{-2t}+2\delta(t-1),\quad y(0)=-3,\quad y'(0)=2.
   \end{equation}
@@ -10197,7 +10144,6 @@ the solution of \eqref{eq:8.7.16} is
 (Figure~\ref{figure:8.7.4})\bbox.
 
 \begin{figure}[H]
-  \relax
   \begin{minipage}[b]{0.5\linewidth}
     \centering
     \scalebox{.65}{
@@ -10218,7 +10164,7 @@ the solution of \eqref{eq:8.7.16} is
 \setcounter{example}{2}
 \setcounter{equation}{17}
 \begin{example}
-  \label{example:8.7.3} \rm Solve the initial value problem
+  \label{example:8.7.3} Solve the initial value problem
   \begin{equation}
     \label{eq:8.7.18}y''+y=1+2\delta(t-\pi)-3\delta(t-2\pi),\quad y(0)=-1,\;y'(0)=2.
   \end{equation}
@@ -10263,7 +10209,7 @@ or
 \setcounter{example}{0}
 \setcounter{equation}{4}
 \begin{example}
-  \label{example:9.1.1}\rm The equation
+  \label{example:9.1.1} The equation
   \begin{equation}
     \label{eq:9.1.5}x^{3}y'''-x^{2}y''-2xy'+6y=0
   \end{equation}
@@ -10348,7 +10294,7 @@ $(-\infty,0)$.
 \setcounter{example}{1}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:9.1.2}\rm The equation
+  \label{example:9.1.2} The equation
   \begin{equation}
     \label{eq:9.1.9}y^{(4)}+y'''-7y''-y'+6y=0
   \end{equation}
@@ -10400,7 +10346,7 @@ is the general solution of \eqref{eq:9.1.9}.
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:9.1.3} \rm In Example~\ref{example:9.1.1} we saw that the solutions $y_{1}=x^{2}$,
+  \label{example:9.1.3} In Example~\ref{example:9.1.1} we saw that the solutions $y_{1}=x^{2}$,
   $y_{2}=x^{3}$, and $y_{3}=1/x$ of
   \[
     x^{3}y'''-x^{2}y''-2xy'+6y=0
@@ -10443,7 +10389,7 @@ Therefore $W(x)\ne0$ on $(-\infty,0)$ and $(0,\infty)$.
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:9.1.4} \rm In Example~\ref{example:9.1.2} we saw that the solutions $y_{1}=e^{x}$,
+  \label{example:9.1.4} In Example~\ref{example:9.1.2} we saw that the solutions $y_{1}=e^{x}$,
   $y_{2}=e^{-x}$, $y_{3}=e^{2x}$, and $y_{4}=e^{-3x}$ of
   \[
     y^{(4)}+y'''-7y''-y'+6y=0
@@ -10482,7 +10428,7 @@ from \eqref{eq:9.1.12}.
 \setcounter{example}{0}
 \setcounter{equation}{2}
 \begin{example}
-  \label{example:9.2.1} \rm \mbox{}
+  \label{example:9.2.1} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -10551,7 +10497,6 @@ The solution of this system is $c_{1}=4$, $c_{2}=-1$, $c_{3}=1$. Therefore the s
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig090201}
   \caption{$y=4e^{x}-e^{2x}+e^{3x}$}
   \label{figure:9.2.1}
@@ -10561,7 +10506,7 @@ The solution of this system is $c_{1}=4$, $c_{2}=-1$, $c_{3}=1$. Therefore the s
 \setcounter{example}{1}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:9.2.2} \rm Consider the polynomial
+  \label{example:9.2.2} Consider the polynomial
   \[
     p(r)=r^{3}-r^{2}+r-1
   \]
@@ -10624,7 +10569,7 @@ The solution of this system is $c_{1}=4$, $c_{2}=-1$, $c_{3}=1$. Therefore the s
 \setcounter{example}{2}
 \setcounter{equation}{9}
 \begin{example}
-  \label{example:9.2.3} \rm Use the result of Example~\ref{example:9.2.2} to find the general
+  \label{example:9.2.3} Use the result of Example~\ref{example:9.2.2} to find the general
   solution of
   \begin{equation}
     \label{eq:9.2.10}y'''-y''+y'-y=0.
@@ -10673,7 +10618,7 @@ is the general solution of \eqref{eq:9.2.10}.
 \setcounter{example}{3}
 \setcounter{equation}{10}
 \begin{example}
-  \label{example:9.2.4} \rm Find the general solution of
+  \label{example:9.2.4} Find the general solution of
   \begin{equation}
     \label{eq:9.2.11}y^{(4)}-16y=0.
   \end{equation}
@@ -10731,7 +10676,7 @@ is the general solution of \eqref{eq:9.2.11}.
 \setcounter{example}{4}
 \setcounter{equation}{17}
 \begin{example}
-  \label{example:9.2.5} \rm Find the general solution of
+  \label{example:9.2.5} Find the general solution of
   \begin{equation}
     \label{eq:9.2.18}y'''+3y''+3y'+y=0.
   \end{equation}
@@ -10754,7 +10699,7 @@ so Theorem~9.2.1 implies that the general solution of \eqref{eq:9.2.18} is
 \setcounter{example}{5}
 \setcounter{equation}{18}
 \begin{example}
-  \label{example:9.2.6} \rm Find the general solution of
+  \label{example:9.2.6} Find the general solution of
   \begin{equation}
     \label{eq:9.2.19}(D^{2}+4D+13)^{3}y=0.
   \end{equation}
@@ -10777,7 +10722,7 @@ so Theorem~9.2.2 implies that the general solution of \eqref{eq:9.2.19} is
 \setcounter{example}{6}
 \setcounter{equation}{19}
 \begin{example}
-  \label{example:9.2.7} \rm Find the general solution of
+  \label{example:9.2.7} Find the general solution of
   \begin{equation}
     \label{eq:9.2.20}y^{(4)}+4y'''+6y''+4y'=0.
   \end{equation}
@@ -10811,7 +10756,7 @@ respectively. Therefore the general solution of \eqref{eq:9.2.20} is
 \setcounter{example}{7}
 \setcounter{equation}{20}
 \begin{example}
-  \label{example:9.2.8} \rm Find a fundamental set of solutions of
+  \label{example:9.2.8} Find a fundamental set of solutions of
   \begin{equation}
     \label{eq:9.2.21}[(D+1)^{2}+1]^{2}(D-1)^{3}(D+1)D^{2}y=0.
   \end{equation}
@@ -10842,7 +10787,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
 \setcounter{example}{0}
 \setcounter{equation}{1}
 \begin{example}
-  \label{example:9.3.1} \rm Find a particular solution of
+  \label{example:9.3.1} Find a particular solution of
   \begin{equation}
     \label{eq:9.3.2}y'''+3y''+2y'-y=e^{x}(21+24x+28x^{2}+5x^{3}).
   \end{equation}
@@ -10905,7 +10850,6 @@ is a particular solution of \eqref{eq:9.3.2} (Figure~\ref{figure:9.3.1}).
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig090301}
   \caption{$y_{p}=e^{x}(1+2x-x^{2}+x^{3})$ }
   \label{figure:9.3.1}
@@ -10915,7 +10859,7 @@ is a particular solution of \eqref{eq:9.3.2} (Figure~\ref{figure:9.3.1}).
 \setcounter{example}{1}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:9.3.2} \rm Find a particular solution of
+  \label{example:9.3.2} Find a particular solution of
   \begin{equation}
     \label{eq:9.3.4}y^{(4)}-y'''-6y''+4y'+8y=e^{2x}(4+19x+6x^{2}).
   \end{equation}
@@ -10979,7 +10923,6 @@ is a particular solution of \eqref{eq:9.3.4}. (Figure~\ref{figure:9.3.2}).
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig090302}
   \caption{$y_{p}=\dst{\frac{x^{2}e^{2x}}{24}(-4+4x+x^{2})}$}
   \label{figure:9.3.2}
@@ -10989,7 +10932,7 @@ is a particular solution of \eqref{eq:9.3.4}. (Figure~\ref{figure:9.3.2}).
 \setcounter{example}{2}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:9.3.3} \rm Find a particular solution of
+  \label{example:9.3.3} Find a particular solution of
   \begin{equation}
     \label{eq:9.3.7}y'''+y''-4y'-4y=e^{x}[(5-5x)\cos x+(2+5x)\sin x].
   \end{equation}
@@ -11062,7 +11005,6 @@ is a particular solution of \eqref{eq:9.3.7} (Figure~\ref{figure:9.3.3}).
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig090303}
   \caption{$y_{p}=\dst{e^{x}u_{p}=-\frac{e^{x}}{2}\left[(2-x)\cos x+(1+x)\sin x\right]}$}
   \label{figure:9.3.3}
@@ -11072,7 +11014,7 @@ is a particular solution of \eqref{eq:9.3.7} (Figure~\ref{figure:9.3.3}).
 \setcounter{example}{3}
 \setcounter{equation}{9}
 \begin{example}
-  \label{example:9.3.4} \rm Find a particular solution of
+  \label{example:9.3.4} Find a particular solution of
   \begin{equation}
     \label{eq:9.3.10}y'''+4y''+6y'+4y= e^{-x}\left[(1-6x)\cos x-(3+2x)\sin x\right].
   \end{equation}
@@ -11140,7 +11082,6 @@ equations yields
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig090304}
   \caption{$\dst{y_{p}=-\frac{xe^{-x}}{2}\left[(3-2x)\cos x+(1+x)\sin x\right]}$}
   \label{figure:9.3.4}
@@ -11166,7 +11107,7 @@ is a particular solution of \eqref{eq:9.3.11}, so
 \setcounter{example}{0}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:9.4.1} \rm Find a particular solution of
+  \label{example:9.4.1} Find a particular solution of
   \begin{equation}
     \label{eq:9.4.8}xy'''-y''-xy'+y=8x^{2}e^{x},
   \end{equation}
@@ -11240,7 +11181,7 @@ Therefore the general solution of \eqref{eq:9.4.8} is
 \setcounter{example}{1}
 \setcounter{equation}{9}
 \begin{example}
-  \label{example:9.4.2} \rm Find a particular solution of
+  \label{example:9.4.2} Find a particular solution of
   \begin{equation}
     \label{eq:9.4.10}x^{4}y^{(4)}+6x^{3}y'''+2x^{2}y''-4xy'+4y=12x^{2},
   \end{equation}
@@ -11332,7 +11273,7 @@ is the general solution of \eqref{eq:9.4.10} on $(-\infty,0)$ and $(0,\infty)$.
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:10.1.1} \rm Tanks $T_{1}$ and $T_{2}$ contain 100 gallons and 300 gallons of salt
+  \label{example:10.1.1} Tanks $T_{1}$ and $T_{2}$ contain 100 gallons and 300 gallons of salt
   solutions, respectively. Salt solutions are simultaneously added to both tanks from external
   sources, pumped from each tank to the other, and drained from both tanks
   (Figure~10.1.1). A solution with $1$ pound of salt per gallon is pumped into $T_{1}$
@@ -11409,7 +11350,7 @@ order equations in two unknowns\/}, and write them together as
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:10.1.2} \rm A mass $m_{1}$ is suspended from a rigid support on a spring $S_{1}$
+  \label{example:10.1.2} A mass $m_{1}$ is suspended from a rigid support on a spring $S_{1}$
   and a second mass $m_{2}$ is suspended from the first on a spring $S_{2}$
   (Figure~\ref{figure:10.1.2}). The springs obey Hooke's law, with spring constants $k_{1}$ and
   $k_{2}$. Internal friction causes the springs to exert damping forces proportional to the rates of
@@ -11431,7 +11372,6 @@ equilibrium then
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig100102}
   \caption{}
   \label{figure:10.1.2}
@@ -11496,7 +11436,7 @@ Therefore we can rewrite \eqref{eq:10.1.11} and \eqref{eq:10.1.12} as
 \setcounter{example}{2}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:10.1.3} \rm Let ${\bf X}={\bf X}(t)=x(t)\,{\bf i}+y(t)\,{\bf j}+z(t)\,{\bf k}$ be
+  \label{example:10.1.3} Let ${\bf X}={\bf X}(t)=x(t)\,{\bf i}+y(t)\,{\bf j}+z(t)\,{\bf k}$ be
   the position vector at time $t$ of an object with mass $m$, relative to a rectangular coordinate
   system with origin at Earth's center (Figure~10.1.3). According to Newton's law of
   gravitation, Earth's gravitational force ${\bf F}={\bf F}(x,y,z)$ on the object is inversely
@@ -11537,7 +11477,7 @@ Therefore we can rewrite \eqref{eq:10.1.11} and \eqref{eq:10.1.12} as
 \setcounter{example}{3}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:10.1.4} \rm Rewrite the system
+  \label{example:10.1.4} Rewrite the system
   \begin{equation}
     \label{eq:10.1.16}
     \begin{array}{rcl}
@@ -11568,18 +11508,16 @@ Therefore $\{y_{1},y_{2},v_{1},v_{2}\}$ satisfies the $4\times4$ first order sys
   \end{array}
 \end{equation}
 
-\relax
 \remark{ The difference in form between \textup{(10.1.15)} and \eqref{eq:10.1.17}, due to the way in
 which the unknowns are {\relax\it denoted} in the two systems, isn't important;
 \eqref{eq:10.1.17} is a first order system, in that each equation in \eqref{eq:10.1.17} expresses
 the first derivative of one of the unknown functions in a way that does not involve derivatives of
 any of the other unknowns.}
-\color{black}
 \end{examplesolution}
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:10.1.5} \rm Rewrite the system
+  \label{example:10.1.5} Rewrite the system
   \[
     \begin{array}{ccc}
       x''  & = & f(t,x,x',y,y',y'') \\[1\jot]
@@ -11608,7 +11546,7 @@ These unknowns satisfy the system
 \setcounter{example}{5}
 \setcounter{equation}{17}
 \begin{example}
-  \label{example:10.1.6} \rm Rewrite the equation
+  \label{example:10.1.6} Rewrite the equation
   \begin{equation}
     \label{eq:10.1.18}y^{(4)}+4y'''+6y''+4y'+y=0
   \end{equation}
@@ -11634,7 +11572,7 @@ Therefore $\{y_{1},y_{2},y_{3},y_{4}\}$ satisfies the system
 
 \setcounter{example}{6}
 \begin{example}
-  \label{example:10.1.7} \rm Rewrite
+  \label{example:10.1.7} Rewrite
   \[
     x'''=f(t,x,x',x'')
   \]
@@ -11666,7 +11604,7 @@ Therefore $\{y_{1},y_{2},y_{3}\}$ satisfies the first order system
 \setcounter{example}{0}
 \setcounter{equation}{2}
 \begin{example}
-  \label{example:10.2.1} \rm \mbox{}
+  \label{example:10.2.1} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -11736,7 +11674,7 @@ is the solution of \eqref{eq:10.2.5}.
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:10.3.1} \rm Show that the vector functions
+  \label{example:10.3.1} Show that the vector functions
   \[
     {\bf y}_{1}=\left[
     \begin{array}{c}
@@ -11828,7 +11766,7 @@ Since this determinant is never zero, $c_{1}=c_{2}=c_{3}=0$. \bbox
 \setcounter{example}{1}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:10.3.2} \rm The vector functions
+  \label{example:10.3.2} The vector functions
   \[
     {\bf y}_{1}=\twocol{-e^{2t}}{2e^{2t}}\mbox{\quad and \quad}{\bf y}_{2}=\twocol{-e^{-t}}{\phantom{-}e^{-t}}
   \]
@@ -11957,7 +11895,7 @@ as the solution of \eqref{eq:10.3.8}.
 \setcounter{example}{0}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:10.4.1}\rm \mbox{}
+  \label{example:10.4.1} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -12127,7 +12065,7 @@ or, in terms of components,
 \setcounter{example}{1}
 \setcounter{equation}{11}
 \begin{example}
-  \label{example:10.4.2} \rm \mbox{}
+  \label{example:10.4.2} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -12369,7 +12307,7 @@ Solving this system yields $c_{1}=3$, $c_{2}=-2$, $c_{3}=1$. Hence, the solution
 \setcounter{example}{2}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:10.4.3}\rm Find the general solution of
+  \label{example:10.4.3} Find the general solution of
   \begin{equation}
     \label{eq:10.4.16}{\bf y}'=\left[
     \begin{array}{rrr}
@@ -12495,7 +12433,7 @@ solution of \eqref{eq:10.4.16} is
 \setcounter{example}{0}
 \setcounter{equation}{0}
 \begin{example}
-  \label{example:10.5.1}\rm \space Show that the system
+  \label{example:10.5.1} Show that the system
   \begin{equation}
     \label{eq:10.5.1}{\bf y}'=\twobytwo{11}{-25}4{-9}{\bf y}
   \end{equation}
@@ -12535,7 +12473,7 @@ eigenvectors. \bbox
 \setcounter{example}{1}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:10.5.2}\rm Use Theorem~10.5.1 to find the general solution of the
+  \label{example:10.5.2} Use Theorem~10.5.1 to find the general solution of the
   system
   \begin{equation}
     \label{eq:10.5.6}{\bf y}'=\twobytwo{11}{-25}4{-9}{\bf y}
@@ -12593,7 +12531,7 @@ multiple of ${\bf y}_{1}$ to the second solution ${\bf y}_{2}$ (Exercise~10.5.33
 \setcounter{example}{2}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:10.5.3}\rm Find the general solution of
+  \label{example:10.5.3} Find the general solution of
   \begin{equation}
     \label{eq:10.5.7}{\bf y}'=\threebythree34{-10}21{-2}22{-5}{\bf y}.
   \end{equation}
@@ -12725,7 +12663,7 @@ Therefore the general solution of \eqref{eq:10.5.7} is
 \setcounter{example}{3}
 \setcounter{equation}{10}
 \begin{example}
-  \label{example:10.5.4}\rm Use Theorem~10.5.2 to find the general solution of
+  \label{example:10.5.4} Use Theorem~10.5.2 to find the general solution of
   \begin{equation}
     \label{eq:10.5.11}{\bf y}'=\threebythree11113{-1}022{\bf y}.
   \end{equation}
@@ -12843,7 +12781,7 @@ linearly independent by Theorem~10.5.2, they form a fundamental set of solutions
 \setcounter{example}{4}
 \setcounter{equation}{14}
 \begin{example}
-  \label{example:10.5.5}\rm Use Theorem~10.5.3 to find the general solution of
+  \label{example:10.5.5} Use Theorem~10.5.3 to find the general solution of
   \begin{equation}
     \label{eq:10.5.15}{\bf y}'=\threebythree001{-1}11{-1}02{\bf y}.
   \end{equation}
@@ -12955,7 +12893,7 @@ linearly independent by Theorem~10.5.3, they form a fundamental set of solutions
 \setcounter{example}{0}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:10.6.1} \rm Find the general solution of
+  \label{example:10.6.1} Find the general solution of
   \begin{equation}
     \label{eq:10.6.6}{\bf y}'=\twobytwo4{-5}5{-2}{\bf y}.
   \end{equation}
@@ -13032,7 +12970,7 @@ which are linearly independent solutions of \eqref{eq:10.6.6}. The general solut
 \setcounter{example}{1}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:10.6.2} \rm Find the general solution of
+  \label{example:10.6.2} Find the general solution of
   \begin{equation}
     \label{eq:10.6.7}{\bf y}'=\twobytwo{-14}{39}{-6}{16}{\bf y}.
   \end{equation}
@@ -13109,7 +13047,7 @@ which are linearly independent solutions of \eqref{eq:10.6.7}. The general solut
 \setcounter{example}{2}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:10.6.3} \rm Find the general solution of
+  \label{example:10.6.3} Find the general solution of
   \begin{equation}
     \label{eq:10.6.8}{\bf y}'=\threebythree{-5}54{-8}76100{\bf y}.
   \end{equation}
@@ -13234,7 +13172,7 @@ The general solution of \eqref{eq:10.6.8} is
 \setcounter{example}{3}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:10.6.4} \rm Find the general solution of
+  \label{example:10.6.4} Find the general solution of
   \begin{equation}
     \label{eq:10.6.9}{\bf y}'=\threebythree1{-1}{-2}1321{-1}2{\bf y}.
   \end{equation}
@@ -13346,7 +13284,7 @@ The general solution of \eqref{eq:10.6.9} is
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:10.6.5} \rm In Example~\ref{example:10.6.1} we found the eigenvector
+  \label{example:10.6.5} In Example~\ref{example:10.6.1} we found the eigenvector
   \[
     {\bf x}=\ctwocol{3+4i}5=\twocol35+i\twocol40
   \]
@@ -13375,7 +13313,7 @@ The general solution of \eqref{eq:10.6.9} is
 \setcounter{example}{0}
 \setcounter{equation}{2}
 \begin{example}
-  \label{example:10.7.1} \rm \mbox{}
+  \label{example:10.7.1} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -13530,7 +13468,7 @@ so our result is consistent with Example~\ref{example:10.2.1}. \bbox
 \setcounter{example}{1}
 \setcounter{equation}{5}
 \begin{example}
-  \label{example:10.7.2} \rm Find a particular solution of
+  \label{example:10.7.2} Find a particular solution of
   \begin{equation}
     \label{eq:10.7.6}{\bf y}'=\left[
     \begin{array}{cc}
@@ -13611,7 +13549,7 @@ is a particular solution of \eqref{eq:10.7.6}.
 \setcounter{example}{2}
 \setcounter{equation}{6}
 \begin{example}
-  \label{example:10.7.3} \rm Find a particular solution of
+  \label{example:10.7.3} Find a particular solution of
   \begin{equation}
     \label{eq:10.7.7}{\bf y}'=-\frac{2}{t^{2}}\left[
     \begin{array}{cc}
@@ -13692,7 +13630,7 @@ is a particular solution of \eqref{eq:10.7.7}.
 \setcounter{example}{3}
 \setcounter{equation}{7}
 \begin{example}
-  \label{example:10.7.4} \rm \mbox{}
+  \label{example:10.7.4} \mbox{}
   \newline
   \begin{alist}
     \item % (a)
@@ -13855,7 +13793,7 @@ where ${\bf c}$ is an arbitrary constant vector.
 \setcounter{example}{4}
 \setcounter{equation}{9}
 \begin{example}
-  \label{example:10.7.5} \rm Find a particular solution of
+  \label{example:10.7.5} Find a particular solution of
   \begin{equation}
     \label{eq:10.7.10}{\bf y}'=\frac{1}{2}\left[
     \begin{array}{ccc}
@@ -13962,7 +13900,7 @@ is a particular solution of \eqref{eq:10.7.10}.
 \setcounter{example}{0}
 \setcounter{equation}{2}
 \begin{example}[Problem 1]
-  \label{example:11.1.1} \rm Solve the eigenvalue problem
+  \label{example:11.1.1} Solve the eigenvalue problem
   \begin{equation}
     \label{eq:11.1.3}y''+\lambda y=0,\quad y(0)=0,\quad y(L)=0.
   \end{equation}
@@ -13986,7 +13924,7 @@ is a particular solution of \eqref{eq:10.7.10}.
 \setcounter{example}{1}
 \setcounter{equation}{3}
 \begin{example}[Problem 3]
-  \label{example:11.1.2} \rm Solve the eigenvalue problem
+  \label{example:11.1.2} Solve the eigenvalue problem
   \begin{equation}
     \label{eq:11.1.4}y''+\lambda y=0,\quad y(0)=0,\quad y'(L)=0.
   \end{equation}
@@ -14013,7 +13951,7 @@ is a particular solution of \eqref{eq:10.7.10}.
 \setcounter{example}{2}
 \setcounter{equation}{4}
 \begin{example}[Problem 5]
-  \label{example:11.1.3} \rm Solve the eigenvalue problem
+  \label{example:11.1.3} Solve the eigenvalue problem
   \begin{equation}
     \label{eq:11.1.5}y''+\lambda y=0,\quad y(-L)=y(L),\quad y'(-L)=y'(L).
   \end{equation}
@@ -14062,7 +14000,7 @@ is a particular solution of \eqref{eq:10.7.10}.
 \setcounter{example}{3}
 \setcounter{equation}{10}
 \begin{example}
-  \label{example:11.1.4} \rm Show that the eigenfunctions
+  \label{example:11.1.4} Show that the eigenfunctions
   \begin{equation}
     \label{eq:11.1.11}1,\,\cos\frac{\pi x}{L},\,\sin\frac{\pi x}{L}, \,\cos\frac{2\pi x}{L},\,\sin\frac{2\pi x}{L},\dots, \cos\frac{n\pi x}{L},\,\sin\frac{n\pi x}{L},\dots
   \end{equation}
@@ -14130,7 +14068,7 @@ because the integrand is an odd function and the limits are symmetric about $x=0
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:11.2.1} \rm Find the Fourier series of the piecewise smooth function
+  \label{example:11.2.1} Find the Fourier series of the piecewise smooth function
   \[
     f(x)= \left\{
     \begin{array}{rlr}
@@ -14195,7 +14133,6 @@ approximates $f(x)$ for $m=5$ (dotted curve), $m=10$ (dashed curve), and $m=15$ 
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig110202}
   \caption{}
   \label{figure:11.2.2}
@@ -14204,13 +14141,13 @@ approximates $f(x)$ for $m=5$ (dotted curve), $m=10$ (dashed curve), and $m=15$ 
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:11.2.2} \rm The functions $u(x)=\cos\omega x$ and $u(x)=x^{2}$ are even, while
+  \label{example:11.2.2} The functions $u(x)=\cos\omega x$ and $u(x)=x^{2}$ are even, while
   $v(x)=\sin\omega x$ and $v(x)=x^{3}$ are odd. The function $w(x)=e^{x}$ is neither even nor odd.
 \end{example}
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:11.2.3} \rm Find the Fourier series of $f(x)=x^{2}-x$ on $[-2,2]$, and determine
+  \label{example:11.2.3} Find the Fourier series of $f(x)=x^{2}-x$ on $[-2,2]$, and determine
   its sum for $-2\le x\le2$.
 \end{example}
 \setcounter{equation}{8}
@@ -14268,7 +14205,6 @@ approximates $f(x)$ for $m=5$ (dotted curve), $m=10$ (dashed curve), and $m=15$ 
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig110203}
   \caption{Approximation of $f(x)=x^{2}-x$ by partial sums of its Fourier series on $[-2,2]$}
   \label{figure:11.2.3}
@@ -14277,7 +14213,7 @@ approximates $f(x)$ for $m=5$ (dotted curve), $m=10$ (dashed curve), and $m=15$ 
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:11.2.4} \rm Find the Fourier series of $f(x)=x$ on $[-\pi,\pi]$, and determine its
+  \label{example:11.2.4} Find the Fourier series of $f(x)=x$ on $[-\pi,\pi]$, and determine its
   sum for $-\pi\le x\le\pi$.
 \end{example}
 \setcounter{figure}{3}
@@ -14312,7 +14248,6 @@ approximates $f(x)$ for $m=5$ (dotted curve), $m=10$ (dashed curve), and $m=15$ 
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig110204}
   \caption{Approximation of $f(x)=x$ by partial sums of its Fourier series on $[-\pi,\pi]$}
   \label{figure:11.2.4}
@@ -14321,7 +14256,7 @@ approximates $f(x)$ for $m=5$ (dotted curve), $m=10$ (dashed curve), and $m=15$ 
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:11.2.5} \rm Find the Fourier series of $f(x)=|x|$ on $[-\pi,\pi]$ and determine its sum for\\ $-\pi\le x\le\pi$.
+  \label{example:11.2.5} Find the Fourier series of $f(x)=|x|$ on $[-\pi,\pi]$ and determine its sum for\\ $-\pi\le x\le\pi$.
 \end{example}
 \setcounter{equation}{11}
 \begin{examplesolution}
@@ -14366,7 +14301,7 @@ $F(x)=|x|$ for all $x$ in $[-\pi,\pi]$.
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:11.2.6} \rm Find the Fourier series of $f(x)=x(x^{2}-L^{2})$ on $[-L,L]$, and
+  \label{example:11.2.6} Find the Fourier series of $f(x)=x(x^{2}-L^{2})$ on $[-L,L]$, and
   determine its sum for $-L\le x\le L$.
 \end{example}
 \begin{examplesolution}
@@ -14390,7 +14325,7 @@ Theorem~11.2.4 implies that $F(x)=x(x^{2}-L^{2})$ for all $x$ in $[-L,L]$.
 
 \setcounter{example}{6}
 \begin{example}[Gibbs Phenomenon]
-  \label{example:11.2.7}\rm The Fourier series of
+  \label{example:11.2.7} The Fourier series of
   \[
     f(x)=\left\{
     \begin{array}{cl}
@@ -14427,7 +14362,6 @@ Theorem~11.2.4 implies that $F(x)=x(x^{2}-L^{2})$ for all $x$ in $[-L,L]$.
 \setcounter{figure}{4}
 \begin{examplesolution}
 \begin{figure}[H]
-  \relax
   \begin{minipage}[b]{0.5\linewidth}
     \centering
     \scalebox{.65}{
@@ -14458,7 +14392,7 @@ Theorem~11.2.4 implies that $F(x)=x(x^{2}-L^{2})$ for all $x$ in $[-L,L]$.
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:11.3.1} \rm Find the Fourier cosine series of $f(x)=x$ on $[0,L]$.
+  \label{example:11.3.1} Find the Fourier cosine series of $f(x)=x$ on $[0,L]$.
 \end{example}
 \begin{examplesolution}
 \solution The coefficients are
@@ -14485,7 +14419,7 @@ Theorem~11.3.1 implies that
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:11.3.2} \rm Find the Fourier sine series of $f(x)=x$ on $[0,L]$.
+  \label{example:11.3.2} Find the Fourier sine series of $f(x)=x$ on $[0,L]$.
 \end{example}
 \begin{examplesolution}
 \solution The coefficients are
@@ -14509,7 +14443,7 @@ Theorem~11.3.2 implies that
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:11.3.3} \rm Find the mixed Fourier cosine series of $f(x)=x-L$ on $[0,L]$.
+  \label{example:11.3.3} Find the mixed Fourier cosine series of $f(x)=x-L$ on $[0,L]$.
 \end{example}
 \begin{examplesolution}
 \solution The coefficients are
@@ -14530,7 +14464,7 @@ Theorem~11.3.3 implies that
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:11.3.4} \rm Find the mixed Fourier sine series of $f(x)=x$ on $[0,L]$.
+  \label{example:11.3.4} Find the mixed Fourier sine series of $f(x)=x$ on $[0,L]$.
 \end{example}
 \begin{examplesolution}
 \solution The coefficients are
@@ -14552,7 +14486,7 @@ Theorem~11.3.4 implies that
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:11.3.5} \rm Find the Fourier cosine expansion of $f(x)=x^{2}(3L-2x)$ on $[0,L]$.
+  \label{example:11.3.5} Find the Fourier cosine expansion of $f(x)=x^{2}(3L-2x)$ on $[0,L]$.
 \end{example}
 \begin{examplesolution}
 \solution Here
@@ -14580,7 +14514,7 @@ Therefore
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:11.3.6} \rm Find the Fourier sine expansion of $f(x)=x(x^{2}-3Lx+2L^{2})$ on
+  \label{example:11.3.6} Find the Fourier sine expansion of $f(x)=x(x^{2}-3Lx+2L^{2})$ on
   $[0,L]$.
 \end{example}
 \begin{examplesolution}
@@ -14598,7 +14532,7 @@ Therefore
 
 \setcounter{example}{6}
 \begin{example}
-  \label{example:11.3.7} \rm Find the mixed Fourier cosine expansion of $f(x)=3x^{3}-4Lx^{2}+L^{3}$
+  \label{example:11.3.7} Find the mixed Fourier cosine expansion of $f(x)=3x^{3}-4Lx^{2}+L^{3}$
   on $[0,L]$.
 \end{example}
 \begin{examplesolution}
@@ -14617,7 +14551,7 @@ Therefore
 
 \setcounter{example}{7}
 \begin{example}
-  \label{example:11.3.8} \rm Find the mixed Fourier sine expansion of
+  \label{example:11.3.8} Find the mixed Fourier sine expansion of
   \[
     f(x)=x(2x^{2}-9Lx+12L^{2})
   \]
@@ -14645,7 +14579,7 @@ Therefore
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:12.1.1} \rm Solve \textup{(12.1.4)} with $f(x)=x(x^{2}-3Lx+2L^{2})$.
+  \label{example:12.1.1} Solve \textup{(12.1.4)} with $f(x)=x(x^{2}-3Lx+2L^{2})$.
 \end{example}
 \begin{examplesolution}
 \solution From Example~\ref{example:11.3.6}, the Fourier sine series of $f$ on $[0,L]$ is
@@ -14660,7 +14594,7 @@ Therefore
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:12.1.2} \rm Solve \textup{(12.1.6)} with $f(x)=x$.
+  \label{example:12.1.2} Solve \textup{(12.1.6)} with $f(x)=x$.
 \end{example}
 \begin{examplesolution}
 \solution From Example~\ref{example:11.3.1}, the Fourier cosine series of $f$ on $[0,L]$ is
@@ -14675,7 +14609,7 @@ Therefore
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:12.1.3} \rm Solve \textup{(12.1.7)} with $f(x)=x$.
+  \label{example:12.1.3} Solve \textup{(12.1.7)} with $f(x)=x$.
 \end{example}
 \setcounter{figure}{1}
 \begin{examplesolution}
@@ -14694,7 +14628,6 @@ of $t$. As $t$ increases, the graphs approach the line $u=0$.
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig120102}
   \caption{}
   \label{figure:12.1.2}
@@ -14703,7 +14636,7 @@ of $t$. As $t$ increases, the graphs approach the line $u=0$.
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:12.1.4} \rm Solve \textup{(12.1.8)} with $f(x)=x-L$.
+  \label{example:12.1.4} Solve \textup{(12.1.8)} with $f(x)=x-L$.
 \end{example}
 \begin{examplesolution}
 \solution From Example~\ref{example:11.3.3}, the mixed Fourier cosine series of $f$ on $[0,L]$ is
@@ -14718,7 +14651,7 @@ Therefore
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:12.1.5} \rm Solve
+  \label{example:12.1.5} Solve
   \[
     \begin{array}{c}
       u_{t}=u_{xx}-2,\quad0<x<1,\quad t>0,      \\
@@ -14766,7 +14699,7 @@ Therefore
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:12.2.1} \rm Solve \textup{(12.2.1)} with
+  \label{example:12.2.1} Solve \textup{(12.2.1)} with
   \[
     f(x)=x(x^{3}-2Lx^{2}+L^{3}) \mbox{\quad and \quad}g(x)=x(L-x).
   \]
@@ -14805,7 +14738,7 @@ $0\le x\le L$. Hence, $u$ is an actual solution of the initial-boundary value pr
 \setcounter{example}{0}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:12.3.1} \rm Define the formal solution of
+  \label{example:12.3.1} Define the formal solution of
   \begin{equation}
     \label{eq:12.3.4}
     \begin{array}{c}
@@ -14893,7 +14826,7 @@ this is true if $f$ is continuous and piecewise smooth on $[0,a]$, and $f(0)=f(a
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:12.3.2} \rm Solve \eqref{eq:12.3.4} with $f(x)=x(x^{2}-3ax+2a^{2})$.
+  \label{example:12.3.2} Solve \eqref{eq:12.3.4} with $f(x)=x(x^{2}-3ax+2a^{2})$.
 \end{example}
 \setcounter{equation}{9}
 \setcounter{figure}{4}
@@ -14924,7 +14857,6 @@ while Figure~\ref{figure:12.3.6} shows the curves
 \]
 
 \begin{figure}[H]
-  \relax
   \begin{minipage}[b]{0.5\linewidth}
     \centering
     \scalebox{.65}{
@@ -14945,7 +14877,7 @@ while Figure~\ref{figure:12.3.6} shows the curves
 \setcounter{example}{2}
 \setcounter{equation}{10}
 \begin{example}
-  \label{example:12.3.3} \rm Define the formal solution of
+  \label{example:12.3.3} Define the formal solution of
   \begin{equation}
     \label{eq:12.3.11}
     \begin{array}{c}
@@ -15024,7 +14956,7 @@ is the Fourier cosine series of $f$ on $[0,a]$; that is,
 
 \setcounter{example}{3}
 \begin{example}
-  \label{example:12.3.4}\rm Solve \eqref{eq:12.3.11} with $f(x)=x$.
+  \label{example:12.3.4} Solve \eqref{eq:12.3.11} with $f(x)=x$.
 \end{example}
 \setcounter{equation}{14}
 \setcounter{figure}{7}
@@ -15048,7 +14980,6 @@ while Figure~\ref{figure:12.3.9} shows the curves
 \]
 
 \begin{figure}[H]
-  \relax
   \begin{minipage}[b]{0.5\linewidth}
     \centering
     \scalebox{.65}{
@@ -15069,7 +15000,7 @@ while Figure~\ref{figure:12.3.9} shows the curves
 \setcounter{example}{4}
 \setcounter{equation}{15}
 \begin{example}
-  \label{example:12.3.5} \rm Define the formal solution of
+  \label{example:12.3.5} Define the formal solution of
   \begin{equation}
     \label{eq:12.3.16}
     \begin{array}{c}
@@ -15144,7 +15075,7 @@ is the mixed Fourier sine series of $g$ on $[0,b]$; that is,
 
 \setcounter{example}{5}
 \begin{example}
-  \label{example:12.3.6} \rm Solve \eqref{eq:12.3.16} with $g(y)=y(2y^{2}-9by+12b^{2})$.
+  \label{example:12.3.6} Solve \eqref{eq:12.3.16} with $g(y)=y(2y^{2}-9by+12b^{2})$.
 \end{example}
 \begin{examplesolution}
 \solution From Example~\ref{example:11.3.8},
@@ -15160,7 +15091,7 @@ Therefore
 \setcounter{example}{6}
 \setcounter{equation}{19}
 \begin{example}
-  \label{example:12.3.7} \rm Define the formal solution of
+  \label{example:12.3.7} Define the formal solution of
   \begin{equation}
     \label{eq:12.3.20}
     \begin{array}{c}
@@ -15235,7 +15166,7 @@ is the mixed Fourier cosine series of $g$ on $[0,b]$; that is,
 
 \setcounter{example}{7}
 \begin{example}
-  \label{example:12.3.8} \rm Solve \eqref{eq:12.3.20} with $g(y)=y-b$.
+  \label{example:12.3.8} Solve \eqref{eq:12.3.20} with $g(y)=y-b$.
 \end{example}
 \begin{examplesolution}
 \solution From Example~\ref{example:11.3.3},
@@ -15250,7 +15181,7 @@ Therefore
 
 \setcounter{example}{8}
 \begin{example}
-  \label{example:12.3.9} \rm Define the bounded formal solution of \textup{(12.3.24)}.
+  \label{example:12.3.9} Define the bounded formal solution of \textup{(12.3.24)}.
 \end{example}
 \begin{examplesolution}
 \solution Proceeding as in the solution of Example~\ref{example:12.3.1}, we find that the building
@@ -15289,7 +15220,7 @@ is the Fourier sine series of $f$ on $[0,a]$. \bbox
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:12.4.1} \rm Find the bounded formal solution of \textup{(12.4.2)} with
+  \label{example:12.4.1} Find the bounded formal solution of \textup{(12.4.2)} with
   $f(\theta)=\theta(\pi^{2}-\theta^{2})$.
 \end{example}
 \begin{examplesolution}
@@ -15306,7 +15237,7 @@ so
 \setcounter{example}{1}
 \setcounter{equation}{8}
 \begin{example}
-  \label{example:12.4.2} \rm Define the formal solution of
+  \label{example:12.4.2} Define the formal solution of
   \begin{equation}
     \label{eq:12.4.9}
     \begin{array}{c}
@@ -15357,7 +15288,7 @@ is the Fourier series of $f$ on $[-\pi,\pi]$.
 \setcounter{example}{2}
 \setcounter{equation}{9}
 \begin{example}
-  \label{example:12.4.3} \rm Define the bounded formal solution of
+  \label{example:12.4.3} Define the bounded formal solution of
   \begin{equation}
     \label{eq:12.4.10}
     \begin{array}{c}
@@ -15437,7 +15368,7 @@ is the Fourier sine expansion of $f$ on $[0,\gamma]$; that is,
 
 \setcounter{example}{0}
 \begin{example}
-  \label{example:13.1.1} \rm Consider the boundary value problem
+  \label{example:13.1.1} Consider the boundary value problem
   \[
     y''+y=1,\quad y(0)=0,\quad y(\pi/2)=0.
   \]
@@ -15454,7 +15385,7 @@ is the Fourier sine expansion of $f$ on $[0,\gamma]$; that is,
 
 \setcounter{example}{1}
 \begin{example}
-  \label{example:13.1.2} \rm Consider the boundary value problem
+  \label{example:13.1.2} Consider the boundary value problem
   \[
     y''+y=1,\quad y(0)=0,\quad y(\pi)=0.
   \]
@@ -15468,7 +15399,7 @@ is the Fourier sine expansion of $f$ on $[0,\gamma]$; that is,
 
 \setcounter{example}{2}
 \begin{example}
-  \label{example:13.1.3} \rm Consider the boundary value problem
+  \label{example:13.1.3} Consider the boundary value problem
   \[
     y''+y=\sin2x,\quad y(0)=0,\quad y(\pi)=0.
   \]
@@ -15488,7 +15419,7 @@ is the Fourier sine expansion of $f$ on $[0,\gamma]$; that is,
 \setcounter{example}{3}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:13.1.4} \rm Solve the boundary value problem
+  \label{example:13.1.4} Solve the boundary value problem
   \begin{equation}
     \label{eq:13.1.13}x^{2}y''-2xy'+2y-2x^{3}=0,\quad y(1)=4,\quad y'(2)=3,
   \end{equation}
@@ -15521,7 +15452,7 @@ is the unique solution of \eqref{eq:13.1.13}.
 
 \setcounter{example}{4}
 \begin{example}
-  \label{example:13.1.5} \rm Solve the boundary value problem
+  \label{example:13.1.5} Solve the boundary value problem
   \[
     y''-7y'+12y=4e^{2x},\quad y(0)=3,\quad y(1)=5e^{2}.
   \]
@@ -15566,7 +15497,7 @@ and
 \setcounter{example}{5}
 \setcounter{equation}{20}
 \begin{example}
-  \label{example:13.1.6}\rm Solve the boundary value problem
+  \label{example:13.1.6} Solve the boundary value problem
   \begin{equation}
     \label{eq:13.1.21}y''+y=F(x),\quad y(0)+y'(0)=0,\quad y(\pi)-y'(\pi)=0,
   \end{equation}
@@ -15625,7 +15556,7 @@ The Green's function is
 \setcounter{example}{6}
 \setcounter{equation}{24}
 \begin{example}
-  \label{example:13.1.7} \rm Applying Theorem~13.1.4 to the boundary value problem
+  \label{example:13.1.7} Applying Theorem~13.1.4 to the boundary value problem
   \begin{equation}
     \label{eq:13.1.25}y''+y=F(x),\quad y(0)=0,\quad y(\pi)=0
   \end{equation}
@@ -15667,7 +15598,7 @@ The Green's function is
 \setcounter{example}{0}
 \setcounter{equation}{1}
 \begin{example}
-  \label{example:13.2.1} \rm Solve the eigenvalue problem
+  \label{example:13.2.1} Solve the eigenvalue problem
   \begin{equation}
     \label{eq:13.2.2}y''+3y'+2y+\lambda y=0,\quad y(0)=0,\quad y(1)=0.
   \end{equation}
@@ -15727,7 +15658,7 @@ $\lambda_{n}=(1+4n^{2}\pi^{2})/4$, with associated eigenfunctions
 \setcounter{example}{1}
 \setcounter{equation}{3}
 \begin{example}
-  \label{example:13.2.2} \rm Solve the eigenvalue problem
+  \label{example:13.2.2} Solve the eigenvalue problem
   \begin{equation}
     \label{eq:13.2.4}x^{2}y''+xy'+\lambda y=0,\quad y(1)=0,\quad y(2)=0.
   \end{equation}
@@ -15785,7 +15716,7 @@ eigenvalues of \eqref{eq:13.2.4} are $\lambda_{n}=(n\pi/\ln2)^{2}$, with associa
 \setcounter{example}{2}
 \setcounter{equation}{10}
 \begin{example}
-  \label{example:13.2.3} \rm Rewrite the eigenvalue problem
+  \label{example:13.2.3} Rewrite the eigenvalue problem
   \begin{equation}
     \label{eq:13.2.11}y''+3y'+(2+\lambda)y=0,\quad y(0)=0,\quad y(1)=0
   \end{equation}
@@ -15812,7 +15743,7 @@ Since
 \setcounter{example}{3}
 \setcounter{equation}{12}
 \begin{example}
-  \label{example:13.2.4} \rm Rewrite the eigenvalue problem
+  \label{example:13.2.4} Rewrite the eigenvalue problem
   \begin{equation}
     \label{eq:13.2.13}x^{2}y''+xy'+\lambda y=0,\quad y(1)=0,\quad y(2)=0
   \end{equation}
@@ -15843,7 +15774,7 @@ Since
 \setcounter{example}{4}
 \setcounter{equation}{14}
 \begin{example}
-  \label{example:13.2.5} \rm Solve the Sturm--Liouville problem
+  \label{example:13.2.5} Solve the Sturm--Liouville problem
   \begin{equation}
     \label{eq:13.2.15}y''+\lambda y=0,\quad y(0)+y'(0)=0,\quad y(1)+3y'(1)=0.
   \end{equation}
@@ -15902,7 +15833,6 @@ the first equation in \eqref{eq:13.2.17},
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig130201}
   \caption{$u=\tanh k$ and $u=-2k/(1-3k^{2})$}
   \label{figure:13.2.1}
@@ -15962,7 +15892,6 @@ is an eigenfunction associated with $\lambda_{n}$ \bbox
 
 \begin{figure}[H]
   \centering
-  \relax
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig130202}
   \caption{$u=\tan k$ and $u=-2k/(1+3k^{2})$}
   \label{figure:13.2.2}

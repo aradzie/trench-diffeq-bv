@@ -46,7 +46,6 @@ The next two theorems will enable us to develop systematic methods for finding F
 of \eqref{eq:7.5.2}.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:7.5.1} Let
   \[
     Ly= x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y,
@@ -153,7 +152,6 @@ or
 which implies \eqref{eq:7.5.4} with $\{b_{n}\}$ defined as in \eqref{eq:7.5.5}.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:7.5.2} Let
   \[
     Ly= x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y,
@@ -205,7 +203,6 @@ $p_{0}(r)=0$ is the {\color{blue}\it indicial equation\/} of $Ly=0$. We'll consi
 the indicial equation has real roots $r_{1}$ and $r_{2}$, with $r_{1}\ge r_{2}$.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:7.5.3} Let $L$ and $\{a_{n}(r)\}$ be as in Theorem~\ref{thmtype:7.5.2}, and
   suppose the indicial equation $p_{0}(r)=0$ of $Ly=0$ has real roots $r_{1}$ and $r_{2}$, where
   $r_{1}\ge r_{2}$. Then
@@ -245,7 +242,7 @@ However, we can always set up the recurrence relations and use them to compute a
 as we want. The next example illustrates this.
 
 \begin{example}
-  \label{example:7.5.1}\rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.5.1} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.5.16}2x^{2}(1+x+x^{2})y''+x(9+11x+11x^{2})y'+(6+10x+7x^{2})y=0.
   \end{equation}
@@ -326,7 +323,7 @@ the recurrence relations in Theorem~\ref{thmtype:7.5.2} simplify to
 \end{equation}
 
 \begin{example}
-  \label{example:7.5.2}\rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.5.2} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.5.21}x^{2}(3+x)y''+5x(1+x)y'-(1-4x)y=0.
   \end{equation}
@@ -418,7 +415,7 @@ where
 \end{equation}
 
 \begin{example}
-  \label{example:7.5.3}\rm Find a fundamental set of Frobenius solutions of
+  \label{example:7.5.3} Find a fundamental set of Frobenius solutions of
   \begin{equation}
     \label{eq:7.5.25}x^{2}(2-x^{2})y''-x(3+4x^{2})y'+(2-2x^{2})y=0.
   \end{equation}
@@ -482,7 +479,6 @@ is a Frobenius solution of \eqref{eq:7.5.25} and $\{y_{1},y_{2}\}$ is a fundamen
 solutions.
 \end{examplesolution}
 
-\color{blue}
 \remark{ Thus far, we considered only the case where the indicial equation has real roots that don't
 differ by an integer, which allows us to apply Theorem~\ref{thmtype:7.5.3}. However, for equations
 of the form \eqref{eq:7.5.23}, the sequence $\{a_{2m}(r)\}$ in \eqref{eq:7.5.24} is defined for
@@ -490,8 +486,7 @@ $r=r_{2}$ if $r_{1}-r_{2}$ isn't an {\color{blue}\it even\/} integer. It can be 
 (Exercise~\ref{exer:7.5.56}) that in this
 case \[y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{2m}(r_{1})x^{2m}\quad\mbox{ and }\quad
 y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}a_{2m}(r_{2})x^{2m}\] form a fundamental set Frobenius solutions
-of \eqref{eq:7.5.23}}.
-\color{black}
+of \eqref{eq:7.5.23}.}
 
 \technology
 \medskip
@@ -519,9 +514,12 @@ We can't do that here, since in general we can't prescribe arbitrary initial val
 a differential equation at a singular point. Therefore, motivated by Theorem~\ref{thmtype:7.5.2}
 (specifically, \eqref{eq:7.5.14}), we suggest the following procedure.
 
-{\color{blue} \centerline{\bf Verification Procedure}
+\begin{highlight}
+\begin{center}
+  {\bf Verification Procedure}
+\end{center}
 
-\it Let $L$ and $Y_{n}(x;r_{i})$ be defined by \[Ly=
+\itshape Let $L$ and $Y_{n}(x;r_{i})$ be defined by \[Ly=
 x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y'
 +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y\]
 and \[y_{N}(x;r_{i})=x^{r_{i}}\sum_{n=0}^{N}a_{n}(r_{i})x^{n},\] where the coefficients
@@ -529,7 +527,8 @@ $\{a_{n}(r_{i})\}_{n=0}^{N}$ are computed as in \eqref{eq:7.5.12}, Theorem~\ref{
 Compute the
 error \begin{equation}\label{eq:7.5.27}E_{N}(x;r_{i})=x^{-r_{i}}Ly_{N}(x;r_{i})/\alpha_{0}\end{equation}
 for various values of $N$ and various values of $x$ in the interval $(0,\rho)$, with $\rho$ as
-defined in Theorem~\ref{thmtype:7.5.2}.}
+defined in Theorem~\ref{thmtype:7.5.2}.
+\end{highlight}
 
 \medskip
 

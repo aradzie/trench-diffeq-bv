@@ -3,6 +3,7 @@
 % External references retain their printed book numbers without links.
 \input{preamble}
 \hypersetup{allcolors=black}
+\colorlet{accent}{black}
 \begin{document}
 
 \chapter*{All Theorems}
@@ -144,8 +145,8 @@
 
 \setcounter{theorem}{1}
 \setcounter{equation}{11}
-\begin{theorem}
-  $[$The Exactness Condition$]$\label{thmtype:2.5.2} \space Suppose $M$ and $N$ are continuous and
+\begin{theorem}[The Exactness Condition]
+  \label{thmtype:2.5.2} Suppose $M$ and $N$ are continuous and
   have continuous partial derivatives $M_{y}$ and $N_{x}$ on an open rectangle $R$. Then
   \[
     M(x,y)\,dx+N(x,y)\,dy=0
@@ -380,8 +381,8 @@
 \end{theorem}
 
 \setcounter{theorem}{2}
-\begin{theorem}
-  $[$The Principle of Superposition$]$ \label{thmtype:5.3.3} Suppose $y_{p_{1}}$ is a particular
+\begin{theorem}[The Principle of Superposition]
+  \label{thmtype:5.3.3} Suppose $y_{p_{1}}$ is a particular
   solution of
   \[
     y''+p(x)y'+q(x)y=f_{1}(x)
@@ -897,8 +898,8 @@
 \setcounter{section}{1}
 
 \setcounter{theorem}{1}
-\begin{theorem}
-  $[$Linearity Property$]$\label{thmtype:8.1.2} Suppose ${\cal L}(f_{i})$ is defined for $s>s_{i}$,
+\begin{theorem}[Linearity Property]
+  \label{thmtype:8.1.2} Suppose ${\cal L}(f_{i})$ is defined for $s>s_{i}$,
   $1\le i\le n$. Let $s_{0}$ be the largest of the numbers $s_{1}$, $s_{2}$, \dots,$s_{n}$, and let
   $c_{1}$, $c_{2}$,\dots, $c_{n}$ be constants. Then
   \[
@@ -908,8 +909,8 @@
 
 \setcounter{theorem}{2}
 \setcounter{equation}{9}
-\begin{theorem}
-  $[$First Shifting Theorem$]$\label{thmtype:8.1.3} If
+\begin{theorem}[First Shifting Theorem]
+  \label{thmtype:8.1.3} If
   \begin{equation}
     \label{eq:8.1.10}F(s)=\int_{0}^{\infty}e^{-st}f(t)\,dt
   \end{equation}
@@ -928,8 +929,8 @@
 \setcounter{section}{2}
 
 \setcounter{theorem}{0}
-\begin{theorem}
-  $[$Linearity Property$]$\label{thmtype:8.2.1} If $F_{1}$, $F_{2}$, \dots, $F_{n}$ are Laplace
+\begin{theorem}[Linearity Property]
+  \label{thmtype:8.2.1} If $F_{1}$, $F_{2}$, \dots, $F_{n}$ are Laplace
   transforms and $c_{1}$, $c_{2}$, \dots, $c_{n}$ are constants, then
   \[
     {\cal L}^{-1}(c_{1}F_{1}+c_{2}F_{2}+\cdots+c_{n}F_{n})=c_{1}{\cal L}^{-1}(F_{1})+c_{2}{\cal L}^{-1}(F_{2})+\cdots+c_{n}{\cal L}^{-1}F_{n}.
@@ -998,8 +999,8 @@
 
 \setcounter{theorem}{1}
 \setcounter{equation}{11}
-\begin{theorem}
-  $[$Second Shifting Theorem$]$\label{thmtype:8.4.2} If $\tau\ge0$ and ${\cal L}(g)$ exists for
+\begin{theorem}[Second Shifting Theorem]
+  \label{thmtype:8.4.2} If $\tau\ge0$ and ${\cal L}(g)$ exists for
   $s>s_{0}$ then ${\cal L}\left(u(t-\tau)g(t-\tau)\right)$ exists for $s>s_{0}$ and
   \[
     {\cal L}(u(t-\tau)g(t-\tau))=e^{-s\tau}{\cal L}(g(t)),
@@ -1048,8 +1049,8 @@
 \setcounter{section}{6}
 
 \setcounter{theorem}{1}
-\begin{theorem}
-  $[$The Convolution Theorem$]$\label{thmtype:8.6.2} Suppose $f$ and $g$ are piecewise continuous on $[0,\infty)$ and their Laplace transforms converge absolutely at $s$. If ${\cal L}(f)=F$ and ${\cal L}(g)=G$, then
+\begin{theorem}[The Convolution Theorem]
+  \label{thmtype:8.6.2} Suppose $f$ and $g$ are piecewise continuous on $[0,\infty)$ and their Laplace transforms converge absolutely at $s$. If ${\cal L}(f)=F$ and ${\cal L}(g)=G$, then
   \[
     {\cal L}(f*g)=FG.
   \]
@@ -1199,8 +1200,8 @@
 \end{theorem}
 
 \setcounter{theorem}{6}
-\begin{theorem}
-  $[$The Principle of Superposition$]$\label{thmtype:9.1.7} Suppose for each $i=1$, $2$, \dots, $r$,
+\begin{theorem}[The Principle of Superposition]
+  \label{thmtype:9.1.7} Suppose for each $i=1$, $2$, \dots, $r$,
   the function $y_{p_{i}}$ is a particular solution of $Ly=F_{i}$ on $(a,b)$. Then
   \[
     y_{p}=y_{p_{1}}+y_{p_{2}}+\cdots+y_{p_{r}}
@@ -1274,8 +1275,8 @@
 
 \setcounter{theorem}{1}
 \setcounter{equation}{5}
-\begin{theorem}
-  $[$Abel's Formula$]$ \label{thmtype:10.3.2} Suppose the $n\times n$ matrix $A=A(t)$ is continuous
+\begin{theorem}[Abel's Formula]
+  \label{thmtype:10.3.2} Suppose the $n\times n$ matrix $A=A(t)$ is continuous
   on $(a,b)$, let ${\bf y}_{1}$, ${\bf y}_{2}$, \dots, ${\bf y}_{n}$ be solutions of
   ${\bf y}'=A(t){\bf y}$ on $(a,b)$, and let $t_{0}$ be in $(a,b)$. Then the Wronskian of
   $\{{\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}\}$ is given by

@@ -11,7 +11,6 @@ THEOREM = re.compile(r"\\begin\{theorem\}.*?\\end\{theorem\}", re.DOTALL)
 THEOREM_LABEL = re.compile(r"\\label\{thmtype:(\d+)\.(\d+)\.(\d+)\}")
 EQUATION_LABEL = re.compile(r"\\label\{eq:(\d+)\.(\d+)\.(\d+)\}")
 REFERENCE = re.compile(r"\\(eqref|ref|pageref)\{([^}]+)\}")
-BLUE_LINE = re.compile(r"(?m)^[ \t]*\\color\{blue\}[ \t]*\n")
 
 
 def inputs(path: Path):
@@ -61,6 +60,7 @@ def main():
         "% External references retain their printed book numbers without links.",
         r"\input{preamble}",
         r"\hypersetup{allcolors=black}",
+        r"\colorlet{accent}{black}",
         r"\begin{document}",
         "",
         r"\chapter*{All Theorems}",
@@ -102,9 +102,6 @@ def main():
                 raise ValueError(f"equation label does not match {path}")
             parts.append(rf"\setcounter{{equation}}{{{numbers[0] - 1}}}")
 
-        block = BLUE_LINE.sub("", block)
-        if r"\color{blue}" in block or r"\textcolor{blue}" in block:
-            raise ValueError(f"unhandled blue color in {path}")
         parts.append(REFERENCE.sub(resolve_external, block))
 
     parts.extend(["", r"\end{document}", ""])

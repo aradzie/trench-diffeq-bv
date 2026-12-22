@@ -78,8 +78,7 @@ in this case.
 This motivates the next definition.
 
 \begin{definition}
-  \color{blue}
-  \label{thmtype:8.6.1} \rm The {\color{blue}\it convolution\/} $f*g$ of two functions $f$ and $g$
+  \label{thmtype:8.6.1} The {\color{blue}\it convolution\/} $f*g$ of two functions $f$ and $g$
   is defined by
   \[
     (f*g)(t)=\int_{0}^{t}f(\tau)g(t-\tau)\,d\tau.
@@ -94,9 +93,8 @@ It can be shown (Exercise~\ref{exer:8.6.6}) that $f\ast g=g\ast f$; that is,
 Eqn.~\eqref{eq:8.6.5} shows that ${\cal L}^{-1}(FG)=f*g$ in the special case where $g(t)=e^{at}$.
 This next theorem states that this is true in general.
 
-\begin{theorem}
-  \color{blue}
-  $[$The Convolution Theorem$]$\label{thmtype:8.6.2} Suppose $f$ and $g$ are piecewise continuous on $[0,\infty)$ and their Laplace transforms converge absolutely at $s$. If ${\cal L}(f)=F$ and ${\cal L}(g)=G$, then
+\begin{theorem}[The Convolution Theorem]
+  \label{thmtype:8.6.2} Suppose $f$ and $g$ are piecewise continuous on $[0,\infty)$ and their Laplace transforms converge absolutely at $s$. If ${\cal L}(f)=F$ and ${\cal L}(g)=G$, then
   \[
     {\cal L}(f*g)=FG.
   \]
@@ -127,14 +125,13 @@ Substituting this into \eqref{eq:8.6.6} and noting that $G(s)$ is independent of
 
 \begin{figure}[tbp]
   \centering
-  \color{blue}
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig080601}
   \caption{The region of integration for the convolution theorem}
   \label{figure:8.6.1}
 \end{figure}
 
 \begin{example}
-  \label{example:8.6.1}\rm Let
+  \label{example:8.6.1} Let
   \[
     f(t)=e^{at}\mbox{\quad and \quad}g(t)=e^{bt}\qquad(a\ne b).
   \]
@@ -170,7 +167,7 @@ constant coefficient second order equation with an unspecified forcing function.
 this.
 
 \begin{example}
-  \label{example:8.6.2}\rm Find a formula for the solution of the initial value problem
+  \label{example:8.6.2} Find a formula for the solution of the initial value problem
   \begin{equation}
     \label{eq:8.6.7}y''-2y'+y=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1}.
   \end{equation}
@@ -205,7 +202,7 @@ Therefore the solution of \eqref{eq:8.6.7} is
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.6.3}\rm Find a formula for the solution of the initial value problem
+  \label{example:8.6.3} Find a formula for the solution of the initial value problem
   \begin{equation}
     \label{eq:8.6.8}y''+4y=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1}.
   \end{equation}
@@ -239,7 +236,7 @@ Therefore the solution of \eqref{eq:8.6.8} is
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.6.4}\rm Find a formula for the solution of the initial value problem
+  \label{example:8.6.4} Find a formula for the solution of the initial value problem
   \begin{equation}
     \label{eq:8.6.9}y''+2y'+2y=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1}.
   \end{equation}
@@ -281,7 +278,7 @@ convolution integral\/}. The convolution theorem provides a convenient way to ev
 integrals.
 
 \begin{example}
-  \label{example:8.6.5}\rm Evaluate the convolution integral
+  \label{example:8.6.5} Evaluate the convolution integral
   \[
     h(t)=\int_{0}^{t}(t-\tau)^{5}\tau^{7}d\tau.
   \]
@@ -309,7 +306,7 @@ Hence,
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.6.6}\rm Use the convolution theorem and a partial fraction expansion to evaluate
+  \label{example:8.6.6} Use the convolution theorem and a partial fraction expansion to evaluate
   the convolution integral
   \[
     h(t)=\int_{0}^{t}\sin a(t-\tau)\cos b\tau\,d\tau\quad(|a|\ne|b|).
@@ -357,7 +354,7 @@ and solving this for $Y(s)$ yields
 We then obtain the solution of \eqref{eq:8.6.11} as $y={\cal L}^{-1}(Y)$.
 
 \begin{example}
-  \label{example:8.6.7}\rm Solve the integral equation
+  \label{example:8.6.7} Solve the integral equation
   \begin{equation}
     \label{eq:8.6.12}y(t)=1+2\int_{0}^{t}e^{-2(t-\tau)}y(\tau)\,d\tau.
   \end{equation}
@@ -390,7 +387,6 @@ In Exercises~\ref{exer:8.6.11}--\ref{exer:8.6.14} it's shown that the formula is
 weaker conditions on $f$.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:8.6.3} Suppose $f$ is continuous on $[0,\infty)$ and has a Laplace transform. Then
   the solution of the initial value problem
   \begin{equation}

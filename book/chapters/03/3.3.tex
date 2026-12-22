@@ -33,7 +33,7 @@ Examples~\ref{example:3.1.1} and \ref{example:3.2.1}, illustrates the computatio
 indicated in the Runge-Kutta method.
 
 \begin{example}
-  \label{example:3.3.1} \rm Use the Runge-Kutta method with $h=0.1$ to find approximate values for
+  \label{example:3.3.1} Use the Runge-Kutta method with $h=0.1$ to find approximate values for
   the solution of the initial value problem
   \begin{equation}
     \label{eq:3.3.2}y'+2y=x^{3}e^{-2x},\quad y(0)=1,
@@ -78,7 +78,7 @@ The Runge-Kutta method yields
 The Runge-Kutta method is sufficiently accurate for most applications.
 
 \begin{example}
-  \label{example:3.3.2} \rm Table~\ref{table:3.3.1} shows results of using the Runge-Kutta method
+  \label{example:3.3.2} Table~\ref{table:3.3.1} shows results of using the Runge-Kutta method
   with step sizes $h=0.1$ and $h=0.05$ to find approximate values of the solution of the initial
   value problem
   \[
@@ -124,7 +124,7 @@ The Runge-Kutta method is sufficiently accurate for most applications.
 \end{examplesolution}
 
 \begin{example}
-  \label{example:3.3.3} \rm Table~\ref{table:3.3.2} shows analogous results for the nonlinear
+  \label{example:3.3.3} Table~\ref{table:3.3.2} shows analogous results for the nonlinear
   initial value problem
   \[
     y'=-2y^{2}+xy+x^{2},\ y(0)=1.
@@ -161,7 +161,7 @@ The Runge-Kutta method is sufficiently accurate for most applications.
 \end{examplesolution}
 
 \begin{example}
-  \label{example:3.3.4} \rm Tables~\ref{table:3.3.3} and \ref{table:3.3.4} show results obtained by
+  \label{example:3.3.4} Tables~\ref{table:3.3.3} and \ref{table:3.3.4} show results obtained by
   applying the Runge-Kutta and Runge-Kutta semilinear methods to the initial value problem
   \[
     y'-2xy=1,\ y(0)=3,
@@ -232,17 +232,17 @@ of the solution of \eqref{eq:3.3.3} at $x_{0}-h,\dots,x_{0}-nh$, where $h=(x_{0}
 answer to this question:
 
 \medskip
-\color{blue}
-Consider the initial value problem
-\begin{equation}
-  \label{eq:3.3.4}z'=-f(-x,z),\quad z(-x_{0})=y_{0},
-\end{equation}
-on the interval $[-x_{0},-a]$, for which $-x_{0}$ is the left endpoint. Use a numerical method to
-obtain approximate values $z_{1}$, $z_{2}$, \dots, $z_{n}$ of the solution of \eqref{eq:3.3.4} at
-$-x_{0}+h$, $-x_{0}+2h$, \dots, $-x_{0}+nh=-a$. Then $y_{-1}=z_{1}$, $y_{-2}=z_{2}$, $\dots$,
-$y_{-n}=z_{n}$ are approximate values of the solution of \eqref{eq:3.3.3} at $x_{0}-h$,
-$x_{0}-2h$, \dots, $x_{0}-nh=a$.
-\color{black}
+\begin{highlight}
+  Consider the initial value problem
+  \begin{equation}
+    \label{eq:3.3.4}z'=-f(-x,z),\quad z(-x_{0})=y_{0},
+  \end{equation}
+  on the interval $[-x_{0},-a]$, for which $-x_{0}$ is the left endpoint. Use a numerical method to
+  obtain approximate values $z_{1}$, $z_{2}$, \dots, $z_{n}$ of the solution of \eqref{eq:3.3.4} at
+  $-x_{0}+h$, $-x_{0}+2h$, \dots, $-x_{0}+nh=-a$. Then $y_{-1}=z_{1}$, $y_{-2}=z_{2}$, $\dots$,
+  $y_{-n}=z_{n}$ are approximate values of the solution of \eqref{eq:3.3.3} at $x_{0}-h$,
+  $x_{0}-2h$, \dots, $x_{0}-nh=a$.
+\end{highlight}
 \medskip
 
 The justification for this answer is sketched in Exercise~\ref{exer:3.3.23}. Note how easy it is to
@@ -250,7 +250,7 @@ make the change from the given problem \eqref{eq:3.3.3} to the modified problem 
 replace $f$ by $-f$ and then replace $x$, $x_{0}$, and $y$ by $-x$, $-x_{0}$, and $z$, respectively.
 
 \begin{example}
-  \label{example:3.3.5} \rm Use the Runge-Kutta method with step size $h=0.1$ to find approximate
+  \label{example:3.3.5} Use the Runge-Kutta method with step size $h=0.1$ to find approximate
   values of the solution of
   \begin{equation}
     \label{eq:3.3.5}(y-1)^{2}y'=2x+3,\quad y(1)=4

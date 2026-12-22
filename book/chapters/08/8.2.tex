@@ -18,7 +18,7 @@ of functions of a complex variable. Fortunately, we can use the table of Laplace
 inverse transforms that we'll need.
 
 \begin{example}
-  \label{example:8.2.1}\rm Use the table of Laplace transforms to find
+  \label{example:8.2.1} Use the table of Laplace transforms to find
   \[
     \mbox{\part{a}
     }{\cal L}^{-1}\left(\frac{1}{s^{2}-1}\right) \mbox{\quad and \quad \part{b} }{\cal L}^{-1}\left(\frac{s}{s^{2}+9}\right).
@@ -48,9 +48,8 @@ shows that
 The next theorem enables us to find inverse transforms of linear combinations of transforms in the
 table. We omit the proof.
 
-\begin{theorem}
-  \color{blue}
-  $[$Linearity Property$]$\label{thmtype:8.2.1} If $F_{1}$, $F_{2}$, \dots, $F_{n}$ are Laplace
+\begin{theorem}[Linearity Property]
+  \label{thmtype:8.2.1} If $F_{1}$, $F_{2}$, \dots, $F_{n}$ are Laplace
   transforms and $c_{1}$, $c_{2}$, \dots, $c_{n}$ are constants, then
   \[
     {\cal L}^{-1}(c_{1}F_{1}+c_{2}F_{2}+\cdots+c_{n}F_{n})=c_{1}{\cal L}^{-1}(F_{1})+c_{2}{\cal L}^{-1}(F_{2})+\cdots+c_{n}{\cal L}^{-1}F_{n}.
@@ -58,7 +57,7 @@ table. We omit the proof.
 \end{theorem}
 
 \begin{example}
-  \label{example:8.2.2}\rm Find
+  \label{example:8.2.2} Find
   \[
     {\cal L}^{-1}\left(\frac{8}{s+5}+\frac{7}{s^{2}+3}\right).
   \]
@@ -78,7 +77,7 @@ Theorem~\ref{thmtype:8.2.1} with $a=-5$ and $\omega=\sqrt{3}$ yields
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.2.3}\rm Find
+  \label{example:8.2.3} Find
   \[
     {\cal L}^{-1}\left(\frac{3s+8}{s^{2}+2s+5}\right).
   \]
@@ -101,11 +100,9 @@ and write
 \end{eqnarray*}
 \end{examplesolution}
 
-\color{blue}
 \remark{We'll often write inverse Laplace transforms of specific functions without explicitly
 stating how they are obtained. In such cases you should refer to the table of Laplace transforms in
 Section~8.8.}
-\color{black}
 
 \boxit{Inverse Laplace Transforms of Rational Functions}
 
@@ -123,7 +120,7 @@ of Laplace transforms, and use the linearity property of the inverse transform. 
 examples illustrate this.
 
 \begin{example}
-  \label{example:8.2.4}\rm Find the inverse Laplace transform of
+  \label{example:8.2.4} Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.1}F(s)=\frac{3s+2}{s^{2}-3s+2}.
   \end{equation}
@@ -181,7 +178,6 @@ The shortcut employed in the second solution of Example~\ref{example:8.2.4} is
 of this theorem, see Exercise~\ref{exer:8.2.10}.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:8.2.2} Suppose
   \begin{equation}
     \label{eq:8.2.6}F(s)=\frac{P(s)}{(s-s_{1})(s-s_{2})\cdots(s-s_{n})},
@@ -196,7 +192,7 @@ of this theorem, see Exercise~\ref{exer:8.2.10}.
 \end{theorem}
 
 \begin{example}
-  \label{example:8.2.5}\rm Find the inverse Laplace transform of
+  \label{example:8.2.5} Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.7}F(s)=\frac{6+(s+1)(s^{2}-5s+11)}{s(s-1)(s-2)(s+1)}.
   \end{equation}
@@ -233,14 +229,12 @@ and
                    & = & \frac{17}{2}-10e^{t}+\frac{7}{2}e^{2t}-e^{-t}.
 \end{eqnarray*}
 
-\color{blue}
 \remark{We didn't ``multiply out'' the numerator in \eqref{eq:8.2.7} before computing the
 coefficients in \eqref{eq:8.2.8}, since it wouldn't simplify the computations.}
-\color{black}
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.2.6}\rm Find the inverse Laplace transform of
+  \label{example:8.2.6} Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.9}F(s)=\frac{8-(s+2)(4s+10)}{(s+1)(s+2)^{2}}.
   \end{equation}
@@ -278,7 +272,7 @@ and
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.2.7}\rm Find the inverse Laplace transform of
+  \label{example:8.2.7} Find the inverse Laplace transform of
   \[
     F(s)=\frac{s^{2}-5s+7}{(s+2)^{3}}.
   \]
@@ -307,7 +301,7 @@ and
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.2.8}\rm %\exampleinverse
+  \label{example:8.2.8} %\exampleinverse
   Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.13}F(s)=\frac{1-s(5+3s)}{s\left[(s+1)^{2}+1\right]}.
@@ -365,7 +359,7 @@ Therefore
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.2.9}\rm Find the inverse Laplace transform of
+  \label{example:8.2.9} Find the inverse Laplace transform of
   \begin{equation}
     \label{eq:8.2.17}F(s)=\frac{8+3s}{(s^{2}+1)(s^{2}+4)}.
   \end{equation}

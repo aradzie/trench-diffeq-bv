@@ -16,8 +16,7 @@ exists; otherwise, we say that the improper integral {\color{blue}\it diverges\/
 $f$.
 
 \begin{definition}
-  \color{blue}
-  \label{thmtype:8.1.1}\rm Let $f$ be defined for $t\ge0$ and let $s$ be a real number. Then the
+  \label{thmtype:8.1.1} Let $f$ be defined for $t\ge0$ and let $s$ be a real number. Then the
   \href{https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/}{\color{blue}
   \it Laplace transform} of $f$ is the function $F$ defined by
   \begin{equation}
@@ -45,7 +44,7 @@ It can be shown that if $F(s)$ is defined for $s=s_{0}$ then it's defined for al
 \boxit{Computation of Some Simple Laplace Transforms}
 
 \begin{example}
-  \label{example:8.1.1}\rm Find the Laplace transform of $f(t)=1$.
+  \label{example:8.1.1} Find the Laplace transform of $f(t)=1$.
 \end{example}
 
 \begin{examplesolution}
@@ -82,13 +81,11 @@ or as the transform pair
   1\leftrightarrow\frac{1}{s},\quad s>0.
 \]
 
-\color{blue}
 \remark{ It is convenient to combine the steps of integrating from $0$ to $T$ and letting $T\to\infty$. Therefore, instead of writing \eqref{eq:8.1.3} and \eqref{eq:8.1.4} as separate steps we write \[\int_{0}^{\infty}e^{-st}dt=-\frac{1}{s}e^{-st}\Big|_{0}^{\infty}= \left\{\begin{array}{rr}\dst\frac{1}{s},&s>0,\\\infty,&s< 0.\end{array}\right.\] We'll follow this practice throughout this chapter.}
-\color{black}
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.1.2}\rm Find the Laplace transform of $f(t)=t$.
+  \label{example:8.1.2} Find the Laplace transform of $f(t)=t$.
 \end{example}
 
 \begin{examplesolution}
@@ -123,7 +120,7 @@ or as the transform pair
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.1.3}\rm Find the Laplace transform of $f(t)=e^{at}$, where $a$ is a constant.
+  \label{example:8.1.3} Find the Laplace transform of $f(t)=e^{at}$, where $a$ is a constant.
 \end{example}
 
 \begin{examplesolution}
@@ -150,7 +147,7 @@ This can also be written as
 \end{examplesolution}
 
 \begin{example}
-  \label{example:8.1.4}\rm Find the Laplace transforms of $f(t)=\sin\omega t$ and
+  \label{example:8.1.4} Find the Laplace transforms of $f(t)=\sin\omega t$ and
   $g(t)=\cos\omega t$, where $\omega$ is a constant.
 \end{example}
 
@@ -200,7 +197,7 @@ Extensive tables of Laplace transforms have been compiled and are commonly used 
 brief table of Laplace transforms in the Appendix will be adequate for our purposes.
 
 \begin{example}
-  \label{example:8.1.5}\rm Use the table of Laplace transforms to find ${\cal L}(t^{3}e^{4t})$.
+  \label{example:8.1.5} Use the table of Laplace transforms to find ${\cal L}(t^{3}e^{4t})$.
 \end{example}
 
 \begin{examplesolution}
@@ -222,9 +219,8 @@ are obtained. In such cases you should refer to the table of Laplace transforms.
 \noindent
 The next theorem presents an important property of the Laplace transform.
 
-\begin{theorem}
-  \color{blue}
-  $[$Linearity Property$]$\label{thmtype:8.1.2} Suppose ${\cal L}(f_{i})$ is defined for $s>s_{i}$,
+\begin{theorem}[Linearity Property]
+  \label{thmtype:8.1.2} Suppose ${\cal L}(f_{i})$ is defined for $s>s_{i}$,
   $1\le i\le n$. Let $s_{0}$ be the largest of the numbers $s_{1}$, $s_{2}$, \dots,$s_{n}$, and let
   $c_{1}$, $c_{2}$,\dots, $c_{n}$ be constants. Then
   \[
@@ -240,7 +236,7 @@ The next theorem presents an important property of the Laplace transform.
 \end{eqnarray*}
 
 \begin{example}
-  \label{example:8.1.6}\rm Use Theorem~\ref{thmtype:8.1.2} and the known Laplace transform
+  \label{example:8.1.6} Use Theorem~\ref{thmtype:8.1.2} and the known Laplace transform
   \[
     {\cal L}(e^{at})=\frac{1}{s-a}
   \]
@@ -274,9 +270,8 @@ are defined for $s>|b|$. Simplifying the last expression in \eqref{eq:8.1.9} yie
 The next theorem enables us to start with known transform pairs and derive others. (For other
 results of this kind, see Exercises~\ref{exer:8.1.6} and \ref{exer:8.1.13}.)
 
-\begin{theorem}
-  \color{blue}
-  $[$First Shifting Theorem$]$\label{thmtype:8.1.3} If
+\begin{theorem}[First Shifting Theorem]
+  \label{thmtype:8.1.3} If
   \begin{equation}
     \label{eq:8.1.10}F(s)=\int_{0}^{\infty}e^{-st}f(t)\,dt
   \end{equation}
@@ -295,7 +290,7 @@ if $s-a>s_{0}$; that is, if $s>s_{0}+a$. However, \eqref{eq:8.1.11} can be rewri
 which implies the conclusion.
 
 \begin{example}
-  \label{example:8.1.7}\rm Use Theorem~\ref{thmtype:8.1.3} and the known Laplace transforms of $1$,
+  \label{example:8.1.7} Use Theorem~\ref{thmtype:8.1.3} and the known Laplace transforms of $1$,
   $t$, $\cos\omega t$, and $\sin\omega t$ to find
   \[
     {\cal L}(e^{at}),\quad{\cal L}(te^{at}),\quad{\cal L}(e^{\lambda t}\sin \omega t),\mbox{and }{\cal L}(e^{\lambda t}\cos\omega t).
@@ -373,7 +368,6 @@ is called the {\color{blue}\it jump} in $f$ at $t_{0}$ (Figure~\ref{figure:8.1.1
 
 \begin{figure}[tbp]
   \centering
-  \color{blue}
   \includegraphics[bb=-78 148 689 643, width=5.67in, height=3.66in, keepaspectratio]{fig080101}
   \caption{A jump discontinuity}
   \label{figure:8.1.1}
@@ -392,7 +386,6 @@ discontinuity at $t_{0}$ can be made continuous at $t_{0}$ by defining (or redef
 \]
 
 \begin{figure}[htbp]
-  \color{blue}
   \begin{minipage}[b]{0.5\linewidth}
     \centering
     \scalebox{.65}{
@@ -409,15 +402,12 @@ discontinuity at $t_{0}$ can be made continuous at $t_{0}$ by defining (or redef
   \end{minipage}
 \end{figure}
 
-\color{blue}
 \remark{We know from calculus that a definite integral isn't affected by changing the values of its
 integrand at isolated points. Therefore, redefining a function $f$ to make it continuous at
 removable discontinuities does not change ${\cal L}(f)$.}
-\color{black}
 
 \begin{definition}
-  \color{blue}
-  \label{thmtype:8.1.4}\rm \mbox{}
+  \label{thmtype:8.1.4} \mbox{}
   \begin{rmlist}
     \item % (i)
     A function $f$ is said to be {\color{blue}\it piecewise continuous} on a finite closed interval
@@ -451,8 +441,7 @@ growth of a function that guarantees convergence of its Laplace transform for $s
 $(s_{0},\infty)$ .
 
 \begin{definition}
-  \color{blue}
-  \label{thmtype:8.1.5}\rm A function $f$ is said to be {\color{blue}\it of exponential order\/}
+  \label{thmtype:8.1.5} A function $f$ is said to be {\color{blue}\it of exponential order\/}
   $s_{0}$ if there are constants $M$ and $t_{0}$ such that
   \begin{equation}
     \label{eq:8.1.14}|f(t)|\le Me^{s_{0}t},\quad t\ge t_{0}.
@@ -465,20 +454,17 @@ The next theorem gives useful sufficient conditions for a function $f$ to have a
 The proof is sketched in Exercise~\ref{exer:8.1.10}.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:8.1.6} If $f$ is piecewise continuous on $[0,\infty)$ and of exponential order
   $s_{0}$, then ${\cal L}(f)$ is defined for $s>s_{0}$.
 \end{theorem}
 
-\color{blue}
 \remark{ We emphasize that the conditions of Theorem~\ref{thmtype:8.1.6} are sufficient, but
 {\color{blue}\it not necessary\/}, for $f$ to have a Laplace transform. For example,
 Exercise~\ref{exer:8.1.14}\part{c} shows that $f$ may have a Laplace transform even though $f$ isn't
 of exponential order.}
-\color{black}
 
 \begin{example}
-  \label{example:8.1.8}\rm If $f$ is bounded on some interval $[t_{0},\infty)$, say
+  \label{example:8.1.8} If $f$ is bounded on some interval $[t_{0},\infty)$, say
   \[
     |f(t)|\le M,\quad t\ge t_{0},
   \]
@@ -490,7 +476,7 @@ of exponential order.}
 % no solution
 
 \begin{example}
-  \label{example:8.1.9}\rm It can be shown that if $\lim_{t\to\infty}e^{-s_{0}t}f(t)$ exists and is
+  \label{example:8.1.9} It can be shown that if $\lim_{t\to\infty}e^{-s_{0}t}f(t)$ exists and is
   finite then $f$ is of exponential order $s_{0}$ (Exercise~\ref{exer:8.1.9}). If $\alpha$ is any
   real number and $s_{0}>0$ then $f(t)=t^{\alpha}$ is of exponential order $s_{0}$, since
   \[
@@ -505,7 +491,7 @@ of exponential order.}
 % no solution
 
 \begin{example}
-  \label{example:8.1.10}\rm Find the Laplace transform of the piecewise continuous function
+  \label{example:8.1.10} Find the Laplace transform of the piecewise continuous function
   \[
     f(t)=\left\{
     \begin{array}{cl}
@@ -547,13 +533,11 @@ This is consistent with Theorem~\ref{thmtype:8.1.6}, since
 and therefore $f$ is of exponential order $s_{0}=-1$.
 \end{examplesolution}
 
-\color{blue}
 \remark{In Section~8.4 we'll develop a more efficient method for finding Laplace transforms of
 piecewise continuous functions.}
-\color{black}
 
 \begin{example}
-  \label{example:8.1.11}\rm We stated earlier that
+  \label{example:8.1.11} We stated earlier that
   \[
     \int_{0}^{\infty}e^{-st}e^{t^{2}}dt=\infty
   \]
@@ -647,12 +631,12 @@ piecewise continuous functions.}
 
   \item\label{exer:8.1.10} Recall the next theorem from calculus.
 
-  \color{blue}
-  {\sc Theorem A.} \it Let $g$ be integrable on $[0,T]$ for every $T>0$. Suppose there's a function
-  $w$ defined on some interval $[\tau,\infty)$ (with $\tau\ge0$) such that $|g(t)|\le w(t)$ for
-  $t\ge\tau$ and $\int^{\infty}_{\tau}w(t)\,dt$ converges. Then $\int_{0}^{\infty}g(t)\,dt$
-  converges.\rm
-  \color{black}
+  \begin{highlight}
+    {\sc Theorem A.} \itshape Let $g$ be integrable on $[0,T]$ for every $T>0$. Suppose there's a function
+    $w$ defined on some interval $[\tau,\infty)$ (with $\tau\ge0$) such that $|g(t)|\le w(t)$ for
+    $t\ge\tau$ and $\int^{\infty}_{\tau}w(t)\,dt$ converges. Then $\int_{0}^{\infty}g(t)\,dt$
+    converges.
+    \end{highlight}
 
   Use Theorem A to show that if $f$ is piecewise continuous on $[0,\infty)$ and of exponential order
   $s_{0}$, then $f$ has a Laplace transform $F(s)$ defined for $s>s_{0}$.

@@ -1,13 +1,30 @@
 % ---------------------------------------------------------------------------
+% Color
+% ---------------------------------------------------------------------------
+
+% Defined terms, bodies of theorems, remarks and highlighted passages.
+\colorlet{accent}{blue}
+
+\newenvironment{highlight}{\par\color{accent}}{\par}
+
+% ---------------------------------------------------------------------------
 % Theorem-like environments
 % ---------------------------------------------------------------------------
 \newtheorem{theorem}{Theorem}
 \newtheorem{example}{Example}
 \newtheorem{definition}[theorem]{Definition}
 
+% The body has its own color and shape; the heading keeps the defaults.
+\let\plaintheorem\theorem
+\let\plainexample\example
+\let\plaindefinition\definition
+\RenewDocumentCommand{\theorem}{o}{\IfValueTF{#1}{\plaintheorem[#1]}{\plaintheorem}\color{accent}}
+\RenewDocumentCommand{\example}{o}{\IfValueTF{#1}{\plainexample[#1]}{\plainexample}\upshape}
+\RenewDocumentCommand{\definition}{o}{\IfValueTF{#1}{\plaindefinition[#1]}{\plaindefinition}\color{accent}\upshape}
+
 \newcommand{\proof}{\noindent\textbf{Proof}\quad }
 \newcommand{\bbox}{\phantom{1}\hfill{\rule{6pt}{6pt}}}
-\newcommand{\remark}[1]{\noindent\textbf{Remark}:\ #1}
+\newcommand{\remark}[1]{{\color{accent}\noindent\textbf{Remark}:\ #1}}
 \newcommand{\hint}[1]{\textbf{Hint}:\ \textit{#1}}
 \newcommand{\note}[1]{(\textbf{Note}:\ #1)}
 

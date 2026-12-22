@@ -109,6 +109,7 @@ def main():
         "% printed book numbers.",
         r"\input{preamble}",
         r"\hypersetup{allcolors=black}",
+        r"\colorlet{accent}{black}",
         r"\begin{document}",
         "",
         r"\chapter*{All Examples}",

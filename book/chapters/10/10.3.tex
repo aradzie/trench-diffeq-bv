@@ -41,14 +41,13 @@ is {\color{blue}\it linearly dependent\/} on $(a,b)$.
 The next theorem is analogous to Theorems~\ref{thmtype:5.1.3} and \ref{thmtype:9.1.2}.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:10.3.1} Suppose the $n\times n$ matrix $A=A(t)$ is continuous on $(a,b)$. Then a
   set $\{{\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}\}$ of $n$ solutions of ${\bf y}'=A(t){\bf y}$ on
   $(a,b)$ is a fundamental set if and only if it's linearly independent on $(a,b)$.
 \end{theorem}
 
 \begin{example}
-  \label{example:10.3.1} \rm Show that the vector functions
+  \label{example:10.3.1} Show that the vector functions
   \[
     {\bf y}_{1}=\left[
     \begin{array}{c}
@@ -248,9 +247,8 @@ functions given in Sections~5.1 and 9.1. The next theorem is analogous to
 Theorems~\ref{thmtype:5.1.4} and \ref{thmtype:9.1.3}. The proof is sketched in
 Exercise~\ref{exer:10.3.4} for $n=2$ and in Exercise~\ref{exer:10.3.5} for general~$n$.
 
-\begin{theorem}
-  \color{blue}
-  $[$Abel's Formula$]$ \label{thmtype:10.3.2} Suppose the $n\times n$ matrix $A=A(t)$ is continuous
+\begin{theorem}[Abel's Formula]
+  \label{thmtype:10.3.2} Suppose the $n\times n$ matrix $A=A(t)$ is continuous
   on $(a,b)$, let ${\bf y}_{1}$, ${\bf y}_{2}$, \dots, ${\bf y}_{n}$ be solutions of
   ${\bf y}'=A(t){\bf y}$ on $(a,b)$, and let $t_{0}$ be in $(a,b)$. Then the Wronskian of
   $\{{\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}\}$ is given by
@@ -260,17 +258,14 @@ Exercise~\ref{exer:10.3.4} for $n=2$ and in Exercise~\ref{exer:10.3.5} for gener
   Therefore, either $W$ has no zeros in $(a,b)$ or $W\equiv0$ on $(a,b)$.
 \end{theorem}
 
-\color{blue}
 \remark{ The sum of the diagonal entries of a square matrix $A$ is called the {\color{blue}\it
 trace\/} of $A$, denoted by tr$(A)$. Thus, for an $n\times n$ matrix
 $A$, \[\mbox{tr}(A)=a_{11}+a_{22}+\cdots+a_{nn},\] and \eqref{eq:10.3.6} can be written
 as \[W(t)=W(t_{0})\exp\left( \int^{t}_{t_{0}}\mbox{tr}(A(s))\, ds\right),\quad a<t<b.\]}
-\color{black}
 
 The next theorem is analogous to Theorems~\ref{thmtype:5.1.6} and \ref{thmtype:9.1.4}.
 
 \begin{theorem}
-  \color{blue}
   \label{thmtype:10.3.3} Suppose the $n\times n$ matrix $A=A(t)$ is continuous on $(a,b)$ and let
   ${\bf y}_{1}$, ${\bf y}_{2}$, \dots,${\bf y}_{n}$ be solutions of ${\bf y}'=A(t){\bf y}$ on
   $(a,b)$. Then the following statements are equivalent; that is, they are either all true or all
@@ -305,7 +300,7 @@ implies that the general solution of ${\bf y}'=A(t){\bf y}$ can be written as ${
 where ${\bf c}$ is an arbitrary constant $n$-vector.
 
 \begin{example}
-  \label{example:10.3.2} \rm The vector functions
+  \label{example:10.3.2} The vector functions
   \[
     {\bf y}_{1}=\twocol{-e^{2t}}{2e^{2t}}\mbox{\quad and \quad}{\bf y}_{2}=\twocol{-e^{-t}}{\phantom{-}e^{-t}}
   \]

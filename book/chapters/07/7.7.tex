@@ -24,10 +24,10 @@ We begin with a theorem that provides a fundamental set of solutions of equation
     Ly= x^{2}(\alpha_{0}+\alpha_{1}x)y''+x(\beta_{0}+\beta_{1}x)y' +(\gamma_{0}+\gamma_{1}x)y,
   \]
   where $\alpha_{0}\ne0$, and define
-  \begin{eqnarray*}
-    p_{0}(r) & = & \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
-    p_{1}(r) & = & \alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}.
-  \end{eqnarray*}
+  \begin{align*}
+    p_{0}(r) & = \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
+    p_{1}(r) & = \alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}.
+  \end{align*}
   Suppose $r$ is a real number such that $p_{0}(n+r)$ is nonzero for all positive integers $n$, and
   define
   \begin{equation}
@@ -76,10 +76,10 @@ and
 \end{equation}
 This will imply that $Ly_{2}=0$, since substituting \eqref{eq:7.7.7} and \eqref{eq:7.7.8} into
 \eqref{eq:7.7.6} and using \eqref{eq:7.7.4} yields
-\begin{eqnarray*}
-  Ly_{2} & = & \left[p_{1}(r_{1}-1)a_{k-1}(r_{2})+Ck\alpha_{0}\right]x^{r_{1}} \\
-         & = & \left[p_{1}(r_{1}-1)a_{k-1}(r_{2})-p_{1}(r_{1}-1)a_{k-1}(r_{2})\right]x^{r_{1}}=0.
-\end{eqnarray*}
+\begin{align*}
+  Ly_{2} & = \left[p_{1}(r_{1}-1)a_{k-1}(r_{2})+Ck\alpha_{0}\right]x^{r_{1}} \\
+         & = \left[p_{1}(r_{1}-1)a_{k-1}(r_{2})-p_{1}(r_{1}-1)a_{k-1}(r_{2})\right]x^{r_{1}}=0.
+\end{align*}
 
 We'll prove \eqref{eq:7.7.8} first. From Theorem~\ref{thmtype:7.6.1},
 \[
@@ -173,10 +173,10 @@ Substituting this into \eqref{eq:7.7.11} yields
 
 To compute the coefficients $a_{0}(-1/2),a_{1}(-1/2)$ and $a_{2}(-1/2)$ in $y_{2}$, we set $r=-1/2$
 in \eqref{eq:7.7.13} and apply the resulting recurrence formula for $n=1$, $2$; thus,
-\begin{eqnarray*}
-  a_{0}(-1/2) & = & 1, \\
-  a_{n}(-1/2) & = & -\frac{2n-1}{4(n-3)}a_{n-1}(-1/2),\,n=1,2.
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(-1/2) & = 1, \\
+  a_{n}(-1/2) & = -\frac{2n-1}{4(n-3)}a_{n-1}(-1/2),\,n=1,2.
+\end{align*}
 The last formula yields
 \[
   a_{1}(-1/2)=1/8\text{\quad and \quad}a_{2}(-1/2)=3/32.
@@ -216,10 +216,10 @@ we can rewrite \eqref{eq:7.7.17} as
   a_{n}'(5/2)=-5{\frac{(-1)^{n}\prod_{j=1}^{n}(2j+5)}{4^{n}n!}}\left(\sum_{j=1}^{n}\frac{1}{j(2j+5)}\right).
 \]
 Substituting this into \eqref{eq:7.7.16} yields
-\begin{eqnarray*}
-  y_{2} & = & x^{-1/2}\left(1+\frac{1}{8}x+\frac{3}{32}x^{2}\right)-\frac{15}{128}y_{1}\ln x \\[10pt]
-        &   & \,+\frac{75}{128}x^{5/2}\sum_{n=1}^{\infty}\frac{(-1)^{n}\prod_{j=1}^{n}(2j+5)}{4^{n}n!}\left(\sum_{j=1}^{n}\frac{1}{j(2j+5)}\right)x^{n}.\bbox
-\end{eqnarray*}
+\begin{align*}
+  y_{2} & = x^{-1/2}\left(1+\frac{1}{8}x+\frac{3}{32}x^{2}\right)-\frac{15}{128}y_{1}\ln x \\[10pt]
+        & \quad {}+\frac{75}{128}x^{5/2}\sum_{n=1}^{\infty}\frac{(-1)^{n}\prod_{j=1}^{n}(2j+5)}{4^{n}n!}\left(\sum_{j=1}^{n}\frac{1}{j(2j+5)}\right)x^{n}.\bbox
+\end{align*}
 \end{examplesolution}
 
 If $C=0$ in \eqref{eq:7.7.4}, there's no need to compute
@@ -292,10 +292,10 @@ Substituting this into \eqref{eq:7.7.18} yields
 
 To compute the coefficients $a_{0}(-6),\dots,a_{4}(-6)$ in $y_{2}$, we set $r=-6$ in
 \eqref{eq:7.7.20} and apply the resulting recurrence formula for $n=1$, $2$, $3$, $4$; thus,
-\begin{eqnarray*}
-  a_{0}(-6) & = & 1, \\
-  a_{n}(-6) & = & \dst\frac{(n-4)(2n-13)}{n(n-5)}a_{n-1}(-6),\,n=1,2,3,4.
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(-6) & = 1, \\
+  a_{n}(-6) & = \dst\frac{(n-4)(2n-13)}{n(n-5)}a_{n-1}(-6),\,n=1,2,3,4.
+\end{align*}
 The last formula yields
 \[
   a_{1}(-6)=-\frac{33}{4},\,a_{2}(-6)=\frac{99}{4},\,a_{3}(-6)=-\frac{231}{8},\,a_{4}(-6)=0.
@@ -324,10 +324,10 @@ The proof of the next theorem is similar to the proof of Theorem~\ref{thmtype:7.
     Ly= x^{2}(\alpha_{0}+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{2}x^{2})y,
   \]
   where $\alpha_{0}\ne0$, and define
-  \begin{eqnarray*}
-    p_{0}(r) & = & \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
-    p_{2}(r) & = & \alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
-  \end{eqnarray*}
+  \begin{align*}
+    p_{0}(r) & = \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
+    p_{2}(r) & = \alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
+  \end{align*}
   Suppose $r$ is a real number such that $p_{0}(2m+r)$ is nonzero for all positive integers $m$, and
   define
   \begin{equation}
@@ -343,10 +343,10 @@ The proof of the next theorem is similar to the proof of Theorem~\ref{thmtype:7.
     y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{2m}(r_{1})x^{2m}
   \]
   is a Frobenius solution of $Ly=0$. Moreover, if we define
-  \begin{eqnarray*}
-    a_{0}(r_{2})  & = & 1, \\
-    a_{2m}(r_{2}) & = & -\dst\frac{p_{2}(2m+r_{2}-2)}{p_{0}(2m+r_{2})}a_{2m-2}(r_{2}),\quad1\le m\le k-1
-  \end{eqnarray*}
+  \begin{align*}
+    a_{0}(r_{2})  & = 1, \\
+    a_{2m}(r_{2}) & = -\dst\frac{p_{2}(2m+r_{2}-2)}{p_{0}(2m+r_{2})}a_{2m-2}(r_{2}),\quad1\le m\le k-1
+  \end{align*}
   and
   \begin{equation}
     \label{eq:7.7.23}C=-\frac{p_{2}(r_{1}-2)}{2k\alpha_{0}}a_{2k-2}(r_{2}),
@@ -452,10 +452,10 @@ we can rewrite \eqref{eq:7.7.30} as
   a_{2m}'(3)=-\frac{3}{2}\frac{(-1)^{m}\prod_{j=1}^{m}(2j+3)}{2^{m}m!}\left(\sum_{j=1}^{m}\frac{1}{j(2j+3)}\right).
 \]
 Substituting this into \eqref{eq:7.7.29} yields
-\begin{eqnarray*}
-  y_{2} & = & x^{-5}\left(1-\frac{1}{2}x^{2}+\frac{1}{8}x^{4}+\frac{1}{16}x^{6}\right)-\frac{3}{16}y_{1}\ln x \\[10pt]
-        &   & \,+\frac{9}{32}x^{3}\sum_{m=1}^{\infty}\frac{(-1)^{m}\prod_{j=1}^{m}(2j+3)}{2^{m}m!}\left(\sum_{j=1}^{m}\frac{1}{j(2j+3)}\right)x^{2m}.
-\end{eqnarray*}
+\begin{align*}
+  y_{2} & = x^{-5}\left(1-\frac{1}{2}x^{2}+\frac{1}{8}x^{4}+\frac{1}{16}x^{6}\right)-\frac{3}{16}y_{1}\ln x \\[10pt]
+        & \quad {}+\frac{9}{32}x^{3}\sum_{m=1}^{\infty}\frac{(-1)^{m}\prod_{j=1}^{m}(2j+3)}{2^{m}m!}\left(\sum_{j=1}^{m}\frac{1}{j(2j+3)}\right)x^{2m}.
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -509,10 +509,10 @@ Substituting this into \eqref{eq:7.7.31} yields
 
 To compute the coefficients $a_{0}(-6)$, $a_{2}(-6)$, and $a_{4}(-6)$ in $y_{2}$, we set $r=-6$ in
 \eqref{eq:7.7.33} and apply the resulting recurrence formula for $m=1$, $2$; thus,
-\begin{eqnarray*}
-  a_{0}(-6)  & = & 1, \\
-  a_{2m}(-6) & = & \dst\frac{4m-9}{2m}a_{2m-2}(-6),\,m=1,2.
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(-6)  & = 1, \\
+  a_{2m}(-6) & = \dst\frac{4m-9}{2m}a_{2m-2}(-6),\,m=1,2.
+\end{align*}
 The last formula yields
 \[
   a_{2}(-6)=-\frac{5}{2}\text{\quad and \quad}a_{4}(-6)=\frac{5}{8}.
@@ -658,10 +658,10 @@ reduces to
     y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
   \]
   and
-  \begin{eqnarray*}
-    y_{2} & = & x^{r_{2}}\sum_{n=0}^{k-1}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j-k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n} \\[10pt]
-          &   & -\frac{1}{k!(k-1)!}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{k}\left(y_{1}\ln x-x^{r_{1}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}\left(\sum_{j=1}^{n}\frac{2j+k}{j(j+k)}\right)x^{n}\right).
-  \end{eqnarray*}
+  \begin{align*}
+    y_{2} & = x^{r_{2}}\sum_{n=0}^{k-1}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j-k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n} \\[10pt]
+          & \quad {}-\frac{1}{k!(k-1)!}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{k}\left(y_{1}\ln x-x^{r_{1}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}\left(\sum_{j=1}^{n}\frac{2j+k}{j(j+k)}\right)x^{n}\right).
+  \end{align*}
 
   \item\label{exer:7.7.47} Let
   \[
@@ -680,10 +680,10 @@ reduces to
     y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j+k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m}
   \]
   and
-  \begin{eqnarray*}
-    y_{2} & = & x^{r_{2}}\sum_{m=0}^{k-1}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j-k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m} \\[10pt]
-          &   & -\frac{2}{4^{k}k!(k-1)!}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{k}\left(y_{1}\ln x-\frac{x^{r_{1}}}{2}\sum_{m=1}^{\infty}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j+k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}\left(\sum_{j=1}^{m}\frac{2j+k}{j(j+k)}\right)x^{2m}\right).
-  \end{eqnarray*}
+  \begin{align*}
+    y_{2} & = x^{r_{2}}\sum_{m=0}^{k-1}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j-k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m} \\[10pt]
+          & \quad {}-\frac{2}{4^{k}k!(k-1)!}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{k}\left(y_{1}\ln x-\frac{x^{r_{1}}}{2}\sum_{m=1}^{\infty}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j+k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}\left(\sum_{j=1}^{m}\frac{2j+k}{j(j+k)}\right)x^{2m}\right).
+  \end{align*}
 
   \item\label{exer:7.7.48} Let $L$ be as in Exercises~7.5.~\hspace*{-3pt}\ref{exer:7.5.57} and
         7.5.~\hspace*{-3pt}\ref{exer:7.5.58}, and suppose the indicial polynomial of $Ly=0$ is

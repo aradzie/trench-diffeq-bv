@@ -182,11 +182,11 @@ to solve \eqref{eq:7.4.10} in any case.
     \label{eq:7.4.12}ax^{2}y''+bxy'+cy=0
   \end{equation}
   on $(0,\infty)$ is
-  \begin{eqnarray*}
-    y & = & c_{1}x^{r_{1}}+c_{2}x^{r_{2}}\mbox{ if $r_{1}$ and $r_{2}$ are distinct real numbers }; \\
-    y & = & x^{r_{1}}(c_{1}+c_{2}\ln x)\mbox{ if $r_{1}=r_{2}$ };                                   \\
-    y & = & x^{\lambda}\left[c_{1}\cos\left(\omega\ln x\right)+c_{2}\sin\left(\omega\ln x\right)\right]\mbox{ if $r_{1},r_{2}=\lambda\pm i\omega$ with $\omega>0$}.
-  \end{eqnarray*}
+  \begin{align*}
+    y & = c_{1}x^{r_{1}}+c_{2}x^{r_{2}}\mbox{ if $r_{1}$ and $r_{2}$ are distinct real numbers }; \\
+    y & = x^{r_{1}}(c_{1}+c_{2}\ln x)\mbox{ if $r_{1}=r_{2}$ }; \\
+    y & = x^{\lambda}\left[c_{1}\cos\left(\omega\ln x\right)+c_{2}\sin\left(\omega\ln x\right)\right]\mbox{ if $r_{1},r_{2}=\lambda\pm i\omega$ with $\omega>0$}.
+  \end{align*}
 \end{theorem}
 
 \proof We first show that $y=y(x)$ satisfies \eqref{eq:7.4.12} on $(0,\infty)$ if and only if
@@ -208,11 +208,11 @@ it follows that
   \label{eq:7.4.14}\frac{dY}{dt}=x\frac{dy}{dx}.
 \end{equation}
 Differentiating this with respect to $t$ and using the chain rule again yields
-\begin{eqnarray*}
-  {\frac{d^{2}Y}{dt^{2}}} & = & \frac{d\phantom{t}}{dt}\left(\frac{dY}{dt}\right)=\frac{d\phantom{t}}{dt}\left(x\frac{dy}{dx}\right) \\[2\jot]
-                          & = & \frac{dx}{dt}\frac{dy}{dx}+x\frac{d^{2}y}{dx^{2}}\frac{dx}{dt}                                       \\[2\jot]
-                          & = & x\frac{dy}{dx}+x^{2}\frac{d^{2}y}{dx^{2}}\quad\left(\mbox{ since }{\frac{dx}{dt}}=x\right).
-\end{eqnarray*}
+\begin{align*}
+  {\frac{d^{2}Y}{dt^{2}}} & = \frac{d\phantom{t}}{dt}\left(\frac{dY}{dt}\right)=\frac{d\phantom{t}}{dt}\left(x\frac{dy}{dx}\right) \\[2\jot]
+                          & = \frac{dx}{dt}\frac{dy}{dx}+x\frac{d^{2}y}{dx^{2}}\frac{dx}{dt} \\[2\jot]
+                          & = x\frac{dy}{dx}+x^{2}\frac{d^{2}y}{dx^{2}}\quad\left(\mbox{ since }{\frac{dx}{dt}}=x\right).
+\end{align*}
 From this and \eqref{eq:7.4.14},
 \[
   x^{2}\frac{d^{2}y}{dx^{2}}=\frac{d^{2}Y}{dt^{2}}-\frac{dY}{dt}.
@@ -220,11 +220,11 @@ From this and \eqref{eq:7.4.14},
 Substituting this and \eqref{eq:7.4.14} into \eqref{eq:7.4.12} yields \eqref{eq:7.4.13}. Since
 \eqref{eq:7.4.11} is the characteristic equation of \eqref{eq:7.4.13}, Theorem~5.2.1 implies that
 the general solution of \eqref{eq:7.4.13} on $(-\infty,\infty)$ is
-\begin{eqnarray*}
-  Y(t) & = & c_{1}e^{r_{1}t}+c_{2}e^{r_{2}t}\mbox{ if $r_{1}$ and $r_{2}$ are distinct real numbers; } \\
-  Y(t) & = & e^{r_{1}t}(c_{1}+c_{2}t)\mbox{ if $r_{1}=r_{2}$; }                                        \\
-  Y(t) & = & e^{\lambda t}\left(c_{1}\cos\omega t+c_{2}\sin\omega t\right)\mbox{ if $r_{1},r_{2}=\lambda\pm i\omega$ with $\omega\ne0$}.
-\end{eqnarray*}
+\begin{align*}
+  Y(t) & = c_{1}e^{r_{1}t}+c_{2}e^{r_{2}t}\mbox{ if $r_{1}$ and $r_{2}$ are distinct real numbers; } \\
+  Y(t) & = e^{r_{1}t}(c_{1}+c_{2}t)\mbox{ if $r_{1}=r_{2}$; } \\
+  Y(t) & = e^{\lambda t}\left(c_{1}\cos\omega t+c_{2}\sin\omega t\right)\mbox{ if $r_{1},r_{2}=\lambda\pm i\omega$ with $\omega\ne0$}.
+\end{align*}
 Since $Y(t)=y(e^{t})$, substituting $t=\ln x$ in the last three equations shows that the general
 solution of \eqref{eq:7.4.12} on $(0,\infty)$ has the form stated in the theorem.
 
@@ -332,11 +332,11 @@ $(0,\infty)$ is
     \item % (b)
     Use \part{a} to show that the general solution of \eqref{eq:7.4.19A} on $(-\infty,0)$
     is
-    \begin{eqnarray*}
-      y & = & c_{1}|x|^{r_{1}}+c_{2}|x|^{r_{2}}\mbox{ if $r_{1}$ and $r_{2}$ are distinct real numbers; } \\
-      y & = & |x|^{r_{1}}(c_{1}+c_{2}\ln|x|)\mbox{ if $r_{1}=r_{2}$; }                                    \\
-      y & = & |x|^{\lambda}\left[c_{1}\cos\left(\omega\ln|x|\right)+c_{2}\sin\left(\omega\ln|x|\right)\right]\mbox{ if $r_{1},r_{2}=\lambda\pm i\omega$ with $\omega>0$}.
-    \end{eqnarray*}
+    \begin{align*}
+      y & = c_{1}|x|^{r_{1}}+c_{2}|x|^{r_{2}}\mbox{ if $r_{1}$ and $r_{2}$ are distinct real numbers; } \\
+      y & = |x|^{r_{1}}(c_{1}+c_{2}\ln|x|)\mbox{ if $r_{1}=r_{2}$; } \\
+      y & = |x|^{\lambda}\left[c_{1}\cos\left(\omega\ln|x|\right)+c_{2}\sin\left(\omega\ln|x|\right)\right]\mbox{ if $r_{1},r_{2}=\lambda\pm i\omega$ with $\omega>0$}.
+    \end{align*}
   \end{alist}
 
   \item\label{exer:7.4.20} Use reduction of order to show that if
@@ -364,7 +364,7 @@ $(0,\infty)$ is
   \item\label{exer:7.4.22} In Example~\ref{example:7.4.2} we saw that $x_{0}=1$ and $x_{0}=-1$ are
         regular singular points of Legendre's equation
   \[
-    (1-x^{2})y''-2xy'+\alpha(\alpha+1)y=0. \eqno{\rm(A)}
+    (1-x^{2})y''-2xy'+\alpha(\alpha+1)y=0. \tag{A}
   \]
   \begin{alist}
     \item % (a)
@@ -387,14 +387,14 @@ $(0,\infty)$ is
   \item\label{exer:7.4.23} Let $P_{0}$, $P_{1}$, and $P_{2}$ be polynomials with no common factor,
         and suppose $x_{0}\ne0$ is a singular point of
   \[
-    P_{0}(x)y''+P_{1}(x)y'+P_{2}(x)y=0. \eqno{\rm(A)}
+    P_{0}(x)y''+P_{1}(x)y'+P_{2}(x)y=0. \tag{A}
   \]
   Let $t=x-x_{0}$ and $Y(t)=y(t+x_{0})$.
   \begin{alist}
     \item % (a)
     Show that $y$ is a solution of (A) if and only if $Y$ is a solution of
     \[
-      R_{0}(t)\frac{d^{2}Y}{dt^{2}}+R_{1}(t)\frac{dY}{dt}+R_{2}(t)Y=0. \eqno{\rm(B)}
+      R_{0}(t)\frac{d^{2}Y}{dt^{2}}+R_{1}(t)\frac{dY}{dt}+R_{2}(t)Y=0. \tag{B}
     \]
     where
     \[

@@ -542,12 +542,12 @@
   with positive radius of convergence $R$ has derivatives of all orders in its open interval of
   convergence, and successive derivatives can be obtained by repeatedly differentiating term by
   term; that is,
-  \begin{eqnarray}
-    f'(x)      & =      & \dst{\sum_{n=1}^{\infty}na_{n}(x-x_{0})^{n-1}}\label{eq:7.1.6},      \\[10pt]
-    f''(x)     & =      & \dst{\sum_{n=2}^{\infty}n(n-1)a_{n}(x-x_{0})^{n-2}},\label{eq:7.1.7} \\
-               & \vdots & \nonumber                                                            \\
-    f^{(k)}(x) & =      & \dst{\sum_{n=k}^{\infty}n(n-1)\cdots(n-k+1)a_{n}(x-x_{0})^{n-k}}\label{eq:7.1.8}.
-  \end{eqnarray}
+  \begin{align}
+    f'(x)      & = \dst{\sum_{n=1}^{\infty}na_{n}(x-x_{0})^{n-1}}\label{eq:7.1.6}, \\[10pt]
+    f''(x)     & = \dst{\sum_{n=2}^{\infty}n(n-1)a_{n}(x-x_{0})^{n-2}},\label{eq:7.1.7} \\
+               & \vdots \nonumber \\
+    f^{(k)}(x) & = \dst{\sum_{n=k}^{\infty}n(n-1)\cdots(n-k+1)a_{n}(x-x_{0})^{n-k}}\label{eq:7.1.8}.
+  \end{align}
   Moreover, all of these series have the same radius of convergence $R$.
 \end{theorem}
 
@@ -628,11 +628,11 @@
     \label{eq:7.2.25}p(n)=\alpha n(n-1)+\beta n+\gamma.
   \end{equation}
   Moreover, the coefficients of the even and odd powers of $x-x_{0}$ can be computed separately as
-  \begin{eqnarray}
-    a_{2m+2}                                     & = & -\frac{p(2m)}{(2m+2)(2m+1)}a_{2m},\quad m\ge0\label{eq:7.2.26} \\
-    \noalign{\hspace*{-15pt}\mbox{and}}\nonumber                                                                      \\
-    a_{2m+3}                                     & = & -\frac{p(2m+1)}{(2m+3)(2m+2)}a_{2m+1},\quad m\ge0,\label{eq:7.2.27}
-  \end{eqnarray}
+  \begin{align}
+    a_{2m+2} & = -\frac{p(2m)}{(2m+2)(2m+1)}a_{2m},\quad m\ge0\label{eq:7.2.26} \\
+    \intertext{and}
+    a_{2m+3} & = -\frac{p(2m+1)}{(2m+3)(2m+2)}a_{2m+1},\quad m\ge0,\label{eq:7.2.27}
+  \end{align}
   where $a_{0}$ and $a_{1}$ are arbitrary.
 \end{theorem}
 
@@ -652,11 +652,11 @@
     \label{eq:7.4.12}ax^{2}y''+bxy'+cy=0
   \end{equation}
   on $(0,\infty)$ is
-  \begin{eqnarray*}
-    y & = & c_{1}x^{r_{1}}+c_{2}x^{r_{2}}\mbox{ if $r_{1}$ and $r_{2}$ are distinct real numbers }; \\
-    y & = & x^{r_{1}}(c_{1}+c_{2}\ln x)\mbox{ if $r_{1}=r_{2}$ };                                   \\
-    y & = & x^{\lambda}\left[c_{1}\cos\left(\omega\ln x\right)+c_{2}\sin\left(\omega\ln x\right)\right]\mbox{ if $r_{1},r_{2}=\lambda\pm i\omega$ with $\omega>0$}.
-  \end{eqnarray*}
+  \begin{align*}
+    y & = c_{1}x^{r_{1}}+c_{2}x^{r_{2}}\mbox{ if $r_{1}$ and $r_{2}$ are distinct real numbers }; \\
+    y & = x^{r_{1}}(c_{1}+c_{2}\ln x)\mbox{ if $r_{1}=r_{2}$ }; \\
+    y & = x^{\lambda}\left[c_{1}\cos\left(\omega\ln x\right)+c_{2}\sin\left(\omega\ln x\right)\right]\mbox{ if $r_{1},r_{2}=\lambda\pm i\omega$ with $\omega>0$}.
+  \end{align*}
 \end{theorem}
 
 \section*{Section 7.5}
@@ -671,9 +671,11 @@
     Ly= x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y,
   \]
   and define
-  \begin{eqnarray*}
-    p_{0}(r)&=&\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0},\\[1\jot] p_{1}(r)&=&\alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1},\\[1\jot] p_{2}(r)&=&\alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.\\
-  \end{eqnarray*}
+  \begin{align*}
+    p_{0}(r) & = \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[1\jot]
+    p_{1}(r) & = \alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}, \\[1\jot]
+    p_{2}(r) & = \alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
+  \end{align*}
   Suppose the series
   \begin{equation}
     \label{eq:7.5.3}y=\sum_{n=0}^{\infty}a_{n}x^{n+r}
@@ -701,9 +703,11 @@
     Ly= x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y,
   \]
   where $\alpha_{0}\ne0$, and define
-  \begin{eqnarray*}
-    p_{0}(r)&=&\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0},\\[1\jot] p_{1}(r)&=&\alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1},\\[1\jot] p_{2}(r)&=&\alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.\\
-  \end{eqnarray*}
+  \begin{align*}
+    p_{0}(r) & = \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[1\jot]
+    p_{1}(r) & = \alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}, \\[1\jot]
+    p_{2}(r) & = \alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
+  \end{align*}
   Suppose $r$ is a real number such that $p_{0}(n+r)$ is nonzero for all positive integers $n$.
   Define
   \begin{equation}
@@ -754,9 +758,11 @@
     \label{eq:7.6.2}Ly= x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y,
   \end{equation}
   where $\alpha_{0}\ne0$ and define
-  \begin{eqnarray*}
-    p_{0}(r)&=&\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0},\\[5pt] p_{1}(r)&=&\alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1},\\[5pt] p_{2}(r)&=&\alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.\\
-  \end{eqnarray*}
+  \begin{align*}
+    p_{0}(r) & = \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
+    p_{1}(r) & = \alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}, \\[5pt]
+    p_{2}(r) & = \alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
+  \end{align*}
   Suppose $r$ is a real number such that $p_{0}(n+r)$ is nonzero for all positive integers $n$, and
   define
   \[
@@ -811,10 +817,10 @@
     Ly= x^{2}(\alpha_{0}+\alpha_{1}x)y''+x(\beta_{0}+\beta_{1}x)y' +(\gamma_{0}+\gamma_{1}x)y,
   \]
   where $\alpha_{0}\ne0$, and define
-  \begin{eqnarray*}
-    p_{0}(r) & = & \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
-    p_{1}(r) & = & \alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}.
-  \end{eqnarray*}
+  \begin{align*}
+    p_{0}(r) & = \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
+    p_{1}(r) & = \alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}.
+  \end{align*}
   Suppose $r$ is a real number such that $p_{0}(n+r)$ is nonzero for all positive integers $n$, and
   define
   \begin{equation}
@@ -856,10 +862,10 @@
     Ly= x^{2}(\alpha_{0}+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{2}x^{2})y,
   \]
   where $\alpha_{0}\ne0$, and define
-  \begin{eqnarray*}
-    p_{0}(r) & = & \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
-    p_{2}(r) & = & \alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
-  \end{eqnarray*}
+  \begin{align*}
+    p_{0}(r) & = \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
+    p_{2}(r) & = \alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
+  \end{align*}
   Suppose $r$ is a real number such that $p_{0}(2m+r)$ is nonzero for all positive integers $m$, and
   define
   \begin{equation}
@@ -875,10 +881,10 @@
     y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{2m}(r_{1})x^{2m}
   \]
   is a Frobenius solution of $Ly=0$. Moreover, if we define
-  \begin{eqnarray*}
-    a_{0}(r_{2})  & = & 1, \\
-    a_{2m}(r_{2}) & = & -\dst\frac{p_{2}(2m+r_{2}-2)}{p_{0}(2m+r_{2})}a_{2m-2}(r_{2}),\quad1\le m\le k-1
-  \end{eqnarray*}
+  \begin{align*}
+    a_{0}(r_{2})  & = 1, \\
+    a_{2m}(r_{2}) & = -\dst\frac{p_{2}(2m+r_{2}-2)}{p_{0}(2m+r_{2})}a_{2m-2}(r_{2}),\quad1\le m\le k-1
+  \end{align*}
   and
   \begin{equation}
     \label{eq:7.7.23}C=-\frac{p_{2}(r_{1}-2)}{2k\alpha_{0}}a_{2k-2}(r_{2}),
@@ -1371,11 +1377,11 @@
   \end{equation}
   If ${\bf u}$ satisfies \eqref{eq:10.5.9} and ${\bf v}$ satisfies \eqref{eq:10.5.10},
   then
-  \begin{eqnarray*}
-    {\bf y}_{1} & = & {\bf x}e^{\lambda_{1}t},                                      \\
-    {\bf y}_{2} & = & {\bf u}e^{\lambda_{1}t}+{\bf x}te^{\lambda_{1}t},\mbox{ and } \\
-    {\bf y}_{3} & = & {\bf v}e^{\lambda_{1}t}+{\bf u}te^{\lambda_{1}t}+{\bf x}{\frac{t^{2}e^{\lambda_{1}t}}{2}}
-  \end{eqnarray*}
+  \begin{align*}
+    {\bf y}_{1} & = {\bf x}e^{\lambda_{1}t}, \\
+    {\bf y}_{2} & = {\bf u}e^{\lambda_{1}t}+{\bf x}te^{\lambda_{1}t},\mbox{ and } \\
+    {\bf y}_{3} & = {\bf v}e^{\lambda_{1}t}+{\bf u}te^{\lambda_{1}t}+{\bf x}{\frac{t^{2}e^{\lambda_{1}t}}{2}}
+  \end{align*}
   are linearly independent solutions of ${\bf y}'=A{\bf y}$.
 \end{theorem}
 
@@ -1395,11 +1401,11 @@
     \label{eq:10.5.13}(A-\lambda_{1}I){\bf u}={\bf x}_{3}.
   \end{equation}
   If ${\bf u}$ satisfies \eqref{eq:10.5.13}, then
-  \begin{eqnarray}
-    {\bf y}_{1} & = & {\bf x}_{1}e^{\lambda_{1}t},\nonumber            \\
-    {\bf y}_{2} & = & {\bf x}_{2}e^{\lambda_{1}t},\mbox{and }\nonumber \\
-    {\bf y}_{3} & = & {\bf u}e^{\lambda_{1}t}+{\bf x}_{3}te^{\lambda_{1}t}\label{eq:10.5.14},
-  \end{eqnarray}
+  \begin{align}
+    {\bf y}_{1} & = {\bf x}_{1}e^{\lambda_{1}t},\nonumber \\
+    {\bf y}_{2} & = {\bf x}_{2}e^{\lambda_{1}t},\mbox{and }\nonumber \\
+    {\bf y}_{3} & = {\bf u}e^{\lambda_{1}t}+{\bf x}_{3}te^{\lambda_{1}t}\label{eq:10.5.14},
+  \end{align}
   are linearly independent solutions of ${\bf y}'=A{\bf y}$.
 \end{theorem}
 

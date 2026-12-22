@@ -69,11 +69,11 @@ table. We omit the proof.
   e^{at}\leftrightarrow\frac{1}{s-a}\quad\mbox{ and }\quad \sin\omega t\leftrightarrow\frac{\omega}{s^{2}+\omega^{2}}.
 \]
 Theorem~\ref{thmtype:8.2.1} with $a=-5$ and $\omega=\sqrt{3}$ yields
-\begin{eqnarray*}
-  {\cal L}^{-1}\left(\frac{8}{s+5}+\frac{7}{s^{2}+3}\right) & = & 8{\cal L}^{-1}\left(\frac{1}{s+5}\right)+7{\cal L}^{-1}\left(\frac{1}{s^{2}+3}\right)                         \\[10pt]
-                                                            & = & 8{\cal L}^{-1}\left(\frac{1}{s+5}\right)+\frac{7}{\sqrt{3}}{\cal L}^{-1}\left(\frac{\sqrt{3}}{s^{2}+3}\right) \\[10pt]
-                                                            & = & 8e^{-5t}+\frac{7}{\sqrt{3}}\sin\sqrt{3}t.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}\left(\frac{8}{s+5}+\frac{7}{s^{2}+3}\right) & = 8{\cal L}^{-1}\left(\frac{1}{s+5}\right)+7{\cal L}^{-1}\left(\frac{1}{s^{2}+3}\right) \\[10pt]
+                                                            & = 8{\cal L}^{-1}\left(\frac{1}{s+5}\right)+\frac{7}{\sqrt{3}}{\cal L}^{-1}\left(\frac{\sqrt{3}}{s^{2}+3}\right) \\[10pt]
+                                                            & = 8e^{-5t}+\frac{7}{\sqrt{3}}\sin\sqrt{3}t.
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -93,11 +93,11 @@ Because of the form of the denominator, we consider the transform pairs
   e^{-t}\cos2t\leftrightarrow\frac{s+1}{(s+1)^{2}+4}\mbox{\quad and \quad}e^{-t}\sin2t\leftrightarrow\frac{2}{(s+1)^{2}+4},
 \]
 and write
-\begin{eqnarray*}
-  {\cal L}^{-1}\left(\frac{3s+8}{(s+1)^{2}+4}\right) & = & {\cal L}^{-1}\left(\frac{3s+3}{(s+1)^{2}+4}\right)+{\cal L}^{-1}\left(\frac{5}{(s+1)^{2}+4}\right)            \\[10pt]
-                                                     & = & 3{\cal L}^{-1}\left(\frac{s+1}{(s+1)^{2}+4}\right)+\frac{5}{2}{\cal L}^{-1}\left(\frac{2}{(s+1)^{2}+4}\right) \\[10pt]
-                                                     & = & e^{-t}(3\cos2t+\frac{5}{2}\sin2t).
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}\left(\frac{3s+8}{(s+1)^{2}+4}\right) & = {\cal L}^{-1}\left(\frac{3s+3}{(s+1)^{2}+4}\right)+{\cal L}^{-1}\left(\frac{5}{(s+1)^{2}+4}\right) \\[10pt]
+                                                     & = 3{\cal L}^{-1}\left(\frac{s+1}{(s+1)^{2}+4}\right)+\frac{5}{2}{\cal L}^{-1}\left(\frac{2}{(s+1)^{2}+4}\right) \\[10pt]
+                                                     & = e^{-t}(3\cos2t+\frac{5}{2}\sin2t).
+\end{align*}
 \end{examplesolution}
 
 \remark{We'll often write inverse Laplace transforms of specific functions without explicitly
@@ -223,10 +223,10 @@ Therefore
   F(s)=\frac{17}{2}\,\frac{1}{s}-\frac{10}{s-1}+\frac{7}{2}\,\frac{1}{s-2}-\frac{1}{s+1}
 \]
 and
-\begin{eqnarray*}
-  {\cal L}^{-1}(F) & = & \frac{17}{2}{\cal L}^{-1}\left(\frac{1}{s}\right)-10{\cal L}^{-1}\left(\frac{1}{s-1}\right)+\frac{7}{2}{\cal L}^{-1}\left(\frac{1}{s-2}\right)-{\cal L}^{-1}\left(\frac{1}{s+1}\right) \\[1\jot]
-                   & = & \frac{17}{2}-10e^{t}+\frac{7}{2}e^{2t}-e^{-t}.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}(F) & = \frac{17}{2}{\cal L}^{-1}\left(\frac{1}{s}\right)-10{\cal L}^{-1}\left(\frac{1}{s-1}\right)+\frac{7}{2}{\cal L}^{-1}\left(\frac{1}{s-2}\right)-{\cal L}^{-1}\left(\frac{1}{s+1}\right) \\[1\jot]
+                   & = \frac{17}{2}-10e^{t}+\frac{7}{2}e^{2t}-e^{-t}.
+\end{align*}
 
 \remark{We didn't ``multiply out'' the numerator in \eqref{eq:8.2.7} before computing the
 coefficients in \eqref{eq:8.2.8}, since it wouldn't simplify the computations.}
@@ -264,10 +264,10 @@ $4A+2B+C=-12$. Since $A=2$ and $C=-8$ this implies that $B=-6$. Therefore
   F(s)=\frac{2}{s+1}-\frac{6}{s+2}-\frac{8}{(s+2)^{2}}
 \]
 and
-\begin{eqnarray*}
-  {\cal L}^{-1}(F) & = & 2{\cal L}^{-1}\left(\frac{1}{s+1}\right)-6{\cal L}^{-1}\left(\frac{1}{s+2}\right)-8{\cal L}^{-1}\left(\frac{1}{(s+2)^{2}}\right) \\[1\jot]
-                   & = & 2e^{-t}-6e^{-2t}-8te^{-2t}.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}(F) & = 2{\cal L}^{-1}\left(\frac{1}{s+1}\right)-6{\cal L}^{-1}\left(\frac{1}{s+2}\right)-8{\cal L}^{-1}\left(\frac{1}{(s+2)^{2}}\right) \\[1\jot]
+                   & = 2e^{-t}-6e^{-2t}-8te^{-2t}.
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -288,15 +288,15 @@ yields
   s^{2}-5s+7=[(s+2)-2]^{2}-5[(s+2)-2]+7=(s+2)^{2}-9(s+2)+21.
 \]
 Therefore
-\begin{eqnarray*}
-  F(s) & = & \frac{(s+2)^{2}-9(s+2)+21}{(s+2)^{3}} \\[10pt]
-       & = & \frac{1}{s+2}-\frac{9}{(s+2)^{2}}+\frac{21}{(s+2)^{3}}
-\end{eqnarray*}
+\begin{align*}
+  F(s) & = \frac{(s+2)^{2}-9(s+2)+21}{(s+2)^{3}} \\[10pt]
+       & = \frac{1}{s+2}-\frac{9}{(s+2)^{2}}+\frac{21}{(s+2)^{3}}
+\end{align*}
 and
-\begin{eqnarray*}
-  {\cal L}^{-1}(F) & = & {\cal L}^{-1}\left(\frac{1}{s+2}\right)-9{\cal L}^{-1}\left(\frac{1}{(s+2)^{2}}\right)+\frac{21}{2}{\cal L}^{-1}\left(\frac{2}{(s+2)^{3}}\right) \\[10pt]
-                   & = & e^{-2t}\left(1-9t+\frac{21}{2}t^{2}\right).
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}(F) & = {\cal L}^{-1}\left(\frac{1}{s+2}\right)-9{\cal L}^{-1}\left(\frac{1}{(s+2)^{2}}\right)+\frac{21}{2}{\cal L}^{-1}\left(\frac{2}{(s+2)^{3}}\right) \\[10pt]
+                   & = e^{-2t}\left(1-9t+\frac{21}{2}t^{2}\right).
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -351,10 +351,10 @@ Hence, from \eqref{eq:8.2.15},
   F(s)=\frac{1}{2s}-\frac{7}{2}\,\frac{s+1}{(s+1)^{2}+1}- \frac{5}{2}\,\frac{1}{(s+1)^{2}+1}.
 \]
 Therefore
-\begin{eqnarray*}
-  {\cal L}^{-1}(F) & = & \frac{1}{2}{\cal L}^{-1}\left(\frac{1}{s}\right)-\frac{7}{2}{\cal L}^{-1}\left(\frac{s+1}{(s+1)^{2}+1}\right)-\frac{5}{2}{\cal L}^{-1}\left(\frac{1}{(s+1)^{2}+1}\right) \\[1\jot]
-                   & = & \frac{1}{2}-\frac{7}{2}e^{-t}\cos t-\frac{5}{2}e^{-t}\sin t.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}(F) & = \frac{1}{2}{\cal L}^{-1}\left(\frac{1}{s}\right)-\frac{7}{2}{\cal L}^{-1}\left(\frac{s+1}{(s+1)^{2}+1}\right)-\frac{5}{2}{\cal L}^{-1}\left(\frac{1}{(s+1)^{2}+1}\right) \\[1\jot]
+                   & = \frac{1}{2}-\frac{7}{2}e^{-t}\cos t-\frac{5}{2}e^{-t}\sin t.
+\end{align*}
 \end{examplesolution}
 
 \begin{example}

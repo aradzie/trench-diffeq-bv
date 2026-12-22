@@ -147,10 +147,10 @@ If $y=ue^{-3x}$, then
   y'=u'e^{-3x}-3ue^{-3x}\mbox{\quad and \quad}y''=u''e^{-3x}-6u'e^{-3x}+9ue^{-3x},
 \]
 so
-\begin{eqnarray*}
-  y''+6y'+9y & = & e^{-3x}\left[(u''-6u'+9u)+6(u'-3u)+9u\right] \\
-             & = & e^{-3x}\left[u''-(6-6)u'+(9-18+9)u\right]=u''e^{-3x}.
-\end{eqnarray*}
+\begin{align*}
+  y''+6y'+9y & = e^{-3x}\left[(u''-6u'+9u)+6(u'-3u)+9u\right] \\
+             & = e^{-3x}\left[u''-(6-6)u'+(9-18+9)u\right]=u''e^{-3x}.
+\end{align*}
 Therefore $y=ue^{-3x}$ is a solution of \eqref{eq:5.2.8} if and only if $u''=0$, which is equivalent
 to $u=c_{1}+c_{2}x$, where $c_{1}$ and $c_{2}$ are constants. Therefore any function of the form
 \begin{equation}
@@ -204,10 +204,10 @@ Since $p(r_{1})=0$, $y_{1}=e^{r_{1}x}$ is a solution of $ay''+by'+cy=0$, and the
   y'=u'e^{r_{1}x}+r_{1}ue^{r_{1}x}\mbox{\quad and \quad}y''=u''e^{r_{1}x}+2r_{1}u'e^{r_{1}x}+r_{1}^{2}ue^{r_{1}x},
 \]
 so
-\begin{eqnarray*}
-  y''-2r_{1}y'+r_{1}^{2}y & = & e^{r_{1}x}\left[(u''+2r_{1}u'+r_{1}^{2}u)-2r_{1}(u'+r_{1}u)+r_{1}^{2}u\right] \\
-                          & = & e^{r_{1}x}\left[u''+(2r_{1}-2r_{1})u'+(r_{1}^{2}-2r_{1}^{2}+r_{1}^{2})u\right]=u''e^{r_{1}x}.
-\end{eqnarray*}
+\begin{align*}
+  y''-2r_{1}y'+r_{1}^{2}y & = e^{r_{1}x}\left[(u''+2r_{1}u'+r_{1}^{2}u)-2r_{1}(u'+r_{1}u)+r_{1}^{2}u\right] \\
+                          & = e^{r_{1}x}\left[u''+(2r_{1}-2r_{1})u'+(r_{1}^{2}-2r_{1}^{2}+r_{1}^{2})u\right]=u''e^{r_{1}x}.
+\end{align*}
 Therefore $y=ue^{r_{1}x}$ is a solution of \eqref{eq:5.2.12} if and only if $u''=0$, which is
 equivalent to $u=c_{1}+c_{2}x$, where $c_{1}$ and $c_{2}$ are constants. Hence, any function of the
 form
@@ -262,10 +262,10 @@ depends upon $x$. To determine $u$, we note that if $y=ue^{-2x}$ then
   y'=u'e^{-2x}-2ue^{-2x}\mbox{\quad and \quad}y''=u''e^{-2x}-4u'e^{-2x}+4ue^{-2x},
 \]
 so
-\begin{eqnarray*}
-  y''+4y'+13y & = & e^{-2x}\left[(u''-4u'+4u)+4(u'-2u)+13u\right] \\
-              & = & e^{-2x}\left[u''-(4-4)u'+(4-8+13)u\right]=e^{-2x}(u''+9u).
-\end{eqnarray*}
+\begin{align*}
+  y''+4y'+13y & = e^{-2x}\left[(u''-4u'+4u)+4(u'-2u)+13u\right] \\
+              & = e^{-2x}\left[u''-(4-4)u'+(4-8+13)u\right]=e^{-2x}(u''+9u).
+\end{align*}
 Therefore $y=ue^{-2x}$ is a solution of \eqref{eq:5.2.14} if and only if
 \[
   u''+9u=0.
@@ -473,7 +473,7 @@ The next theorem summarizes the results of this section.
     \item % (a)
     Suppose $y$ is a solution of the constant coefficient homogeneous equation
     \[
-      ay''+by'+cy=0. \eqno{\rm(A)}
+      ay''+by'+cy=0. \tag{A}
     \]
     Let $z(x)=y(x-x_{0})$, where $x_{0}$ is an arbitrary real number. Show that
     \[
@@ -492,7 +492,7 @@ The next theorem summarizes the results of this section.
     \]
     where the initial conditions are imposed at $x_{0}=0$. However, if the initial value problem is
     \[
-      ay''+by'+cy=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}, \eqno{\rm(B)}
+      ay''+by'+cy=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}, \tag{B}
     \]
     where $x_{0}\ne0$, then determining the constants in
     \[
@@ -519,7 +519,7 @@ The next theorem summarizes the results of this section.
 
   \item\label{exer:5.2.29} Prove: If the characteristic equation of
   \[
-    ay''+by'+cy=0 \eqno{\rm(A)}
+    ay''+by'+cy=0 \tag{A}
   \]
   has a repeated negative root or two roots with negative real parts, then every solution of (A)
   approaches zero as $x\to\infty$.
@@ -547,7 +547,7 @@ The next theorem summarizes the results of this section.
 
   \item\label{exer:5.2.33} Suppose the characteristic equation of
   \[
-    ay''+by'+cy=0 \eqno{\rm(A)}
+    ay''+by'+cy=0 \tag{A}
   \]
   has a repeated real root $r_{1}$. Temporarily, think of $e^{rx}$ as a function of two real
   variables $x$ and $r$.
@@ -555,20 +555,20 @@ The next theorem summarizes the results of this section.
     \item % (a)
     Show that
     \[
-      a\frac{\partial^{2}}{\partial x^{2}}(e^{rx})+b\frac{\partial}{\partial x}(e^{rx})+ce^{rx}=a(r-r_{1})^{2}e^{rx}. \eqno{\rm(B)}
+      a\frac{\partial^{2}}{\partial x^{2}}(e^{rx})+b\frac{\partial}{\partial x}(e^{rx})+ce^{rx}=a(r-r_{1})^{2}e^{rx}. \tag{B}
     \]
 
     \item % (b)
     Differentiate (B) with respect to $r$ to obtain
     \[
-      a\frac{\partial}{\partial r}\left(\frac{\partial^{2}}{\partial x^{2}}(e^{rx})\right)+b\frac{\partial}{\partial r}\left(\frac{\partial}{\partial x}(e^{rx})\right) +c(xe^{rx})=[2+(r-r_{1})x]a(r-r_{1})e^{rx}. \eqno{\rm(C)}
+      a\frac{\partial}{\partial r}\left(\frac{\partial^{2}}{\partial x^{2}}(e^{rx})\right)+b\frac{\partial}{\partial r}\left(\frac{\partial}{\partial x}(e^{rx})\right) +c(xe^{rx})=[2+(r-r_{1})x]a(r-r_{1})e^{rx}. \tag{C}
     \]
 
     \item % (c)
     Reverse the orders of the partial differentiations in the first two terms on the left side of
     (C) to obtain
     \[
-      a\frac{\partial^{2}}{\partial x^{2}}(xe^{rx})+b\frac{\partial}{\partial x}(xe^{rx})+c(xe^{rx})=[2+(r-r_{1})x]a(r-r_{1})e^{rx}. \eqno{\rm(D)}
+      a\frac{\partial^{2}}{\partial x^{2}}(xe^{rx})+b\frac{\partial}{\partial x}(xe^{rx})+c(xe^{rx})=[2+(r-r_{1})x]a(r-r_{1})e^{rx}. \tag{D}
     \]
 
     \item % (d)
@@ -579,19 +579,19 @@ The next theorem summarizes the results of this section.
   \item\label{exer:5.2.34} In calculus you learned that $e^{u}$, $\cos u$, and $\sin u$ can be
         represented by the infinite series
   \[
-    e^{u}=\sum_{n=0}^{\infty}\frac{u^{n}}{n!}=1+\frac{u}{1!}+\frac{u^{2}}{2!}+\frac{u^{3}}{3!}+\cdots+\frac{u^{n}}{n!}+\cdots \eqno{\rm(A)}
+    e^{u}=\sum_{n=0}^{\infty}\frac{u^{n}}{n!}=1+\frac{u}{1!}+\frac{u^{2}}{2!}+\frac{u^{3}}{3!}+\cdots+\frac{u^{n}}{n!}+\cdots \tag{A}
   \]
   \[
-    \cos u=\sum_{n=0}^{\infty}(-1)^{n}\frac{u^{2n}}{(2n)!}=1-\frac{u^{2}}{2!}+\frac{u^{4}}{4!}+\cdots+(-1)^{n}\frac{u^{2n}}{(2n)!}+\cdots, \eqno{\rm(B)}
+    \cos u=\sum_{n=0}^{\infty}(-1)^{n}\frac{u^{2n}}{(2n)!}=1-\frac{u^{2}}{2!}+\frac{u^{4}}{4!}+\cdots+(-1)^{n}\frac{u^{2n}}{(2n)!}+\cdots, \tag{B}
   \]
   and
   \[
-    \sin u=\sum_{n=0}^{\infty}(-1)^{n}\frac{u^{2n+1}}{(2n+1)!}=u-\frac{u^{3}}{3!}+\frac{u^{5}}{5!}+\cdots+(-1)^{n}\frac{u^{2n+1}}{(2n+1)!}+\cdots \eqno{\rm(C)}
+    \sin u=\sum_{n=0}^{\infty}(-1)^{n}\frac{u^{2n+1}}{(2n+1)!}=u-\frac{u^{3}}{3!}+\frac{u^{5}}{5!}+\cdots+(-1)^{n}\frac{u^{2n+1}}{(2n+1)!}+\cdots \tag{C}
   \]
   for all real values of $u$. Even though you have previously considered (A) only for real values of
   $u$, we can set $u=i\theta$, where $\theta$ is real, to obtain
   \[
-    e^{i\theta}=\sum_{n=0}^{\infty}\frac{(i\theta)^{n}}{n!}. \eqno{\rm(D)}
+    e^{i\theta}=\sum_{n=0}^{\infty}\frac{(i\theta)^{n}}{n!}. \tag{D}
   \]
   Given the proper background in the theory of infinite series with complex terms, it can be shown
   that the series in (D) converges for all real $\theta$.
@@ -603,13 +603,13 @@ The next theorem summarizes the results of this section.
       1,i,-1,-i,1,i,-1,-i,1,i,-1,-i,1,i,-1,-i,\cdots.
     \]
     Use this to group the terms in (D) as
-    \begin{eqnarray*}
-      e^{i\theta} & = & \left(1-\frac{\theta^{2}}{2!}+\frac{\theta^{4}}{4!}+\cdots\right)+i\left(\theta-\frac{\theta^{3}}{3!}+\frac{\theta^{5}}{5!}+\cdots\right) \\[2\jot]
-                  & = & \sum_{n=0}^{\infty}(-1)^{n}\frac{\theta^{2n}}{(2n)!}+i\sum_{n=0}^{\infty}(-1)^{n}\frac{\theta^{2n+1}}{(2n+1)!}.
-    \end{eqnarray*}
+    \begin{align*}
+      e^{i\theta} & = \left(1-\frac{\theta^{2}}{2!}+\frac{\theta^{4}}{4!}+\cdots\right)+i\left(\theta-\frac{\theta^{3}}{3!}+\frac{\theta^{5}}{5!}+\cdots\right) \\[2\jot]
+                  & = \sum_{n=0}^{\infty}(-1)^{n}\frac{\theta^{2n}}{(2n)!}+i\sum_{n=0}^{\infty}(-1)^{n}\frac{\theta^{2n+1}}{(2n+1)!}.
+    \end{align*}
     By comparing this result with (B) and (C), conclude that
     \[
-      e^{i\theta}=\cos\theta+i\sin\theta. \eqno{\rm(E)}
+      e^{i\theta}=\cos\theta+i\sin\theta. \tag{E}
     \]
     This is \href{https://mathshistory.st-andrews.ac.uk/Biographies/Euler/}{\emph{Euler's identity}}.
 
@@ -620,10 +620,10 @@ The next theorem summarizes the results of this section.
     \]
     collect the real part (the terms not multiplied by $i$) and the imaginary part (the terms
     multiplied by $i$) on the right, and use the trigonometric identities
-    \begin{eqnarray*}
-      \cos(\theta_{1}+\theta_{2}) & = & \cos\theta_{1}\cos\theta_{2}-\sin\theta_{1}\sin\theta_{2} \\
-      \sin(\theta_{1}+\theta_{2}) & = & \sin\theta_{1}\cos\theta_{2}+\cos\theta_{1}\sin\theta_{2}
-    \end{eqnarray*}
+    \begin{align*}
+      \cos(\theta_{1}+\theta_{2}) & = \cos\theta_{1}\cos\theta_{2}-\sin\theta_{1}\sin\theta_{2} \\
+      \sin(\theta_{1}+\theta_{2}) & = \sin\theta_{1}\cos\theta_{2}+\cos\theta_{1}\sin\theta_{2}
+    \end{align*}
     to verify that
     \[
       e^{i(\theta_{1}+\theta_{2})}=e^{i\theta_{1}}e^{i\theta_{2}},
@@ -633,7 +633,7 @@ The next theorem summarizes the results of this section.
     \item % (c)
     If $\alpha$ and $\beta$ are real numbers, define
     \[
-      e^{\alpha+i\beta}=e^{\alpha}e^{i\beta}=e^{\alpha}(\cos\beta+i\sin\beta). \eqno{\rm(F)}
+      e^{\alpha+i\beta}=e^{\alpha}e^{i\beta}=e^{\alpha}(\cos\beta+i\sin\beta). \tag{F}
     \]
     Show that if $z_{1}=\alpha_{1}+i\beta_{1}$ and $z_{2}=\alpha_{2}+i\beta_{2}$ then
     \[
@@ -644,7 +644,7 @@ The next theorem summarizes the results of this section.
     Let $a$, $b$, and $c$ be real numbers, with $a\ne0$. Let $z=u+iv$ where $u$ and $v$ are
     real-valued functions of $x$. Then we say that $z$ is a solution of
     \[
-      ay''+by'+cy=0 \eqno{\rm(G)}
+      ay''+by'+cy=0 \tag{G}
     \]
     if $u$ and $v$ are both solutions of (G). Use Theorem~\ref{thmtype:5.2.1}\part{c} to verify that
     if the characteristic equation of (G) has complex conjugate roots $\lambda\pm i\omega$ then

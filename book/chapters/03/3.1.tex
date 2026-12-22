@@ -103,14 +103,14 @@ which is of the form \eqref{eq:3.1.1}, with
   f(x,y)=-2y+x^{3}e^{-2x},\ x_{0}=0,\mbox{\ and}\ y_{0}=1.
 \]
 Euler's method yields
-\begin{eqnarray*}
-  y_{1} & = & y_{0}+hf(x_{0},y_{0})                                                  \\
-        & = & 1+(.1)f(0,1)=1+(.1)(-2)=.8,                                            \\[4\jot]
-  y_{2} & = & y_{1}+hf(x_{1},y_{1})                                                  \\
-        & = & .8+(.1)f(.1,.8)=.8+(.1)\left(-2(.8)+(.1)^{3}e^{-.2}\right)=.640081873, \\[4\jot]
-  y_{3} & = & y_{2}+hf(x_{2},y_{2})                                                  \\
-        & = & .640081873+(.1)\left(-2(.640081873)+(.2)^{3}e^{-.4}\right)=.512601754.\bbox
-\end{eqnarray*}
+\begin{align*}
+  y_{1} & = y_{0}+hf(x_{0},y_{0}) \\
+        & = 1+(.1)f(0,1)=1+(.1)(-2)=.8, \\[4\jot]
+  y_{2} & = y_{1}+hf(x_{1},y_{1}) \\
+        & = .8+(.1)f(.1,.8)=.8+(.1)\left(-2(.8)+(.1)^{3}e^{-.2}\right)=.640081873, \\[4\jot]
+  y_{3} & = y_{2}+hf(x_{2},y_{2}) \\
+        & = .640081873+(.1)\left(-2(.640081873)+(.2)^{3}e^{-.4}\right)=.512601754.\bbox
+\end{align*}
 \end{examplesolution}
 
 We've written the details of these computations to ensure that you understand the procedure.
@@ -315,10 +315,10 @@ differentiate
   y'(x)=f(x,y(x))
 \]
 to obtain
-\begin{eqnarray*}
-  y''(x) & = & f_{x}(x,y(x))+f_{y}(x,y(x))y'(x) \\
-         & = & f_{x}(x,y(x))+f_{y}(x,y(x))f(x,y(x)).
-\end{eqnarray*}
+\begin{align*}
+  y''(x) & = f_{x}(x,y(x))+f_{y}(x,y(x))y'(x) \\
+         & = f_{x}(x,y(x))+f_{y}(x,y(x))f(x,y(x)).
+\end{align*}
 Since we assumed that $f$, $f_{x}$ and $f_{y}$ are bounded, there's a constant $M$ such that
 \[
   |f_{x}(x,y(x))+f_{y}(x,y(x))f(x,y(x))|\le M,\quad x_{0}<x<b,
@@ -396,13 +396,13 @@ for some constant $R$. From this and \eqref{eq:3.1.14},
 \end{equation}
 For convenience, let $C=1+Rh$. Since $e_{0}=y(x_{0})-y_{0}=0$, applying \eqref{eq:3.1.15} repeatedly
 yields
-\begin{eqnarray}
-  |e_{1}| & \le    & \frac{Mh^{2}}{2}\nonumber                                        \\
-  |e_{2}| & \le    & C|e_{1}|+\frac{Mh^{2}}{2}\le(1+C)\frac{Mh^{2}}{2}\nonumber       \\
-  |e_{3}| & \le    & C|e_{2}|+\frac{Mh^{2}}{2}\le(1+C+C^{2})\frac{Mh^{2}}{2}\nonumber \\
-          & \vdots & \nonumber                                                        \\
-  |e_{n}| & \le    & C|e_{n-1}|+\frac{Mh^{2}}{2}\le(1+C+\cdots+C^{n-1})\frac{Mh^{2}}{2}.\label{eq:3.1.16}
-\end{eqnarray}
+\begin{align}
+  |e_{1}| & \le \frac{Mh^{2}}{2}\nonumber \\
+  |e_{2}| & \le C|e_{1}|+\frac{Mh^{2}}{2}\le(1+C)\frac{Mh^{2}}{2}\nonumber \\
+  |e_{3}| & \le C|e_{2}|+\frac{Mh^{2}}{2}\le(1+C+C^{2})\frac{Mh^{2}}{2}\nonumber \\
+          & \vdots \nonumber \\
+  |e_{n}| & \le C|e_{n-1}|+\frac{Mh^{2}}{2}\le(1+C+\cdots+C^{n-1})\frac{Mh^{2}}{2}.\label{eq:3.1.16}
+\end{align}
 
 Recalling the formula for the sum of a geometric series, we see that
 \[
@@ -777,7 +777,7 @@ call the resulting procedure
   \]
   is an implicit solution of the initial value problem
   \[
-    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \eqno{\rm(A)}
+    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
   \]
   Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate values of
   the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$. Present your results in tabular
@@ -794,7 +794,7 @@ call the resulting procedure
   \]
   is an implicit solution of the initial value problem
   \[
-    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \eqno{\rm(A)}
+    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
   \]
   Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate values of
   the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Present your results in tabular
@@ -872,7 +872,7 @@ call the resulting procedure
         if $f$ is continuous on a closed interval $[a,b]$ then it has an antiderivative $F$ such
         that $F'(x)=f(x)$ on $[a,b]$ and
   \[
-    \int_{a}^{b}f(x)\,dx=F(b)-F(a). \eqno{\rm(A)}
+    \int_{a}^{b}f(x)\,dx=F(b)-F(a). \tag{A}
   \]
   This solves the problem of evaluating a definite integral if the integrand $f$ has an
   antiderivative that can be found and evaluated easily. However, if $f$ doesn't have this property,
@@ -880,7 +880,7 @@ call the resulting procedure
   approximate methods. There's a class of such methods called \term{numerical
   quadrature}, where the approximation takes the form
   \[
-    \int_{a}^{b}f(x)\,dx\approx\sum_{i=0}^{n}c_{i}f(x_{i}), \eqno{\rm(B)}
+    \int_{a}^{b}f(x)\,dx\approx\sum_{i=0}^{n}c_{i}f(x_{i}), \tag{B}
   \]
   where $a=x_{0}<x_{1}<\cdots<x_{n}=b$ are suitably chosen points and $c_{0}$, $c_{1}$, \dots,
   $c_{n}$ are suitably chosen constants. We call (B) a \term{quadrature formula}.
@@ -888,7 +888,7 @@ call the resulting procedure
     \item % (a)
     Derive the quadrature formula
     \[
-      \int_{a}^{b}f(x)\,dx\approx h\sum_{i=0}^{n-1}f(a+ih)\mbox{\quad(where $h=(b-a)/n$)}\eqno{\rm(C)}
+      \int_{a}^{b}f(x)\,dx\approx h\sum_{i=0}^{n-1}f(a+ih)\mbox{\quad(where $h=(b-a)/n$)}\tag{C}
     \]
     by applying Euler's method to the initial value problem
     \[

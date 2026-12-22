@@ -39,15 +39,15 @@ Theorem~\ref{thmtype:7.2.1} implies that the series solution converges to the so
 \[
   y=\sum^{\infty}_{n=0}a_{n}x^{n},\quad y'=\sum^{\infty}_{n=1}n a_{n}x^{n-1}\quad\mbox{ and }\quad y''=\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2},
 \]
-\begin{eqnarray*}
-  Ly & = & \sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-1}+2\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n} \\[10pt]
-     &   & +\sum^{\infty}_{n=1}na_{n}x^{n-1}+7\sum^{\infty}_{n=1}na_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n}.
-\end{eqnarray*}
+\begin{align*}
+  Ly & = \sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-1}+2\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n} \\[10pt]
+     & \quad {}+\sum^{\infty}_{n=1}na_{n}x^{n-1}+7\sum^{\infty}_{n=1}na_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n}.
+\end{align*}
 Shifting indices so the general term in each series is a constant multiple of $x^{n}$ yields
-\begin{eqnarray*}
-  Ly & = & \sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}x^{n}+\sum^{\infty}_{n=0}(n+1)na_{n+1}x^{n}+2\sum^{\infty}_{n=0}n(n-1)a_{n}x^{n} \\[10pt]
-     &   & +\sum^{\infty}_{n=0}(n+1)a_{n+1}x^{n}+7\sum^{\infty}_{n=0}na_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n}=\sum^{\infty}_{n=0}b_{n}x^{n},
-\end{eqnarray*}
+\begin{align*}
+  Ly & = \sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}x^{n}+\sum^{\infty}_{n=0}(n+1)na_{n+1}x^{n}+2\sum^{\infty}_{n=0}n(n-1)a_{n}x^{n} \\[10pt]
+     & \quad {}+\sum^{\infty}_{n=0}(n+1)a_{n+1}x^{n}+7\sum^{\infty}_{n=0}na_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n}=\sum^{\infty}_{n=0}b_{n}x^{n},
+\end{align*}
 where
 \[
   b_{n}=(n+2)(n+1)a_{n+2}+(n+1)^{2}a_{n+1}+(n+2)(2n+1)a_{n}.
@@ -95,18 +95,18 @@ Since
 \[
   y=\sum^{\infty}_{n=0}a_{n}(x+1)^{n},\quad y'=\sum^{\infty}_{n=1}n a_{n}(x+1)^{n-1}\quad\mbox{ and }\quad y''=\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-2},
 \]
-\begin{eqnarray*}
-  Ly & = & 2\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-2}+\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-1} \\
-     &   & -\sum^{\infty}_{n=1}na_{n}(x+1)^{n-1}+2\sum^{\infty}_{n=1}na_{n}(x+1)^{n}            \\[2\jot]
-     &   & -3\sum^{\infty}_{n=0}a_{n}(x+1)^{n}+\sum_{n=0}^{\infty}a_{n}(x+1)^{n+1}.
-\end{eqnarray*}
+\begin{align*}
+  Ly & = 2\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-2}+\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-1} \\
+     & \quad {}-\sum^{\infty}_{n=1}na_{n}(x+1)^{n-1}+2\sum^{\infty}_{n=1}na_{n}(x+1)^{n} \\[2\jot]
+     & \quad {}-3\sum^{\infty}_{n=0}a_{n}(x+1)^{n}+\sum_{n=0}^{\infty}a_{n}(x+1)^{n+1}.
+\end{align*}
 Shifting indices so that the general term in each series is a constant multiple of $(x+1)^{n}$
 yields
-\begin{eqnarray*}
-  Ly & = & 2\sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}(x+1)^{n}+\sum^{\infty}_{n=0}(n+1)na_{n+1}(x+1)^{n}                              \\[10pt]
-     &   & -\sum^{\infty}_{n=0}(n+1)a_{n+1}(x+1)^{n}+\sum^{\infty}_{n=0}(2n-3)a_{n}(x+1)^{n}+\sum^{\infty}_{n=1}a_{n-1}(x+1)^{n} \\[10pt]
-     & = & \sum^{\infty}_{n=0}b_{n}(x+1)^{n},
-\end{eqnarray*}
+\begin{align*}
+  Ly & = 2\sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}(x+1)^{n}+\sum^{\infty}_{n=0}(n+1)na_{n+1}(x+1)^{n} \\[10pt]
+     & \quad {}-\sum^{\infty}_{n=0}(n+1)a_{n+1}(x+1)^{n}+\sum^{\infty}_{n=0}(2n-3)a_{n}(x+1)^{n}+\sum^{\infty}_{n=1}a_{n-1}(x+1)^{n} \\[10pt]
+     & = \sum^{\infty}_{n=0}b_{n}(x+1)^{n},
+\end{align*}
 where
 \[
   b_{0}=4a_{2}-a_{1}-3a_{0}
@@ -151,9 +151,9 @@ Since
 \[
   y=\sum^{\infty}_{n=0}a_{n}x^{n},\quad y'=\sum^{\infty}_{n=1}n a_{n}x^{n-1},\quad\mbox{ and }\quad y''=\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2},
 \]
-\begin{eqnarray*}
-  Ly & = & \sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+3\sum^{\infty}_{n=1}na_{n}x^{n}+4\sum^{\infty}_{n=0}a_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n+2}.
-\end{eqnarray*}
+\begin{align*}
+  Ly & = \sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+3\sum^{\infty}_{n=1}na_{n}x^{n}+4\sum^{\infty}_{n=0}a_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n+2}.
+\end{align*}
 Shifting indices so that the general term in each series is a constant multiple of $x^{n}$ yields
 \[
   Ly=\sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}x^{n}+\sum^{\infty}_{n=0}(3n+4)a_{n}x^{n}+2\sum^{\infty}_{n=2}a_{n-2}x^{n}=\sum_{n=0}^{\infty}b_{n}x^{n}
@@ -218,7 +218,7 @@ interval of convergence of the power series solution.
     \item % (a)
     Use differential equations software to solve the initial value problem
     \[
-      (1+x+2x^{2})y''+(1+7x)y'+2y=0,\quad y(0)=a_{0},\quad y'(0)=a_{1}, \eqno{\rm(A)}
+      (1+x+2x^{2})y''+(1+7x)y'+2y=0,\quad y(0)=a_{0},\quad y'(0)=a_{1}, \tag{A}
     \]
     numerically on $(-r,r)$. (See Example~\ref{example:7.3.1}.)
 
@@ -238,7 +238,7 @@ interval of convergence of the power series solution.
     \item % (a)
     Use differential equations software to solve the initial value problem
     \[
-      (3+x)y''+(1+2x)y'-(2-x)y=0,\quad y(-1)=a_{0},\quad y'(-1)=a_{1}, \eqno{\rm(A)}
+      (3+x)y''+(1+2x)y'-(2-x)y=0,\quad y(-1)=a_{0},\quad y'(-1)=a_{1}, \tag{A}
     \]
     numerically on $(-1-r,-1+r)$. (See Example~\ref{example:7.3.2}. Why this interval?)
 
@@ -261,7 +261,7 @@ interval of convergence of the power series solution.
     \item % (a)
     Use differential equations software to solve the initial value problem
     \[
-      y''+3xy'+(4+2x^{2})y=0,\quad y(0)=a_{0},\quad y'(0)=a_{1}, \eqno{\rm(A)}
+      y''+3xy'+(4+2x^{2})y=0,\quad y(0)=a_{0},\quad y'(0)=a_{1}, \tag{A}
     \]
     numerically on $(-r,r)$. (See Example~\ref{example:7.3.3}.)
 
@@ -281,7 +281,7 @@ interval of convergence of the power series solution.
     \item % (a)
     Use differential equations software to solve the initial value problem
     \[
-      (1-x)y''-(2-x)y'+y=0,\quad y(0)=a_{0},\quad y'(0)=a_{1}, \eqno{\rm(A)}
+      (1-x)y''-(2-x)y'+y=0,\quad y(0)=a_{0},\quad y'(0)=a_{1}, \tag{A}
     \]
     numerically on $(-r,r)$.
 
@@ -348,11 +348,11 @@ interval of convergence of the power series solution.
     Let $\alpha$ and $\beta$ be constants, with $\beta\ne0$. Show that
     $y=\sum_{n=0}^{\infty}a_{n}x^{n}$ is a solution of
     \[
-      (1+\alpha x+\beta x^{2})y''+(2\alpha+4\beta x)y'+2\beta y=0 \eqno{\rm(A)}
+      (1+\alpha x+\beta x^{2})y''+(2\alpha+4\beta x)y'+2\beta y=0 \tag{A}
     \]
     if and only if
     \[
-      a_{n+2}+\alpha a_{n+1}+\beta a_{n}=0,\quad n\ge0. \eqno{\rm(B)}
+      a_{n+2}+\alpha a_{n+1}+\beta a_{n}=0,\quad n\ge0. \tag{B}
     \]
     An equation of this form is called a \term{second order homogeneous linear difference
     equation}. The polynomial $p(r)=r^{2}+\alpha r+\beta$ is called the \term{characteristic polynomial} of (B). If $r_{1}$ and $r_{2}$ are the zeros of $p$, then $1/r_{1}$

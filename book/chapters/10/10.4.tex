@@ -61,20 +61,22 @@ trivial solution $y_{1}\equiv y_{2}\equiv0$ of \eqref{eq:10.4.3}, which can't be
 fundamental set of solutions of \eqref{eq:10.4.2}. Therefore we consider only those values of
 $\lambda$ for which \eqref{eq:10.4.5} has nontrivial solutions. These are the values of $\lambda$
 for which the determinant of \eqref{eq:10.4.5} is zero; that is,
-\begin{eqnarray*}
+\begin{align*}
   \left|
   \begin{array}{cc}
     -4-\lambda & -3        \\
     6          & 5-\lambda
-  \end{array}\right|&=& (-4-\lambda)(5-\lambda)+18\\&=&\lambda^{2}-\lambda-2\\ &=&(\lambda-2)(\lambda+1)=0,
-\end{eqnarray*}
+  \end{array}\right| & = (-4-\lambda)(5-\lambda)+18 \\
+  & = \lambda^{2}-\lambda-2 \\
+  & = (\lambda-2)(\lambda+1)=0,
+\end{align*}
 which has the solutions $\lambda_{1}=2$ and $\lambda_{2}=-1$.
 
 Taking $\lambda=2$ in \eqref{eq:10.4.5} yields
-\begin{eqnarray*}
-  -6x_{1}-3x_{2} & = & 0 \\
-  6x_{1}+3x_{2}  & = & 0,
-\end{eqnarray*}
+\begin{align*}
+  -6x_{1}-3x_{2} & = 0 \\
+  6x_{1}+3x_{2}  & = 0,
+\end{align*}
 which implies that $x_{1}=-x_{2}/2$, where $x_{2}$ can be chosen arbitrarily. Choosing $x_{2}=2$
 yields the solution $y_{1}=-e^{2t}$, $y_{2}=2e^{2t}$ of \eqref{eq:10.4.3}. We can write this
 solution in vector form as
@@ -83,10 +85,10 @@ solution in vector form as
 \end{equation}
 
 Taking $\lambda=-1$ in \eqref{eq:10.4.5} yields the system
-\begin{eqnarray*}
-  -3x_{1}-3x_{2}           & = & 0 \\
-  \phantom{-}6x_{1}+6x_{2} & = & 0,
-\end{eqnarray*}
+\begin{align*}
+  -3x_{1}-3x_{2}           & = 0 \\
+  \phantom{-}6x_{1}+6x_{2} & = 0,
+\end{align*}
 so $x_{1}=-x_{2}$. Taking $x_{2}=1$ here yields the solution $y_{1}=-e^{-t}$, $y_{2}=e^{-t}$ of
 \eqref{eq:10.4.3}. We can write this solution in vector form as
 \begin{equation}
@@ -164,13 +166,15 @@ fundamental set of solutions of ${\bf y}'=A{\bf y}$.
 
 \begin{examplesolution}
 \solutionpart{a} The characteristic polynomial of the coefficient matrix $A$ in \eqref{eq:10.4.8} is
-\begin{eqnarray*}
+\begin{align*}
   \left|
   \begin{array}{cc}
     2-\lambda & 4         \\
     4         & 2-\lambda
-  \end{array}\right| &=&(\lambda-2)^{2}-16\\ &=&(\lambda-2-4)(\lambda-2+4)\\ &=&(\lambda-6)(\lambda+2).
-\end{eqnarray*}
+  \end{array}\right| & = (\lambda-2)^{2}-16 \\
+  & = (\lambda-2-4)(\lambda-2+4) \\
+  & = (\lambda-6)(\lambda+2).
+\end{align*}
 Hence, $\lambda_{1}=6$ and $\lambda_{2}=-2$ are eigenvalues of $A$. To obtain the eigenvectors, we
 must solve the system
 \begin{equation}
@@ -286,10 +290,10 @@ $c_{2}$ in \eqref{eq:10.4.11} so that
   \end{array}\right].
 \]
 This is equivalent to the system
-\begin{eqnarray*}
-  c_{1}-c_{2} & = & \phantom{-}5 \\
-  c_{1}+c_{2} & = & -1,
-\end{eqnarray*}
+\begin{align*}
+  c_{1}-c_{2} & = \phantom{-}5 \\
+  c_{1}+c_{2} & = -1,
+\end{align*}
 so $c_{1}=2$, $c_{2}=-3$. Therefore the solution of \eqref{eq:10.4.9} is
 \[
   {\bf y}=2\left[
@@ -515,8 +519,8 @@ $c_{2}$, $c_{3}$ in \eqref{eq:10.4.15} so that
 \]
 Solving this system yields $c_{1}=3$, $c_{2}=-2$, $c_{3}=1$. Hence, the solution of
 \eqref{eq:10.4.13} is
-\begin{eqnarray*}
-  {\bf y}&=&\left[
+\begin{align*}
+  {\bf y} & = \left[
   \begin{array}{ccc}
     e^{2t} & e^{3t}  & e^{-t}   \\
     0      & -e^{3t} & -3e^{-t} \\
@@ -527,7 +531,8 @@ Solving this system yields $c_{1}=3$, $c_{2}=-2$, $c_{3}=1$. Hence, the solution
     3  \\
     -2 \\
     1
-  \end{array}\right]\\ &=&3\left[
+  \end{array}\right] \\
+          & = 3\left[
   \begin{array}{r}
     1 \\
     0 \\
@@ -544,7 +549,7 @@ Solving this system yields $c_{1}=3$, $c_{2}=-2$, $c_{3}=1$. Hence, the solution
     7
   \end{array}
   \right]e^{-t}.
-\end{eqnarray*}
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -929,7 +934,7 @@ other trajectory is away from $L_{1}$, toward $L_{2}$.
   \item\label{exer:10.4.28} Let $A$ be an $n\times n$ constant matrix. Then
         Theorem~\ref{thmtype:10.2.1} implies that the solutions of
   \[
-    {\bf y}'=A{\bf y}\eqno{\rm(A)}
+    {\bf y}'=A{\bf y}\tag{A}
   \]
   are all defined on $(-\infty,\infty)$.
   \begin{alist}
@@ -1004,15 +1009,15 @@ other trajectory is away from $L_{1}$, toward $L_{2}$.
         $t$, and assume that each population would grow exponentially if the other didn't exist;
         that is, in the absence of competition,
   \[
-    P'=aP\mbox{\quad and \quad}Q'=bQ, \eqno{\rm(A)}
+    P'=aP\mbox{\quad and \quad}Q'=bQ, \tag{A}
   \]
   where $a$ and $b$ are positive constants. One way to model the effect of competition is to assume
   that the growth rate of each population is reduced by an amount proportional to the
   other population, so (A) is replaced by
-  \begin{eqnarray*}
-    P' & = & \phantom{-}aP-\alpha Q \\
-    Q' & = & -\beta P+bQ,
-  \end{eqnarray*}
+  \begin{align*}
+    P' & = \phantom{-}aP-\alpha Q \\
+    Q' & = -\beta P+bQ,
+  \end{align*}
   where $\alpha$ and $\beta$ are positive constants. (Since negative population doesn't make sense,
   this system holds only while $P$ and $Q$ are both positive.) Now suppose $P(0)=P_{0}>0$ and
   $Q(0)=Q_{0}>0$.

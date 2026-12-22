@@ -88,11 +88,11 @@ $y(x_{0})=y_{0}$ and computes $y_{1}$, $y_{2}$, \dots, $y_{n}$ successively with
   \label{eq:3.2.4}y_{i+1}=y_{i}+\frac{h}{2}\left(f(x_{i},y_{i})+f(x_{i+1},y_{i}+hf(x_{i},y_{i}))\right).
 \end{equation}
 The computation indicated here can be conveniently organized as follows: given $y_{i}$, compute
-\begin{eqnarray*}
-  k_{1i}  & = & f(x_{i},y_{i}),                      \\
-  k_{2i}  & = & f\left(x_{i}+h,y_{i}+hk_{1i}\right), \\
-  y_{i+1} & = & y_{i}+\frac{h}{2}(k_{1i}+k_{2i}).
-\end{eqnarray*}
+\begin{align*}
+  k_{1i}  & = f(x_{i},y_{i}), \\
+  k_{2i}  & = f\left(x_{i}+h,y_{i}+hk_{1i}\right), \\
+  y_{i+1} & = y_{i}+\frac{h}{2}(k_{1i}+k_{2i}).
+\end{align*}
 
 The improved Euler method requires two evaluations of $f(x,y)$ per step, while Euler's method
 requires only one. However, we'll see at the end of this section that if $f$ satisfies appropriate
@@ -127,23 +127,23 @@ which is of the form (\ref{eq:3.2.1}), with
 \]
 The improved Euler method yields
 
-\begin{eqnarray*}
-  k_{10} & = & f(x_{0},y_{0})=f(0,1)=-2,                                                    \\
-  k_{20} & = & f(x_{1},y_{0}+hk_{10})=f(.1,1+(.1)(-2))                                      \\
-         & = & f(.1,.8)=-2(.8)+(.1)^{3}e^{-.2}=-1.599181269,                                \\
-  y_{1}  & = & y_{0}+\frac{h}{2}(k_{10}+k_{20}),                                            \\
-         & = & 1+(.05)(-2-1.599181269)=.820040937,                                          \\[4\jot]
-  k_{11} & = & f(x_{1},y_{1})=f(.1,.820040937)=-2(.820040937)+(.1)^{3}e^{-.2}=-1.639263142, \\
-  k_{21} & = & f(x_{2},y_{1}+hk_{11})=f(.2,.820040937+.1(-1.639263142)),                    \\
-         & = & f(.2,.656114622)=-2(.656114622)+(.2)^{3}e^{-.4}=-1.306866684,                \\
-  y_{2}  & = & y_{1}+\frac{h}{2}(k_{11}+k_{21}),                                            \\
-         & = & .820040937+(.05)(-1.639263142-1.306866684)=.672734445,                       \\[4\jot]
-  k_{12} & = & f(x_{2},y_{2})=f(.2,.672734445)=-2(.672734445)+(.2)^{3}e^{-.4}=-1.340106330, \\
-  k_{22} & = & f(x_{3},y_{2}+hk_{12})=f(.3,.672734445+.1(-1.340106330)),                    \\
-         & = & f(.3,.538723812)=-2(.538723812)+(.3)^{3}e^{-.6}=-1.062629710,                \\
-  y_{3}  & = & y_{2}+\frac{h}{2}(k_{12}+k_{22})                                             \\
-         & = & .672734445+(.05)(-1.340106330-1.062629710)=.552597643.
-\end{eqnarray*}
+\begin{align*}
+  k_{10} & = f(x_{0},y_{0})=f(0,1)=-2, \\
+  k_{20} & = f(x_{1},y_{0}+hk_{10})=f(.1,1+(.1)(-2)) \\
+         & = f(.1,.8)=-2(.8)+(.1)^{3}e^{-.2}=-1.599181269, \\
+  y_{1}  & = y_{0}+\frac{h}{2}(k_{10}+k_{20}), \\
+         & = 1+(.05)(-2-1.599181269)=.820040937, \\[4\jot]
+  k_{11} & = f(x_{1},y_{1})=f(.1,.820040937)=-2(.820040937)+(.1)^{3}e^{-.2}=-1.639263142, \\
+  k_{21} & = f(x_{2},y_{1}+hk_{11})=f(.2,.820040937+.1(-1.639263142)), \\
+         & = f(.2,.656114622)=-2(.656114622)+(.2)^{3}e^{-.4}=-1.306866684, \\
+  y_{2}  & = y_{1}+\frac{h}{2}(k_{11}+k_{21}), \\
+         & = .820040937+(.05)(-1.639263142-1.306866684)=.672734445, \\[4\jot]
+  k_{12} & = f(x_{2},y_{2})=f(.2,.672734445)=-2(.672734445)+(.2)^{3}e^{-.4}=-1.340106330, \\
+  k_{22} & = f(x_{3},y_{2}+hk_{12})=f(.3,.672734445+.1(-1.340106330)), \\
+         & = f(.3,.538723812)=-2(.538723812)+(.3)^{3}e^{-.6}=-1.062629710, \\
+  y_{3}  & = y_{2}+\frac{h}{2}(k_{12}+k_{22}) \\
+         & = .672734445+(.05)(-1.340106330-1.062629710)=.552597643.
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -401,10 +401,10 @@ and recalling (\ref{eq:3.2.12}) shows that
   f(x_{i}+\theta h,y(x_{i}+\theta h))=f(x_{i}+\theta h,y(x_{i})+\theta h f(x_{i},y(x_{i})))+O(h^{2}).
 \]
 Substituting this into (\ref{eq:3.2.11}) yields
-\begin{eqnarray*}
-  y(x_{i+1}) & = & y(x_{i})+h\left[\sigma f(x_{i},y(x_{i}))+\right. \\
-             &   & \left.\rho f(x_{i}+\theta h,y(x_{i})+\theta hf(x_{i},y(x_{i})))\right]+O(h^{3}).
-\end{eqnarray*}
+\begin{align*}
+  y(x_{i+1}) & = y(x_{i})+h\left[\sigma f(x_{i},y(x_{i}))+\right. \\
+             & \quad \left.\rho f(x_{i}+\theta h,y(x_{i})+\theta hf(x_{i},y(x_{i})))\right]+O(h^{3}).
+\end{align*}
 This implies that the formula
 \[
   y_{i+1}=y_{i}+h\left[\sigma f(x_{i},y_{i})+\rho f(x_{i}+\theta h,y_{i}+\theta hf(x_{i},y_{i}))\right]
@@ -416,11 +416,11 @@ Substituting $\sigma=1-\rho$ and $\theta=1/(2\rho)$ here yields
 \end{equation}
 
 The computation indicated here can be conveniently organized as follows: given $y_{i}$, compute
-\begin{eqnarray*}
-  k_{1i}  & = & f(x_{i},y_{i}),                                                  \\
-  k_{2i}  & = & f\left(x_{i}+\frac{h}{2\rho},y_{i}+\frac{h}{2\rho}k_{1i}\right), \\
-  y_{i+1} & = & y_{i}+h[(1-\rho)k_{1i}+\rho k_{2i}].
-\end{eqnarray*}
+\begin{align*}
+  k_{1i}  & = f(x_{i},y_{i}), \\
+  k_{2i}  & = f\left(x_{i}+\frac{h}{2\rho},y_{i}+\frac{h}{2\rho}k_{1i}\right), \\
+  y_{i+1} & = y_{i}+h[(1-\rho)k_{1i}+\rho k_{2i}].
+\end{align*}
 
 Consistent with our requirement that $0<\theta\le1$, we require that $\rho\ge1/2$. Letting $\rho=1/2$
 in (\ref{eq:3.2.13}) yields the improved Euler method (\ref{eq:3.2.4}). Letting $\rho=3/4$ yields
@@ -429,21 +429,21 @@ in (\ref{eq:3.2.13}) yields the improved Euler method (\ref{eq:3.2.4}). Letting 
   y_{i+1}=y_{i}+h\left[\frac{1}{4}f(x_{i},y_{i})+\frac{3}{4}f\left( x_{i}+\frac{2}{3}h,y_{i}+\frac{2}{3}hf(x_{i},y_{i})\right)\right],
 \]
 which can be organized as
-\begin{eqnarray*}
-  k_{1i}  & = & f(x_{i},y_{i}),                                            \\
-  k_{2i}  & = & f\left(x_{i}+\frac{2h}{3},y_{i}+\frac{2h}{3}k_{1i}\right), \\
-  y_{i+1} & = & y_{i}+\frac{h}{4}(k_{1i}+3k_{2i}).
-\end{eqnarray*}
+\begin{align*}
+  k_{1i}  & = f(x_{i},y_{i}), \\
+  k_{2i}  & = f\left(x_{i}+\frac{2h}{3},y_{i}+\frac{2h}{3}k_{1i}\right), \\
+  y_{i+1} & = y_{i}+\frac{h}{4}(k_{1i}+3k_{2i}).
+\end{align*}
 Letting $\rho=1$ yields the \term{midpoint method},
 \[
   y_{i+1}=y_{i}+hf\left(x_{i}+\frac{h}{2},y_{i}+\frac{h}{2}f(x_{i},y_{i})\right),
 \]
 which can be organized as
-\begin{eqnarray*}
-  k_{1i}  & = & f(x_{i},y_{i}),                                          \\
-  k_{2i}  & = & f\left(x_{i}+\frac{h}{2},y_{i}+\frac{h}{2}k_{1i}\right), \\
-  y_{i+1} & = & y_{i}+hk_{2i}.
-\end{eqnarray*}
+\begin{align*}
+  k_{1i}  & = f(x_{i},y_{i}), \\
+  k_{2i}  & = f\left(x_{i}+\frac{h}{2},y_{i}+\frac{h}{2}k_{1i}\right), \\
+  y_{i+1} & = y_{i}+hk_{2i}.
+\end{align*}
 
 Examples involving the midpoint method and Heun's method are given in
 Exercises~\ref{exer:3.2.23}-\ref{exer:3.2.30}.
@@ -507,7 +507,7 @@ $3$.}
   \]
   is an implicit solution of the initial value problem
   \[
-    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \eqno{\rm(A)}
+    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
   \]
   Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
   values of the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$. Present your results
@@ -524,7 +524,7 @@ $3$.}
   \]
   is an implicit solution of the initial value problem
   \[
-    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \eqno{\rm(A)}
+    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
   \]
   Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
   values of the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Present your results
@@ -635,7 +635,7 @@ $3$.}
     \item % (a)
     Derive the quadrature formula
     \[
-      \int_{a}^{b}f(x)\,dx\approx.5h(f(a)+f(b))+ h\sum_{i=1}^{n-1}f(a+ih)\mbox{\quad(where $h=(b-a)/n$)}\eqno{\rm(A)}
+      \int_{a}^{b}f(x)\,dx\approx.5h(f(a)+f(b))+ h\sum_{i=1}^{n-1}f(a+ih)\mbox{\quad(where $h=(b-a)/n$)}\tag{A}
     \]
     by applying the improved Euler method to the initial value problem
     \[

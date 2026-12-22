@@ -20,10 +20,11 @@ solution of
 where $P$ and $Q$ are polynomials.
 
 Differentiating $x^{r}\cos\omega x$ and $x^{r}\sin\omega x$ yields
-\begin{eqnarray*}
-  \dst\frac{d}{dx}x^{r}\cos\omega x                & = & -\omega x^{r}\sin\omega x+rx^{r-1}\cos\omega x \\[2\jot]
-  \arraytext{and}\dst\frac{d}{dx}x^{r}\sin\omega x & = & \phantom{-}\omega x^{r}\cos\omega x+rx^{r-1}\sin\omega x.
-\end{eqnarray*}
+\begin{align*}
+  \dst\frac{d}{dx}x^{r}\cos\omega x & = -\omega x^{r}\sin\omega x+rx^{r-1}\cos\omega x \\[2\jot]
+  \intertext{and}
+  \dst\frac{d}{dx}x^{r}\sin\omega x & = \phantom{-}\omega x^{r}\cos\omega x+rx^{r-1}\sin\omega x.
+\end{align*}
 This implies that if
 \[
   y_{p}=A(x)\cos\omega x+B(x)\sin\omega x
@@ -85,17 +86,17 @@ Since
   y_{p}'=-2A\sin2x+2B\cos2x\mbox{\quad and \quad}y_{p}''=-4(A\cos2x+B\sin2x),
 \]
 replacing $y$ by $y_{p}$ in \eqref{eq:5.5.4} yields
-\begin{eqnarray*}
-  y_{p}''-2y_{p}'+y_{p} & = & -4(A\cos2x+B\sin2x)-4(-A\sin2x+B\cos2x) \\
-                        &   & +(A\cos2x+B\sin2x)                      \\
-                        & = & (-3A-4B)\cos2x+(4A-3B)\sin2x.
-\end{eqnarray*}
+\begin{align*}
+  y_{p}''-2y_{p}'+y_{p} & = -4(A\cos2x+B\sin2x)-4(-A\sin2x+B\cos2x) \\
+                        & \quad {}+(A\cos2x+B\sin2x) \\
+                        & = (-3A-4B)\cos2x+(4A-3B)\sin2x.
+\end{align*}
 Equating the coefficients of $\cos2x$ and $\sin2x$ here with the corresponding coefficients on the
 right side of \eqref{eq:5.5.4} shows that $y_{p}$ is a solution of \eqref{eq:5.5.4} if
-\begin{eqnarray*}
-  -3A-4B           & = & \phantom{1}5\phantom{.} \\
-  \phantom{-}4A-3B & = & 10.
-\end{eqnarray*}
+\begin{align*}
+  -3A-4B           & = \phantom{1}5\phantom{.} \\
+  \phantom{-}4A-3B & = 10.
+\end{align*}
 Solving these equations yields $A=1$, $B=-2$. Therefore
 \[
   y_{p}=\cos2x-2\sin2x
@@ -123,11 +124,12 @@ Theorem~\ref{thmtype:5.5.1}, and should therefore try a particular solution of t
   \label{eq:5.5.6}y_{p}=x(A\cos2x+B\sin2x).
 \end{equation}
 Then
-\begin{eqnarray*}
-  y_{p}'                 & = & A\cos2x+B\sin2x+2x(-A\sin2x+B\cos2x)   \\
-  \arraytext{and}y_{p}'' & = & -4A\sin2x+4B\cos2x-4x(A\cos2x+B\sin2x) \\
-                         & = & -4A\sin2x+4B\cos2x-4y_{p}\mbox{ (see \eqref{eq:5.5.6})},
-\end{eqnarray*}
+\begin{align*}
+  y_{p}'  & = A\cos2x+B\sin2x+2x(-A\sin2x+B\cos2x) \\
+  \intertext{and}
+  y_{p}'' & = -4A\sin2x+4B\cos2x-4x(A\cos2x+B\sin2x) \\
+          & = -4A\sin2x+4B\cos2x-4y_{p}\mbox{ (see \eqref{eq:5.5.6})},
+\end{align*}
 so
 \[
   y_{p}''+4y_{p}=-4A\sin2x+4B\cos2x.
@@ -186,10 +188,10 @@ if
 \]
 Solving the first two equations yields $A_{1}=2$, $B_{1}=6$. Substituting these into the last two
 equations yields
-\begin{eqnarray*}
-  \phantom{-3}A_{0}+3B_{0} & = & 16-3A_{1}-2B_{1}=-2\phantom{.} \\
-  -3A_{0}+\phantom{3}B_{0} & = & 10+2A_{1}-3B_{1}=-4.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{-3}A_{0}+3B_{0} & = 16-3A_{1}-2B_{1}=-2\phantom{.} \\
+  -3A_{0}+\phantom{3}B_{0} & = 10+2A_{1}-3B_{1}=-4.
+\end{align*}
 Solving these equations yields $A_{0}=1$, $B_{0}=-1$. Substituting $A_{0}=1$, $A_{1}=2$, $B_{0}=-1$,
 $B_{1}=6$ into \eqref{eq:5.5.8} shows that
 \[
@@ -253,12 +255,13 @@ Since the right side of this equation does not contain $x\cos x$ or $x\sin x$, \
 can't satisfy \eqref{eq:5.5.12} no matter how we choose $A_{0}$, $A_{1}$, $B_{0}$, and $B_{1}$.
 
 Now let $y_{p}$ be as in \eqref{eq:5.5.13}. Then
-\begin{eqnarray*}
-  y_{p}'                 & = & \left[A_{0}+(2A_{1}+B_{0})x+B_{1}x^{2}\right]\cos x         \\
-                         &   & +\left[B_{0}+(2B_{1}-A_{0})x-A_{1}x^{2}\right]\sin x        \\
-  \arraytext{and}y_{p}'' & = & \left[2A_{1}+2B_{0}-(A_{0}-4B_{1})x-A_{1}x^{2}\right]\cos x \\
-                         &   & +\left[2B_{1}-2A_{0}-(B_{0}+4A_{1})x-B_{1}x^{2}\right]\sin x,
-\end{eqnarray*}
+\begin{align*}
+  y_{p}'  & = \left[A_{0}+(2A_{1}+B_{0})x+B_{1}x^{2}\right]\cos x \\
+          & \quad {}+\left[B_{0}+(2B_{1}-A_{0})x-A_{1}x^{2}\right]\sin x \\
+  \intertext{and}
+  y_{p}'' & = \left[2A_{1}+2B_{0}-(A_{0}-4B_{1})x-A_{1}x^{2}\right]\cos x \\
+          & \quad {}+\left[2B_{1}-2A_{0}-(B_{0}+4A_{1})x-B_{1}x^{2}\right]\sin x,
+\end{align*}
 so
 \[
   y_{p}''+y_{p}=(2A_{1}+2B_{0}+4B_{1}x)\cos x+(2B_{1}-2A_{0}-4A_{1}x)\sin x.
@@ -302,11 +305,11 @@ $y_{p}=u_{p}e^{\lambda x}$ is a particular solution of \eqref{eq:5.5.15}.
 
 \begin{examplesolution}
 \solution Let $y=ue^{-2x}$. Then
-\begin{eqnarray*}
-  y''-3y'+2y & = & e^{-2x}\left[(u''-4u'+4u)-3(u'-2u)+2u\right] \\
-             & = & e^{-2x}(u''-7u'+12u)                         \\
-             & = & e^{-2x}\left[2\cos3x-(34-150x)\sin3x\right]
-\end{eqnarray*}
+\begin{align*}
+  y''-3y'+2y & = e^{-2x}\left[(u''-4u'+4u)-3(u'-2u)+2u\right] \\
+             & = e^{-2x}(u''-7u'+12u) \\
+             & = e^{-2x}\left[2\cos3x-(34-150x)\sin3x\right]
+\end{align*}
 if
 \begin{equation}
   \label{eq:5.5.17}u''-7u'+12u=2\cos3x-(34-150x)\sin3x.
@@ -321,15 +324,16 @@ form
   \label{eq:5.5.18}u_{p}=(A_{0}+A_{1}x)\cos3x+(B_{0}+B_{1}x)\sin3x.
 \end{equation}
 Then
-\begin{eqnarray*}
-  u_{p}'                 & = & (A_{1}+3B_{0}+3B_{1}x)\cos3x+(B_{1}-3A_{0}-3A_{1}x)\sin3x \\
-  \arraytext{and}u_{p}'' & = & (-9A_{0}+6B_{1}-9A_{1}x)\cos3x-(9B_{0}+6A_{1}+9B_{1}x)\sin3x,
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'  & = (A_{1}+3B_{0}+3B_{1}x)\cos3x+(B_{1}-3A_{0}-3A_{1}x)\sin3x \\
+  \intertext{and}
+  u_{p}'' & = (-9A_{0}+6B_{1}-9A_{1}x)\cos3x-(9B_{0}+6A_{1}+9B_{1}x)\sin3x,
+\end{align*}
 so
-\begin{eqnarray*}
-  u_{p}''-7u_{p}'+12u_{p} & = & \left[3A_{0}-21B_{0}-7A_{1}+6B_{1}+(3A_{1}-21B_{1})x\right]\cos3x \\
-                          &   & +\left[21A_{0}+3B_{0}-6A_{1}-7B_{1}+(21A_{1}+3B_{1})x\right]\sin3x.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}''-7u_{p}'+12u_{p} & = \left[3A_{0}-21B_{0}-7A_{1}+6B_{1}+(3A_{1}-21B_{1})x\right]\cos3x \\
+                          & \quad {}+\left[21A_{0}+3B_{0}-6A_{1}-7B_{1}+(21A_{1}+3B_{1})x\right]\sin3x.
+\end{align*}
 Comparing the coefficients of $x\cos3x$, $x\sin3x$, $\cos3x$, and $\sin3x$ here with the
 corresponding coefficients on the right side of \eqref{eq:5.5.17} shows that $u_{p}$ is a solution
 of \eqref{eq:5.5.17} if
@@ -344,10 +348,10 @@ of \eqref{eq:5.5.17} if
 \end{equation}
 Solving the first two equations yields $A_{1}=7$, $B_{1}=1$. Substituting these values into the last
 two equations of \eqref{eq:5.5.19} yields
-\begin{eqnarray*}
-  \phantom{2}3A_{0}-21B_{0} & = & \phantom{-3}2+7A_{1}-6B_{1}=45\phantom{.} \\
-  21A_{0}+\phantom{2}3B_{0} & = & -34+6A_{1}+7B_{1}=15.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{2}3A_{0}-21B_{0} & = \phantom{-3}2+7A_{1}-6B_{1}=45\phantom{.} \\
+  21A_{0}+\phantom{2}3B_{0} & = -34+6A_{1}+7B_{1}=15.
+\end{align*}
 Solving this system yields $A_{0}=1$, $B_{0}=-2$. Substituting $A_{0}=1$, $A_{1}=7$, $B_{0}=-2$, and
 $B_{1}=1$ into \eqref{eq:5.5.18} shows that
 \[
@@ -369,11 +373,11 @@ is a particular solution of \eqref{eq:5.5.16}.
 
 \begin{examplesolution}
 \solution Let $y=ue^{-x}$. Then
-\begin{eqnarray*}
-  y''+2y'+5y & = & e^{-x}\left[(u''-2u'+u)+2(u'-u)+5u\right] \\
-             & = & e^{-x}(u''+4u)                            \\
-             & = & e^{-x}\left[(6-16x)\cos2x-(8+8x)\sin2x\right]
-\end{eqnarray*}
+\begin{align*}
+  y''+2y'+5y & = e^{-x}\left[(u''-2u'+u)+2(u'-u)+5u\right] \\
+             & = e^{-x}(u''+4u) \\
+             & = e^{-x}\left[(6-16x)\cos2x-(8+8x)\sin2x\right]
+\end{align*}
 if
 \begin{equation}
   \label{eq:5.5.21}u''+4u=(6-16x)\cos2x-(8+8x)\sin2x.
@@ -388,12 +392,13 @@ form
   u_{p}=(A_{0}x+A_{1}x^{2})\cos2x+(B_{0}x+B_{1}x^{2})\sin2x.
 \]
 Then
-\begin{eqnarray*}
-  u_{p}'                 & = & \left[A_{0}+(2A_{1}+2B_{0})x+2B_{1}x^{2}\right]\cos2x         \\
-                         &   & +\left[B_{0}+(2B_{1}-2A_{0})x-2A_{1}x^{2}\right]\sin2x        \\
-  \arraytext{and}u_{p}'' & = & \left[2A_{1}+4B_{0}-(4A_{0}-8B_{1})x-4A_{1}x^{2}\right]\cos2x \\
-                         &   & +\left[2B_{1}-4A_{0}-(4B_{0}+8A_{1})x-4B_{1}x^{2}\right]\sin2x,
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'  & = \left[A_{0}+(2A_{1}+2B_{0})x+2B_{1}x^{2}\right]\cos2x \\
+          & \quad {}+\left[B_{0}+(2B_{1}-2A_{0})x-2A_{1}x^{2}\right]\sin2x \\
+  \intertext{and}
+  u_{p}'' & = \left[2A_{1}+4B_{0}-(4A_{0}-8B_{1})x-4A_{1}x^{2}\right]\cos2x \\
+          & \quad {}+\left[2B_{1}-4A_{0}-(4B_{0}+8A_{1})x-4B_{1}x^{2}\right]\sin2x,
+\end{align*}
 so
 \[
   u_{p}''+4u_{p}=(2A_{1}+4B_{0}+8B_{1}x)\cos2x+(2B_{1}-4A_{0}-8A_{1}x)\sin2x.
@@ -531,17 +536,17 @@ the way we did it in Example~\ref{example:5.5.6}.
       y_{p}=A(x)\cos\omega x+B(x)\sin\omega x
     \]
     where $A$ and $B$ are twice differentiable, then
-    \begin{eqnarray*}
-      y_{p}'  & = & (A'+\omega B)\cos\omega x+(B'-\omega A)\sin\omega x\mbox{ and} \\
-      y_{p}'' & = & (A''+2\omega B'-\omega^{2}A)\cos\omega x+(B''-2\omega A'-\omega^{2}B)\sin\omega x.
-    \end{eqnarray*}
+    \begin{align*}
+      y_{p}'  & = (A'+\omega B)\cos\omega x+(B'-\omega A)\sin\omega x\mbox{ and} \\
+      y_{p}'' & = (A''+2\omega B'-\omega^{2}A)\cos\omega x+(B''-2\omega A'-\omega^{2}B)\sin\omega x.
+    \end{align*}
 
     \item % (b)
     Use the results of \part{a} to verify that
-    \begin{eqnarray*}
-      ay_{p}''+by_{p}'+cy_{p} & = & \left[(c-a\omega^{2})A+b\omega B+2a\omega B'+bA'+aA''\right]\cos\omega x+ \\[2\jot]
-                              &   & \left[-b\omega A+(c-a\omega^{2})B-2a\omega A'+bB'+aB''\right]\sin\omega x.
-    \end{eqnarray*}
+    \begin{align*}
+      ay_{p}''+by_{p}'+cy_{p} & = \left[(c-a\omega^{2})A+b\omega B+2a\omega B'+bA'+aA''\right]\cos\omega x+ \\[2\jot]
+                              & \quad \left[-b\omega A+(c-a\omega^{2})B-2a\omega A'+bB'+aB''\right]\sin\omega x.
+    \end{align*}
 
     \item % (c)
     Use the results of \part{a} to verify that
@@ -568,7 +573,7 @@ the way we did it in Example~\ref{example:5.5.6}.
     \]
     then there are polynomials
     \[
-      A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k}\mbox{\quad and \quad}B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k}\eqno{\rm(A)}
+      A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k}\mbox{\quad and \quad}B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k}\tag{A}
     \]
     such that
     \[
@@ -595,7 +600,7 @@ the way we did it in Example~\ref{example:5.5.6}.
     where the terms indicated by ``$\cdots$'' depend upon the previously computed coefficients with
     subscripts greater than $k-r$. Conclude from this and Exercise~\ref{exer:5.5.36}\part{b} that
     \[
-      y_{p}=A(x)\cos\omega x+B(x)\sin\omega x \eqno{\rm(B)}
+      y_{p}=A(x)\cos\omega x+B(x)\sin\omega x \tag{B}
     \]
     is a particular solution of
     \[
@@ -605,7 +610,7 @@ the way we did it in Example~\ref{example:5.5.6}.
     \item % (b)
     Conclude from Exercise~\ref{exer:5.5.36}\part{c} that the equation
     \[
-      a(y''+\omega^{2}y)=P(x)\cos\omega x+Q(x)\sin\omega x \eqno{\rm(C)}
+      a(y''+\omega^{2}y)=P(x)\cos\omega x+Q(x)\sin\omega x \tag{C}
     \]
     does not have a solution of the form (B) with $A$ and $B$ as in (A). Then show that there are
     polynomials
@@ -621,15 +626,15 @@ the way we did it in Example~\ref{example:5.5.6}.
     \]
     where the pairs $(A_{k},B_{k})$, $(A_{k-1},B_{k-1})$, \dots, $(A_{0},B_{0})$ can be computed
     successively as follows:
-    \begin{eqnarray*}
-      A_{k} & = & -\frac{q_{k}}{2a\omega(k+1)} \\[2\jot]
-      B_{k} & = & \phantom{-}{\frac{p_{k}}{2a\omega(k+1)}},
-    \end{eqnarray*}
+    \begin{align*}
+      A_{k} & = -\frac{q_{k}}{2a\omega(k+1)} \\[2\jot]
+      B_{k} & = \phantom{-}{\frac{p_{k}}{2a\omega(k+1)}},
+    \end{align*}
     and, if $k\ge1$,
-    \begin{eqnarray*}
-      A_{k-j} & = & -\frac{1}{2\omega}\left[\frac{q_{k-j}}{a(k-j+1)}-(k-j+2)B_{k-j+1}\right] \\[2\jot]
-      B_{k-j} & = & \phantom{-}{\frac{1}{2\omega}}\left[\frac{p_{k-j}}{a(k-j+1)}-(k-j+2)A_{k-j+1}\right]
-    \end{eqnarray*}
+    \begin{align*}
+      A_{k-j} & = -\frac{1}{2\omega}\left[\frac{q_{k-j}}{a(k-j+1)}-(k-j+2)B_{k-j+1}\right] \\[2\jot]
+      B_{k-j} & = \phantom{-}{\frac{1}{2\omega}}\left[\frac{p_{k-j}}{a(k-j+1)}-(k-j+2)A_{k-j+1}\right]
+    \end{align*}
     for $1\le j\le k$. Conclude that (B) with this choice of the polynomials $A$ and $B$ is a
     particular solution of (C).
   \end{alist}
@@ -640,7 +645,7 @@ the way we did it in Example~\ref{example:5.5.6}.
     $k$ be the larger of the degrees of $P$ and $Q$. Then the equation \[ay''+by'+cy=e^{\lambda
     x}\left(P(x)\cos\omega x+Q(x)\sin\omega x\right)\] has a particular
     solution \[y_{p}=e^{\lambda x}\left(A(x)\cos\omega x+B(x)\sin\omega x\right),
-    \eqno{\rm(A)}\]
+    \tag{A}\]
     where \[A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k}\mbox{\quad and \quad}B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k},\]
     provided that $e^{\lambda x}\cos\omega x$ and $e^{\lambda x}\sin\omega x$ are not solutions
     of the complementary equation. The equation \[a\left[y''-2\lambda
@@ -662,7 +667,7 @@ the way we did it in Example~\ref{example:5.5.6}.
     \item % (a)
     Show that $y=e^{\lambda x}u$, where
     \[
-      u'+\lambda u=P(x)\cos\omega x+Q(x)\sin\omega x. \eqno{\rm(A)}
+      u'+\lambda u=P(x)\cos\omega x+Q(x)\sin\omega x. \tag{A}
     \]
 
     \item % (b)

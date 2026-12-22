@@ -111,15 +111,15 @@ Reversing the order of integration yields
   \label{eq:8.6.6}{\cal L}(f*g)=\int_{0}^{\infty}f(\tau)\int^{\infty}_{\tau}e^{-st}g(t-\tau)\, dt \,d\tau.
 \end{equation}
 However, the substitution $x=t-\tau$ shows that
-\begin{eqnarray*}
-  \int^{\infty}_{\tau}e^{-st}g(t-\tau)\,dt & = & \int_{0}^{\infty}e^{-s(x+\tau)}g(x)\,dx \\
-                                           & = & e^{-s\tau}\int_{0}^{\infty}e^{-sx}g(x)\,dx=e^{-s\tau}G(s).
-\end{eqnarray*}
+\begin{align*}
+  \int^{\infty}_{\tau}e^{-st}g(t-\tau)\,dt & = \int_{0}^{\infty}e^{-s(x+\tau)}g(x)\,dx \\
+                                           & = e^{-s\tau}\int_{0}^{\infty}e^{-sx}g(x)\,dx=e^{-s\tau}G(s).
+\end{align*}
 Substituting this into \eqref{eq:8.6.6} and noting that $G(s)$ is independent of $\tau$ yields
-\begin{eqnarray*}
-  {\cal L}(f\ast g) & = & \int_{0}^{\infty}e^{-s\tau}f(\tau)G(s)\,d\tau \\
-                    & = & G(s)\int_{0}^{\infty}e^{-s\tau}f(\tau)\,d\tau=F(s)G(s).
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f\ast g) & = \int_{0}^{\infty}e^{-s\tau}f(\tau)G(s)\,d\tau \\
+                    & = G(s)\int_{0}^{\infty}e^{-s\tau}f(\tau)\,d\tau=F(s)G(s).
+\end{align*}
 
 \
 
@@ -152,11 +152,11 @@ Since
   e^{at}\leftrightarrow\frac{1}{s-a}\quad\mbox{ and }\quad e^{bt}\leftrightarrow\frac{1}{s-b},
 \]
 it follows that
-\begin{eqnarray*}
-  {\cal L}(f\ast g) & = & \frac{1}{a-b}\left[\frac{1}{s-a}-\frac{1}{s-b}\right] \\[10pt]
-                    & = & \frac{1}{(s-a)(s-b)}                                  \\[2\jot]
-                    & = & {\cal L}(e^{at}){\cal L}(e^{bt})={\cal L}(f){\cal L}(g).
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f\ast g) & = \frac{1}{a-b}\left[\frac{1}{s-a}-\frac{1}{s-b}\right] \\[10pt]
+                    & = \frac{1}{(s-a)(s-b)} \\[2\jot]
+                    & = {\cal L}(e^{at}){\cal L}(e^{bt})={\cal L}(f){\cal L}(g).
+\end{align*}
 \end{examplesolution}
 
 \boxit{A Formula for the Solution of an Initial Value Problem}
@@ -179,10 +179,10 @@ this.
   (s^{2}-2s+1)Y(s)=F(s)+(k_{1}+k_{0}s)-2k_{0}.
 \]
 Therefore
-\begin{eqnarray*}
-  Y(s) & = & \frac{1}{(s-1)^{2}}F(s)+\frac{k_{1}+k_{0}s-2k_{0}}{(s-1)^{2}} \\[2\jot]
-       & = & \frac{1}{(s-1)^{2}}F(s)+\frac{k_{0}}{s-1}+\frac{k_{1}-k_{0}}{(s-1)^{2}}.
-\end{eqnarray*}
+\begin{align*}
+  Y(s) & = \frac{1}{(s-1)^{2}}F(s)+\frac{k_{1}+k_{0}s-2k_{0}}{(s-1)^{2}} \\[2\jot]
+       & = \frac{1}{(s-1)^{2}}F(s)+\frac{k_{0}}{s-1}+\frac{k_{1}-k_{0}}{(s-1)^{2}}.
+\end{align*}
 From the table of Laplace transforms,
 \[
   {\cal L}^{-1}\left(\frac{k_{0}}{s-1}+\frac{k_{1}-k_{0}}{(s-1)^{2}}\right) =e^{t}\left(k_{0}+(k_{1}-k_{0})t\right).
@@ -248,10 +248,10 @@ Therefore the solution of \eqref{eq:8.6.8} is
   (s^{2}+2s+2)Y(s)=F(s)+k_{1}+k_{0}s+2k_{0}.
 \]
 Therefore
-\begin{eqnarray*}
-  Y(s) & = & \frac{1}{(s+1)^{2}+1}F(s)+\frac{k_{1}+k_{0}s+2k_{0}}{(s+1)^{2}+1} \\[2\jot]
-       & = & \frac{1}{(s+1)^{2}+1}F(s)+\frac{(k_{1}+k_{0})+k_{0}(s+1)}{(s+1)^{2}+1}.
-\end{eqnarray*}
+\begin{align*}
+  Y(s) & = \frac{1}{(s+1)^{2}+1}F(s)+\frac{k_{1}+k_{0}s+2k_{0}}{(s+1)^{2}+1} \\[2\jot]
+       & = \frac{1}{(s+1)^{2}+1}F(s)+\frac{(k_{1}+k_{0})+k_{0}(s+1)}{(s+1)^{2}+1}.
+\end{align*}
 From the table of Laplace transforms,
 \[
   {\cal L}^{-1}\left(\frac{(k_{1}+k_{0})+k_{0}(s+1)}{(s+1)^{2}+1}\right)= e^{-t}\left((k_{1}+k_{0})\sin t+k_{0}\cos t\right).
@@ -650,10 +650,10 @@ complex conjugates, respectively.
     ay''+by'+cy=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1}
   \]
   is
-  \begin{eqnarray*}
-    y(t) & = & \;k_{0}\frac{r_{2}e^{r_{1}t}-r_{1}e^{r_{2}t}}{r_{2}-r_{1}}+k_{1}\frac{e^{r_{2}t}-e^{r_{1}t}}{r_{2}-r_{1}} \\
-         &   & +\frac{1}{a(r_{2}-r_{1})}\int_{0}^{t}(e^{r_{2}\tau}-e^{r_{1}\tau})f(t-\tau)\,d\tau.
-  \end{eqnarray*}
+  \begin{align*}
+    y(t) & = \;k_{0}\frac{r_{2}e^{r_{1}t}-r_{1}e^{r_{2}t}}{r_{2}-r_{1}}+k_{1}\frac{e^{r_{2}t}-e^{r_{1}t}}{r_{2}-r_{1}} \\
+         & \quad {}+\frac{1}{a(r_{2}-r_{1})}\int_{0}^{t}(e^{r_{2}\tau}-e^{r_{1}\tau})f(t-\tau)\,d\tau.
+  \end{align*}
 
   \item\label{exer:8.6.9} Show that if $p(s)=as^{2}+bs+c$ has a repeated real zero $r_{1}$ then the
         solution of
@@ -671,10 +671,10 @@ complex conjugates, respectively.
     ay''+by'+cy=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1}
   \]
   is
-  \begin{eqnarray*}
-    y(t) & = & \;e^{\lambda t}\left[k_{0}(\cos\omega t-\frac{\lambda}{\omega}\sin\omega t)+\frac{k_{1}}{\omega}\sin\omega t\right] \\
-         &   & +\frac{1}{a\omega}\int_{0}^{t}e^{\lambda \tau}f(t-\tau)\sin\omega\tau\,d\tau.
-  \end{eqnarray*}
+  \begin{align*}
+    y(t) & = \;e^{\lambda t}\left[k_{0}(\cos\omega t-\frac{\lambda}{\omega}\sin\omega t)+\frac{k_{1}}{\omega}\sin\omega t\right] \\
+         & \quad {}+\frac{1}{a\omega}\int_{0}^{t}e^{\lambda \tau}f(t-\tau)\sin\omega\tau\,d\tau.
+  \end{align*}
 
   \item\label{exer:8.6.11} Let
   \[
@@ -707,7 +707,7 @@ complex conjugates, respectively.
 
   \item\label{exer:8.6.12} Consider the initial value problem
   \[
-    ay''+by'+cy=f(t),\quad y(0)=0,\quad y'(0)=0, \eqno{\rm(A)}
+    ay''+by'+cy=f(t),\quad y(0)=0,\quad y'(0)=0, \tag{A}
   \]
   where $a$, $b$, and $c$ are constants, $a\ne0$, and
   \[

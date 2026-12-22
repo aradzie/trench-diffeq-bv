@@ -30,17 +30,17 @@ where $f'$ is continuous on $[0,\infty)$. Integration by parts yields
 \end{equation}
 for any $T>0$. Since $f$ is of exponential order $s_{0}$, $\lim_{T\to\infty}e^{-sT}f(T)=0$ and the
 last integral in \eqref{eq:8.3.2} converges as $T\to\infty$ if $s>s_{0}$. Therefore
-\begin{eqnarray*}
-  \int^{\infty}_{0}e^{-st}f'(t)\,dt & = & -f(0)+s\int^{\infty}_{0}e^{-st}f(t)\,dt \\
-                                    & = & -f(0)+s{\cal L}(f),
-\end{eqnarray*}
+\begin{align*}
+  \int^{\infty}_{0}e^{-st}f'(t)\,dt & = -f(0)+s\int^{\infty}_{0}e^{-st}f(t)\,dt \\
+                                    & = -f(0)+s{\cal L}(f),
+\end{align*}
 which proves \eqref{eq:8.3.1}. Now suppose $T>0$ and $f'$ is only piecewise continuous on $[0,T]$,
 with discontinuities at $t_{1}<t_{2}<\cdots<t_{n-1}$. For convenience, let $t_{0}=0$ and $t_{n}=T$.
 Integrating by parts yields
-\begin{eqnarray*}
-  \int^{t_{i}}_{t_{i-1}}e^{-st}f'(t)\,dt & = & e^{-st}f(t)\Big|^{t_{i}}_{t_{i-1}}+s\int^{t_{i}}_{t_{i-1}}e^{-st}f(t)\,dt \\
-                                         & = & e^{-st_{i}}f(t_{i})-e^{-st_{i-1}}f(t_{i-1})+s\int^{t_{i}}_{t_{i-1}}e^{-st}f(t)\,dt.
-\end{eqnarray*}
+\begin{align*}
+  \int^{t_{i}}_{t_{i-1}}e^{-st}f'(t)\,dt & = e^{-st}f(t)\Big|^{t_{i}}_{t_{i-1}}+s\int^{t_{i}}_{t_{i-1}}e^{-st}f(t)\,dt \\
+                                         & = e^{-st_{i}}f(t_{i})-e^{-st_{i-1}}f(t_{i-1})+s\int^{t_{i}}_{t_{i-1}}e^{-st}f(t)\,dt.
+\end{align*}
 Summing both sides of this equation from $i=1$ to $n$ and noting that
 \[
   \left(e^{-st_{1}}f(t_{1})-e^{-st_{0}}f(t_{0})\right)+\left(e^{-st_{2}}f(t_{2})-e^{-st_{1}}f(t_{1})\right) +\cdots+\left(e^{-st_{n}}f(t_{n})-e^{-st_{n-1}}f(t_{n-1})\right)
@@ -389,5 +389,8 @@ that the resulting function $y$ is the solution of the given problem.}
   \[
     y_{1}(0)=1,\quad y_{1}'(0)=0\mbox{\quad and \quad}y_{2}(0)=0,\quad y_{2}'(0)=1.
   \]
-  \hint{Use the Laplace transform to solve the initial value problems \begin{eqnarray*}ay''+by'+cy&=&0,\quad y(0)=1,\quad y'(0)=0\\ ay''+by'+cy&=&0,\quad y(0)=0,\quad y'(0)=1.\end{eqnarray*}}
+  \hint{Use the Laplace transform to solve the initial value problems \begin{align*}
+    ay''+by'+cy & = 0,\quad y(0)=1,\quad y'(0)=0 \\
+    ay''+by'+cy & = 0,\quad y(0)=0,\quad y'(0)=1.
+  \end{align*}}
 \end{exerciselist}

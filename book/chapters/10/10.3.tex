@@ -114,13 +114,13 @@ We must show that $c_{1}=c_{2}=c_{3}=0$. Rewriting this equation in matrix form 
   \end{array}\right],\quad a<t<b.
 \]
 Expanding the determinant of this system in cofactors of the entries of the first row yields
-\begin{eqnarray*}
+\begin{align*}
   \left|
   \begin{array}{ccc}
     e^{t}  & 0      & e^{2t} \\
     0      & e^{3t} & e^{3t} \\
     e^{-t} & 1      & 0
-  \end{array}\right|&=&e^{t} \left|
+  \end{array}\right| & = e^{t} \left|
   \begin{array}{cc}
     e^{3t} & e^{3t} \\
     1      & 0
@@ -132,8 +132,9 @@ Expanding the determinant of this system in cofactors of the entries of the firs
   \begin{array}{cc}
     0      & e^{3t} \\
     e^{-t} & 1
-  \end{array}\right|\\ &=&e^{t}(-e^{3t})+e^{2t}(-e^{2t})=-2e^{4t}.
-\end{eqnarray*}
+  \end{array}\right| \\
+  & = e^{t}(-e^{3t})+e^{2t}(-e^{2t})=-2e^{4t}.
+\end{align*}
 Since this determinant is never zero, $c_{1}=c_{2}=c_{3}=0$. \bbox
 \end{examplesolution}
 
@@ -169,8 +170,8 @@ If
   {\bf y}=c_{1}{\bf y}_{1}+c_{2}{\bf y}_{2}+\cdots+c_{n}{\bf y}_{n}
 \]
 then
-\begin{eqnarray*}
-  {\bf y}&=& c_{1}\left[
+\begin{align*}
+  {\bf y} & = c_{1}\left[
   \begin{array}{c}
     y_{11} \\
     y_{21} \\
@@ -188,14 +189,15 @@ then
     y_{2n} \\
     \vdots \\
     y_{nn}
-  \end{array}\right]\\[2\jot] &=&\left[
+  \end{array}\right] \\[2\jot]
+          & = \left[
   \begin{array}{cccc}
     y_{11} & y_{12} & \cdots & y_{1n} \\
     y_{21} & y_{22} & \cdots & y_{2n} \\
     \vdots & \vdots & \ddots & \vdots \\
     y_{n1} & y_{n2} & \cdots & y_{nn} \\
   \end{array}\right]\col cn.
-\end{eqnarray*}
+\end{align*}
 This shows that
 \begin{equation}
   \label{eq:10.3.3}c_{1}{\bf y}_{1}+c_{2}{\bf y}_{2}+\cdots+c_{n}{\bf y}_{n}=Y{\bf c},
@@ -217,11 +219,11 @@ and
 that is, the columns of $Y$ are the vector functions ${\bf y}_{1},{\bf y}_{2},\dots,{\bf y}_{n}$.
 
 For reference below, note that
-\begin{eqnarray*}
-  Y' & = & [{\bf y}_{1}'\;{\bf y}_{2}'\;\cdots\;{\bf y}_{n}'] \\
-     & = & [A{\bf y}_{1}\;A{\bf y}_{2}\;\cdots\;A{\bf y}_{n}] \\
-     & = & A[{\bf y}_{1}\;{\bf y}_{2}\;\cdots\;{\bf y}_{n}]=AY;
-\end{eqnarray*}
+\begin{align*}
+  Y' & = [{\bf y}_{1}'\;{\bf y}_{2}'\;\cdots\;{\bf y}_{n}'] \\
+     & = [A{\bf y}_{1}\;A{\bf y}_{2}\;\cdots\;A{\bf y}_{n}] \\
+     & = A[{\bf y}_{1}\;{\bf y}_{2}\;\cdots\;{\bf y}_{n}]=AY;
+\end{align*}
 that is, $Y$ satisfies the matrix differential equation
 
 \[
@@ -334,9 +336,9 @@ where ${\bf c}$ is an arbitrary constant $n$-vector.
 \solutionpart{a} From \eqref{eq:10.3.5}
 \begin{equation}
   \label{eq:10.3.9}W(t)=\left|
-  \begin{array}{cc}
-    -e^{2t} & -e^{-t}       \\
-    2e^{2t} & \hfill e^{-t}
+  \begin{array}{cr}
+    -e^{2t} & -e^{-t} \\
+    2e^{2t} & e^{-t}
   \end{array}\right|= e^{2t}e^{-t}\bigl((-1)(1)-(-1)(2)\bigr)=e^{t}.
 \end{equation}
 
@@ -358,18 +360,18 @@ which is consistent with \eqref{eq:10.3.9}.
 $\{{\bf y}_{1},{\bf y}_{2}\}$ is a fundamental set of solutions of \eqref{eq:10.3.7} and
 \[
   Y=\left[
-  \begin{array}{cc}
-    -e^{2t} & -e^{-t}       \\
-    2e^{2t} & \hfill e^{-t}
+  \begin{array}{cr}
+    -e^{2t} & -e^{-t} \\
+    2e^{2t} & e^{-t}
   \end{array}\right]
 \]
 is a fundamental matrix for \eqref{eq:10.3.7}. Therefore the general solution of \eqref{eq:10.3.7}
 is
 \begin{equation}
   \label{eq:10.3.10}{\bf y}=c_{1}{\bf y}_{1}+c_{2}{\bf y}_{2}= c_{1}\twocol{-e^{2t}}{2e^{2t}}+c_{2}\twocol{-e^{-t}}{e^{-t}}=\left[
-  \begin{array}{cc}
-    -e^{2t} & -e^{-t}       \\
-    2e^{2t} & \hfill e^{-t}
+  \begin{array}{cr}
+    -e^{2t} & -e^{-t} \\
+    2e^{2t} & e^{-t}
   \end{array}\right] \left[
   \begin{array}{c}
     c_{1} \\
@@ -395,10 +397,10 @@ is
   \end{array}\right].
 \]
 Thus,
-\begin{eqnarray*}
-  -c_{1}-c_{2} & = & \phantom{-}4 \\
-  2c_{1}+c_{2} & = & -5.
-\end{eqnarray*}
+\begin{align*}
+  -c_{1}-c_{2} & = \phantom{-}4 \\
+  2c_{1}+c_{2} & = -5.
+\end{align*}
 The solution of this system is $c_{1}=-1$, $c_{2}=-3$. Substituting these values into
 \eqref{eq:10.3.10} yields
 \[
@@ -431,7 +433,7 @@ as the solution of \eqref{eq:10.3.8}.
   \item\label{exer:10.3.2} In Section~5.1 the Wronskian of two solutions $y_{1}$ and $y_{2}$ of the
         scalar second order equation
   \[
-    P_{0}(x)y''+P_{1}(x)y'+P_{2}(x)y=0 \eqno{\rm(A)}
+    P_{0}(x)y''+P_{1}(x)y'+P_{2}(x)y=0 \tag{A}
   \]
   was defined to be
   \[
@@ -457,7 +459,7 @@ as the solution of \eqref{eq:10.3.8}.
   \item\label{exer:10.3.3} In Section~9.1 the Wronskian of $n$ solutions $y_{1}$, $y_{2}$, \dots,
         $y_{n}$ of the $n-$th order equation
   \[
-    P_{0}(x)y^{(n)}+P_{1}(x)y^{(n-1)}+\cdots+P_{n}(x)y=0 \eqno{\rm(A)}
+    P_{0}(x)y^{(n)}+P_{1}(x)y^{(n-1)}+\cdots+P_{n}(x)y=0 \tag{A}
   \]
   was defined to be
   \[
@@ -635,7 +637,7 @@ as the solution of \eqref{eq:10.3.8}.
     \item % (b)
     Solve the initial value problem
     \[
-      {\bf y}'=A{\bf y},\quad{\bf y}(0)={\bf k}. \eqno{\rm(A)}
+      {\bf y}'=A{\bf y},\quad{\bf y}(0)={\bf k}. \tag{A}
     \]
 
     \item % (c)
@@ -696,8 +698,9 @@ as the solution of \eqref{eq:10.3.8}.
   \]
 
   \item\label{exer:10.3.11} Let
-  \begin{eqnarray*}
-    A&=&\threebythree3{-1}{-1}{-2}3 24{-1}{-2},\\ {\bf y}_{1}&=&\left[
+  \begin{align*}
+    A           & = \threebythree3{-1}{-1}{-2}3 24{-1}{-2}, \\
+    {\bf y}_{1} & = \left[
     \begin{array}{c}
       e^{2t} \\
       0      \\
@@ -719,7 +722,7 @@ as the solution of \eqref{eq:10.3.8}.
       -7 \\
       20
     \end{array}\right].
-  \end{eqnarray*}
+  \end{align*}
 
   \begin{alist}
     \item % (a)
@@ -729,7 +732,7 @@ as the solution of \eqref{eq:10.3.8}.
     \item % (b)
     Solve the initial value problem
     \[
-      {\bf y}'=A{\bf y},\quad{\bf y}(0)={\bf k}. \eqno{\rm(A)}
+      {\bf y}'=A{\bf y},\quad{\bf y}(0)={\bf k}. \tag{A}
     \]
 
     \item % (c)
@@ -738,8 +741,9 @@ as the solution of \eqref{eq:10.3.8}.
   \end{alist}
 
   \item\label{exer:10.3.12} Repeat Exercise~\ref{exer:10.3.11} with
-  \begin{eqnarray*}
-    A&=&\threebythree0 2 2 2 0 2 2 2 0,\\ {\bf y}_{1}&=&\left[
+  \begin{align*}
+    A           & = \threebythree0 2 2 2 0 2 2 2 0, \\
+    {\bf y}_{1} & = \left[
     \begin{array}{c}
       -e^{-2t} \\
       0        \\
@@ -762,11 +766,12 @@ as the solution of \eqref{eq:10.3.8}.
       12
     \end{array}
     \right].
-  \end{eqnarray*}
+  \end{align*}
 
   \item\label{exer:10.3.13} Repeat Exercise~\ref{exer:10.3.11} with
-  \begin{eqnarray*}
-    A&=&\threebythree{-1}2 3 0 1 6 0 0{-2},\\ {\bf y}_{1}&=&\left[
+  \begin{align*}
+    A           & = \threebythree{-1}2 3 0 1 6 0 0{-2}, \\
+    {\bf y}_{1} & = \left[
     \begin{array}{c}
       e^{t} \\
       e^{t} \\
@@ -787,7 +792,7 @@ as the solution of \eqref{eq:10.3.8}.
       5  \\
       -1
     \end{array}\right].
-  \end{eqnarray*}
+  \end{align*}
 
   \item\label{exer:10.3.14} Suppose $Y$ and $Z$ are fundamental matrices for the $n\times n$ system
         ${\bf y}'=A(t){\bf y}$. Then some of the four matrices $YZ^{-1}$, $Y^{-1}Z$, $Z^{-1}Y$,

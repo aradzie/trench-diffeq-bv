@@ -42,10 +42,10 @@ differential equation in \eqref{eq:13.2.2} is
   y=c_{1}e^{r_{1}x}+c_{2}e^{r_{2}x}.
 \]
 The boundary conditions require that
-\begin{eqnarray*}
-  c_{1}\phantom{e^{r_{1}}}+c_{2}\phantom{e^{r_{2}}} & = & 0 \\
-  c_{1}e^{r_{1}}+c_{2}e^{r_{2}}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  c_{1}\phantom{e^{r_{1}}}+c_{2}\phantom{e^{r_{2}}} & = 0 \\
+  c_{1}e^{r_{1}}+c_{2}e^{r_{2}}                     & = 0.
+\end{align*}
 Since the determinant of this system is $e^{r_{2}}-e^{r_{1}}\ne0$, the system has only the trivial
 solution. Therefore $\lambda$ isn't an eigenvalue of \eqref{eq:13.2.2}.
 
@@ -108,10 +108,10 @@ Therefore
   y=c_{1}x^{k}+c_{2}x^{-k}.
 \]
 The boundary conditions require that
-\begin{eqnarray*}
-  \phantom{2^{k}}c_{1}+\phantom{2^{-k}}c_{2} & = & 0 \\
-  2^{k}c_{1}+2^{-k}c_{2}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{2^{k}}c_{1}+\phantom{2^{-k}}c_{2} & = 0 \\
+  2^{k}c_{1}+2^{-k}c_{2}                     & = 0.
+\end{align*}
 Since the determinant of this system is $2^{-k}-2^{k}\ne0$, $c_{1}=c_{2}=0$. Therefore
 \eqref{eq:13.2.4} has no negative eigenvalues.
 
@@ -264,10 +264,10 @@ by numerical methods.
 \begin{examplesolution}
 \solution If $\lambda=0$, the differential equation in \eqref{eq:13.2.15} reduces to $y''=0$, with
 general solution $y=c_{1}+c_{2}x$. The boundary conditions require that
-\begin{eqnarray*}
-  c_{1}+\phantom{4}c_{2} & = & 0 \\
-  c_{1}+4c_{2}           & = & 0,
-\end{eqnarray*}
+\begin{align*}
+  c_{1}+\phantom{4}c_{2} & = 0 \\
+  c_{1}+4c_{2}           & = 0,
+\end{align*}
 so $c_{1}=c_{2}=0$. Therefore zero isn't an eigenvalue of \eqref{eq:13.2.15}.
 
 If $\lambda<0$, we write $\lambda=-k^{2}$ where $k>0$, and the differential equation in
@@ -287,13 +287,14 @@ The boundary conditions require that
   \end{gathered}
 \end{equation}
 The determinant of this system is
-\begin{eqnarray*}
-  D_{N}(k)&=& \left|
+\begin{align*}
+  D_{N}(k) & = \left|
   \begin{array}{cccccc}
     1                 & k                 \\
     \cosh k+3k\sinh k & \sinh k+3k\cosh k
-  \end{array}\right|\\ &=&(1-3k^{2})\sinh k+2k\cosh k.
-\end{eqnarray*}
+  \end{array}\right| \\
+           & = (1-3k^{2})\sinh k+2k\cosh k.
+\end{align*}
 Therefore the system \eqref{eq:13.2.17} has a nontrivial solution if and only if $D_{N}(k)=0$ or,
 equivalently,
 \begin{equation}
@@ -335,13 +336,14 @@ The boundary conditions require that
   \end{gathered}
 \end{equation}
 The determinant of this system is
-\begin{eqnarray*}
-  D_{P}(k)&=& \left|
+\begin{align*}
+  D_{P}(k) & = \left|
   \begin{array}{cccccc}
     1               & k               \\
     \cos k-3k\sin k & \sin k+3k\cos k
-  \end{array}\right|\\ &=&(1+3k^{2})\sin k+2k\cos k.
-\end{eqnarray*}
+  \end{array}\right| \\
+           & = (1+3k^{2})\sin k+2k\cos k.
+\end{align*}
 The system \eqref{eq:13.2.20} has a nontrivial solution if and only if $D_{P}(k)=0$ or,
 equivalently,
 \[
@@ -351,19 +353,19 @@ Figure~\ref{figure:13.2.2} shows the graphs of the two sides of this equation. Y
 figure that the graphs intersect at infinitely many points $k_{n}\approx n\pi$ ($n=1$, $2$,
 $3$,\dots), where the error in this approximation approaches zero as $n\to\infty$. Given this
 estimate, you can use Newton's method to compute $k_{n}$ more accurately. We computed
-\begin{eqnarray*}
-  k_{1} & \approx & \phantom{1}2.9256856, \\
-  k_{2} & \approx & \phantom{1}6.1765914, \\
-  k_{3} & \approx & \phantom{1}9.3538959, \\
-  k_{4} & \approx & 12.5132570.
-\end{eqnarray*}
+\begin{align*}
+  k_{1} & \approx \phantom{1}2.9256856, \\
+  k_{2} & \approx \phantom{1}6.1765914, \\
+  k_{3} & \approx \phantom{1}9.3538959, \\
+  k_{4} & \approx 12.5132570.
+\end{align*}
 The estimates of the corresponding eigenvalues $\lambda_{n}=k_{n}^{2}$ are
-\begin{eqnarray*}
-  \lambda_{1} & \approx & \phantom{15}8.5596361, \\
-  \lambda_{2} & \approx & \phantom{5}38.1502809, \\
-  \lambda_{3} & \approx & \phantom{5}87.4953676, \\
-  \lambda_{4} & \approx & 156.5815998.
-\end{eqnarray*}
+\begin{align*}
+  \lambda_{1} & \approx \phantom{15}8.5596361, \\
+  \lambda_{2} & \approx \phantom{5}38.1502809, \\
+  \lambda_{3} & \approx \phantom{5}87.4953676, \\
+  \lambda_{4} & \approx 156.5815998.
+\end{align*}
 From \eqref{eq:13.2.19} and the first equation in \eqref{eq:13.2.20},
 \[
   y_{n}=k_{n}\cos k_{n}x-\sin k_{n}x
@@ -399,11 +401,11 @@ better to deal with it directly, as we did in Examples~\ref{example:13.2.1} and
 \end{theorem}
 
 \proof Integration by parts yields
-\begin{eqnarray*}
-  \int_{a}^{b}[u(x)Lv(x)-v(x)Lu(x)]\,dx & = & \int_{a}^{b}[u(x)(p(x)v'(x))'-v(x)(p(x)u'(x))']\,dx \\
-                                        & = & p(x)[u(x)v'(x)-u'(x)v(x)]\bigg|_{a}^{b}             \\
-                                        &   & -\int_{a}^{b}p(x)[u'(x)v'(x)-u'(x)v'(x)]\,dx.
-\end{eqnarray*}
+\begin{align*}
+  \int_{a}^{b}[u(x)Lv(x)-v(x)Lu(x)]\,dx & = \int_{a}^{b}[u(x)(p(x)v'(x))'-v(x)(p(x)u'(x))']\,dx \\
+                                        & = p(x)[u(x)v'(x)-u'(x)v(x)]\bigg|_{a}^{b} \\
+                                        & \quad {}-\int_{a}^{b}p(x)[u'(x)v'(x)-u'(x)v'(x)]\,dx.
+\end{align*}
 Since the last integral equals zero,
 \begin{equation}
   \label{eq:13.2.22}\int_{a}^{b}[u(x)Lv(x)-v(x)Lu(x)]\,dx= p(x)[u(x)v'(x)-u'(x)v(x)]\bigg|_{a}^{b}.
@@ -444,20 +446,20 @@ If $y=u+iv$ where $u$ and $v$ are real-valued and twice differentiable, we defin
 $y''=u''+iv''$. We say that $y$ is a solution of \eqref{eq:13.2.23} if the real and imaginary parts
 of the left side of \eqref{eq:13.2.23} are both zero. Since $Ly=(p(x)y')'+q(x)y$ and $p$, $q$, and
 $r$ are real-valued,
-\begin{eqnarray*}
-  Ly+\lambda r(x)y & = & L(u+iv)+(p+iq)r(x)(u+iv) \\
-                   & = & Lu+r(x)(pu-qv)+i[Lv+r(x)(qu+pv)],
-\end{eqnarray*}
+\begin{align*}
+  Ly+\lambda r(x)y & = L(u+iv)+(p+iq)r(x)(u+iv) \\
+                   & = Lu+r(x)(pu-qv)+i[Lv+r(x)(qu+pv)],
+\end{align*}
 so $Ly+\lambda r(x)y=0$ if and only if
-\begin{eqnarray*}
-  Lu+r(x)(pu-qv) & = & 0 \\
-  Lv+r(x)(qu+pv) & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  Lu+r(x)(pu-qv) & = 0 \\
+  Lv+r(x)(qu+pv) & = 0.
+\end{align*}
 Multiplying the first equation by $v$ and the second by $u$ yields
-\begin{eqnarray*}
-  vLu+r(x)(puv-qv^{2}) & = & 0 \\
-  uLv+r(x)(qu^{2}+puv) & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  vLu+r(x)(puv-qv^{2}) & = 0 \\
+  uLv+r(x)(qu^{2}+puv) & = 0.
+\end{align*}
 Subtracting the first equation from the second yields
 \[
   uLv-vLu+qr(x)(u^{2}+v^{2})=0,

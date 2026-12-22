@@ -245,11 +245,11 @@ Exercises~8.6.~\hspace*{-3pt}\ref{exer:8.6.11}--8.6.\hspace*{-3pt}\ref{exer:8.6.
   f(t)=t-u(t-1)(t-1),
 \]
 so
-\begin{eqnarray*}
-  {\cal L}(f) & = & {\cal L}(t)-{\cal L}\left(u(t-1)(t-1)\right)                            \\[1\jot]
-              & = & {\cal L}(t)-e^{-s}{\cal L}(t)\mbox{ (from Theorem~\ref{thmtype:8.4.1})} \\[1\jot]
-              & = & \frac{1}{s^{2}}-\frac{e^{-s}}{s^{2}}.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f) & = {\cal L}(t)-{\cal L}\left(u(t-1)(t-1)\right) \\[1\jot]
+              & = {\cal L}(t)-e^{-s}{\cal L}(t)\mbox{ (from Theorem~\ref{thmtype:8.4.1})} \\[1\jot]
+              & = \frac{1}{s^{2}}-\frac{e^{-s}}{s^{2}}.
+\end{align*}
 Since transforming \eqref{eq:8.5.8} yields
 \[
   (s^{2}-1)Y(s)={\cal L}(f)+2-s,
@@ -304,12 +304,12 @@ and left at $t_{1}=1$.
   f(t)=u(t-\pi/4)\cos2t-u(t-\pi)\cos2t,
 \]
 so
-\begin{eqnarray*}
-  {\cal L}(f) & = & {\cal L}\left(u(t-\pi/4)\cos2t\right)-{\cal L}\left(u(t-\pi)\cos2t\right)                     \\[1\jot]
-              & = & e^{-{\pi s/4}}{\cal L}\left(\cos2(t+\pi/4)\right)-e^{-\pi s}{\cal L}\left(\cos2(t+\pi)\right) \\[1\jot]
-              & = & -e^{-{\pi s/4}}{\cal L}(\sin2t)-e^{-\pi s}{\cal L}(\cos2t)                                    \\[1\jot]
-              & = & -\frac{2e^{-{\pi s/4}}}{s^{2}+4}-\frac{se^{-\pi s}}{s^{2}+4}.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f) & = {\cal L}\left(u(t-\pi/4)\cos2t\right)-{\cal L}\left(u(t-\pi)\cos2t\right) \\[1\jot]
+              & = e^{-{\pi s/4}}{\cal L}\left(\cos2(t+\pi/4)\right)-e^{-\pi s}{\cal L}\left(\cos2(t+\pi)\right) \\[1\jot]
+              & = -e^{-{\pi s/4}}{\cal L}(\sin2t)-e^{-\pi s}{\cal L}(\cos2t) \\[1\jot]
+              & = -\frac{2e^{-{\pi s/4}}}{s^{2}+4}-\frac{se^{-\pi s}}{s^{2}+4}.
+\end{align*}
 Since transforming \eqref{eq:8.5.12} yields
 \[
   (s^{2}+1)Y(s)={\cal L}(f),
@@ -339,15 +339,15 @@ From \eqref{eq:8.5.13} and Theorem~8.4.2,
   \label{eq:8.5.15}y=u\left(t-\frac{\pi}{4}\right)h_{1}\left(t-\frac{\pi}{4}\right)+ u(t-\pi)h_{2}(t-\pi).
 \end{equation}
 Since
-\begin{eqnarray*}
-  h_{1}\left(t-\frac{\pi}{4}\right) & = & -\frac{2}{3}\sin\left(t-\frac{\pi}{4}\right)+\frac{1}{3}\sin2\left(t-\frac{\pi}{4}\right) \\
-                                    & = & -\frac{\sqrt{2}}{3}(\sin t-\cos t)-\frac{1}{3}\cos2t
-\end{eqnarray*}
+\begin{align*}
+  h_{1}\left(t-\frac{\pi}{4}\right) & = -\frac{2}{3}\sin\left(t-\frac{\pi}{4}\right)+\frac{1}{3}\sin2\left(t-\frac{\pi}{4}\right) \\
+                                    & = -\frac{\sqrt{2}}{3}(\sin t-\cos t)-\frac{1}{3}\cos2t
+\end{align*}
 and
-\begin{eqnarray*}
-  h_{2}(t-\pi) & = & -\frac{1}{3}\cos(t-\pi)+\frac{1}{3}\cos2(t-\pi) \\
-               & = & \frac{1}{3}\cos t+\frac{1}{3}\cos2t,
-\end{eqnarray*}
+\begin{align*}
+  h_{2}(t-\pi) & = -\frac{1}{3}\cos(t-\pi)+\frac{1}{3}\cos2(t-\pi) \\
+               & = \frac{1}{3}\cos t+\frac{1}{3}\cos2t,
+\end{align*}
 \eqref{eq:8.5.15} can be rewritten as
 \[
   y=-\frac{1}{3}u\left(t-\frac{\pi}{4}\right)\left(\sqrt{2}(\sin t-\cos t)+\cos2t\right) +\frac{1}{3}u(t-\pi)(\cos t+\cos2t)
@@ -495,7 +495,7 @@ In Exercises~\ref{exer:8.5.1}--\ref{exer:8.5.20} use the Laplace transform to so
     Suppose $y$ and $y'$ are continuous on $(\alpha,\beta)$ and $y''$ on $(\alpha,t_{0})$ and
     $(t_{0},\beta)$. Suppose also that
     \[
-      ay''+by'+cy=f(t) \eqno{\rm(A)}
+      ay''+by'+cy=f(t) \tag{A}
     \]
     on $(\alpha,t_{0})$ and $(t_{0},\beta)$. Show that
     \[

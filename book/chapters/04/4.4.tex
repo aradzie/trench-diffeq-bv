@@ -414,10 +414,10 @@ so \eqref{eq:4.4.21} holds with $a=2m\pi$.
   \end{equation}
   is of the form \eqref{eq:4.4.18} with $p(y)=y(y-1)$. Therefore $\overline{y}=0$ and
   $\overline{y}=1$ are the equilibria of \eqref{eq:4.4.22}. Since
-  \begin{eqnarray*}
-    y(y-1)>0 & \text{\, if \,}y<0\mbox{\, or \,}y>1, \\
-    <0       & \hspace*{-22pt}\text{\, if \,}0<y<1,
-  \end{eqnarray*}
+  \begin{align*}
+    y(y-1) & >0\mbox{\, if \,}y<0\mbox{\, or \,}y>1, \\
+           & <0\mbox{\, if \,}0<y<1,
+  \end{align*}
   $\overline{y}=0$ is unstable and $\overline{y}=1$ is stable.
 
   The phase plane equivalent of \eqref{eq:4.4.22} is the separable equation
@@ -498,10 +498,10 @@ exercises call for similar computations. The methods discussed in Chapter~3 are 
 this task, since $p(y)/v$ in \eqref{eq:4.4.25} is undefined on the $y$ axis of the Poincaré phase
 plane. Therefore we're forced to apply numerical methods briefly discussed in Section~10.1 to the
 system
-\begin{eqnarray*}
-  y' & = & v \\
-  v' & = & -q(y,v)v-p(y),
-\end{eqnarray*}
+\begin{align*}
+  y' & = v \\
+  v' & = -q(y,v)v-p(y),
+\end{align*}
 which is equivalent to \eqref{eq:4.4.24} in the sense defined in Section~10.1. Fortunately, most
 differential equation software packages enable you to do this painlessly.
 
@@ -674,7 +674,7 @@ integral curves for \eqref{eq:4.4.28} in this case.
   \item\label{exer:4.4.19} \Lex The
   \href{https://mathshistory.st-andrews.ac.uk/Biographies/Van_der_Pol/}{\emph{van der Pol equation}}
   \[
-    y''-\mu(1-y^{2})y'+y=0, \eqno{\rm(A)}
+    y''-\mu(1-y^{2})y'+y=0, \tag{A}
   \]
   where $\mu$ is a positive constant and $y$ is electrical current (Section~6.3), arises in the study of an electrical circuit whose resistive properties depend upon the current. The damping term \\ $-\mu(1-y^{2})y'$ injects energy if $|y|<1$ and dissipates energy if $|y|>1$. It can be shown that van der Pol's equation has exactly one closed trajectory, which is called a \term{limit cycle}. Trajectories inside the limit cycle spiral outward to it, while trajectories outside the limit cycle spiral inward to it (Figure~\ref{figure:4.4.16}). Use your favorite differential equations software to verify this for $\mu=.5,1,1.5,2$. Use a grid with $-4<y<4$ and $-4<v<4$.
 
@@ -697,19 +697,19 @@ integral curves for \eqref{eq:4.4.28} in this case.
     \item % (a)
     Let $T_{1}$ be the time required for $y$ to increase from zero to $y_{\max}=2\sin^{-1}(v_{0}/v_{c})$. Show that
     \[
-      \frac{dy}{dt}=\sqrt{v_{0}^{2}-v_{c}^{2}\sin^{2}y/2},\quad0\le t<T_{1}. \eqno{\rm(A)}
+      \frac{dy}{dt}=\sqrt{v_{0}^{2}-v_{c}^{2}\sin^{2}y/2},\quad0\le t<T_{1}. \tag{A}
     \]
 
     \item % (b)
     Separate variables in (A) and show that
     \[
-      T_{1}=\int_{0}^{y_{\max}}\frac{du}{\sqrt{v_{0}^{2}-v_{c}^{2}\sin^{2}u/2}}\eqno{\rm(B)}
+      T_{1}=\int_{0}^{y_{\max}}\frac{du}{\sqrt{v_{0}^{2}-v_{c}^{2}\sin^{2}u/2}}\tag{B}
     \]
 
     \item % (c)
     Substitute $\sin u/2=(v_{0}/v_{c})\sin\theta$ in (B) to obtain
     \[
-      T_{1}=2\int_{0}^{\pi/2}\frac{d\theta}{\sqrt{v_{c}^{2}-v_{0}^{2}\sin^{2}\theta}}. \eqno{\rm(C)}
+      T_{1}=2\int_{0}^{\pi/2}\frac{d\theta}{\sqrt{v_{c}^{2}-v_{0}^{2}\sin^{2}\theta}}. \tag{C}
     \]
 
     \item % (d)

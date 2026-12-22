@@ -16,19 +16,19 @@ we call it the \term{trivial solution}. Any other solution is \term{nontrivial}.
 
 \begin{example}
   \label{example:2.1.1} The first order equations
-  \begin{eqnarray*}
-    x^{2}y'+3y   & = & x^{2},  \\[2\jot]
-    xy'-8x^{2}y  & = & \sin x, \\
-    xy'+(\ln x)y & = & 0,      \\
-    y'           & = & x^{2}y-2,
-  \end{eqnarray*}
+  \begin{align*}
+    x^{2}y'+3y   & = x^{2}, \\[2\jot]
+    xy'-8x^{2}y  & = \sin x, \\
+    xy'+(\ln x)y & = 0, \\
+    y'           & = x^{2}y-2,
+  \end{align*}
   are not in the form \eqref{eq:2.1.1}, but they are linear, since they can be rewritten as
-  \begin{eqnarray*}
-    y'+\frac{3}{x^{2}}y & = & 1,                \\
-    y'-8xy              & = & \frac{\sin x}{x}, \\
-    y'+\frac{\ln x}{x}y & = & 0,                \\
-    y'-x^{2}y           & = & -2.
-  \end{eqnarray*}
+  \begin{align*}
+    y'+\frac{3}{x^{2}}y & = 1, \\
+    y'-8xy              & = \frac{\sin x}{x}, \\
+    y'+\frac{\ln x}{x}y & = 0, \\
+    y'-x^{2}y           & = -2.
+  \end{align*}
 \end{example}
 % no solution
 
@@ -229,10 +229,10 @@ yields
   y'=-\frac{c}{x^{2}},
 \]
 and substituting this and \eqref{eq:2.1.11} into \eqref{eq:2.1.10} yields
-\begin{eqnarray*}
-  y'+\frac{1}{x}y & = & -\frac{c}{x^{2}}+\frac{1}{x}\frac{c}{x} \\[2\jot]
-                  & = & -\frac{c}{x^{2}}+\frac{c}{x^{2}}=0.
-\end{eqnarray*}
+\begin{align*}
+  y'+\frac{1}{x}y & = -\frac{c}{x^{2}}+\frac{1}{x}\frac{c}{x} \\[2\jot]
+                  & = -\frac{c}{x^{2}}+\frac{c}{x^{2}}=0.
+\end{align*}
 
 Figure~\ref{figure:2.1.2} shows the graphs of some solutions corresponding to various values of $c$. \solutionpart{b} Imposing the initial condition $y(1)=3$ in \eqref{eq:2.1.11} yields $c=3$.
 Therefore the solution of \eqref{eq:2.1.9} is
@@ -651,10 +651,10 @@ $(a,b)$, since $p$ and $f$ are continuous on $(a,b)$. Differentiating \eqref{eq:
   y'=y_{1}'(x)\left(c+\int f(x)/y_{1}(x)\, dx\right)+f(x).
 \]
 Since $y_{1}'=-p(x)y_{1}$, this and \eqref{eq:2.1.32} imply that
-\begin{eqnarray*}
-  y' & = & -p(x)y_{1}(x)\left(c+\int f(x)/y_{1}(x)\,dx\right)+f(x) \\
-     & = & -p(x)y(x)+f(x),
-\end{eqnarray*}
+\begin{align*}
+  y' & = -p(x)y_{1}(x)\left(c+\int f(x)/y_{1}(x)\,dx\right)+f(x) \\
+     & = -p(x)y(x)+f(x),
+\end{align*}
 which implies that $y$ is a solution of \eqref{eq:2.1.31}.
 
 To prove \part{ii}, suppose $y$ is a solution of \eqref{eq:2.1.31} on $(a,b)$. From the proof of
@@ -663,10 +663,10 @@ $u=y/y_{1}$ is defined on $(a,b)$. Moreover, since
 \[
   y'=-py+f\mbox{\quad and\quad}y_{1}'=-py_{1},
 \]
-\begin{eqnarray*}
-  u' & = & \frac{y_{1}y'-y_{1}'y}{y_{1}^{2}} \\[2\jot]
-     & = & \frac{y_{1}(-py+f)-(-py_{1})y}{y_{1}^{2}}=\frac{f}{y_{1}}.
-\end{eqnarray*}
+\begin{align*}
+  u' & = \frac{y_{1}y'-y_{1}'y}{y_{1}^{2}} \\[2\jot]
+     & = \frac{y_{1}(-py+f)-(-py_{1})y}{y_{1}^{2}}=\frac{f}{y_{1}}.
+\end{align*}
 Integrating $u'=f/y_{1}$ yields
 \[
   u=\left(c+\int f(x)/y_{1}(x)\,dx\right),
@@ -819,7 +819,7 @@ we see that $y(x_{0})=y_{0}$ if and only if $c=y_{0}/y_{1}(x_{0})$.
     \item % (a)
     \Lex Plot a direction field and some integral curves for
     \[
-      xy'-2y=-1 \eqno{\rm(A)}
+      xy'-2y=-1 \tag{A}
     \]
     on the rectangular region $\{-1\le x\le1,-.5\le y\le1.5\}$. What do all the integral curves have
     in common?
@@ -864,7 +864,7 @@ we see that $y(x_{0})=y_{0}$ if and only if $c=y_{0}/y_{1}(x_{0})$.
     \item % (a)
     Derive a formula for the solution of the initial value problem
     \[
-      y'+\alpha y=f(x),\quad y(x_{0})=y_{0}, \eqno{\rm(A)}
+      y'+\alpha y=f(x),\quad y(x_{0})=y_{0}, \tag{A}
     \]
     where $x_{0}$ is in $(a,b)$ and $y_{0}$ is an arbitrary real number.
 
@@ -895,11 +895,11 @@ we see that $y(x_{0})=y_{0}$ if and only if $c=y_{0}/y_{1}(x_{0})$.
     \item % (b)
     Use \part{a} to show that if $y_{1}$ and $y_{2}$ are solutions of the nonhomogeneous equation
     \[
-      y'+p(x)y=f(x), \eqno{\rm(A)}
+      y'+p(x)y=f(x), \tag{A}
     \]
     then $y_{1}-y_{2}$ is a solution of the homogeneous equation
     \[
-      y'+p(x)y=0. \eqno{\rm(B)}
+      y'+p(x)y=0. \tag{B}
     \]
 
     \item % (c)
@@ -932,15 +932,15 @@ we see that $y(x_{0})=y_{0}$ if and only if $c=y_{0}/y_{1}(x_{0})$.
   \item\label{exer:2.1.49} We've shown that if $p$ and $f$ are continuous on $(a,b)$ then every
         solution of
   \[
-    y'+p(x)y=f(x) \eqno{\rm(A)}
+    y'+p(x)y=f(x) \tag{A}
   \]
   on $(a,b)$ can be written as $y=uy_{1}$, where $y_{1}$ is a nontrivial solution of the
   complementary equation for (A) and $u'=f/y_{1}$. Now suppose $f$, $f'$, \dots, $f^{(m)}$ and $p$,
   $p'$, \dots, $p^{(m-1)}$ are continuous on $(a,b)$, where $m$ is a positive integer, and define
-  \begin{eqnarray*}
-    f_{0} & = & f, \\
-    f_{j} & = & f_{j-1}'+pf_{j-1},\quad1\le j\le m.
-  \end{eqnarray*}
+  \begin{align*}
+    f_{0} & = f, \\
+    f_{j} & = f_{j-1}'+pf_{j-1},\quad1\le j\le m.
+  \end{align*}
   Show that
   \[
     u^{(j+1)}=\frac{f_{j}}{y_{1}},\quad0\le j\le m.

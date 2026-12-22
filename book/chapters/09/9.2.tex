@@ -46,10 +46,10 @@ With $p$ as in \eqref{eq:9.2.2},
   p(D)=a_{0}D^{n}+a_{1}D^{n-1}+\cdots+a_{n},
 \]
 so \eqref{eq:9.2.1} can be written as $p(D)y=0$. If $r$ is a constant then
-\begin{eqnarray*}
-  p(D)e^{rx} & = & \left(a_{0}D^{n}e^{rx}+a_{1}D^{n-1}e^{rx}+\cdots+a_{n}e^{rx}\right) \\
-             & = & (a_{0}r^{n}+a_{1}r^{n-1}+\cdots+a_{n})e^{rx};
-\end{eqnarray*}
+\begin{align*}
+  p(D)e^{rx} & = \left(a_{0}D^{n}e^{rx}+a_{1}D^{n-1}e^{rx}+\cdots+a_{n}e^{rx}\right) \\
+             & = (a_{0}r^{n}+a_{1}r^{n-1}+\cdots+a_{n})e^{rx};
+\end{align*}
 that is
 \[
   p(D)(e^{rx})=p(r)e^{rx}.
@@ -478,12 +478,12 @@ so Theorem~\ref{thmtype:9.2.2} implies that the general solution of \eqref{eq:9.
 
 \begin{examplesolution}
 \solution The characteristic polynomial of \eqref{eq:9.2.20} is
-\begin{eqnarray*}
-  p(r) & = & r^{4}+4r^{3}+6r^{2}+4r \\
-       & = & r(r^{3}+4r^{2}+6r+4)   \\
-       & = & r(r+2)(r^{2}+2r+2)     \\
-       & = & r(r+2)[(r+1)^{2}+1].
-\end{eqnarray*}
+\begin{align*}
+  p(r) & = r^{4}+4r^{3}+6r^{2}+4r \\
+       & = r(r^{3}+4r^{2}+6r+4) \\
+       & = r(r+2)(r^{2}+2r+2) \\
+       & = r(r+2)[(r+1)^{2}+1].
+\end{align*}
 Therefore \eqref{eq:9.2.20} can be written as
 \[
   [(D+1)^{2}+1](D+2)Dy=0.
@@ -654,7 +654,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
       a^{2}_{1}   & a^{2}_{2}   & \cdots & a^{2}_{n}   \\[2\jot]
       \vdots      & \vdots      & \ddots & \vdots      \\[2\jot]
       a^{n-1}_{1} & a^{n-1}_{2} & \cdots & a^{n-1}_{n}
-    \end{array}\right|= \prod_{1\le i<j\le n}(a_{j}-a_{i}), \eqno{\rm(A)}
+    \end{array}\right|= \prod_{1\le i<j\le n}(a_{j}-a_{i}), \tag{A}
   \]
   where the left side is the
   \href{https://mathshistory.st-andrews.ac.uk/Biographies/Vandermonde/}{\emph{Vandermonde determinant}} and the right side is the product of all factors of the form
@@ -696,7 +696,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
     \item % (c)
     Suppose the characteristic polynomial of the constant coefficient equation
     \[
-      a_{0}y^{(n)}+a_{1}y^{(n-1)}+\cdots+a_{n}y=0 \eqno{\rm(A)}
+      a_{0}y^{(n)}+a_{1}y^{(n-1)}+\cdots+a_{n}y=0 \tag{A}
     \]
     has the factorization
     \[
@@ -721,7 +721,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
     \item % (a)
     Show that if
     \[
-      z=p(x)\cos\omega x+q(x)\sin\omega x, \eqno{\rm(A)}
+      z=p(x)\cos\omega x+q(x)\sin\omega x, \tag{A}
     \]
     where $p$ and $q$ are polynomials of degree $\le k$, then
     \[
@@ -733,7 +733,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
     Apply \part{a} $m$ times to show that if $z$ is of the form (A) where $p$ and $q$ are polynomials
     of degree $\le m-1$, then
     \[
-      (D^{2}+\omega^{2})^{m}z=0. \eqno{\rm(B)}
+      (D^{2}+\omega^{2})^{m}z=0. \tag{B}
     \]
 
     \item % (c)
@@ -750,7 +750,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
     \]
     is a solution of
     \[
-      [(D-\lambda)^{2}+\omega^{2}]^{m}y=0. \eqno{\rm(C)}
+      [(D-\lambda)^{2}+\omega^{2}]^{m}y=0. \tag{C}
     \]
 
     \item % (e)
@@ -760,7 +760,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
         e^{\lambda x}\cos\omega x,xe^{\lambda x}\cos\omega x, & \dots,x^{m-1}e^{\lambda x}\cos\omega x, \\
         e^{\lambda x}\sin\omega x,xe^{\lambda x}\sin\omega x, & \dots,x^{m-1}e^{\lambda x}\sin\omega x
       \end{array}
-      \eqno{\rm(D)}
+      \tag{D}
     \]
     are all solutions of (C).
 
@@ -773,10 +773,10 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
   \begin{alist}
     \item % (a)
     Use the trigonometric identities
-    \begin{eqnarray*}
-      \cos(A+B) & = & \cos A\cos B-\sin A\sin B \\
-      \sin(A+B) & = & \cos A\sin B+\sin A\cos B
-    \end{eqnarray*}
+    \begin{align*}
+      \cos(A+B) & = \cos A\cos B-\sin A\sin B \\
+      \sin(A+B) & = \cos A\sin B+\sin A\cos B
+    \end{align*}
     to show that
     \[
       (\cos A+i\sin A)(\cos B+i\sin B)=\cos(A+B)+i\sin(A+B).
@@ -791,7 +791,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
     \item % (c)
     Infer from \part{b} that if $n$ is a positive integer then
     \[
-      (\cos\theta+i\sin\theta)^{n}=\cos n\theta+i\sin n\theta. \eqno{\rm(A)}
+      (\cos\theta+i\sin\theta)^{n}=\cos n\theta+i\sin n\theta. \tag{A}
     \]
 
     \item % (d)
@@ -844,21 +844,21 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
 
   \item\label{exer:9.2.44} An equation of the form
   \[
-    a_{0}x^{n}y^{(n)}+a_{1}x^{n-1}y^{(n-1)}+\cdots +a_{n-1}xy'+a_{n}y=0,\quad x>0, \eqno{\rm(A)}
+    a_{0}x^{n}y^{(n)}+a_{1}x^{n-1}y^{(n-1)}+\cdots +a_{n-1}xy'+a_{n}y=0,\quad x>0, \tag{A}
   \]
   where $a_{0}$, $a_{1}$, \dots, $a_{n}$ are constants, is an \term{Euler} or
   \term{equidimensional} equation.
 
   Show that if
   \[
-    x=e^{t}\quad\mbox{ and }\quad Y(t)=y(x(t)), \eqno{\rm(B)}
+    x=e^{t}\quad\mbox{ and }\quad Y(t)=y(x(t)), \tag{B}
   \]
   then
-  \begin{eqnarray*}
-    \dst x{\frac{dy}{dx}}           & = & \dst\frac{dY}{dt}                       \\[2\jot]
-    \dst x^{2}\frac{d^{2}y}{dx^{2}} & = & \dst\frac{d^{2}Y}{dt^{2}}-\frac{dY}{dt} \\[2\jot]
-    \dst x^{3}\frac{d^{3}y}{dx^{3}} & = & \dst\frac{d^{3}Y}{dt^{3}}-3{\frac{d^{2}Y}{dt^{2}}}+2{\frac{dY}{dt}}.
-  \end{eqnarray*}
+  \begin{align*}
+    \dst x{\frac{dy}{dx}}           & = \dst\frac{dY}{dt} \\[2\jot]
+    \dst x^{2}\frac{d^{2}y}{dx^{2}} & = \dst\frac{d^{2}Y}{dt^{2}}-\frac{dY}{dt} \\[2\jot]
+    \dst x^{3}\frac{d^{3}y}{dx^{3}} & = \dst\frac{d^{3}Y}{dt^{3}}-3{\frac{d^{2}Y}{dt^{2}}}+2{\frac{dY}{dt}}.
+  \end{align*}
   In general, it can be shown that if $r$ is any integer $\ge2$ then
   \[
     x^{r}\frac{d^{r}y}{dx^{r}}=\frac{d^{r}Y}{dt^{r}}+ A_{1r}\frac{d^{r-1}Y}{dt^{r-1}}+\cdots+A_{r-1,r}\frac{dY}{dt}
@@ -869,7 +869,7 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
   \item\label{exer:9.2.45} Use Exercise~\ref{exer:9.2.44} to show that a function $y=y(x)$ satisfies
         the equation
   \[
-    a_{0}x^{3}y'''+a_{1}x^{2}y''+a_{2}xy'+a_{3}y=0, \eqno{\rm(A)}
+    a_{0}x^{3}y'''+a_{1}x^{2}y''+a_{2}xy'+a_{3}y=0, \tag{A}
   \]
   on $(0,\infty)$ if and only if the function $Y(t)=y(e^{t})$ satisfies
   \[

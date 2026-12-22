@@ -95,12 +95,12 @@ Since the coefficient matrix and the forcing function are both continuous on $(-
 Theorem~\ref{thmtype:10.2.1} implies that this problem has a unique solution on $(-\infty,\infty)$.
 
 \solutionpart{b} If ${\bf y}$ is given by \eqref{eq:10.2.4}, then
-\begin{eqnarray*}
-  A{\bf y}+{\bf f} & = & \frac{1}{5}\twobytwo1221\twocol87e^{4t}+c_{1}\twobytwo1221\twocol11e^{3t}                     \\[2\jot]
-                   &   & +c_{2}\twobytwo1221\twocol1{-1}e^{-t}+\twocol21e^{4t}                                         \\[2\jot]
-                   & = & \frac{1}{5}\twocol{22}{23}e^{4t}+c_{1}\twocol33e^{3t}+c_{2}\twocol{-1}1e^{-t}+\twocol21e^{4t} \\[2\jot]
-                   & = & \frac{1}{5}\twocol{32}{28}e^{4t}+3c_{1}\twocol11e^{3t}-c_{2}\twocol1{-1}e^{-t}={\bf y}'.
-\end{eqnarray*}
+\begin{align*}
+  A{\bf y}+{\bf f} & = \frac{1}{5}\twobytwo1221\twocol87e^{4t}+c_{1}\twobytwo1221\twocol11e^{3t} \\[2\jot]
+                   & \quad {}+c_{2}\twobytwo1221\twocol1{-1}e^{-t}+\twocol21e^{4t} \\[2\jot]
+                   & = \frac{1}{5}\twocol{22}{23}e^{4t}+c_{1}\twocol33e^{3t}+c_{2}\twocol{-1}1e^{-t}+\twocol21e^{4t} \\[2\jot]
+                   & = \frac{1}{5}\twocol{32}{28}e^{4t}+3c_{1}\twocol11e^{3t}-c_{2}\twocol1{-1}e^{-t}={\bf y}'.
+\end{align*}
 
 \solutionpart{c} We must choose $c_{1}$ and $c_{2}$ in \eqref{eq:10.2.4} so that
 \[
@@ -316,7 +316,7 @@ system it can be shown that Theorem~\ref{thmtype:10.2.1} implies Theorem~\ref{th
   \item\label{exer:10.2.6} Suppose $P_{0},P_{1},\dots,P_{n}$ and $F$ are continuous on $(a,b)$,
   and $P_{0}$ has no zeros there. Convert the linear scalar equation
   \[
-    P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y(t)=F(t) \eqno{\rm(A)}
+    P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y(t)=F(t) \tag{A}
   \]
   into an equivalent $n\times n$ system
   \[
@@ -392,7 +392,7 @@ system it can be shown that Theorem~\ref{thmtype:10.2.1} implies Theorem~\ref{th
   \]
   are solutions of the homogeneous system
   \[
-    {\bf y}'=A(t){\bf y}, \eqno{\rm(A)}
+    {\bf y}'=A(t){\bf y}, \tag{A}
   \]
   and define
   \[

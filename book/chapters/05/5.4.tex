@@ -204,10 +204,10 @@ that depend upon $A$, $B$, and $C$; thus,
   \mbox{ if \quad}u_{p}=A+Bx+Cx^{2}\mbox{\quad then \quad}u_{p}'=B+2Cx\mbox{\quad and \quad}u_{p}''=2C.
 \]
 If $u_{p}$ is to satisfy (\ref{eq:5.4.11}), we must have
-\begin{eqnarray*}
-  u_{p}''+3u_{p}'+2u_{p} & = & 2C+3(B+2Cx)+2(A+Bx+Cx^{2}) \\
-                         & = & (2C+3B+2A)+(6C+2B)x+2Cx^{2}=-1+2x+x^{2}.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}''+3u_{p}'+2u_{p} & = 2C+3(B+2Cx)+2(A+Bx+Cx^{2}) \\
+                         & = (2C+3B+2A)+(6C+2B)x+2Cx^{2}=-1+2x+x^{2}.
+\end{align*}
 Equating coefficients of like powers of $x$ on the two sides of the last equality yields
 \[
   \begin{array}{rcr}
@@ -486,11 +486,11 @@ solution of (\ref{eq:5.4.17}).
     \item % (a)
     Prove that $y$ is a solution of the constant coefficient equation
     \[
-      ay''+by'+cy=e^{\alpha x}G(x) \eqno{\rm(A)}
+      ay''+by'+cy=e^{\alpha x}G(x) \tag{A}
     \]
     if and only if $y=ue^{\alpha x}$, where $u$ satisfies
     \[
-      au''+p'(\alpha)u'+p(\alpha)u=G(x) \eqno{\rm(B)}
+      au''+p'(\alpha)u'+p(\alpha)u=G(x) \tag{B}
     \]
     and $p(r)=ar^{2}+br+c$ is the characteristic polynomial of the complementary equation
     \[
@@ -581,7 +581,7 @@ solution of (\ref{eq:5.4.17}).
     \item % (a)
     Show that $y=e^{\alpha x}u$, where
     \[
-      u'+\alpha u=P(x). \eqno{\rm(A)}
+      u'+\alpha u=P(x). \tag{A}
     \]
 
     \item % (b)

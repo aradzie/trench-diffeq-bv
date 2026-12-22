@@ -24,9 +24,11 @@ solution.
     \label{eq:7.6.2}Ly= x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y,
   \end{equation}
   where $\alpha_{0}\ne0$ and define
-  \begin{eqnarray*}
-    p_{0}(r)&=&\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0},\\[5pt] p_{1}(r)&=&\alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1},\\[5pt] p_{2}(r)&=&\alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.\\
-  \end{eqnarray*}
+  \begin{align*}
+    p_{0}(r) & = \alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}, \\[5pt]
+    p_{1}(r) & = \alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}, \\[5pt]
+    p_{2}(r) & = \alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
+  \end{align*}
   Suppose $r$ is a real number such that $p_{0}(n+r)$ is nonzero for all positive integers $n$, and
   define
   \[
@@ -56,11 +58,11 @@ solution.
 
 \proof Theorem~\ref{thmtype:7.5.2} implies \eqref{eq:7.6.4}. Differentiating formally with respect
 to $r$ in \eqref{eq:7.6.3} yields
-\begin{eqnarray*}
-  {\frac{\partial y}{\partial r}}(x,r) & = & \dst{\frac{\partial}{\partial r}(x^{r})\sum_{n=0}^{\infty}a_{n}(r)x^{n}+x^{r}\sum_{n=1}^{\infty}a_{n}'(r)x^{n}} \\[10pt]
-                                       & = & \dst{x^{r}\ln x\sum_{n=0}^{\infty}a_{n}(r)x^{n}+x^{r}\sum_{n=1}^{\infty}a_{n}'(r)x^{n}}                         \\[10pt]
-                                       & = & y(x,r)\ln x+x^{r}\sum_{n=1}^{\infty}a_{n}'(r)x^{n},
-\end{eqnarray*}
+\begin{align*}
+  {\frac{\partial y}{\partial r}}(x,r) & = \dst{\frac{\partial}{\partial r}(x^{r})\sum_{n=0}^{\infty}a_{n}(r)x^{n}+x^{r}\sum_{n=1}^{\infty}a_{n}'(r)x^{n}} \\[10pt]
+                                       & = \dst{x^{r}\ln x\sum_{n=0}^{\infty}a_{n}(r)x^{n}+x^{r}\sum_{n=1}^{\infty}a_{n}'(r)x^{n}} \\[10pt]
+                                       & = y(x,r)\ln x+x^{r}\sum_{n=1}^{\infty}a_{n}'(r)x^{n},
+\end{align*}
 which proves \eqref{eq:7.6.5}.
 
 To prove that $\partial y(x,r)/\partial r$ satisfies \eqref{eq:7.6.6}, we view $y$ in
@@ -74,11 +76,11 @@ With this notation we can use \eqref{eq:7.6.2} to rewrite \eqref{eq:7.6.4} as
   \label{eq:7.6.7}x^{2}q_{0}(x)\frac{\partial^{2}y}{\partial x^{2}}(x,r)+xq_{1}(x)\frac{\partial y}{\partial x}(x,r)+q_{2}(x)y(x,r)=p_{0}(r)x^{r},
 \end{equation}
 where
-\begin{eqnarray*}
-  q_{0}(x) & = & \alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}, \\[5pt]
-  q_{1}(x) & = & \beta_{0}+\beta_{1}x+\beta_{2}x^{2},    \\[5pt]
-  q_{2}(x) & = & \gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2}. \\[5pt]
-\end{eqnarray*}
+\begin{align*}
+  q_{0}(x) & = \alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}, \\[5pt]
+  q_{1}(x) & = \beta_{0}+\beta_{1}x+\beta_{2}x^{2}, \\[5pt]
+  q_{2}(x) & = \gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2}.
+\end{align*}
 Differentiating both sides of \eqref{eq:7.6.7} with respect to $r$ yields
 \[
   x^{2}q_{0}(x)\frac{\partial^{3}y}{\partial r\partial x^{2}}(x,r)+ xq_{1}(x)\frac{\partial^{2}y}{\partial r\partial x}(x,r)+q_{2}(x)\frac{\partial y}{\partial r}(x,r)=p'_{0}(r)x^{r}+p_{0}(r)x^{r}\ln x.

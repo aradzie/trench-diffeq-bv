@@ -66,11 +66,11 @@ Section~2.1, integrate the solution to obtain $u$, and then obtain $y$ from \eqr
 
 \begin{examplesolution}
 \solutionpart{a} If $y=ue^{x}$, then $y'=u'e^{x}+ue^{x}$ and $y''=u''e^{x}+2u'e^{x}+ue^{x}$, so
-\begin{eqnarray*}
-  xy''-(2x+1)y'+(x+1)y & = & x(u''e^{x}+2u'e^{x}+ue^{x})         \\
-                       &   & -(2x+1)(u'e^{x}+ue^{x})+(x+1)ue^{x} \\
-                       & = & (xu''-u')e^{x}.
-\end{eqnarray*}
+\begin{align*}
+  xy''-(2x+1)y'+(x+1)y & = x(u''e^{x}+2u'e^{x}+ue^{x}) \\
+                       & \quad {}-(2x+1)(u'e^{x}+ue^{x})+(x+1)ue^{x} \\
+                       & = (xu''-u')e^{x}.
+\end{align*}
 Therefore $y=ue^{x}$ is a solution of \eqref{eq:5.6.6} if and only if
 \[
   (xu''-u')e^{x}=x^{2},
@@ -152,10 +152,10 @@ answers to the exercises.
 
 \begin{examplesolution}
 \solutionpart{a} If $y=ux$, then $y'=u'x+u$ and $y''=u''x+2u'$, so
-\begin{eqnarray*}
-  x^{2}y''+xy'-y & = & x^{2}(u''x+2u')+x(u'x+u)-ux \\
-                 & = & x^{3}u''+3x^{2}u'.
-\end{eqnarray*}
+\begin{align*}
+  x^{2}y''+xy'-y & = x^{2}(u''x+2u')+x(u'x+u)-ux \\
+                 & = x^{3}u''+3x^{2}u'.
+\end{align*}
 Therefore $y=ux$ is a solution of \eqref{eq:5.6.12} if and only if
 \[
   x^{3}u''+3x^{2}u'=x^{2}+1,
@@ -205,10 +205,10 @@ As we explained above, we rename the constants in \eqref{eq:5.6.15} and rewrite 
 \end{equation}
 Setting $x=1$ in \eqref{eq:5.6.16} and \eqref{eq:5.6.17} and imposing the initial conditions
 $y(1)=2$ and $y'(1)=-3$ yields
-\begin{eqnarray*}
-  c_{1}+c_{2} & = & \phantom{-}{\frac{8}{3}} \\
-  c_{1}-c_{2} & = & -\frac{11}{3}.
-\end{eqnarray*}
+\begin{align*}
+  c_{1}+c_{2} & = \phantom{-}{\frac{8}{3}} \\
+  c_{1}-c_{2} & = -\frac{11}{3}.
+\end{align*}
 Solving these equations yields $c_{1}=-1/2$, $c_{2}=19/6$. Therefore the solution of
 \eqref{eq:5.6.12} is
 \[
@@ -230,10 +230,10 @@ variables. The next example illustrates this.
 
 \begin{examplesolution}
 \solution If $y=ux$ then $y'=u'x+u$ and $y''=u''x+2u'$, so
-\begin{eqnarray*}
-  x^{2}y''-3xy'+3y & = & x^{2}(u''x+2u')-3x(u'x+u)+3ux \\
-                   & = & x^{3}u''-x^{2}u'.
-\end{eqnarray*}
+\begin{align*}
+  x^{2}y''-3xy'+3y & = x^{2}(u''x+2u')-3x(u'x+u)+3ux \\
+                   & = x^{3}u''-x^{2}u'.
+\end{align*}
 Therefore $y=ux$ is a solution of \eqref{eq:5.6.18} if and only if
 \[
   x^{3}u''-x^{2}u'=0.
@@ -353,7 +353,7 @@ Therefore $\{x,x^{3}\}$ is a fundamental set of solutions of \eqref{eq:5.6.18}.
   \item\label{exer:5.6.36} Suppose $p_{1}$ and $p_{2}$ are continuous on $(a,b)$. Let $y_{1}$ be a
         solution of
   \[
-    y''+p_{1}(x)y'+p_{2}(x)y=0 \eqno{\rm(A)}
+    y''+p_{1}(x)y'+p_{2}(x)y=0 \tag{A}
   \]
   that has no zeros on $(a,b)$, and let $x_{0}$ be in $(a,b)$. Use reduction of order to show that
   $y_{1}$ and
@@ -365,7 +365,7 @@ Therefore $\{x,x^{3}\}$ is a fundamental set of solutions of \eqref{eq:5.6.18}.
 
   \item\label{exer:5.6.37} The nonlinear first order equation
   \[
-    y'+y^{2}+p(x)y+q(x)=0 \eqno{\rm(A)}
+    y'+y^{2}+p(x)y+q(x)=0 \tag{A}
   \]
   is a \href{https://mathshistory.st-andrews.ac.uk/Biographies/Riccati/}{\emph{Riccati equation}}. (See Exercise~2.4.~\hspace*{-3pt}\ref{exer:2.4.55}.) Assume that $p$ and
   $q$ are continuous.
@@ -373,13 +373,13 @@ Therefore $\{x,x^{3}\}$ is a fundamental set of solutions of \eqref{eq:5.6.18}.
     \item % (a)
     Show that $y$ is a solution of (A) if and only if $y=z'/z$ on an interval where $z\ne0$ and
     \[
-      z''+p(x)z'+q(x)z=0. \eqno{\rm(B)}
+      z''+p(x)z'+q(x)z=0. \tag{B}
     \]
 
     \item % (b)
     Show that the general solution of (A) is
     \[
-      y=\frac{c_{1}z'_{1}+c_{2}z'_{2}}{c_{1}z_{1}+c_{2}z_{2}}, \eqno{\rm(C)}
+      y=\frac{c_{1}z'_{1}+c_{2}z'_{2}}{c_{1}z_{1}+c_{2}z_{2}}, \tag{C}
     \]
     where $\{z_{1},z_{2}\}$ is a fundamental set of solutions of (B) and $c_{1}$ and $c_{2}$ are
     arbitrary constants.
@@ -431,7 +431,7 @@ Therefore $\{x,x^{3}\}$ is a fundamental set of solutions of \eqref{eq:5.6.18}.
 
   \item\label{exer:5.6.40} The nonlinear first order equation
   \[
-    y'+r(x)y^{2}+p(x)y+q(x)=0 \eqno{\rm(A)}
+    y'+r(x)y^{2}+p(x)y+q(x)=0 \tag{A}
   \]
   is the \href{https://mathshistory.st-andrews.ac.uk/Biographies/Riccati/}{\emph{generalized Riccati equation}}. (See Exercise~2.4.~\hspace*{-3pt}\ref{exer:2.4.55}.) Assume
   that $p$ and $q$ are continuous , $r$ is differentiable, and $r\ne0$ on the interval considered.
@@ -440,7 +440,7 @@ Therefore $\{x,x^{3}\}$ is a fundamental set of solutions of \eqref{eq:5.6.18}.
     \item % (a)
     Show that $y$ is a solution of (A) if and only if $y=z'/(rz)$ on an interval where $z\ne0$ and
     \[
-      z''+\left[p(x)-\frac{r'(x)}{r(x)}\right] z'+r(x)q(x)z=0. \eqno{\rm(B)}
+      z''+\left[p(x)-\frac{r'(x)}{r(x)}\right] z'+r(x)q(x)z=0. \tag{B}
     \]
 
     \item % (b)

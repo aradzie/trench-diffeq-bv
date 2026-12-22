@@ -30,10 +30,10 @@ independent variable by $t$.
 \begin{examplesolution}
 \solution As in Section~4.2, let \term{rate in} and \term{rate out} denote
 the rates (lb/min) at which salt enters and leaves a tank; thus,
-\begin{eqnarray*}
-  Q_{1}' & = & (\mbox{rate in})_{1}-(\mbox{rate out})_{1}, \\[2\jot]
-  Q_{2}' & = & (\mbox{rate in})_{2}-(\mbox{rate out})_{2}.
-\end{eqnarray*}
+\begin{align*}
+  Q_{1}' & = (\mbox{rate in})_{1}-(\mbox{rate out})_{1}, \\[2\jot]
+  Q_{2}' & = (\mbox{rate in})_{2}-(\mbox{rate out})_{2}.
+\end{align*}
 Note that the volumes of the solutions in $T_{1}$ and $T_{2}$ remain constant at 100~gallons and
 300~gallons, respectively.
 
@@ -83,10 +83,10 @@ Eqns.~\eqref{eq:10.1.4} and \eqref{eq:10.1.5} imply that
 
 We say that \eqref{eq:10.1.3} and \eqref{eq:10.1.6} form a \term{system of two first
 order equations in two unknowns}, and write them together as
-\begin{eqnarray*}
-  Q_{1}' & = & \dst{5-\frac{2}{25}Q_{1}+\frac{1}{100}Q_{2}} \\
-  Q_{2}' & = & \dst{8+\frac{1}{50}Q_{1}-\frac{1}{50}Q_{2}}.\quad\bbox
-\end{eqnarray*}
+\begin{align*}
+  Q_{1}' & = \dst{5-\frac{2}{25}Q_{1}+\frac{1}{100}Q_{2}} \\
+  Q_{2}' & = \dst{8+\frac{1}{50}Q_{1}-\frac{1}{50}Q_{2}}.\quad\bbox
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -166,10 +166,10 @@ From \eqref{eq:10.1.7},
   m_{1}g-k_{1}\Delta\ell_{1}+k_{2}\Delta\ell_{2}=-m_{2}g+k_{2}\Delta\ell_{2}=0.
 \]
 Therefore we can rewrite \eqref{eq:10.1.11} and \eqref{eq:10.1.12} as
-\begin{eqnarray*}
-  m_{1}y_{1}'' & = & -(c_{1}+c_{2})y_{1}'+c_{2}y_{2}'-(k_{1}+k_{2})y_{1}+k_{2}y_{2}+F_{1} \\
-  m_{2}y_{2}'' & = & c_{2}y_{1}'-c_{2}y_{2}'+k_{2}y_{1}-k_{2}y_{2}+F_{2}.\quad\bbox
-\end{eqnarray*}
+\begin{align*}
+  m_{1}y_{1}'' & = -(c_{1}+c_{2})y_{1}'+c_{2}y_{2}'-(k_{1}+k_{2})y_{1}+k_{2}y_{2}+F_{1} \\
+  m_{2}y_{2}'' & = c_{2}y_{1}'-c_{2}y_{2}'+k_{2}y_{1}-k_{2}y_{2}+F_{2}.\quad\bbox
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -333,12 +333,12 @@ Then $y^{(4)}=y_{4}'$, so \eqref{eq:10.1.18} can be written as
   y_{4}'+4y_{4}+6y_{3}+4y_{2}+y_{1}=0.
 \]
 Therefore $\{y_{1},y_{2},y_{3},y_{4}\}$ satisfies the system
-\begin{eqnarray*}
-  y_{1}' & = & y_{2} \\
-  y_{2}' & = & y_{3} \\
-  y_{3}' & = & y_{4} \\
-  y_{4}' & = & -4y_{4}-6y_{3}-4y_{2}-y_{1}.\bbox
-\end{eqnarray*}
+\begin{align*}
+  y_{1}' & = y_{2} \\
+  y_{2}' & = y_{3} \\
+  y_{3}' & = y_{4} \\
+  y_{4}' & = -4y_{4}-6y_{3}-4y_{2}-y_{1}.\bbox
+\end{align*}
 \end{examplesolution}
 
 \begin{example}
@@ -379,10 +379,10 @@ The numerical methods that we studied in Chapter~3 can be extended to systems, a
 equation software packages include programs to solve systems of equations. We won't go into detail
 on numerical methods for systems; however, for illustrative purposes we'll describe the Runge-Kutta
 method for the numerical solution of the initial value problem
-\begin{eqnarray*}
-  y_{1}' & = & g_{1}(t,y_{1},y_{2}),\quad y_{1}(t_{0})=y_{10}, \\
-  y_{2}' & = & g_{2}(t,y_{1},y_{2}),\quad y_{2}(t_{0})=y_{20}
-\end{eqnarray*}
+\begin{align*}
+  y_{1}' & = g_{1}(t,y_{1},y_{2}),\quad y_{1}(t_{0})=y_{10}, \\
+  y_{2}' & = g_{2}(t,y_{1},y_{2}),\quad y_{2}(t_{0})=y_{20}
+\end{align*}
 at equally spaced points $t_{0}$, $t_{1}$, \dots, $t_{n}=b$ in an interval $[t_{0},b]$. Thus,
 \[
   t_{i}=t_{0}+ih,\quad i=0,1,\dots,n,
@@ -394,21 +394,21 @@ where
 We'll denote the approximate values of $y_{1}$ and $y_{2}$ at these points by
 $y_{10},y_{11},\dots,y_{1n}$ and $y_{20},y_{21},\dots,y_{2n}$. The Runge-Kutta method computes these
 approximate values as follows: given $y_{1i}$ and $y_{2i}$, compute
-\begin{eqnarray*}
-  I_{1i} & = & g_{1}(t_{i},y_{1i},y_{2i}),                                                            \\
-  J_{1i} & = & g_{2}(t_{i},y_{1i},y_{2i}),                                                            \\
-  I_{2i} & = & g_{1}\left(t_{i}+\frac{h}{2},y_{1i}+\frac{h}{2}I_{1i},y_{2i}+\frac{h}{2}J_{1i}\right), \\
-  J_{2i} & = & g_{2}\left(t_{i}+\frac{h}{2},y_{1i}+\frac{h}{2}I_{1i},y_{2i}+\frac{h}{2}J_{1i}\right), \\
-  I_{3i} & = & g_{1}\left(t_{i}+\frac{h}{2},y_{1i}+\frac{h}{2}I_{2i},y_{2i}+\frac{h}{2}J_{2i}\right), \\
-  J_{3i} & = & g_{2}\left(t_{i}+\frac{h}{2},y_{1i}+\frac{h}{2}I_{2i},y_{2i}+\frac{h}{2}J_{2i}\right), \\
-  I_{4i} & = & g_{1}(t_{i}+h,y_{1i}+hI_{3i},y_{2i}+hJ_{3i}),                                          \\
-  J_{4i} & = & g_{2}(t_{i}+h,y_{1i}+hI_{3i},y_{2i}+hJ_{3i}),
-\end{eqnarray*}
+\begin{align*}
+  I_{1i} & = g_{1}(t_{i},y_{1i},y_{2i}), \\
+  J_{1i} & = g_{2}(t_{i},y_{1i},y_{2i}), \\
+  I_{2i} & = g_{1}\left(t_{i}+\frac{h}{2},y_{1i}+\frac{h}{2}I_{1i},y_{2i}+\frac{h}{2}J_{1i}\right), \\
+  J_{2i} & = g_{2}\left(t_{i}+\frac{h}{2},y_{1i}+\frac{h}{2}I_{1i},y_{2i}+\frac{h}{2}J_{1i}\right), \\
+  I_{3i} & = g_{1}\left(t_{i}+\frac{h}{2},y_{1i}+\frac{h}{2}I_{2i},y_{2i}+\frac{h}{2}J_{2i}\right), \\
+  J_{3i} & = g_{2}\left(t_{i}+\frac{h}{2},y_{1i}+\frac{h}{2}I_{2i},y_{2i}+\frac{h}{2}J_{2i}\right), \\
+  I_{4i} & = g_{1}(t_{i}+h,y_{1i}+hI_{3i},y_{2i}+hJ_{3i}), \\
+  J_{4i} & = g_{2}(t_{i}+h,y_{1i}+hI_{3i},y_{2i}+hJ_{3i}),
+\end{align*}
 and
-\begin{eqnarray*}
-  y_{1,i+1} & = & y_{1i}+\frac{h}{6}(I_{1i}+2I_{2i}+2I_{3i}+I_{4i}), \\
-  y_{2,i+1} & = & y_{2i}+\frac{h}{6}(J_{1i}+2J_{2i}+2J_{3i}+J_{4i})
-\end{eqnarray*}
+\begin{align*}
+  y_{1,i+1} & = y_{1i}+\frac{h}{6}(I_{1i}+2I_{2i}+2I_{3i}+I_{4i}), \\
+  y_{2,i+1} & = y_{2i}+\frac{h}{6}(J_{1i}+2J_{2i}+2J_{3i}+J_{4i})
+\end{align*}
 for $i=0$, \dots, $n-1$. Under appropriate conditions on $g_{1}$ and $g_{2}$, it can be shown that
 the global truncation error for the Runge-Kutta method is $O(h^{4})$, as in the scalar case
 considered in Section~3.3.

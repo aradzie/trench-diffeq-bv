@@ -57,26 +57,26 @@ of the constants $c_{1}$ and $c_{2}$. Differentiating \eqref{eq:5.3.5} twice yie
   y'=y_{p}'+c_{1}y_{1}'+c_{2}y_{2}'\mbox{\quad and \quad}y''=y_{p}''+c_{1}y_{1}''+c_{2}y_{2}'',
 \]
 so
-\begin{eqnarray*}
-  y''+p(x)y'+q(x)y & = & (y_{p}''+c_{1}y_{1}''+c_{2}y_{2}'')+p(x)(y_{p}'+c_{1}y_{1}'+c_{2}y_{2}') \\
-                   &   & \;+q(x)(y_{p}+c_{1}y_{1}+c_{2}y_{2})                                     \\
-                   & = & (y_{p}''+p(x)y_{p}'+q(x)y_{p})+c_{1}(y_{1}''+p(x)y_{1}'+q(x)y_{1})       \\
-                   &   & \;+c_{2}(y_{2}''+p(x)y_{2}'+q(x)y_{2})                                   \\
-                   & = & f+c_{1}\cdot0+c_{2}\cdot0=f,
-\end{eqnarray*}
+\begin{align*}
+  y''+p(x)y'+q(x)y & = (y_{p}''+c_{1}y_{1}''+c_{2}y_{2}'')+p(x)(y_{p}'+c_{1}y_{1}'+c_{2}y_{2}') \\
+                   & \quad {}+q(x)(y_{p}+c_{1}y_{1}+c_{2}y_{2}) \\
+                   & = (y_{p}''+p(x)y_{p}'+q(x)y_{p})+c_{1}(y_{1}''+p(x)y_{1}'+q(x)y_{1}) \\
+                   & \quad {}+c_{2}(y_{2}''+p(x)y_{2}'+q(x)y_{2}) \\
+                   & = f+c_{1}\cdot0+c_{2}\cdot0=f,
+\end{align*}
 since $y_{p}$ satisfies \eqref{eq:5.3.3} and $y_{1}$ and $y_{2}$ satisfy \eqref{eq:5.3.4}.
 
 Now we'll show that every solution of \eqref{eq:5.3.3} has the form \eqref{eq:5.3.5} for some choice
 of the constants $c_{1}$ and $c_{2}$. Suppose $y$ is a solution of \eqref{eq:5.3.3}. We'll show that
 $y-y_{p}$ is a solution of \eqref{eq:5.3.4}, and therefore of the form
 $y-y_{p}=c_{1}y_{1}+c_{2}y_{2}$, which implies \eqref{eq:5.3.5}. To see this, we compute
-\begin{eqnarray*}
-  (y-y_{p})''+p(x)(y-y_{p})'+q(x)(y-y_{p}) & = & (y''-y_{p}'')+p(x)(y'-y_{p}')   \\
-                                           &   & +q(x)(y-y_{p})                  \\
-                                           & = & (y''+p(x)y'+q(x)y)              \\
-                                           &   & -(y_{p}''+p(x)y_{p}'+q(x)y_{p}) \\
-                                           & = & f(x)-f(x)=0,
-\end{eqnarray*}
+\begin{align*}
+  (y-y_{p})''+p(x)(y-y_{p})'+q(x)(y-y_{p}) & = (y''-y_{p}'')+p(x)(y'-y_{p}') \\
+                                           & \quad {}+q(x)(y-y_{p}) \\
+                                           & = (y''+p(x)y'+q(x)y) \\
+                                           & \quad {}-(y_{p}''+p(x)y_{p}'+q(x)y_{p}) \\
+                                           & = f(x)-f(x)=0,
+\end{align*}
 since $y$ and $y_{p}$ both satisfy \eqref{eq:5.3.3}. \bbox
 
 We say that \eqref{eq:5.3.5} is the \term{general solution of \eqref{eq:5.3.3} on
@@ -194,16 +194,16 @@ $A$, $B$, and $C$. The trick is to choose $A$, $B$, and $C$ so the polynomials o
   y_{p}=A+Bx+Cx^{2}\mbox{\quad then \quad}y_{p}'=B+2Cx\mbox{\quad and \quad}y_{p}''=2C,
 \]
 so
-\begin{eqnarray*}
-  y_{p}''-2y_{p}'+y_{p} & = & 2C-2(B+2Cx)+(A+Bx+Cx^{2}) \\
-                        & = & (2C-2B+A)+(-4C+B)x+Cx^{2}=-3-x+x^{2}.
-\end{eqnarray*}
+\begin{align*}
+  y_{p}''-2y_{p}'+y_{p} & = 2C-2(B+2Cx)+(A+Bx+Cx^{2}) \\
+                        & = (2C-2B+A)+(-4C+B)x+Cx^{2}=-3-x+x^{2}.
+\end{align*}
 Equating coefficients of like powers of $x$ on the two sides of the last equality yields
-\begin{eqnarray*}
-  C       & = & \phantom{-}1\phantom{.} \\
-  B-4C    & = & -1\phantom{.}           \\
-  A-2B+2C & = & -3,
-\end{eqnarray*}
+\begin{align*}
+  C       & = \phantom{-}1\phantom{.} \\
+  B-4C    & = -1\phantom{.} \\
+  A-2B+2C & = -3,
+\end{align*}
 so $C=1$, $B=-1+4C=3$, and $A=-3-2C+2B=1$. Therefore $y_{p}=1+3x+x^{2}$ is a particular solution of
 \eqref{eq:5.3.10} and Theorem~\ref{thmtype:5.3.2} implies that
 \begin{equation}
@@ -289,11 +289,11 @@ original problem.
 \end{theorem}
 
 \proof If $y_{p}=y_{p_{1}}+y_{p_{2}}$ then
-\begin{eqnarray*}
-  y_{p}''+p(x)y_{p}'+q(x)y_{p} & = & (y_{p_{1}}+y_{p_{2}})''+p(x)(y_{p_{1}}+y_{p_{2}})'+q(x)(y_{p_{1}}+y_{p_{2}})                                \\
-                               & = & \left(y_{p_{1}}''+p(x)y_{p_{1}}'+q(x)y_{p_{1}}\right)+\left(y_{p_{2}}''+p(x)y_{p_{2}}'+q(x)y_{p_{2}}\right) \\
-                               & = & f_{1}(x)+f_{2}(x).\bbox
-\end{eqnarray*}
+\begin{align*}
+  y_{p}''+p(x)y_{p}'+q(x)y_{p} & = (y_{p_{1}}+y_{p_{2}})''+p(x)(y_{p_{1}}+y_{p_{2}})'+q(x)(y_{p_{1}}+y_{p_{2}}) \\
+                               & = \left(y_{p_{1}}''+p(x)y_{p_{1}}'+q(x)y_{p_{1}}\right)+\left(y_{p_{2}}''+p(x)y_{p_{2}}'+q(x)y_{p_{2}}\right) \\
+                               & = f_{1}(x)+f_{2}(x).\bbox
+\end{align*}
 
 It's easy to generalize Theorem~\ref{thmtype:5.3.3} to the equation
 \begin{equation}
@@ -379,7 +379,7 @@ value problem and graph the solution.
   \item\label{exer:5.3.7} Show that the method used in Example~\ref{example:5.3.2} won't yield a
         particular solution of
   \[
-    y''+y'=1+2x+x^{2}; \eqno{\rm(A)}
+    y''+y'=1+2x+x^{2}; \tag{A}
   \]
   that is, (A) doesn't have a particular solution of the form $y_{p}=A+Bx+Cx^{2}$, where $A$, $B$,
   and $C$ are constants.
@@ -405,7 +405,7 @@ value problem and graph the solution.
   \item\label{exer:5.3.14} Show that the method suggested for finding a particular solution in
         Exercises~\ref{exer:5.3.8}-\ref{exer:5.3.13} won't yield a particular solution of
   \[
-    x^{2}y''+3xy'-3y=\frac{1}{x^{3}}; \eqno{\rm(A)}
+    x^{2}y''+3xy'-3y=\frac{1}{x^{3}}; \tag{A}
   \]
   that is, (A) doesn't have a particular solution of the form $y_{p}=A/x^{3}$.
 
@@ -440,7 +440,7 @@ value problem and graph the solution.
   \item\label{exer:5.3.22} Show that the method suggested for finding a particular solution in
         Exercises~\ref{exer:5.3.16}-\ref{exer:5.3.21} won't yield a particular solution of
   \[
-    y''-7y'+12y=5e^{4x}; \eqno{\rm(A)}
+    y''-7y'+12y=5e^{4x}; \tag{A}
   \]
   that is, (A) doesn't have a particular solution of the form $y_{p}=Ae^{4x}$.
 
@@ -479,14 +479,14 @@ value problem and graph the solution.
   \item\label{exer:5.3.31} Show that the method suggested for finding a particular solution in
         Exercises~\ref{exer:5.3.24}-\ref{exer:5.3.29} won't yield a particular solution of
   \[
-    y''+y=\cos x+\sin x; \eqno{\rm(A)}
+    y''+y=\cos x+\sin x; \tag{A}
   \]
   that is, (A) does not have a particular solution of the form $y_{p}=A\cos x+B\sin x$.
 
   \item\label{exer:5.3.32} Prove: If $M$, $N$ are constants (not both zero) and $\omega>0$, the
         constant coefficient equation
   \[
-    ay''+by'+cy=M\cos\omega x+N\sin\omega x \eqno{\rm(A)}
+    ay''+by'+cy=M\cos\omega x+N\sin\omega x \tag{A}
   \]
   has a particular solution that's a linear combination of $\cos\omega x$ and $\sin\omega x$ if and
   only if the left side of (A) is not of the form $a(y''+\omega^{2}y)$. In the excluded case, $\cos\omega x$ and

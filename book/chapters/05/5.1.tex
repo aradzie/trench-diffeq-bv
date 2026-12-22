@@ -98,20 +98,20 @@ and
   y''=c_{1}e^{x}+c_{2}e^{-x},
 \]
 so
-\begin{eqnarray*}
-  y''-y & = & (c_{1}e^{x}+c_{2}e^{-x})-(c_{1}e^{x}+c_{2}e^{-x}) \\
-        & = & c_{1}(e^{x}-e^{x})+c_{2}(e^{-x}-e^{-x})=0
-\end{eqnarray*}
+\begin{align*}
+  y''-y & = (c_{1}e^{x}+c_{2}e^{-x})-(c_{1}e^{x}+c_{2}e^{-x}) \\
+        & = c_{1}(e^{x}-e^{x})+c_{2}(e^{-x}-e^{-x})=0
+\end{align*}
 for all $x$. Therefore $y=c_{1}e^{x}+c_{2}e^{-x}$ is a solution of \eqref{eq:5.1.4} on
 $(-\infty,\infty)$.
 
 \solutionpart{c} We can solve \eqref{eq:5.1.5} by choosing $c_{1}$ and $c_{2}$ in \eqref{eq:5.1.6}
 so that $y(0)=1$ and $y'(0)=3$. Setting $x=0$ in \eqref{eq:5.1.6} and \eqref{eq:5.1.7} shows that
 this is equivalent to
-\begin{eqnarray*}
-  c_{1}+c_{2} & = & 1 \\
-  c_{1}-c_{2} & = & 3.
-\end{eqnarray*}
+\begin{align*}
+  c_{1}+c_{2} & = 1 \\
+  c_{1}-c_{2} & = 3.
+\end{align*}
 Solving these equations yields $c_{1}=2$ and $c_{2}=-1$. Therefore $y=2e^{x}-e^{-x}$ is the unique
 solution of \eqref{eq:5.1.5} on $(-\infty,\infty)$.
 \end{examplesolution}
@@ -161,10 +161,10 @@ and
   y''=-\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x),
 \]
 so
-\begin{eqnarray*}
-  y''+\omega^{2}y & = & -\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x)+\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x) \\
-                  & = & c_{1}\omega^{2}(-\cos\omega x+\cos\omega x)+c_{2}\omega^{2}(-\sin\omega x+\sin\omega x)=0
-\end{eqnarray*}
+\begin{align*}
+  y''+\omega^{2}y & = -\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x)+\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x) \\
+                  & = c_{1}\omega^{2}(-\cos\omega x+\cos\omega x)+c_{2}\omega^{2}(-\sin\omega x+\sin\omega x)=0
+\end{align*}
 for all $x$. Therefore $y=c_{1}\cos\omega x+c_{2}\sin\omega x$ is a solution of \eqref{eq:5.1.8} on
 $(-\infty,\infty)$.
 
@@ -251,30 +251,30 @@ and
   y''=2c_{1}+\frac{6c_{2}}{x^{4}},
 \]
 so
-\begin{eqnarray*}
-  x^{2}y''+xy'-4y & = & x^{2}\dst{\left(2c_{1}+\frac{6c_{2}}{x^{4}}\right)}+x\dst{\left(2c_{1}x-\frac{2c_{2}}{x^{3}}\right)}-4\dst{\left(c_{1}x^{2}+\frac{c_{2}}{x^{2}}\right)} \\[2\jot]
-                  & = & c_{1}(2x^{2}+2x^{2}-4x^{2})+c_{2}\dst{\left(\frac{6}{x^{2}}-\frac{2}{x^{2}}-\frac{4}{x^{2}}\right)}                                                     \\[2\jot]
-                  & = & c_{1}\cdot0+c_{2}\cdot0=0
-\end{eqnarray*}
+\begin{align*}
+  x^{2}y''+xy'-4y & = x^{2}\dst{\left(2c_{1}+\frac{6c_{2}}{x^{4}}\right)}+x\dst{\left(2c_{1}x-\frac{2c_{2}}{x^{3}}\right)}-4\dst{\left(c_{1}x^{2}+\frac{c_{2}}{x^{2}}\right)} \\[2\jot]
+                  & = c_{1}(2x^{2}+2x^{2}-4x^{2})+c_{2}\dst{\left(\frac{6}{x^{2}}-\frac{2}{x^{2}}-\frac{4}{x^{2}}\right)} \\[2\jot]
+                  & = c_{1}\cdot0+c_{2}\cdot0=0
+\end{align*}
 for $x$ in $(-\infty,0)$ or $(0,\infty)$.
 
 \solutionpart{c} To solve \eqref{eq:5.1.14}, we choose $c_{1}$ and $c_{2}$ in \eqref{eq:5.1.16} so
 that $y(1)=2$ and $y'(1)=0$. Setting $x=1$ in \eqref{eq:5.1.16} and \eqref{eq:5.1.17} shows that
 this is equivalent to
-\begin{eqnarray*}
-  \phantom{2}c_{1}+\phantom{2}c_{2} & = & 2 \\
-  2c_{1}-2c_{2}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{2}c_{1}+\phantom{2}c_{2} & = 2 \\
+  2c_{1}-2c_{2}                     & = 0.
+\end{align*}
 Solving these equations yields $c_{1}=1$ and $c_{2}=1$. Therefore $y=x^{2}+1/x^{2}$ is the unique
 solution of \eqref{eq:5.1.14} on $(0,\infty)$.
 
 \solutionpart{d} We can solve \eqref{eq:5.1.15} by choosing $c_{1}$ and $c_{2}$ in \eqref{eq:5.1.16}
 so that $y(-1)=2$ and $y'(-1)=0$. Setting $x=-1$ in \eqref{eq:5.1.16} and \eqref{eq:5.1.17} shows
 that this is equivalent to
-\begin{eqnarray*}
-  \phantom{-2}c_{1}+\phantom{2}c_{2} & = & 2 \\
-  -2c_{1}+2c_{2}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{-2}c_{1}+\phantom{2}c_{2} & = 2 \\
+  -2c_{1}+2c_{2}                     & = 0.
+\end{align*}
 Solving these equations yields $c_{1}=1$ and $c_{2}=1$. Therefore $y=x^{2}+1/x^{2}$ is the unique
 solution of \eqref{eq:5.1.15} on $(-\infty,0)$. \bbox
 
@@ -322,11 +322,11 @@ then
   y'=c_{1}y_{1}'+c_{2}y_{2}'\mbox{\quad and \quad}y''=c_{1}y_{1}''+c_{2}y_{2}''.
 \]
 Therefore
-\begin{eqnarray*}
-  y''+p(x)y'+q(x)y & = & (c_{1}y_{1}''+c_{2}y_{2}'')+p(x)(c_{1}y_{1}'+c_{2}y_{2}')+q(x)(c_{1}y_{1}+c_{2}y_{2})         \\[2\jot]
-                   & = & c_{1}\left(y_{1}''+p(x)y_{1}'+q(x)y_{1}\right)+c_{2}\left(y_{2}''+p(x)y_{2}'+q(x)y_{2}\right) \\[2\jot]
-                   & = & c_{1}\cdot0+c_{2}\cdot0=0,
-\end{eqnarray*}
+\begin{align*}
+  y''+p(x)y'+q(x)y & = (c_{1}y_{1}''+c_{2}y_{2}'')+p(x)(c_{1}y_{1}'+c_{2}y_{2}')+q(x)(c_{1}y_{1}+c_{2}y_{2}) \\[2\jot]
+                   & = c_{1}\left(y_{1}''+p(x)y_{1}'+q(x)y_{1}\right)+c_{2}\left(y_{2}''+p(x)y_{2}'+q(x)y_{2}\right) \\[2\jot]
+                   & = c_{1}\cdot0+c_{2}\cdot0=0,
+\end{align*}
 since $y_{1}$ and $y_{2}$ are solutions of \eqref{eq:5.1.18}. \bbox
 
 We say that $\{y_{1},y_{2}\}$ is a \term{fundamental set of solutions of
@@ -408,20 +408,20 @@ has a solution $(c_{1},c_{2})$ for every choice of $(k_{0},k_{1})$. Let's try to
 
 Multiplying the first equation in \eqref{eq:5.1.22} by $y_{2}'(x_{0})$ and the second by
 $y_{2}(x_{0})$ yields
-\begin{eqnarray*}
-  c_{1}y_{1}(x_{0})y_{2}'(x_{0})+c_{2}y_{2}(x_{0})y_{2}'(x_{0}) & = & y_{2}'(x_{0})k_{0} \\
-  c_{1}y_{1}'(x_{0})y_{2}(x_{0})+c_{2}y_{2}'(x_{0})y_{2}(x_{0}) & = & y_{2}(x_{0})k_{1},
-\end{eqnarray*}
+\begin{align*}
+  c_{1}y_{1}(x_{0})y_{2}'(x_{0})+c_{2}y_{2}(x_{0})y_{2}'(x_{0}) & = y_{2}'(x_{0})k_{0} \\
+  c_{1}y_{1}'(x_{0})y_{2}(x_{0})+c_{2}y_{2}'(x_{0})y_{2}(x_{0}) & = y_{2}(x_{0})k_{1},
+\end{align*}
 and subtracting the second equation here from the first yields
 \begin{equation}
   \label{eq:5.1.23}\left(y_{1}(x_{0})y_{2}'(x_{0})-y_{1}'(x_{0})y_{2}(x_{0})\right)c_{1}= y_{2}'(x_{0})k_{0}-y_{2}(x_{0})k_{1}.
 \end{equation}
 Multiplying the first equation in \eqref{eq:5.1.22} by $y_{1}'(x_{0})$ and the second by
 $y_{1}(x_{0})$ yields
-\begin{eqnarray*}
-  c_{1}y_{1}(x_{0})y_{1}'(x_{0})+c_{2}y_{2}(x_{0})y_{1}'(x_{0}) & = & y_{1}'(x_{0})k_{0} \\
-  c_{1}y_{1}'(x_{0})y_{1}(x_{0})+c_{2}y_{2}'(x_{0})y_{1}(x_{0}) & = & y_{1}(x_{0})k_{1},
-\end{eqnarray*}
+\begin{align*}
+  c_{1}y_{1}(x_{0})y_{1}'(x_{0})+c_{2}y_{2}(x_{0})y_{1}'(x_{0}) & = y_{1}'(x_{0})k_{0} \\
+  c_{1}y_{1}'(x_{0})y_{1}(x_{0})+c_{2}y_{2}'(x_{0})y_{1}(x_{0}) & = y_{1}(x_{0})k_{1},
+\end{align*}
 and subtracting the first equation here from the second yields
 \begin{equation}
   \label{eq:5.1.24}\left(y_{1}(x_{0})y_{2}'(x_{0})-y_{1}'(x_{0})y_{2}(x_{0})\right)c_{2}= y_{1}(x_{0})k_{1}-y_{1}'(x_{0})k_{0}.
@@ -432,10 +432,10 @@ If
 \]
 it's impossible to satisfy \eqref{eq:5.1.23} and \eqref{eq:5.1.24} (and therefore \eqref{eq:5.1.22})
 unless $k_{0}$ and $k_{1}$ happen to satisfy
-\begin{eqnarray*}
-  y_{1}(x_{0})k_{1}-y_{1}'(x_{0})k_{0} & = & 0 \\
-  y_{2}'(x_{0})k_{0}-y_{2}(x_{0})k_{1} & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  y_{1}(x_{0})k_{1}-y_{1}'(x_{0})k_{0} & = 0 \\
+  y_{2}'(x_{0})k_{0}-y_{2}(x_{0})k_{1} & = 0.
+\end{align*}
 On the other hand, if
 \begin{equation}
   \label{eq:5.1.25}y_{1}(x_{0})y_{2}'(x_{0})-y_{1}'(x_{0})y_{2}(x_{0})\ne0
@@ -477,11 +477,11 @@ Since $y_{1}$ and $y_{2}$ both satisfy \eqref{eq:5.1.27},
   y''_{1}=-py'_{1}-qy_{1}\mbox{\quad and \quad}y''_{2}=-py'_{2}-qy_{2}.
 \]
 Substituting these into \eqref{eq:5.1.30} yields
-\begin{eqnarray*}
-  W' & = & \dst-y_{1}\bigl(py'_{2}+qy_{2}\bigr)+y_{2}\bigl(py'_{1}+qy_{1}\bigr) \\
-     & = & \dst-p(y_{1}y'_{2}-y_{2}y'_{1})-q(y_{1}y_{2}-y_{2}y_{1})             \\
-     & = & -p(y_{1}y'_{2}-y_{2}y'_{1})=-pW.
-\end{eqnarray*}
+\begin{align*}
+  W' & = \dst-y_{1}\bigl(py'_{2}+qy_{2}\bigr)+y_{2}\bigl(py'_{1}+qy_{1}\bigr) \\
+     & = \dst-p(y_{1}y'_{2}-y_{2}y'_{1})-q(y_{1}y_{2}-y_{2}y_{1}) \\
+     & = -p(y_{1}y'_{2}-y_{2}y'_{1})=-pW.
+\end{align*}
 Therefore $W'+p(x)W=0$; that is, $W$ is the solution of the initial value problem
 \[
   y'+p(x)y=0,\quad y(x_{0})=W(x_{0}).
@@ -549,9 +549,11 @@ for all $x$.
 
 \solutionpart{b} Again, since $p\equiv0$, we can verify Abel's formula by showing that $W$ is
 constant, which is true, since
-\begin{eqnarray*}
-  W(x)&=&\dst{\left|\begin{array}{cc}\cos\omega x&\sin\omega x\\[2\jot] -\omega\sin\omega x&\omega\cos\omega x\end{array}\right|}\\[2\jot] &=&\cos\omega x(\omega\cos\omega x)-(-\omega\sin\omega x)\sin\omega x\\&=&\omega(\cos^{2}\omega x+\sin^{2}\omega x)=\omega
-\end{eqnarray*}
+\begin{align*}
+  W(x) & = \dst{\left|\begin{array}{cc}\cos\omega x&\sin\omega x\\[2\jot] -\omega\sin\omega x&\omega\cos\omega x\end{array}\right|} \\[2\jot]
+       & = \cos\omega x(\omega\cos\omega x)-(-\omega\sin\omega x)\sin\omega x \\
+       & = \omega(\cos^{2}\omega x+\sin^{2}\omega x)=\omega
+\end{align*}
 for all $x$.
 
 \solutionpart{c} Computing the Wronskian of $y_{1}=x^{2}$ and $y_{2}=1/x^{2}$ directly yields
@@ -572,11 +574,11 @@ then
   \int_{x_{0}}^{x}p(t)\,dt=\int_{x_{0}}^{x}\frac{dt}{t}=\ln\left(\frac{x}{x_{0}}\right),
 \]
 so Abel's formula becomes
-\begin{eqnarray*}
-  W(x) & = & W(x_{0})e^{-\ln(x/x_{0})}=W(x_{0})\frac{x_{0}}{x}                                            \\
-       & = & -\left(\frac{4}{x_{0}}\right)\left(\frac{x_{0}}{x}\right)\mbox{\quad from \eqref{eq:5.1.31}} \\
-       & = & -\frac{4}{x},
-\end{eqnarray*}
+\begin{align*}
+  W(x) & = W(x_{0})e^{-\ln(x/x_{0})}=W(x_{0})\frac{x_{0}}{x} \\
+       & = -\left(\frac{4}{x_{0}}\right)\left(\frac{x_{0}}{x}\right)\mbox{\quad from \eqref{eq:5.1.31}} \\
+       & = -\frac{4}{x},
+\end{align*}
 which is consistent with \eqref{eq:5.1.31}.\bbox
 \end{examplesolution}
 
@@ -696,7 +698,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     \item % (a)
     Verify that $y_{1}=e^{2x}$ and $y_{2}=e^{5x}$ are solutions of
     \[
-      y''-7y'+10y=0 \eqno{\rm(A)}
+      y''-7y'+10y=0 \tag{A}
     \]
     on $(-\infty,\infty)$.
 
@@ -722,7 +724,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     \item % (a)
     Verify that $y_{1}=e^{x}\cos x$ and $y_{2}=e^{x}\sin x$ are solutions of
     \[
-      y''-2y'+2y=0 \eqno{\rm(A)}
+      y''-2y'+2y=0 \tag{A}
     \]
     on $(-\infty,\infty)$.
 
@@ -748,7 +750,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     \item % (a)
     Verify that $y_{1}=e^{x}$ and $y_{2}=xe^{x}$ are solutions of
     \[
-      y''-2y'+y=0 \eqno{\rm(A)}
+      y''-2y'+y=0 \tag{A}
     \]
     on $(-\infty,\infty)$.
 
@@ -774,7 +776,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     \item % (a)
     Verify that $y_{1}=1/(x-1)$ and $y_{2}=1/(x+1)$ are solutions of
     \[
-      (x^{2}-1)y''+4xy'+2y=0 \eqno{\rm(A)}
+      (x^{2}-1)y''+4xy'+2y=0 \tag{A}
     \]
     on $(-\infty,-1)$, $(-1,1)$, and $(1,\infty)$. What is the general solution of (A) on each of
     these intervals?
@@ -834,14 +836,14 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
 
   Suppose $p$ and $q$ are continuous and $y_{1}$ is a solution of
   \[
-    y''+p(x)y'+q(x)y=0 \eqno{\rm(A)}
+    y''+p(x)y'+q(x)y=0 \tag{A}
   \]
   that has no zeros on $(a,b)$. Let $P(x)=\int p(x)\,dx$ be any antiderivative of $p$ on $(a,b)$.
   \begin{alist}
     \item % (a)
     Show that if $K$ is an arbitrary nonzero constant and $y_{2}$ satisfies
     \[
-      y_{1}y_{2}'-y_{1}'y_{2}=Ke^{-P(x)}\eqno{\rm(B)}
+      y_{1}y_{2}'-y_{1}'y_{2}=Ke^{-P(x)}\tag{B}
     \]
     on $(a,b)$, then $y_{2}$ also satisfies (A) on $(a,b)$, and $\{y_{1},y_{2}\}$ is a fundamental
     set of solutions of (A) on $(a,b)$.
@@ -916,7 +918,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \item\label{exer:5.1.26} Suppose $p$ and $q$ are continuous on $(a,b)$ and $y_{1}$ and $y_{2}$ are
         solutions of
   \[
-    y''+p(x)y'+q(x)y=0 \eqno{\rm(A)}
+    y''+p(x)y'+q(x)y=0 \tag{A}
   \]
   on $(a,b)$. Let
   \[
@@ -928,7 +930,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \item\label{exer:5.1.27} Suppose $p$ and $q$ are continuous on $(a,b)$ and $\{y_{1},y_{2}\}$ is a
         fundamental set of solutions of
   \[
-    y''+p(x)y'+q(x)y=0 \eqno{\rm(A)}
+    y''+p(x)y'+q(x)y=0 \tag{A}
   \]
   on $(a,b)$. Let
   \[
@@ -987,7 +989,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
 
   \item\label{exer:5.1.32} Suppose $p$ and $q$ are continuous on $(a,b)$ and every solution of
   \[
-    y''+p(x)y'+q(x)y=0 \eqno{\rm(A)}
+    y''+p(x)y'+q(x)y=0 \tag{A}
   \]
   on $(a,b)$ can be written as a linear combination of the twice differentiable functions
   $\{y_{1},y_{2}\}$. Use Theorem~\ref{thmtype:5.1.1} to show that $y_{1}$ and $y_{2}$ are themselves
@@ -1014,7 +1016,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \]
   can be written as
   \[
-    y''+p(x)y'+q(x)y=0, \eqno{\rm(A)}
+    y''+p(x)y'+q(x)y=0, \tag{A}
   \]
   where $p$ and $q$ are continuous on $(a,b)$ and $\{y_{1},y_{2}\}$ is a fundamental set of
   solutions of (A) on $(a,b)$. \hint{Expand the determinant by cofactors of its first column.}
@@ -1038,7 +1040,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \item\label{exer:5.1.36} Suppose $p$ and $q$ are continuous on $(a,b)$ and $\{y_{1},y_{2}\}$ is a
         fundamental set of solutions of
   \[
-    y''+p(x)y'+q(x)y=0 \eqno{\rm(A)}
+    y''+p(x)y'+q(x)y=0 \tag{A}
   \]
   on $(a,b)$. Show that if $y$ is a solution of (A) on $(a,b)$, there's exactly one way to choose
   $c_{1}$ and $c_{2}$ so that $y=c_{1}y_{1}+c_{2}y_{2}$ on $(a,b)$.
@@ -1046,7 +1048,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
   \item\label{exer:5.1.37} Suppose $p$ and $q$ are continuous on $(a,b)$ and $x_{0}$ is in $(a,b)$.
         Let $y_{1}$ and $y_{2}$ be the solutions of
   \[
-    y''+p(x)y'+q(x)y=0 \eqno{\rm(A)}
+    y''+p(x)y'+q(x)y=0 \tag{A}
   \]
   such that
   \[
@@ -1104,16 +1106,16 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     y''+\omega^{2}y=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}
   \]
   as a linear combination of $y_{1}$ and $y_{2}$. Use the identities
-  \begin{eqnarray*}
-    \cos(A+B) & = & \cos A\cos B-\sin A\sin B \\
-    \sin(A+B) & = & \sin A\cos B+\cos A\sin B
-  \end{eqnarray*}
+  \begin{align*}
+    \cos(A+B) & = \cos A\cos B-\sin A\sin B \\
+    \sin(A+B) & = \sin A\cos B+\cos A\sin B
+  \end{align*}
   to simplify your expressions for $y_{1}$, $y_{2}$, and $y$.
 
   \item\label{exer:5.1.41} Recall from Exercise~\ref{exer:5.1.4} that $1/(x-1)$ and $1/(x+1)$ are
         solutions of
   \[
-    (x^{2}-1)y''+4xy'+2y=0 \eqno{\rm(A)}
+    (x^{2}-1)y''+4xy'+2y=0 \tag{A}
   \]
   on $(-1,1)$. Find solutions of (A) such that
   \[
@@ -1130,7 +1132,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     \item % (a)
     Verify that $y_{1}=x^{2}$ and $y_{2}=x^{3}$ satisfy
     \[
-      x^{2}y''-4xy'+6y=0 \eqno{\rm(A)}
+      x^{2}y''-4xy'+6y=0 \tag{A}
     \]
     on $(-\infty,\infty)$ and that $\{y_{1},y_{2}\}$ is a fundamental set of solutions of (A) on
     $(-\infty,0)$ and $(0,\infty)$.
@@ -1165,7 +1167,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     \item % (d)
     Show that if $x_{0}\ne0$ and $k_{0}$, $k_{1}$ are arbitrary constants, the initial value problem
     \[
-      x^{2}y''-4xy'+6y=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}\eqno{\rm(B)}
+      x^{2}y''-4xy'+6y=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}\tag{B}
     \]
     has infinitely many solutions on $(-\infty,\infty)$. On what interval does (B) have a unique
     solution?
@@ -1176,7 +1178,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     \item % (a)
     Verify that $y_{1}=x$ and $y_{2}=x^{2}$ satisfy
     \[
-      x^{2}y''-2xy'+2y=0 \eqno{\rm(A)}
+      x^{2}y''-2xy'+2y=0 \tag{A}
     \]
     on $(-\infty,\infty)$ and that $\{y_{1},y_{2}\}$ is a fundamental set of solutions of (A) on
     $(-\infty,0)$ and $(0,\infty)$.
@@ -1215,7 +1217,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     \item % (a)
     Verify that $y_{1}=x^{3}$ and $y_{2}=x^{4}$ satisfy
     \[
-      x^{2}y''-6xy'+12y=0 \eqno{\rm(A)}
+      x^{2}y''-6xy'+12y=0 \tag{A}
     \]
     on $(-\infty,\infty)$, and that $\{y_{1},y_{2}\}$ is a fundamental set of solutions of (A) on
     $(-\infty,0)$ and $(0,\infty)$.
@@ -1242,7 +1244,7 @@ and Theorem~\ref{thmtype:5.1.6} implies the stated conclusion.
     Show that if $x_{0}\ne0$ and $k_{0}$, $k_{1}$ are arbitrary constants then the initial value
     problem
     \[
-      x^{2}y''-6xy'+12y=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}\eqno{\rm(B)}
+      x^{2}y''-6xy'+12y=0,\quad y(x_{0})=k_{0},\quad y'(x_{0})=k_{1}\tag{B}
     \]
     has infinitely many solutions on $(-\infty,\infty)$. On what interval does (B) have a unique
     solution?

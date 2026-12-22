@@ -92,13 +92,13 @@ and
   y''=(c_{1}+c_{2}x)e^{-x}-2c_{2}e^{-x},
 \]
 so
-\begin{eqnarray*}
-  y''+2y'+y & = & (c_{1}+c_{2}x)e^{-x}-2c_{2}e^{-x}                  \\
-            &   & +2\left[-(c_{1}+c_{2}x)e^{-x}+c_{2}e^{-x}+2\right] \\
-            &   & +(c_{1}+c_{2}x)e^{-x}+2x-4                         \\
-            & = & (1-2+1)(c_{1}+c_{2}x)e^{-x}+(-2+2)c_{2}e^{-x}      \\
-            &   & +4+2x-4=2x
-\end{eqnarray*}
+\begin{align*}
+  y''+2y'+y & = (c_{1}+c_{2}x)e^{-x}-2c_{2}e^{-x} \\
+            & \quad {}+2\left[-(c_{1}+c_{2}x)e^{-x}+c_{2}e^{-x}+2\right] \\
+            & \quad {}+(c_{1}+c_{2}x)e^{-x}+2x-4 \\
+            & = (1-2+1)(c_{1}+c_{2}x)e^{-x}+(-2+2)c_{2}e^{-x} \\
+            & \quad {}+4+2x-4=2x
+\end{align*}
 for all values of $x$. Therefore $y$ is a solution of \eqref{eq:1.2.8} on $(-\infty,\infty)$.
 \end{examplesolution}
 
@@ -243,10 +243,10 @@ altitude and velocity when $t=0$, then $y$ is a solution of the initial value pr
 \end{equation}
 
 \solutionpart{b} Integrating \eqref{eq:1.2.17} twice yields
-\begin{eqnarray*}
-  y' & = & -gt+c_{1}, \\
-  y  & = & -\frac{gt^{2}}{2}+c_{1}t+c_{2}.
-\end{eqnarray*}
+\begin{align*}
+  y' & = -gt+c_{1}, \\
+  y  & = -\frac{gt^{2}}{2}+c_{1}t+c_{2}.
+\end{align*}
 Imposing the initial conditions $y(0)=y_{0}$ and $y'(0)=v_{0}$ in these two equations shows that
 $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value problem
 \eqref{eq:1.2.17} is
@@ -264,19 +264,19 @@ $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value pro
 \setcounter{example}{0}
 \begin{example}
   \label{example:2.1.1} The first order equations
-  \begin{eqnarray*}
-    x^{2}y'+3y   & = & x^{2},  \\[2\jot]
-    xy'-8x^{2}y  & = & \sin x, \\
-    xy'+(\ln x)y & = & 0,      \\
-    y'           & = & x^{2}y-2,
-  \end{eqnarray*}
+  \begin{align*}
+    x^{2}y'+3y   & = x^{2}, \\[2\jot]
+    xy'-8x^{2}y  & = \sin x, \\
+    xy'+(\ln x)y & = 0, \\
+    y'           & = x^{2}y-2,
+  \end{align*}
   are not in the form \textup{(2.1.1)}, but they are linear, since they can be rewritten as
-  \begin{eqnarray*}
-    y'+\frac{3}{x^{2}}y & = & 1,                \\
-    y'-8xy              & = & \frac{\sin x}{x}, \\
-    y'+\frac{\ln x}{x}y & = & 0,                \\
-    y'-x^{2}y           & = & -2.
-  \end{eqnarray*}
+  \begin{align*}
+    y'+\frac{3}{x^{2}}y & = 1, \\
+    y'-8xy              & = \frac{\sin x}{x}, \\
+    y'+\frac{\ln x}{x}y & = 0, \\
+    y'-x^{2}y           & = -2.
+  \end{align*}
 \end{example}
 
 \setcounter{example}{1}
@@ -419,10 +419,10 @@ yields
   y'=-\frac{c}{x^{2}},
 \]
 and substituting this and \eqref{eq:2.1.11} into \eqref{eq:2.1.10} yields
-\begin{eqnarray*}
-  y'+\frac{1}{x}y & = & -\frac{c}{x^{2}}+\frac{1}{x}\frac{c}{x} \\[2\jot]
-                  & = & -\frac{c}{x^{2}}+\frac{c}{x^{2}}=0.
-\end{eqnarray*}
+\begin{align*}
+  y'+\frac{1}{x}y & = -\frac{c}{x^{2}}+\frac{1}{x}\frac{c}{x} \\[2\jot]
+                  & = -\frac{c}{x^{2}}+\frac{c}{x^{2}}=0.
+\end{align*}
 
 Figure~\ref{figure:2.1.2} shows the graphs of some solutions corresponding to various values of $c$. \solutionpart{b} Imposing the initial condition $y(1)=3$ in \eqref{eq:2.1.11} yields $c=3$.
 Therefore the solution of \eqref{eq:2.1.9} is
@@ -1781,10 +1781,10 @@ or, equivalently,
 \]
 Equating the coefficients of $x$ and $y$ on both sides shows that the last equation holds for all
 $(x,y)$ if
-\begin{eqnarray*}
-  2A-3B & = & -1 \\
-  9A-6B & = & \phantom{-}3,
-\end{eqnarray*}
+\begin{align*}
+  2A-3B & = -1 \\
+  9A-6B & = \phantom{-}3,
+\end{align*}
 which has the solution $A=1$, $B=1$. Therefore \eqref{eq:2.6.24} implies that
 \[
   p(x)=\frac{1}{x}\mbox{\quad and \quad}q(y)=\frac{1}{y}.
@@ -1912,14 +1912,14 @@ which is of the form \textup{(3.1.1)}, with
   f(x,y)=-2y+x^{3}e^{-2x},\ x_{0}=0,\mbox{\ and}\ y_{0}=1.
 \]
 Euler's method yields
-\begin{eqnarray*}
-  y_{1} & = & y_{0}+hf(x_{0},y_{0})                                                  \\
-        & = & 1+(.1)f(0,1)=1+(.1)(-2)=.8,                                            \\[4\jot]
-  y_{2} & = & y_{1}+hf(x_{1},y_{1})                                                  \\
-        & = & .8+(.1)f(.1,.8)=.8+(.1)\left(-2(.8)+(.1)^{3}e^{-.2}\right)=.640081873, \\[4\jot]
-  y_{3} & = & y_{2}+hf(x_{2},y_{2})                                                  \\
-        & = & .640081873+(.1)\left(-2(.640081873)+(.2)^{3}e^{-.4}\right)=.512601754.\bbox
-\end{eqnarray*}
+\begin{align*}
+  y_{1} & = y_{0}+hf(x_{0},y_{0}) \\
+        & = 1+(.1)f(0,1)=1+(.1)(-2)=.8, \\[4\jot]
+  y_{2} & = y_{1}+hf(x_{1},y_{1}) \\
+        & = .8+(.1)f(.1,.8)=.8+(.1)\left(-2(.8)+(.1)^{3}e^{-.2}\right)=.640081873, \\[4\jot]
+  y_{3} & = y_{2}+hf(x_{2},y_{2}) \\
+        & = .640081873+(.1)\left(-2(.640081873)+(.2)^{3}e^{-.4}\right)=.512601754.\bbox
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{1}
@@ -2336,23 +2336,23 @@ which is of the form (3.2.1), with
 \]
 The improved Euler method yields
 
-\begin{eqnarray*}
-  k_{10} & = & f(x_{0},y_{0})=f(0,1)=-2,                                                    \\
-  k_{20} & = & f(x_{1},y_{0}+hk_{10})=f(.1,1+(.1)(-2))                                      \\
-         & = & f(.1,.8)=-2(.8)+(.1)^{3}e^{-.2}=-1.599181269,                                \\
-  y_{1}  & = & y_{0}+\frac{h}{2}(k_{10}+k_{20}),                                            \\
-         & = & 1+(.05)(-2-1.599181269)=.820040937,                                          \\[4\jot]
-  k_{11} & = & f(x_{1},y_{1})=f(.1,.820040937)=-2(.820040937)+(.1)^{3}e^{-.2}=-1.639263142, \\
-  k_{21} & = & f(x_{2},y_{1}+hk_{11})=f(.2,.820040937+.1(-1.639263142)),                    \\
-         & = & f(.2,.656114622)=-2(.656114622)+(.2)^{3}e^{-.4}=-1.306866684,                \\
-  y_{2}  & = & y_{1}+\frac{h}{2}(k_{11}+k_{21}),                                            \\
-         & = & .820040937+(.05)(-1.639263142-1.306866684)=.672734445,                       \\[4\jot]
-  k_{12} & = & f(x_{2},y_{2})=f(.2,.672734445)=-2(.672734445)+(.2)^{3}e^{-.4}=-1.340106330, \\
-  k_{22} & = & f(x_{3},y_{2}+hk_{12})=f(.3,.672734445+.1(-1.340106330)),                    \\
-         & = & f(.3,.538723812)=-2(.538723812)+(.3)^{3}e^{-.6}=-1.062629710,                \\
-  y_{3}  & = & y_{2}+\frac{h}{2}(k_{12}+k_{22})                                             \\
-         & = & .672734445+(.05)(-1.340106330-1.062629710)=.552597643.
-\end{eqnarray*}
+\begin{align*}
+  k_{10} & = f(x_{0},y_{0})=f(0,1)=-2, \\
+  k_{20} & = f(x_{1},y_{0}+hk_{10})=f(.1,1+(.1)(-2)) \\
+         & = f(.1,.8)=-2(.8)+(.1)^{3}e^{-.2}=-1.599181269, \\
+  y_{1}  & = y_{0}+\frac{h}{2}(k_{10}+k_{20}), \\
+         & = 1+(.05)(-2-1.599181269)=.820040937, \\[4\jot]
+  k_{11} & = f(x_{1},y_{1})=f(.1,.820040937)=-2(.820040937)+(.1)^{3}e^{-.2}=-1.639263142, \\
+  k_{21} & = f(x_{2},y_{1}+hk_{11})=f(.2,.820040937+.1(-1.639263142)), \\
+         & = f(.2,.656114622)=-2(.656114622)+(.2)^{3}e^{-.4}=-1.306866684, \\
+  y_{2}  & = y_{1}+\frac{h}{2}(k_{11}+k_{21}), \\
+         & = .820040937+(.05)(-1.639263142-1.306866684)=.672734445, \\[4\jot]
+  k_{12} & = f(x_{2},y_{2})=f(.2,.672734445)=-2(.672734445)+(.2)^{3}e^{-.4}=-1.340106330, \\
+  k_{22} & = f(x_{3},y_{2}+hk_{12})=f(.3,.672734445+.1(-1.340106330)), \\
+         & = f(.3,.538723812)=-2(.538723812)+(.3)^{3}e^{-.6}=-1.062629710, \\
+  y_{3}  & = y_{2}+\frac{h}{2}(k_{12}+k_{22}) \\
+         & = .672734445+(.05)(-1.340106330-1.062629710)=.552597643.
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{1}
@@ -2541,27 +2541,27 @@ which is of the form \textup{(3.3.1)}, with
 \]
 
 The Runge-Kutta method yields
-\begin{eqnarray*}
-  k_{10} & = & f(x_{0},y_{0})=f(0,1)=-2,                                                         \\
-  k_{20} & = & f(x_{0}+h/2,y_{0}+hk_{10}/2)=f(.05,1+(.05)(-2))                                   \\
-         & = & f(.05,.9)=-2(.9)+(.05)^{3}e^{-.1}=-1.799886895,                                   \\
-  k_{30} & = & f(x_{0}+h/2,y_{0}+hk_{20}/2)=f(.05,1+(.05)(-1.799886895))                         \\
-         & = & f(.05,.910005655)=-2(.910005655)+(.05)^{3}e^{-.1}=-1.819898206,                   \\
-  k_{40} & = & f(x_{0}+h,y_{0}+hk_{30})=f(.1,1+(.1)(-1.819898206))                               \\
-         & = & f(.1,.818010179)=-2(.818010179)+(.1)^{3}e^{-.2}=-1.635201628,                     \\
-  y_{1}  & = & y_{0}+\frac{h}{6}(k_{10}+2k_{20}+2k_{30}+k_{40}),                                 \\
-         & = & 1+\frac{.1}{6}(-2+2(-1.799886895)+2(-1.819898206)-1.635201628)=.818753803,        \\[4\jot]
-  k_{11} & = & f(x_{1},y_{1})=f(.1,.818753803)=-2(.818753803)+(.1)^{3}e^{-.2}=-1.636688875,     \\
-  k_{21} & = & f(x_{1}+h/2,y_{1}+hk_{11}/2)=f(.15,.818753803+(.05)(-1.636688875))                \\
-         & = & f(.15,.736919359)=-2(.736919359)+(.15)^{3}e^{-.3}=-1.471338457,                   \\
-  k_{31} & = & f(x_{1}+h/2,y_{1}+hk_{21}/2)=f(.15,.818753803+(.05)(-1.471338457))                \\
-         & = & f(.15,.745186880)=-2(.745186880)+(.15)^{3}e^{-.3}=-1.487873498,                   \\
-  k_{41} & = & f(x_{1}+h,y_{1}+hk_{31})=f(.2,.818753803+(.1)(-1.487873498))                      \\
-         & = & f(.2,.669966453)=-2(.669966453)+(.2)^{3}e^{-.4}=-1.334570346,                     \\
-  y_{2}  & = & y_{1}+\frac{h}{6}(k_{11}+2k_{21}+2k_{31}+k_{41}),                                 \\
-         & = & .818753803+\frac{.1}{6}(-1.636688875+2(-1.471338457)+2(-1.487873498)-1.334570346) \\
-         & = & .670592417.
-\end{eqnarray*}
+\begin{align*}
+  k_{10} & = f(x_{0},y_{0})=f(0,1)=-2, \\
+  k_{20} & = f(x_{0}+h/2,y_{0}+hk_{10}/2)=f(.05,1+(.05)(-2)) \\
+         & = f(.05,.9)=-2(.9)+(.05)^{3}e^{-.1}=-1.799886895, \\
+  k_{30} & = f(x_{0}+h/2,y_{0}+hk_{20}/2)=f(.05,1+(.05)(-1.799886895)) \\
+         & = f(.05,.910005655)=-2(.910005655)+(.05)^{3}e^{-.1}=-1.819898206, \\
+  k_{40} & = f(x_{0}+h,y_{0}+hk_{30})=f(.1,1+(.1)(-1.819898206)) \\
+         & = f(.1,.818010179)=-2(.818010179)+(.1)^{3}e^{-.2}=-1.635201628, \\
+  y_{1}  & = y_{0}+\frac{h}{6}(k_{10}+2k_{20}+2k_{30}+k_{40}), \\
+         & = 1+\frac{.1}{6}(-2+2(-1.799886895)+2(-1.819898206)-1.635201628)=.818753803, \\[4\jot]
+  k_{11} & = f(x_{1},y_{1})=f(.1,.818753803)=-2(.818753803)+(.1)^{3}e^{-.2}=-1.636688875, \\
+  k_{21} & = f(x_{1}+h/2,y_{1}+hk_{11}/2)=f(.15,.818753803+(.05)(-1.636688875)) \\
+         & = f(.15,.736919359)=-2(.736919359)+(.15)^{3}e^{-.3}=-1.471338457, \\
+  k_{31} & = f(x_{1}+h/2,y_{1}+hk_{21}/2)=f(.15,.818753803+(.05)(-1.471338457)) \\
+         & = f(.15,.745186880)=-2(.745186880)+(.15)^{3}e^{-.3}=-1.487873498, \\
+  k_{41} & = f(x_{1}+h,y_{1}+hk_{31})=f(.2,.818753803+(.1)(-1.487873498)) \\
+         & = f(.2,.669966453)=-2(.669966453)+(.2)^{3}e^{-.4}=-1.334570346, \\
+  y_{2}  & = y_{1}+\frac{h}{6}(k_{11}+2k_{21}+2k_{31}+k_{41}), \\
+         & = .818753803+\frac{.1}{6}(-1.636688875+2(-1.471338457)+2(-1.487873498)-1.334570346) \\
+         & = .670592417.
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{1}
@@ -3790,10 +3790,10 @@ various values of $v_{0}$.
   \end{equation}
   is of the form \textup{(4.4.18)} with $p(y)=y(y-1)$. Therefore $\overline{y}=0$ and
   $\overline{y}=1$ are the equilibria of \eqref{eq:4.4.22}. Since
-  \begin{eqnarray*}
-    y(y-1)>0 & \text{\, if \,}y<0\mbox{\, or \,}y>1, \\
-    <0       & \hspace*{-22pt}\text{\, if \,}0<y<1,
-  \end{eqnarray*}
+  \begin{align*}
+    y(y-1) & >0\mbox{\, if \,}y<0\mbox{\, or \,}y>1, \\
+           & <0\mbox{\, if \,}0<y<1,
+  \end{align*}
   $\overline{y}=0$ is unstable and $\overline{y}=1$ is stable.
 
   The phase plane equivalent of \eqref{eq:4.4.22} is the separable equation
@@ -4370,20 +4370,20 @@ and
   y''=c_{1}e^{x}+c_{2}e^{-x},
 \]
 so
-\begin{eqnarray*}
-  y''-y & = & (c_{1}e^{x}+c_{2}e^{-x})-(c_{1}e^{x}+c_{2}e^{-x}) \\
-        & = & c_{1}(e^{x}-e^{x})+c_{2}(e^{-x}-e^{-x})=0
-\end{eqnarray*}
+\begin{align*}
+  y''-y & = (c_{1}e^{x}+c_{2}e^{-x})-(c_{1}e^{x}+c_{2}e^{-x}) \\
+        & = c_{1}(e^{x}-e^{x})+c_{2}(e^{-x}-e^{-x})=0
+\end{align*}
 for all $x$. Therefore $y=c_{1}e^{x}+c_{2}e^{-x}$ is a solution of \eqref{eq:5.1.4} on
 $(-\infty,\infty)$.
 
 \solutionpart{c} We can solve \eqref{eq:5.1.5} by choosing $c_{1}$ and $c_{2}$ in \eqref{eq:5.1.6}
 so that $y(0)=1$ and $y'(0)=3$. Setting $x=0$ in \eqref{eq:5.1.6} and \eqref{eq:5.1.7} shows that
 this is equivalent to
-\begin{eqnarray*}
-  c_{1}+c_{2} & = & 1 \\
-  c_{1}-c_{2} & = & 3.
-\end{eqnarray*}
+\begin{align*}
+  c_{1}+c_{2} & = 1 \\
+  c_{1}-c_{2} & = 3.
+\end{align*}
 Solving these equations yields $c_{1}=2$ and $c_{2}=-1$. Therefore $y=2e^{x}-e^{-x}$ is the unique
 solution of \eqref{eq:5.1.5} on $(-\infty,\infty)$.
 \end{examplesolution}
@@ -4435,10 +4435,10 @@ and
   y''=-\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x),
 \]
 so
-\begin{eqnarray*}
-  y''+\omega^{2}y & = & -\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x)+\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x) \\
-                  & = & c_{1}\omega^{2}(-\cos\omega x+\cos\omega x)+c_{2}\omega^{2}(-\sin\omega x+\sin\omega x)=0
-\end{eqnarray*}
+\begin{align*}
+  y''+\omega^{2}y & = -\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x)+\omega^{2}(c_{1}\cos\omega x+c_{2}\sin\omega x) \\
+                  & = c_{1}\omega^{2}(-\cos\omega x+\cos\omega x)+c_{2}\omega^{2}(-\sin\omega x+\sin\omega x)=0
+\end{align*}
 for all $x$. Therefore $y=c_{1}\cos\omega x+c_{2}\sin\omega x$ is a solution of \eqref{eq:5.1.8} on
 $(-\infty,\infty)$.
 
@@ -4514,30 +4514,30 @@ and
   y''=2c_{1}+\frac{6c_{2}}{x^{4}},
 \]
 so
-\begin{eqnarray*}
-  x^{2}y''+xy'-4y & = & x^{2}\dst{\left(2c_{1}+\frac{6c_{2}}{x^{4}}\right)}+x\dst{\left(2c_{1}x-\frac{2c_{2}}{x^{3}}\right)}-4\dst{\left(c_{1}x^{2}+\frac{c_{2}}{x^{2}}\right)} \\[2\jot]
-                  & = & c_{1}(2x^{2}+2x^{2}-4x^{2})+c_{2}\dst{\left(\frac{6}{x^{2}}-\frac{2}{x^{2}}-\frac{4}{x^{2}}\right)}                                                     \\[2\jot]
-                  & = & c_{1}\cdot0+c_{2}\cdot0=0
-\end{eqnarray*}
+\begin{align*}
+  x^{2}y''+xy'-4y & = x^{2}\dst{\left(2c_{1}+\frac{6c_{2}}{x^{4}}\right)}+x\dst{\left(2c_{1}x-\frac{2c_{2}}{x^{3}}\right)}-4\dst{\left(c_{1}x^{2}+\frac{c_{2}}{x^{2}}\right)} \\[2\jot]
+                  & = c_{1}(2x^{2}+2x^{2}-4x^{2})+c_{2}\dst{\left(\frac{6}{x^{2}}-\frac{2}{x^{2}}-\frac{4}{x^{2}}\right)} \\[2\jot]
+                  & = c_{1}\cdot0+c_{2}\cdot0=0
+\end{align*}
 for $x$ in $(-\infty,0)$ or $(0,\infty)$.
 
 \solutionpart{c} To solve \eqref{eq:5.1.14}, we choose $c_{1}$ and $c_{2}$ in \eqref{eq:5.1.16} so
 that $y(1)=2$ and $y'(1)=0$. Setting $x=1$ in \eqref{eq:5.1.16} and \eqref{eq:5.1.17} shows that
 this is equivalent to
-\begin{eqnarray*}
-  \phantom{2}c_{1}+\phantom{2}c_{2} & = & 2 \\
-  2c_{1}-2c_{2}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{2}c_{1}+\phantom{2}c_{2} & = 2 \\
+  2c_{1}-2c_{2}                     & = 0.
+\end{align*}
 Solving these equations yields $c_{1}=1$ and $c_{2}=1$. Therefore $y=x^{2}+1/x^{2}$ is the unique
 solution of \eqref{eq:5.1.14} on $(0,\infty)$.
 
 \solutionpart{d} We can solve \eqref{eq:5.1.15} by choosing $c_{1}$ and $c_{2}$ in \eqref{eq:5.1.16}
 so that $y(-1)=2$ and $y'(-1)=0$. Setting $x=-1$ in \eqref{eq:5.1.16} and \eqref{eq:5.1.17} shows
 that this is equivalent to
-\begin{eqnarray*}
-  \phantom{-2}c_{1}+\phantom{2}c_{2} & = & 2 \\
-  -2c_{1}+2c_{2}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{-2}c_{1}+\phantom{2}c_{2} & = 2 \\
+  -2c_{1}+2c_{2}                     & = 0.
+\end{align*}
 Solving these equations yields $c_{1}=1$ and $c_{2}=1$. Therefore $y=x^{2}+1/x^{2}$ is the unique
 solution of \eqref{eq:5.1.15} on $(-\infty,0)$. \bbox
 
@@ -4601,9 +4601,11 @@ for all $x$.
 
 \solutionpart{b} Again, since $p\equiv0$, we can verify Abel's formula by showing that $W$ is
 constant, which is true, since
-\begin{eqnarray*}
-  W(x)&=&\dst{\left|\begin{array}{cc}\cos\omega x&\sin\omega x\\[2\jot] -\omega\sin\omega x&\omega\cos\omega x\end{array}\right|}\\[2\jot] &=&\cos\omega x(\omega\cos\omega x)-(-\omega\sin\omega x)\sin\omega x\\&=&\omega(\cos^{2}\omega x+\sin^{2}\omega x)=\omega
-\end{eqnarray*}
+\begin{align*}
+  W(x) & = \dst{\left|\begin{array}{cc}\cos\omega x&\sin\omega x\\[2\jot] -\omega\sin\omega x&\omega\cos\omega x\end{array}\right|} \\[2\jot]
+       & = \cos\omega x(\omega\cos\omega x)-(-\omega\sin\omega x)\sin\omega x \\
+       & = \omega(\cos^{2}\omega x+\sin^{2}\omega x)=\omega
+\end{align*}
 for all $x$.
 
 \solutionpart{c} Computing the Wronskian of $y_{1}=x^{2}$ and $y_{2}=1/x^{2}$ directly yields
@@ -4624,11 +4626,11 @@ then
   \int_{x_{0}}^{x}p(t)\,dt=\int_{x_{0}}^{x}\frac{dt}{t}=\ln\left(\frac{x}{x_{0}}\right),
 \]
 so Abel's formula becomes
-\begin{eqnarray*}
-  W(x) & = & W(x_{0})e^{-\ln(x/x_{0})}=W(x_{0})\frac{x_{0}}{x}                                            \\
-       & = & -\left(\frac{4}{x_{0}}\right)\left(\frac{x_{0}}{x}\right)\mbox{\quad from \eqref{eq:5.1.31}} \\
-       & = & -\frac{4}{x},
-\end{eqnarray*}
+\begin{align*}
+  W(x) & = W(x_{0})e^{-\ln(x/x_{0})}=W(x_{0})\frac{x_{0}}{x} \\
+       & = -\left(\frac{4}{x_{0}}\right)\left(\frac{x_{0}}{x}\right)\mbox{\quad from \eqref{eq:5.1.31}} \\
+       & = -\frac{4}{x},
+\end{align*}
 which is consistent with \eqref{eq:5.1.31}.\bbox
 \end{examplesolution}
 
@@ -4736,10 +4738,10 @@ If $y=ue^{-3x}$, then
   y'=u'e^{-3x}-3ue^{-3x}\mbox{\quad and \quad}y''=u''e^{-3x}-6u'e^{-3x}+9ue^{-3x},
 \]
 so
-\begin{eqnarray*}
-  y''+6y'+9y & = & e^{-3x}\left[(u''-6u'+9u)+6(u'-3u)+9u\right] \\
-             & = & e^{-3x}\left[u''-(6-6)u'+(9-18+9)u\right]=u''e^{-3x}.
-\end{eqnarray*}
+\begin{align*}
+  y''+6y'+9y & = e^{-3x}\left[(u''-6u'+9u)+6(u'-3u)+9u\right] \\
+             & = e^{-3x}\left[u''-(6-6)u'+(9-18+9)u\right]=u''e^{-3x}.
+\end{align*}
 Therefore $y=ue^{-3x}$ is a solution of \eqref{eq:5.2.8} if and only if $u''=0$, which is equivalent
 to $u=c_{1}+c_{2}x$, where $c_{1}$ and $c_{2}$ are constants. Therefore any function of the form
 \begin{equation}
@@ -4812,10 +4814,10 @@ depends upon $x$. To determine $u$, we note that if $y=ue^{-2x}$ then
   y'=u'e^{-2x}-2ue^{-2x}\mbox{\quad and \quad}y''=u''e^{-2x}-4u'e^{-2x}+4ue^{-2x},
 \]
 so
-\begin{eqnarray*}
-  y''+4y'+13y & = & e^{-2x}\left[(u''-4u'+4u)+4(u'-2u)+13u\right] \\
-              & = & e^{-2x}\left[u''-(4-4)u'+(4-8+13)u\right]=e^{-2x}(u''+9u).
-\end{eqnarray*}
+\begin{align*}
+  y''+4y'+13y & = e^{-2x}\left[(u''-4u'+4u)+4(u'-2u)+13u\right] \\
+              & = e^{-2x}\left[u''-(4-4)u'+(4-8+13)u\right]=e^{-2x}(u''+9u).
+\end{align*}
 Therefore $y=ue^{-2x}$ is a solution of \eqref{eq:5.2.14} if and only if
 \[
   u''+9u=0.
@@ -4943,16 +4945,16 @@ $A$, $B$, and $C$. The trick is to choose $A$, $B$, and $C$ so the polynomials o
   y_{p}=A+Bx+Cx^{2}\mbox{\quad then \quad}y_{p}'=B+2Cx\mbox{\quad and \quad}y_{p}''=2C,
 \]
 so
-\begin{eqnarray*}
-  y_{p}''-2y_{p}'+y_{p} & = & 2C-2(B+2Cx)+(A+Bx+Cx^{2}) \\
-                        & = & (2C-2B+A)+(-4C+B)x+Cx^{2}=-3-x+x^{2}.
-\end{eqnarray*}
+\begin{align*}
+  y_{p}''-2y_{p}'+y_{p} & = 2C-2(B+2Cx)+(A+Bx+Cx^{2}) \\
+                        & = (2C-2B+A)+(-4C+B)x+Cx^{2}=-3-x+x^{2}.
+\end{align*}
 Equating coefficients of like powers of $x$ on the two sides of the last equality yields
-\begin{eqnarray*}
-  C       & = & \phantom{-}1\phantom{.} \\
-  B-4C    & = & -1\phantom{.}           \\
-  A-2B+2C & = & -3,
-\end{eqnarray*}
+\begin{align*}
+  C       & = \phantom{-}1\phantom{.} \\
+  B-4C    & = -1\phantom{.} \\
+  A-2B+2C & = -3,
+\end{align*}
 so $C=1$, $B=-1+4C=3$, and $A=-3-2C+2B=1$. Therefore $y_{p}=1+3x+x^{2}$ is a particular solution of
 \eqref{eq:5.3.10} and Theorem~5.3.2 implies that
 \begin{equation}
@@ -5179,10 +5181,10 @@ that depend upon $A$, $B$, and $C$; thus,
   \mbox{ if \quad}u_{p}=A+Bx+Cx^{2}\mbox{\quad then \quad}u_{p}'=B+2Cx\mbox{\quad and \quad}u_{p}''=2C.
 \]
 If $u_{p}$ is to satisfy (\ref{eq:5.4.11}), we must have
-\begin{eqnarray*}
-  u_{p}''+3u_{p}'+2u_{p} & = & 2C+3(B+2Cx)+2(A+Bx+Cx^{2}) \\
-                         & = & (2C+3B+2A)+(6C+2B)x+2Cx^{2}=-1+2x+x^{2}.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}''+3u_{p}'+2u_{p} & = 2C+3(B+2Cx)+2(A+Bx+Cx^{2}) \\
+                         & = (2C+3B+2A)+(6C+2B)x+2Cx^{2}=-1+2x+x^{2}.
+\end{align*}
 Equating coefficients of like powers of $x$ on the two sides of the last equality yields
 \[
   \begin{array}{rcr}
@@ -5344,17 +5346,17 @@ Since
   y_{p}'=-2A\sin2x+2B\cos2x\mbox{\quad and \quad}y_{p}''=-4(A\cos2x+B\sin2x),
 \]
 replacing $y$ by $y_{p}$ in \eqref{eq:5.5.4} yields
-\begin{eqnarray*}
-  y_{p}''-2y_{p}'+y_{p} & = & -4(A\cos2x+B\sin2x)-4(-A\sin2x+B\cos2x) \\
-                        &   & +(A\cos2x+B\sin2x)                      \\
-                        & = & (-3A-4B)\cos2x+(4A-3B)\sin2x.
-\end{eqnarray*}
+\begin{align*}
+  y_{p}''-2y_{p}'+y_{p} & = -4(A\cos2x+B\sin2x)-4(-A\sin2x+B\cos2x) \\
+                        & \quad {}+(A\cos2x+B\sin2x) \\
+                        & = (-3A-4B)\cos2x+(4A-3B)\sin2x.
+\end{align*}
 Equating the coefficients of $\cos2x$ and $\sin2x$ here with the corresponding coefficients on the
 right side of \eqref{eq:5.5.4} shows that $y_{p}$ is a solution of \eqref{eq:5.5.4} if
-\begin{eqnarray*}
-  -3A-4B           & = & \phantom{1}5\phantom{.} \\
-  \phantom{-}4A-3B & = & 10.
-\end{eqnarray*}
+\begin{align*}
+  -3A-4B           & = \phantom{1}5\phantom{.} \\
+  \phantom{-}4A-3B & = 10.
+\end{align*}
 Solving these equations yields $A=1$, $B=-2$. Therefore
 \[
   y_{p}=\cos2x-2\sin2x
@@ -5384,11 +5386,12 @@ Theorem~5.5.1, and should therefore try a particular solution of the form
   \label{eq:5.5.6}y_{p}=x(A\cos2x+B\sin2x).
 \end{equation}
 Then
-\begin{eqnarray*}
-  y_{p}'                 & = & A\cos2x+B\sin2x+2x(-A\sin2x+B\cos2x)   \\
-  \arraytext{and}y_{p}'' & = & -4A\sin2x+4B\cos2x-4x(A\cos2x+B\sin2x) \\
-                         & = & -4A\sin2x+4B\cos2x-4y_{p}\mbox{ (see \eqref{eq:5.5.6})},
-\end{eqnarray*}
+\begin{align*}
+  y_{p}'  & = A\cos2x+B\sin2x+2x(-A\sin2x+B\cos2x) \\
+  \intertext{and}
+  y_{p}'' & = -4A\sin2x+4B\cos2x-4x(A\cos2x+B\sin2x) \\
+          & = -4A\sin2x+4B\cos2x-4y_{p}\mbox{ (see \eqref{eq:5.5.6})},
+\end{align*}
 so
 \[
   y_{p}''+4y_{p}=-4A\sin2x+4B\cos2x.
@@ -5449,10 +5452,10 @@ if
 \]
 Solving the first two equations yields $A_{1}=2$, $B_{1}=6$. Substituting these into the last two
 equations yields
-\begin{eqnarray*}
-  \phantom{-3}A_{0}+3B_{0} & = & 16-3A_{1}-2B_{1}=-2\phantom{.} \\
-  -3A_{0}+\phantom{3}B_{0} & = & 10+2A_{1}-3B_{1}=-4.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{-3}A_{0}+3B_{0} & = 16-3A_{1}-2B_{1}=-2\phantom{.} \\
+  -3A_{0}+\phantom{3}B_{0} & = 10+2A_{1}-3B_{1}=-4.
+\end{align*}
 Solving these equations yields $A_{0}=1$, $B_{0}=-1$. Substituting $A_{0}=1$, $A_{1}=2$, $B_{0}=-1$,
 $B_{1}=6$ into \eqref{eq:5.5.8} shows that
 \[
@@ -5492,12 +5495,13 @@ Since the right side of this equation does not contain $x\cos x$ or $x\sin x$, \
 can't satisfy \eqref{eq:5.5.12} no matter how we choose $A_{0}$, $A_{1}$, $B_{0}$, and $B_{1}$.
 
 Now let $y_{p}$ be as in \eqref{eq:5.5.13}. Then
-\begin{eqnarray*}
-  y_{p}'                 & = & \left[A_{0}+(2A_{1}+B_{0})x+B_{1}x^{2}\right]\cos x         \\
-                         &   & +\left[B_{0}+(2B_{1}-A_{0})x-A_{1}x^{2}\right]\sin x        \\
-  \arraytext{and}y_{p}'' & = & \left[2A_{1}+2B_{0}-(A_{0}-4B_{1})x-A_{1}x^{2}\right]\cos x \\
-                         &   & +\left[2B_{1}-2A_{0}-(B_{0}+4A_{1})x-B_{1}x^{2}\right]\sin x,
-\end{eqnarray*}
+\begin{align*}
+  y_{p}'  & = \left[A_{0}+(2A_{1}+B_{0})x+B_{1}x^{2}\right]\cos x \\
+          & \quad {}+\left[B_{0}+(2B_{1}-A_{0})x-A_{1}x^{2}\right]\sin x \\
+  \intertext{and}
+  y_{p}'' & = \left[2A_{1}+2B_{0}-(A_{0}-4B_{1})x-A_{1}x^{2}\right]\cos x \\
+          & \quad {}+\left[2B_{1}-2A_{0}-(B_{0}+4A_{1})x-B_{1}x^{2}\right]\sin x,
+\end{align*}
 so
 \[
   y_{p}''+y_{p}=(2A_{1}+2B_{0}+4B_{1}x)\cos x+(2B_{1}-2A_{0}-4A_{1}x)\sin x.
@@ -5530,11 +5534,11 @@ is a particular solution of \eqref{eq:5.5.12}.
 \setcounter{equation}{16}
 \begin{examplesolution}
 \solution Let $y=ue^{-2x}$. Then
-\begin{eqnarray*}
-  y''-3y'+2y & = & e^{-2x}\left[(u''-4u'+4u)-3(u'-2u)+2u\right] \\
-             & = & e^{-2x}(u''-7u'+12u)                         \\
-             & = & e^{-2x}\left[2\cos3x-(34-150x)\sin3x\right]
-\end{eqnarray*}
+\begin{align*}
+  y''-3y'+2y & = e^{-2x}\left[(u''-4u'+4u)-3(u'-2u)+2u\right] \\
+             & = e^{-2x}(u''-7u'+12u) \\
+             & = e^{-2x}\left[2\cos3x-(34-150x)\sin3x\right]
+\end{align*}
 if
 \begin{equation}
   \label{eq:5.5.17}u''-7u'+12u=2\cos3x-(34-150x)\sin3x.
@@ -5549,15 +5553,16 @@ form
   \label{eq:5.5.18}u_{p}=(A_{0}+A_{1}x)\cos3x+(B_{0}+B_{1}x)\sin3x.
 \end{equation}
 Then
-\begin{eqnarray*}
-  u_{p}'                 & = & (A_{1}+3B_{0}+3B_{1}x)\cos3x+(B_{1}-3A_{0}-3A_{1}x)\sin3x \\
-  \arraytext{and}u_{p}'' & = & (-9A_{0}+6B_{1}-9A_{1}x)\cos3x-(9B_{0}+6A_{1}+9B_{1}x)\sin3x,
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'  & = (A_{1}+3B_{0}+3B_{1}x)\cos3x+(B_{1}-3A_{0}-3A_{1}x)\sin3x \\
+  \intertext{and}
+  u_{p}'' & = (-9A_{0}+6B_{1}-9A_{1}x)\cos3x-(9B_{0}+6A_{1}+9B_{1}x)\sin3x,
+\end{align*}
 so
-\begin{eqnarray*}
-  u_{p}''-7u_{p}'+12u_{p} & = & \left[3A_{0}-21B_{0}-7A_{1}+6B_{1}+(3A_{1}-21B_{1})x\right]\cos3x \\
-                          &   & +\left[21A_{0}+3B_{0}-6A_{1}-7B_{1}+(21A_{1}+3B_{1})x\right]\sin3x.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}''-7u_{p}'+12u_{p} & = \left[3A_{0}-21B_{0}-7A_{1}+6B_{1}+(3A_{1}-21B_{1})x\right]\cos3x \\
+                          & \quad {}+\left[21A_{0}+3B_{0}-6A_{1}-7B_{1}+(21A_{1}+3B_{1})x\right]\sin3x.
+\end{align*}
 Comparing the coefficients of $x\cos3x$, $x\sin3x$, $\cos3x$, and $\sin3x$ here with the
 corresponding coefficients on the right side of \eqref{eq:5.5.17} shows that $u_{p}$ is a solution
 of \eqref{eq:5.5.17} if
@@ -5572,10 +5577,10 @@ of \eqref{eq:5.5.17} if
 \end{equation}
 Solving the first two equations yields $A_{1}=7$, $B_{1}=1$. Substituting these values into the last
 two equations of \eqref{eq:5.5.19} yields
-\begin{eqnarray*}
-  \phantom{2}3A_{0}-21B_{0} & = & \phantom{-3}2+7A_{1}-6B_{1}=45\phantom{.} \\
-  21A_{0}+\phantom{2}3B_{0} & = & -34+6A_{1}+7B_{1}=15.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{2}3A_{0}-21B_{0} & = \phantom{-3}2+7A_{1}-6B_{1}=45\phantom{.} \\
+  21A_{0}+\phantom{2}3B_{0} & = -34+6A_{1}+7B_{1}=15.
+\end{align*}
 Solving this system yields $A_{0}=1$, $B_{0}=-2$. Substituting $A_{0}=1$, $A_{1}=7$, $B_{0}=-2$, and
 $B_{1}=1$ into \eqref{eq:5.5.18} shows that
 \[
@@ -5599,11 +5604,11 @@ is a particular solution of \eqref{eq:5.5.16}.
 \setcounter{equation}{20}
 \begin{examplesolution}
 \solution Let $y=ue^{-x}$. Then
-\begin{eqnarray*}
-  y''+2y'+5y & = & e^{-x}\left[(u''-2u'+u)+2(u'-u)+5u\right] \\
-             & = & e^{-x}(u''+4u)                            \\
-             & = & e^{-x}\left[(6-16x)\cos2x-(8+8x)\sin2x\right]
-\end{eqnarray*}
+\begin{align*}
+  y''+2y'+5y & = e^{-x}\left[(u''-2u'+u)+2(u'-u)+5u\right] \\
+             & = e^{-x}(u''+4u) \\
+             & = e^{-x}\left[(6-16x)\cos2x-(8+8x)\sin2x\right]
+\end{align*}
 if
 \begin{equation}
   \label{eq:5.5.21}u''+4u=(6-16x)\cos2x-(8+8x)\sin2x.
@@ -5618,12 +5623,13 @@ form
   u_{p}=(A_{0}x+A_{1}x^{2})\cos2x+(B_{0}x+B_{1}x^{2})\sin2x.
 \]
 Then
-\begin{eqnarray*}
-  u_{p}'                 & = & \left[A_{0}+(2A_{1}+2B_{0})x+2B_{1}x^{2}\right]\cos2x         \\
-                         &   & +\left[B_{0}+(2B_{1}-2A_{0})x-2A_{1}x^{2}\right]\sin2x        \\
-  \arraytext{and}u_{p}'' & = & \left[2A_{1}+4B_{0}-(4A_{0}-8B_{1})x-4A_{1}x^{2}\right]\cos2x \\
-                         &   & +\left[2B_{1}-4A_{0}-(4B_{0}+8A_{1})x-4B_{1}x^{2}\right]\sin2x,
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'  & = \left[A_{0}+(2A_{1}+2B_{0})x+2B_{1}x^{2}\right]\cos2x \\
+          & \quad {}+\left[B_{0}+(2B_{1}-2A_{0})x-2A_{1}x^{2}\right]\sin2x \\
+  \intertext{and}
+  u_{p}'' & = \left[2A_{1}+4B_{0}-(4A_{0}-8B_{1})x-4A_{1}x^{2}\right]\cos2x \\
+          & \quad {}+\left[2B_{1}-4A_{0}-(4B_{0}+8A_{1})x-4B_{1}x^{2}\right]\sin2x,
+\end{align*}
 so
 \[
   u_{p}''+4u_{p}=(2A_{1}+4B_{0}+8B_{1}x)\cos2x+(2B_{1}-4A_{0}-8A_{1}x)\sin2x.
@@ -5692,11 +5698,11 @@ the way we did it in Example~\ref{example:5.5.6}.
 \setcounter{equation}{7}
 \begin{examplesolution}
 \solutionpart{a} If $y=ue^{x}$, then $y'=u'e^{x}+ue^{x}$ and $y''=u''e^{x}+2u'e^{x}+ue^{x}$, so
-\begin{eqnarray*}
-  xy''-(2x+1)y'+(x+1)y & = & x(u''e^{x}+2u'e^{x}+ue^{x})         \\
-                       &   & -(2x+1)(u'e^{x}+ue^{x})+(x+1)ue^{x} \\
-                       & = & (xu''-u')e^{x}.
-\end{eqnarray*}
+\begin{align*}
+  xy''-(2x+1)y'+(x+1)y & = x(u''e^{x}+2u'e^{x}+ue^{x}) \\
+                       & \quad {}-(2x+1)(u'e^{x}+ue^{x})+(x+1)ue^{x} \\
+                       & = (xu''-u')e^{x}.
+\end{align*}
 Therefore $y=ue^{x}$ is a solution of \eqref{eq:5.6.6} if and only if
 \[
   (xu''-u')e^{x}=x^{2},
@@ -5780,10 +5786,10 @@ answers to the exercises.
 \setcounter{equation}{12}
 \begin{examplesolution}
 \solutionpart{a} If $y=ux$, then $y'=u'x+u$ and $y''=u''x+2u'$, so
-\begin{eqnarray*}
-  x^{2}y''+xy'-y & = & x^{2}(u''x+2u')+x(u'x+u)-ux \\
-                 & = & x^{3}u''+3x^{2}u'.
-\end{eqnarray*}
+\begin{align*}
+  x^{2}y''+xy'-y & = x^{2}(u''x+2u')+x(u'x+u)-ux \\
+                 & = x^{3}u''+3x^{2}u'.
+\end{align*}
 Therefore $y=ux$ is a solution of \eqref{eq:5.6.12} if and only if
 \[
   x^{3}u''+3x^{2}u'=x^{2}+1,
@@ -5833,10 +5839,10 @@ As we explained above, we rename the constants in \eqref{eq:5.6.15} and rewrite 
 \end{equation}
 Setting $x=1$ in \eqref{eq:5.6.16} and \eqref{eq:5.6.17} and imposing the initial conditions
 $y(1)=2$ and $y'(1)=-3$ yields
-\begin{eqnarray*}
-  c_{1}+c_{2} & = & \phantom{-}{\frac{8}{3}} \\
-  c_{1}-c_{2} & = & -\frac{11}{3}.
-\end{eqnarray*}
+\begin{align*}
+  c_{1}+c_{2} & = \phantom{-}{\frac{8}{3}} \\
+  c_{1}-c_{2} & = -\frac{11}{3}.
+\end{align*}
 Solving these equations yields $c_{1}=-1/2$, $c_{2}=19/6$. Therefore the solution of
 \eqref{eq:5.6.12} is
 \[
@@ -5855,10 +5861,10 @@ Solving these equations yields $c_{1}=-1/2$, $c_{2}=19/6$. Therefore the solutio
 \end{example}
 \begin{examplesolution}
 \solution If $y=ux$ then $y'=u'x+u$ and $y''=u''x+2u'$, so
-\begin{eqnarray*}
-  x^{2}y''-3xy'+3y & = & x^{2}(u''x+2u')-3x(u'x+u)+3ux \\
-                   & = & x^{3}u''-x^{2}u'.
-\end{eqnarray*}
+\begin{align*}
+  x^{2}y''-3xy'+3y & = x^{2}(u''x+2u')-3x(u'x+u)+3ux \\
+                   & = x^{3}u''-x^{2}u'.
+\end{align*}
 Therefore $y=ux$ is a solution of \eqref{eq:5.6.18} if and only if
 \[
   x^{3}u''-x^{2}u'=0.
@@ -5909,10 +5915,10 @@ Therefore $\{x,x^{3}\}$ is a fundamental set of solutions of \eqref{eq:5.6.18}.
   y_{p}=u_{1}x+u_{2}x^{2},
 \]
 where
-\begin{eqnarray*}
-  u_{1}'x+\phantom{2}u_{2}'x^{2}           & = & 0 \\
-  u_{1}'\phantom{x}+2u_{2}'x\phantom{^{2}} & = & \frac{x^{9/2}}{x^{2}}=x^{5/2}.
-\end{eqnarray*}
+\begin{align*}
+  u_{1}'x+\phantom{2}u_{2}'x^{2}           & = 0 \\
+  u_{1}'\phantom{x}+2u_{2}'x\phantom{^{2}} & = \frac{x^{9/2}}{x^{2}}=x^{5/2}.
+\end{align*}
 From the first equation, $u_{1}'=-u_{2}'x$. Substituting this into the second equation yields
 $u_{2}'x=x^{5/2}$, so $u_{2}'=x^{3/2}$ and therefore $u_{1}'=-u_{2}'x=-x^{5/2}$. Integrating and
 taking the constants of integration to be zero yields
@@ -5949,10 +5955,10 @@ and the general solution of \eqref{eq:5.7.15} is
   y_{p}=u_{1}x+u_{2}e^{x},
 \]
 where
-\begin{eqnarray*}
-  u_{1}'x+u_{2}'e^{x}           & = & 0 \\
-  u_{1}'\phantom{x}+u_{2}'e^{x} & = & \frac{(x-1)^{2}}{x-1}=x-1.
-\end{eqnarray*}
+\begin{align*}
+  u_{1}'x+u_{2}'e^{x}           & = 0 \\
+  u_{1}'\phantom{x}+u_{2}'e^{x} & = \frac{(x-1)^{2}}{x-1}=x-1.
+\end{align*}
 Subtracting the first equation from the second yields $-u_{1}'(x-1)=x-1$, so $u_{1}'=-1$. From this
 and the first equation, $u_{2}'=-xe^{-x}u_{1}'=xe^{-x}$. Integrating and taking the constants of
 integration to be zero yields
@@ -5997,10 +6003,10 @@ solutions of \eqref{eq:5.7.20}. We look for a particular solution of \eqref{eq:5
   y_{p}=u_{1}e^{-x}+u_{2}e^{-2x},
 \]
 where
-\begin{eqnarray*}
-  \phantom{-}u_{1}'e^{-x}+\phantom{2}u_{2}'e^{-2x} & = & 0 \\
-  -u_{1}'e^{-x}-2u_{2}'e^{-2x}                     & = & \frac{1}{1+e^{x}}.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{-}u_{1}'e^{-x}+\phantom{2}u_{2}'e^{-2x} & = 0 \\
+  -u_{1}'e^{-x}-2u_{2}'e^{-2x}                     & = \frac{1}{1+e^{x}}.
+\end{align*}
 Adding these two equations yields
 \[
   -u_{2}'e^{-2x}=\frac{1}{1+e^{x}},\mbox{\quad so \quad}u_{2}'=-\frac{e^{2x}}{1+e^{x}}.
@@ -6015,15 +6021,15 @@ zero yields
   u_{1}=\int\frac{e^{x}}{1+e^{x}}\,dx=\int\frac{dv}{1+v}=\ln(1+v)=\ln(1+e^{x})
 \]
 and
-\begin{eqnarray*}
-  u_{2} & = & -\int\frac{e^{2x}}{1+e^{x}}\,dx=-\int\frac{v}{1+v}\,dv=\int\left[\frac{1}{1+v}-1\right]\,dv \\[2\jot]
-        & = & \ln(1+v)-v=\ln(1+e^{x})-e^{x}.
-\end{eqnarray*}
+\begin{align*}
+  u_{2} & = -\int\frac{e^{2x}}{1+e^{x}}\,dx=-\int\frac{v}{1+v}\,dv=\int\left[\frac{1}{1+v}-1\right]\,dv \\[2\jot]
+        & = \ln(1+v)-v=\ln(1+e^{x})-e^{x}.
+\end{align*}
 Therefore
-\begin{eqnarray*}
-  y_{p} & = & u_{1}e^{-x}+u_{2}e^{-2x} \\
-        & = & [\ln(1+e^{x})]e^{-x}+\left[\ln(1+e^{x})-e^{x}\right]e^{-2x},
-\end{eqnarray*}
+\begin{align*}
+  y_{p} & = u_{1}e^{-x}+u_{2}e^{-2x} \\
+        & = [\ln(1+e^{x})]e^{-x}+\left[\ln(1+e^{x})-e^{x}\right]e^{-2x},
+\end{align*}
 so
 \[
   y_{p}=\left(e^{-x}+e^{-2x}\right)\ln(1+e^{x})-e^{-x}.
@@ -6066,10 +6072,10 @@ on $(-1,1)$ in the form
   y_{p}=\frac{u_{1}}{x-1}+\frac{u_{2}}{x+1},
 \]
 where
-\begin{eqnarray}
-  \phantom{-}{\frac{u_{1}'}{\phantom{(}x-1\phantom{)^{2}}}}+\frac{u_{2}'}{\phantom{(}x+1\phantom{)^{2}}} & = & 0\label{eq:5.7.22} \\
-  -\frac{u_{1}'}{(x-1)^{2}}-\frac{u_{2}'}{(x+1)^{2}}                                                     & = & \frac{2}{(x+1)(x^{2}-1)}.\nonumber
-\end{eqnarray}
+\begin{align}
+  \phantom{-}{\frac{u_{1}'}{\phantom{(}x-1\phantom{)^{2}}}}+\frac{u_{2}'}{\phantom{(}x+1\phantom{)^{2}}} & = 0\label{eq:5.7.22} \\
+  -\frac{u_{1}'}{(x-1)^{2}}-\frac{u_{2}'}{(x+1)^{2}} & = \frac{2}{(x+1)(x^{2}-1)}.\nonumber
+\end{align}
 Multiplying the first equation by $1/(x-1)$ and adding the result to the second equation yields
 \begin{equation}
   \label{eq:5.7.23}\left[\frac{1}{x^{2}-1}-\frac{1}{(x+1)^{2}}\right]u_{2}'=\frac{2}{(x+1)(x^{2}-1)}.
@@ -6083,19 +6089,19 @@ Since
   u_{1}'=-\frac{x-1}{x+1}u_{2}'=-\frac{x-1}{x+1}.
 \]
 Integrating and taking the constants of integration to be zero yields
-\begin{eqnarray*}
-  u_{1} & = & -\int\frac{x-1}{x+1}\,dx=-\int\frac{x+1-2}{x+1}\,dx \\
-        & = & \int\left[\frac{2}{x+1}-1\right]\,dx=2\ln(x+1)-x
-\end{eqnarray*}
+\begin{align*}
+  u_{1} & = -\int\frac{x-1}{x+1}\,dx=-\int\frac{x+1-2}{x+1}\,dx \\
+        & = \int\left[\frac{2}{x+1}-1\right]\,dx=2\ln(x+1)-x
+\end{align*}
 and
 \[
   u_{2}=\int\,dx=x.
 \]
 Therefore
-\begin{eqnarray*}
-  y_{p} & = & \frac{u_{1}}{x-1}+\frac{u_{2}}{x+1}=\left[2\ln(x+1)-x\right]{\frac{1}{x-1}}+x\frac{1}{x+1} \\
-        & = & \frac{2\ln(x+1)}{x-1}+x\left[\frac{1}{x+1}-\frac{1}{x-1}\right]=\frac{2\ln(x+1)}{x-1}-\frac{2x}{(x+1)(x-1)}.
-\end{eqnarray*}
+\begin{align*}
+  y_{p} & = \frac{u_{1}}{x-1}+\frac{u_{2}}{x+1}=\left[2\ln(x+1)-x\right]{\frac{1}{x-1}}+x\frac{1}{x+1} \\
+        & = \frac{2\ln(x+1)}{x-1}+x\left[\frac{1}{x+1}-\frac{1}{x-1}\right]=\frac{2\ln(x+1)}{x-1}-\frac{2x}{(x+1)(x-1)}.
+\end{align*}
 However, since
 \[
   \frac{2x}{(x+1)(x-1)}=\left[\frac{1}{x+1}+\frac{1}{x-1}\right]
@@ -6114,16 +6120,16 @@ Differentiating this yields
 \]
 Setting $x=0$ in the last two equations and imposing the initial conditions $y(0)=-1$ and $y'(0)=-5$
 yields the system
-\begin{eqnarray*}
-  -c_{1}+c_{2}   & = & -1\phantom{.} \\
-  -2-c_{1}-c_{2} & = & -5.
-\end{eqnarray*}
+\begin{align*}
+  -c_{1}+c_{2}   & = -1\phantom{.} \\
+  -2-c_{1}-c_{2} & = -5.
+\end{align*}
 The solution of this system is $c_{1}=2$, $c_{2}=1$. Substituting these into \eqref{eq:5.7.24}
 yields
-\begin{eqnarray*}
-  y & = & \frac{2\ln(x+1)}{x-1}+\frac{2}{x-1}+\frac{1}{x+1} \\
-    & = & \frac{2\ln(x+1)}{x-1}+\frac{3x+1}{x^{2}-1}
-\end{eqnarray*}
+\begin{align*}
+  y & = \frac{2\ln(x+1)}{x-1}+\frac{2}{x-1}+\frac{1}{x+1} \\
+    & = \frac{2\ln(x+1)}{x-1}+\frac{3x+1}{x^{2}-1}
+\end{align*}
 as the solution of \eqref{eq:5.7.21}. Figure~\ref{figure:5.7.1} is a graph of the solution.
 
 \begin{figure}[H]
@@ -6341,10 +6347,10 @@ Substituting these into \eqref{eq:6.1.15} yields
 \end{equation}
 
 It is revealing to write this in a different form. We start with the trigonometric identities
-\begin{eqnarray*}
-  \cos(\alpha-\beta) & = & \cos\alpha\cos\beta+\sin\alpha\sin\beta \\
-  \cos(\alpha+\beta) & = & \cos\alpha\cos\beta-\sin\alpha\sin\beta.
-\end{eqnarray*}
+\begin{align*}
+  \cos(\alpha-\beta) & = \cos\alpha\cos\beta+\sin\alpha\sin\beta \\
+  \cos(\alpha+\beta) & = \cos\alpha\cos\beta-\sin\alpha\sin\beta.
+\end{align*}
 Subtracting the second identity from the first yields
 \begin{equation}
   \label{eq:6.1.17}\cos(\alpha-\beta)-\cos(\alpha+\beta)=2\sin\alpha\sin\beta
@@ -6933,30 +6939,31 @@ From \textup{(7.1.6)} and \textup{(7.1.7)} with $x_{0}=1$,
   y'=\sum_{n=1}^{\infty}na_{n}(x-1)^{n-1}\quad\mbox{ and }\quad y''=\sum_{n=2}^{\infty}n(n-1)a_{n}(x-1)^{n-2}.
 \]
 Therefore
-\begin{eqnarray*}
-  2y''         & = & \sum_{n=2}^{\infty}2n(n-1)a_{n}(x-1)^{n-2}, \\
-  (x-1)y''     & = & \sum_{n=2}^{\infty}n(n-1)a_{n}(x-1)^{n-1},  \\
-  2(x-1)^{2}y' & = & \sum_{n=1}^{\infty}2na_{n}(x-1)^{n+1},      \\
-  3y           & = & \sum_{n=0}^{\infty}3a_{n}(x-1)^{n}.
-\end{eqnarray*}
+\begin{align*}
+  2y''         & = \sum_{n=2}^{\infty}2n(n-1)a_{n}(x-1)^{n-2}, \\
+  (x-1)y''     & = \sum_{n=2}^{\infty}n(n-1)a_{n}(x-1)^{n-1}, \\
+  2(x-1)^{2}y' & = \sum_{n=1}^{\infty}2na_{n}(x-1)^{n+1}, \\
+  3y           & = \sum_{n=0}^{\infty}3a_{n}(x-1)^{n}.
+\end{align*}
 Before adding these four series we shift indices in the first three so that their general terms
 become constant multiples of $(x-1)^{n}$. This yields
-\begin{eqnarray}
-  2y ''&=&\sum_{n=0}^\infty 2(n+2)(n+1)a_{n+2}(x-1)^n,\label{eq:7.1.20}\\ (x-1)y''&=&\sum_{n=0}^\infty (n+1)na_{n+1}(x-1)^n, \label{eq:7.1.21}\\ 2(x-1)^2y'&=&\sum_{n=1}^\infty 2(n-1)a_{n-1}(x-1)^n,\label{eq:7.1.22}\\
-  %dummy \eqref{eq:7.1.22}
-  3y&=&\sum_{n=0}^\infty 3a_n (x-1)^n, \label{eq:7.1.23}
-\end{eqnarray}
+\begin{align}
+  2y ''      & = \sum_{n=0}^\infty 2(n+2)(n+1)a_{n+2}(x-1)^n,\label{eq:7.1.20} \\
+  (x-1)y''   & = \sum_{n=0}^\infty (n+1)na_{n+1}(x-1)^n, \label{eq:7.1.21} \\
+  2(x-1)^2y' & = \sum_{n=1}^\infty 2(n-1)a_{n-1}(x-1)^n,\label{eq:7.1.22} \\
+  3y         & = \sum_{n=0}^\infty 3a_n (x-1)^n, \label{eq:7.1.23}
+\end{align}
 where we added initial zero terms to the series in \eqref{eq:7.1.21} and \eqref{eq:7.1.22}. Adding
 \eqref{eq:7.1.20}--\eqref{eq:7.1.23} yields
-\begin{eqnarray*}
-  (1+x)y''+2(x-1)^{2}y'+3y & = & 2y''+(x-1)y''+2(x-1)^{2}y'+3y \\[5pt]
-                           & = & \sum_{n=0}^{\infty}b_{n}(x-1)^{n},
-\end{eqnarray*}
+\begin{align*}
+  (1+x)y''+2(x-1)^{2}y'+3y & = 2y''+(x-1)y''+2(x-1)^{2}y'+3y \\[5pt]
+                           & = \sum_{n=0}^{\infty}b_{n}(x-1)^{n},
+\end{align*}
 where
-\begin{eqnarray}
-  b_{0} & = & 4a_{2}+3a_{0},\label{eq:7.1.24} \\
-  b_{n} & = & 2(n+2)(n+1)a_{n+2}+(n+1)na_{n+1}+2(n-1)a_{n-1}+3a_{n},\,n\ge1\label{eq:7.1.25}.
-\end{eqnarray}
+\begin{align}
+  b_{0} & = 4a_{2}+3a_{0},\label{eq:7.1.24} \\
+  b_{n} & = 2(n+2)(n+1)a_{n+2}+(n+1)na_{n+1}+2(n-1)a_{n-1}+3a_{n},\,n\ge1\label{eq:7.1.25}.
+\end{align}
 The formula \eqref{eq:7.1.24} for $b_{0}$ can't be obtained by setting $n=0$ in \eqref{eq:7.1.25},
 since the summation in \eqref{eq:7.1.22} begins with $n=1$, while those in \eqref{eq:7.1.20},
 \eqref{eq:7.1.21}, and \eqref{eq:7.1.23} begin with $n=0$.
@@ -7009,26 +7016,27 @@ Therefore $Ly=0$ if and only if
 where $a_{0}$ and $a_{1}$ are arbitrary. Since the indices on the left and right sides of
 \eqref{eq:7.2.10} differ by two, we write \eqref{eq:7.2.10} separately for $n$ even $(n=2m)$ and $n$
 odd $(n=2m+1)$. This yields
-\begin{eqnarray}
-  a_{2m+2}&=&\frac{-a_{2m}}{(2m+2)(2m+1)},\quad m\ge0, \label{eq:7.2.11} \\%dummy \eqref{eq:7.2.14}
-  \noalign{\hspace*{-15pt}\mbox{and}}\nonumber\\ a_{2m+3}&=&\frac{-a_{2m+1}}{(2m+3)(2m+2)},\quad m\ge0. \label{eq:7.2.12}
-\end{eqnarray}
+\begin{align}
+  a_{2m+2} & = \frac{-a_{2m}}{(2m+2)(2m+1)},\quad m\ge0, \label{eq:7.2.11} \\
+  \intertext{and}
+  a_{2m+3} & = \frac{-a_{2m+1}}{(2m+3)(2m+2)},\quad m\ge0. \label{eq:7.2.12}
+\end{align}
 Computing the coefficients of the even powers of $x-x_{0}$ from \eqref{eq:7.2.11} yields
-\begin{eqnarray*}
-  a_{2} & = & -\frac{a_{0}}{2\cdot1}                                                                                          \\[2\jot]
-  a_{4} & = & -\frac{a_{2}}{4\cdot3}=-\frac{1}{4\cdot3}\left(-\frac{a_{0}}{2\cdot1}\right)=\frac{a_{0}}{4\cdot3\cdot2\cdot1}, \\
-  a_{6} & = & -\frac{a_{4}}{6\cdot5}=-\frac{1}{6\cdot5}\left(\frac{a_{0}}{4\cdot3\cdot2\cdot1}\right)=-\frac{a_{0}}{6\cdot5\cdot4\cdot3\cdot2\cdot1},
-\end{eqnarray*}
+\begin{align*}
+  a_{2} & = -\frac{a_{0}}{2\cdot1} \\[2\jot]
+  a_{4} & = -\frac{a_{2}}{4\cdot3}=-\frac{1}{4\cdot3}\left(-\frac{a_{0}}{2\cdot1}\right)=\frac{a_{0}}{4\cdot3\cdot2\cdot1}, \\
+  a_{6} & = -\frac{a_{4}}{6\cdot5}=-\frac{1}{6\cdot5}\left(\frac{a_{0}}{4\cdot3\cdot2\cdot1}\right)=-\frac{a_{0}}{6\cdot5\cdot4\cdot3\cdot2\cdot1},
+\end{align*}
 and, in general,
 \begin{equation}
   \label{eq:7.2.13}a_{2m}=(-1)^{m}\frac{a_{0}}{(2m)!}\;,\quad m\ge0.
 \end{equation}
 Computing the coefficients of the odd powers of $x-x_{0}$ from \eqref{eq:7.2.12} yields
-\begin{eqnarray*}
-  a_{3} & = & -\frac{a_{1}}{3\cdot2}                                                                                          \\[2\jot]
-  a_{5} & = & -\frac{a_{3}}{5\cdot4}=-\frac{1}{5\cdot4}\left(-\frac{a_{1}}{3\cdot2}\right)=\frac{a_{1}}{5\cdot4\cdot3\cdot2}, \\
-  a_{7} & = & -\frac{a_{5}}{7\cdot6}=-\frac{1}{7\cdot6}\left(\frac{a_{1}}{5\cdot4\cdot3\cdot2}\right)=-\frac{a_{1}}{7\cdot6\cdot5\cdot4\cdot3\cdot2},
-\end{eqnarray*}
+\begin{align*}
+  a_{3} & = -\frac{a_{1}}{3\cdot2} \\[2\jot]
+  a_{5} & = -\frac{a_{3}}{5\cdot4}=-\frac{1}{5\cdot4}\left(-\frac{a_{1}}{3\cdot2}\right)=\frac{a_{1}}{5\cdot4\cdot3\cdot2}, \\
+  a_{7} & = -\frac{a_{5}}{7\cdot6}=-\frac{1}{7\cdot6}\left(\frac{a_{1}}{5\cdot4\cdot3\cdot2}\right)=-\frac{a_{1}}{7\cdot6\cdot5\cdot4\cdot3\cdot2},
+\end{align*}
 and, in general,
 \begin{equation}
   \label{eq:7.2.14}a_{2m+1}=\frac{(-1)^{m}a_{1}}{(2m+1)!}\quad m\ge0.
@@ -7075,11 +7083,11 @@ then
   y'=\sum_{n=1}^{\infty}na_{n}x^{n-1}\quad\mbox{ and }\quad y''=\sum_{n=2}^{\infty}n(n-1)a_{n}x^{n-2},
 \]
 so
-\begin{eqnarray*}
-  Ly & = & (1+2x^{2})\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+6x\sum^{\infty}_{n=1}na_{n}x^{n-1}+2\sum^{\infty}_{n=0}a_{n}x^{n} \\[2\jot]
-     & = & \sum_{n=2}^{\infty}n(n-1)a_{n}x^{n-2}+\sum_{n=0}^{\infty}\left[2n(n-1)+6n+2\right]a_{n}x^{n}                      \\[2\jot]
-     & = & \sum_{n=2}^{\infty}n(n-1)a_{n}x^{n-2}+2\sum_{n=0}^{\infty}(n+1)^{2}a_{n}x^{n}.
-\end{eqnarray*}
+\begin{align*}
+  Ly & = (1+2x^{2})\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+6x\sum^{\infty}_{n=1}na_{n}x^{n-1}+2\sum^{\infty}_{n=0}a_{n}x^{n} \\[2\jot]
+     & = \sum_{n=2}^{\infty}n(n-1)a_{n}x^{n-2}+\sum_{n=0}^{\infty}\left[2n(n-1)+6n+2\right]a_{n}x^{n} \\[2\jot]
+     & = \sum_{n=2}^{\infty}n(n-1)a_{n}x^{n-2}+2\sum_{n=0}^{\infty}(n+1)^{2}a_{n}x^{n}.
+\end{align*}
 To collect coefficients of $x^{n}$, we shift the summation index in the first sum. This yields
 \[
   Ly=\sum_{n=0}^{\infty}(n+2)(n+1)a_{n+2}x^{n}+2\sum_{n=0}^{\infty}(n+1)^{2}a_{n}x^{n}=\sum_{n=0}^{\infty}b_{n}x^{n},
@@ -7095,15 +7103,18 @@ recurrence relation
 \end{equation}
 Since the indices on the left and right differ by two, we write \eqref{eq:7.2.18} separately for
 $n=2m$ and $n=2m+1$, as in Example~\ref{example:7.2.1}. This yields
-\begin{eqnarray}
-  a_{2m+2}                                     & = & -2{\frac{2m+1}{2m+2}}a_{2m}=-\frac{2m+1}{m+1}a_{2m},\quad m\ge0,\label{eq:7.2.19} \\
-  \noalign{\hspace*{-15pt}\mbox{and}}\nonumber                                                                                         \\
-  a_{2m+3}                                     & = & -2{\frac{2m+2}{2m+3}}a_{2m+1}=-4{\frac{m+1}{2m+3}}a_{2m+1},\quad m\ge0.\label{eq:7.2.20}
-\end{eqnarray}
+\begin{align}
+  a_{2m+2} & = -2{\frac{2m+1}{2m+2}}a_{2m}=-\frac{2m+1}{m+1}a_{2m},\quad m\ge0,\label{eq:7.2.19} \\
+  \intertext{and}
+  a_{2m+3} & = -2{\frac{2m+2}{2m+3}}a_{2m+1}=-4{\frac{m+1}{2m+3}}a_{2m+1},\quad m\ge0.\label{eq:7.2.20}
+\end{align}
 Computing the coefficients of even powers of $x$ from \eqref{eq:7.2.19} yields
-\begin{eqnarray*}
-  a_{2}&=&-\frac{1}{1}a_{0},\\[5pt] a_{4}&=&-\frac{3}{2}a_{2}=\left(-\frac{3}{2}\right)\left(-\frac{1}{1}\right)a_{0} =\frac{1\cdot3}{1\cdot2}a_{0}, \\[5pt]a_{6}&=&-\frac{5}{3}a_{4}= -\frac{5}{3}\left(\frac{1\cdot3}{1\cdot2}\right)a_{0} =-\frac{1\cdot3\cdot5}{1\cdot2\cdot3}a_{0},\\[5pt] a_{8}&=&-\frac{7}{4}a_{6}=-\frac{7}{4} \left(-\frac{1\cdot3\cdot5}{1\cdot2\cdot3}\right)a_{0}= \frac{1\cdot3\cdot5\cdot7}{1\cdot2\cdot3\cdot4}a_{0}.\\
-\end{eqnarray*}
+\begin{align*}
+  a_{2} & = -\frac{1}{1}a_{0}, \\[5pt]
+  a_{4} & = -\frac{3}{2}a_{2}=\left(-\frac{3}{2}\right)\left(-\frac{1}{1}\right)a_{0} =\frac{1\cdot3}{1\cdot2}a_{0}, \\[5pt]
+  a_{6} & = -\frac{5}{3}a_{4}= -\frac{5}{3}\left(\frac{1\cdot3}{1\cdot2}\right)a_{0} =-\frac{1\cdot3\cdot5}{1\cdot2\cdot3}a_{0}, \\[5pt]
+  a_{8} & = -\frac{7}{4}a_{6}=-\frac{7}{4} \left(-\frac{1\cdot3\cdot5}{1\cdot2\cdot3}\right)a_{0}= \frac{1\cdot3\cdot5\cdot7}{1\cdot2\cdot3\cdot4}a_{0}.
+\end{align*}
 In general,
 \begin{equation}
   \label{eq:7.2.21}a_{2m}=(-1)^{m}\frac{\prod_{j=1}^{m}(2j-1)}{m!}a_{0},\quad m\ge0.
@@ -7112,12 +7123,12 @@ In general,
 any~$b_{j}$.)
 
 Computing the coefficients of odd powers of $x$ from \eqref{eq:7.2.20} yields
-\begin{eqnarray*}
-  a_{3} & = & -4\,\frac{1}{3}a_{1},                                                                                                              \\[5pt]
-  a_{5} & = & -4\,\frac{2}{5}a_{3}=-4\,\frac{2}{5}\left(-4{\frac{1}{3}}\right)a_{1}=4^{2}\frac{1\cdot2}{3\cdot5}a_{1},                           \\[5pt]
-  a_{7} & = & -4\,\frac{3}{7}a_{5}=-4\,\frac{3}{7}\left(4^{2}\frac{1\cdot2}{3\cdot5}\right)a_{1}=-4^{3}\frac{1\cdot2\cdot3}{3\cdot5\cdot7}a_{1}, \\[5pt]
-  a_{9} & = & -4\,\frac{4}{9}a_{7}=-4\,\frac{4}{9}\left(4^{3}\frac{1\cdot2\cdot3}{3\cdot5\cdot7}\right)a_{1}=4^{4}\frac{1\cdot2\cdot3\cdot4}{3\cdot5\cdot7\cdot9}a_{1}.
-\end{eqnarray*}
+\begin{align*}
+  a_{3} & = -4\,\frac{1}{3}a_{1}, \\[5pt]
+  a_{5} & = -4\,\frac{2}{5}a_{3}=-4\,\frac{2}{5}\left(-4{\frac{1}{3}}\right)a_{1}=4^{2}\frac{1\cdot2}{3\cdot5}a_{1}, \\[5pt]
+  a_{7} & = -4\,\frac{3}{7}a_{5}=-4\,\frac{3}{7}\left(4^{2}\frac{1\cdot2}{3\cdot5}\right)a_{1}=-4^{3}\frac{1\cdot2\cdot3}{3\cdot5\cdot7}a_{1}, \\[5pt]
+  a_{9} & = -4\,\frac{4}{9}a_{7}=-4\,\frac{4}{9}\left(4^{3}\frac{1\cdot2\cdot3}{3\cdot5\cdot7}\right)a_{1}=4^{4}\frac{1\cdot2\cdot3\cdot4}{3\cdot5\cdot7\cdot9}a_{1}.
+\end{align*}
 In general,
 \begin{equation}
   \label{eq:7.2.22}a_{2m+1}=\frac{(-1)^{m}4^{m}m!}{\prod_{j=1}^{m}(2j+1)}a_{1},\quad m\ge0.
@@ -7144,10 +7155,10 @@ and $a_{1}$.
 \begin{examplesolution}
 \solution We must first write the coefficient $P_{0}(x)=2+4x-2x^{2}$ in powers of $x-1$. To do this,
 we write $x=(x-1)+1$ in $P_{0}(x)$ and then expand the terms, collecting powers of $x-1$; thus,
-\begin{eqnarray*}
-  2+4x-2x^{2} & = & 2+4[(x-1)+1]-2[(x-1)+1]^{2} \\
-              & = & 4-2(x-1)^{2}.
-\end{eqnarray*}
+\begin{align*}
+  2+4x-2x^{2} & = 2+4[(x-1)+1]-2[(x-1)+1]^{2} \\
+              & = 4-2(x-1)^{2}.
+\end{align*}
 Therefore we can rewrite \eqref{eq:7.2.28} as
 \[
   \left(4-2(x-1)^{2}\right)y''-12(x-1)y'-12y=0,
@@ -7162,13 +7173,13 @@ from \textup{(7.2.25)}
   p(n)=-\frac{n(n-1)}{2}-3n-3=-\frac{(n+2)(n+3)}{2}.
 \]
 Hence, Theorem~7.2.2 implies that
-\begin{eqnarray*}
-  a_{2m+2}                            & = & -\frac{p(2m)}{(2m+2)(2m+1)}a_{2m}                                               \\[2\jot]
-                                      & = & \frac{(2m+2)(2m+3)}{2(2m+2)(2m+1)}a_{2m}=\frac{2m+3}{2(2m+1)}a_{2m},\quad m\ge0 \\
-  \noalign{\hspace*{-15pt}\mbox{and}}                                                                                       \\
-  a_{2m+3}                            & = & -\frac{p(2m+1)}{(2m+3)(2m+2)}a_{2m+1}                                           \\[2\jot]
-                                      & = & \frac{(2m+3)(2m+4)}{2(2m+3)(2m+2)}a_{2m+1}=\frac{m+2}{2(m+1)}a_{2m+1},\quad m\ge0.
-\end{eqnarray*}
+\begin{align*}
+  a_{2m+2} & = -\frac{p(2m)}{(2m+2)(2m+1)}a_{2m} \\[2\jot]
+           & = \frac{(2m+2)(2m+3)}{2(2m+2)(2m+1)}a_{2m}=\frac{2m+3}{2(2m+1)}a_{2m},\quad m\ge0 \\
+  \intertext{and}
+  a_{2m+3} & = -\frac{p(2m+1)}{(2m+3)(2m+2)}a_{2m+1} \\[2\jot]
+           & = \frac{(2m+3)(2m+4)}{2(2m+3)(2m+2)}a_{2m+1}=\frac{m+2}{2(m+1)}a_{2m+1},\quad m\ge0.
+\end{align*}
 We leave it to you to show that
 \[
   a_{2m}=\frac{2m+1}{2^{m}}a_{0}\quad\mbox{ and }\quad a_{2m+1}=\frac{m+1}{2^{m}}a_{1},\quad m\ge0,
@@ -7199,23 +7210,23 @@ Therefore
   a_{n+2}=-2{\frac{(n+2)^{2}}{(n+2)(n+1)}}a_{n}=-2{\frac{n+2}{n+1}}a_{n},\quad n\ge0.
 \]
 Writing this equation separately for $n=2m$ and $n=2m+1$ yields
-\begin{eqnarray}
-  a_{2m+2}                                     & = & -2{\frac{(2m+2)}{2m+1}}a_{2m}=-4{\frac{m+1}{2m+1}}a_{2m},\quad m\ge0\label{eq:7.2.30} \\
-  \noalign{\hspace*{-15pt}\mbox{and}}\nonumber                                                                                             \\
-  a_{2m+3}                                     & = & -2{\frac{2m+3}{2m+2}}a_{2m+1}=-\frac{2m+3}{m+1}a_{2m+1},\quad m\ge0.\label{eq:7.2.31}
-\end{eqnarray}
+\begin{align}
+  a_{2m+2} & = -2{\frac{(2m+2)}{2m+1}}a_{2m}=-4{\frac{m+1}{2m+1}}a_{2m},\quad m\ge0\label{eq:7.2.30} \\
+  \intertext{and}
+  a_{2m+3} & = -2{\frac{2m+3}{2m+2}}a_{2m+1}=-\frac{2m+3}{m+1}a_{2m+1},\quad m\ge0.\label{eq:7.2.31}
+\end{align}
 Starting with $a_{0}=y(0)=2$, we compute $a_{2}$, $a_{4}$, and $a_{6}$ from \eqref{eq:7.2.30}:
-\begin{eqnarray*}
-  a_{2} & = & -4\,\frac{1}{1}2=-8,              \\[2\jot]
-  a_{4} & = & -4\,\frac{2}{3}(-8)=\frac{64}{3}, \\[2\jot]
-  a_{6} & = & -4\,\frac{3}{5}\left(\frac{64}{3}\right)=-\frac{256}{5}.
-\end{eqnarray*}
+\begin{align*}
+  a_{2} & = -4\,\frac{1}{1}2=-8, \\[2\jot]
+  a_{4} & = -4\,\frac{2}{3}(-8)=\frac{64}{3}, \\[2\jot]
+  a_{6} & = -4\,\frac{3}{5}\left(\frac{64}{3}\right)=-\frac{256}{5}.
+\end{align*}
 Starting with $a_{1}=y'(0)=-3$, we compute $a_{3}$, $a_{5}$ and $a_{7}$ from \eqref{eq:7.2.31}:
-\begin{eqnarray*}
-  a_{3} & = & -\frac{3}{1}(-3)=9,          \\[2\jot]
-  a_{5} & = & -\frac{5}{2}9=-\frac{45}{2}, \\[2\jot]
-  a_{7} & = & -\frac{7}{3}\left(-\frac{45}{2}\right)=\frac{105}{2}.
-\end{eqnarray*}
+\begin{align*}
+  a_{3} & = -\frac{3}{1}(-3)=9, \\[2\jot]
+  a_{5} & = -\frac{5}{2}9=-\frac{45}{2}, \\[2\jot]
+  a_{7} & = -\frac{7}{3}\left(-\frac{45}{2}\right)=\frac{105}{2}.
+\end{align*}
 Therefore the solution of \eqref{eq:7.2.29} is
 \[
   y=2-3x-8x^{2}+9x^{3}+\frac{64}{3}x^{4}-\frac{45}{2}x^{5}-\frac{256}{5}x^{6}+\frac{105}{2}x^{7}+\cdots\;.
@@ -7247,15 +7258,15 @@ Theorem~7.2.1 implies that the series solution converges to the solution of
 \[
   y=\sum^{\infty}_{n=0}a_{n}x^{n},\quad y'=\sum^{\infty}_{n=1}n a_{n}x^{n-1}\quad\mbox{ and }\quad y''=\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2},
 \]
-\begin{eqnarray*}
-  Ly & = & \sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-1}+2\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n} \\[10pt]
-     &   & +\sum^{\infty}_{n=1}na_{n}x^{n-1}+7\sum^{\infty}_{n=1}na_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n}.
-\end{eqnarray*}
+\begin{align*}
+  Ly & = \sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-1}+2\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n} \\[10pt]
+     & \quad {}+\sum^{\infty}_{n=1}na_{n}x^{n-1}+7\sum^{\infty}_{n=1}na_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n}.
+\end{align*}
 Shifting indices so the general term in each series is a constant multiple of $x^{n}$ yields
-\begin{eqnarray*}
-  Ly & = & \sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}x^{n}+\sum^{\infty}_{n=0}(n+1)na_{n+1}x^{n}+2\sum^{\infty}_{n=0}n(n-1)a_{n}x^{n} \\[10pt]
-     &   & +\sum^{\infty}_{n=0}(n+1)a_{n+1}x^{n}+7\sum^{\infty}_{n=0}na_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n}=\sum^{\infty}_{n=0}b_{n}x^{n},
-\end{eqnarray*}
+\begin{align*}
+  Ly & = \sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}x^{n}+\sum^{\infty}_{n=0}(n+1)na_{n+1}x^{n}+2\sum^{\infty}_{n=0}n(n-1)a_{n}x^{n} \\[10pt]
+     & \quad {}+\sum^{\infty}_{n=0}(n+1)a_{n+1}x^{n}+7\sum^{\infty}_{n=0}na_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n}=\sum^{\infty}_{n=0}b_{n}x^{n},
+\end{align*}
 where
 \[
   b_{n}=(n+2)(n+1)a_{n+2}+(n+1)^{2}a_{n+1}+(n+2)(2n+1)a_{n}.
@@ -7305,18 +7316,18 @@ Since
 \[
   y=\sum^{\infty}_{n=0}a_{n}(x+1)^{n},\quad y'=\sum^{\infty}_{n=1}n a_{n}(x+1)^{n-1}\quad\mbox{ and }\quad y''=\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-2},
 \]
-\begin{eqnarray*}
-  Ly & = & 2\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-2}+\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-1} \\
-     &   & -\sum^{\infty}_{n=1}na_{n}(x+1)^{n-1}+2\sum^{\infty}_{n=1}na_{n}(x+1)^{n}            \\[2\jot]
-     &   & -3\sum^{\infty}_{n=0}a_{n}(x+1)^{n}+\sum_{n=0}^{\infty}a_{n}(x+1)^{n+1}.
-\end{eqnarray*}
+\begin{align*}
+  Ly & = 2\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-2}+\sum^{\infty}_{n=2}n(n-1)a_{n}(x+1)^{n-1} \\
+     & \quad {}-\sum^{\infty}_{n=1}na_{n}(x+1)^{n-1}+2\sum^{\infty}_{n=1}na_{n}(x+1)^{n} \\[2\jot]
+     & \quad {}-3\sum^{\infty}_{n=0}a_{n}(x+1)^{n}+\sum_{n=0}^{\infty}a_{n}(x+1)^{n+1}.
+\end{align*}
 Shifting indices so that the general term in each series is a constant multiple of $(x+1)^{n}$
 yields
-\begin{eqnarray*}
-  Ly & = & 2\sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}(x+1)^{n}+\sum^{\infty}_{n=0}(n+1)na_{n+1}(x+1)^{n}                              \\[10pt]
-     &   & -\sum^{\infty}_{n=0}(n+1)a_{n+1}(x+1)^{n}+\sum^{\infty}_{n=0}(2n-3)a_{n}(x+1)^{n}+\sum^{\infty}_{n=1}a_{n-1}(x+1)^{n} \\[10pt]
-     & = & \sum^{\infty}_{n=0}b_{n}(x+1)^{n},
-\end{eqnarray*}
+\begin{align*}
+  Ly & = 2\sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}(x+1)^{n}+\sum^{\infty}_{n=0}(n+1)na_{n+1}(x+1)^{n} \\[10pt]
+     & \quad {}-\sum^{\infty}_{n=0}(n+1)a_{n+1}(x+1)^{n}+\sum^{\infty}_{n=0}(2n-3)a_{n}(x+1)^{n}+\sum^{\infty}_{n=1}a_{n-1}(x+1)^{n} \\[10pt]
+     & = \sum^{\infty}_{n=0}b_{n}(x+1)^{n},
+\end{align*}
 where
 \[
   b_{0}=4a_{2}-a_{1}-3a_{0}
@@ -7363,9 +7374,9 @@ Since
 \[
   y=\sum^{\infty}_{n=0}a_{n}x^{n},\quad y'=\sum^{\infty}_{n=1}n a_{n}x^{n-1},\quad\mbox{ and }\quad y''=\sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2},
 \]
-\begin{eqnarray*}
-  Ly & = & \sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+3\sum^{\infty}_{n=1}na_{n}x^{n}+4\sum^{\infty}_{n=0}a_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n+2}.
-\end{eqnarray*}
+\begin{align*}
+  Ly & = \sum^{\infty}_{n=2}n(n-1)a_{n}x^{n-2}+3\sum^{\infty}_{n=1}na_{n}x^{n}+4\sum^{\infty}_{n=0}a_{n}x^{n}+2\sum^{\infty}_{n=0}a_{n}x^{n+2}.
+\end{align*}
 Shifting indices so that the general term in each series is a constant multiple of $x^{n}$ yields
 \[
   Ly=\sum^{\infty}_{n=0}(n+2)(n+1)a_{n+2}x^{n}+\sum^{\infty}_{n=0}(3n+4)a_{n}x^{n}+2\sum^{\infty}_{n=2}a_{n-2}x^{n}=\sum_{n=0}^{\infty}b_{n}x^{n}
@@ -7551,13 +7562,13 @@ Therefore Theorem~7.5.3 implies that
 \end{equation}
 form a fundamental set of Frobenius solutions of \eqref{eq:7.5.16}. To find the coefficients in
 these series, we use the recurrence relation of Theorem~7.5.2; thus,
-\begin{eqnarray*}
-  a_{0}(r) & = & 1,                                                                                          \\
-  a_{1}(r) & = & -\dst\frac{p_{1}(r)}{p_{0}(r+1)}=-\dst\frac{(2r+5)(r+2)}{(2r+5)(r+3)}=-\dst\frac{r+2}{r+3}, \\[2\jot]
-  a_{n}(r) & = & -\dst\frac{p_{1}(n+r-1)a_{n-1}+p_{2}(n+r-2)a_{n-2}}{p_{0}(n+r)}                             \\[2\jot]
-           & = & -\dst\frac{(n+r+1)(2n+2r+3)a_{n-1}(r)+(n+r-1)(2n+2r+3)a_{n-2}(r)}{(n+r+2)(2n+2r+3)}         \\[2\jot]
-           & = & -\dst\frac{(n+r+1)a_{n-1}(r)+(n+r-1)a_{n-2}(r)}{n+r+2},\quad n\ge2.
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(r) & = 1, \\
+  a_{1}(r) & = -\dst\frac{p_{1}(r)}{p_{0}(r+1)}=-\dst\frac{(2r+5)(r+2)}{(2r+5)(r+3)}=-\dst\frac{r+2}{r+3}, \\[2\jot]
+  a_{n}(r) & = -\dst\frac{p_{1}(n+r-1)a_{n-1}+p_{2}(n+r-2)a_{n-2}}{p_{0}(n+r)} \\[2\jot]
+           & = -\dst\frac{(n+r+1)(2n+2r+3)a_{n-1}(r)+(n+r-1)(2n+2r+3)a_{n-2}(r)}{(n+r+2)(2n+2r+3)} \\[2\jot]
+           & = -\dst\frac{(n+r+1)a_{n-1}(r)+(n+r-1)a_{n-2}(r)}{n+r+2},\quad n\ge2.
+\end{align*}
 
 Setting $r=-3/2$ in these equations yields
 \begin{equation}
@@ -7579,10 +7590,10 @@ and setting $r=-2$ yields
 \end{equation}
 Calculating with \eqref{eq:7.5.18} and \eqref{eq:7.5.19} and substituting the results into
 \eqref{eq:7.5.17} yields the fundamental set of Frobenius solutions
-\begin{eqnarray*}
-  y_{1} & = & x^{-3/2}\left(1-\frac{1}{3}x+\frac{2}{5}x^{2}-\frac{5}{21}x^{3}+\frac{7}{135}x^{4}+\frac{76}{1155}x^{5}+\cdots\right), \\[2\jot]
-  y_{2} & = & x^{-2}\left(1+\frac{1}{2}x^{2}-\frac{1}{3}x^{3}+\frac{1}{8}x^{4}+\frac{1}{30}x^{5}+\cdots\right).
-\end{eqnarray*}
+\begin{align*}
+  y_{1} & = x^{-3/2}\left(1-\frac{1}{3}x+\frac{2}{5}x^{2}-\frac{5}{21}x^{3}+\frac{7}{135}x^{4}+\frac{76}{1155}x^{5}+\cdots\right), \\[2\jot]
+  y_{2} & = x^{-2}\left(1+\frac{1}{2}x^{2}-\frac{1}{3}x^{3}+\frac{1}{8}x^{4}+\frac{1}{30}x^{5}+\cdots\right).
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{1}
@@ -7622,10 +7633,10 @@ these series, we use the recurrence relations \textup{(7.5.20)}; thus,
 \end{equation}
 
 Setting $r=1/3$ in \eqref{eq:7.5.22} yields
-\begin{eqnarray*}
-  a_{0}(1/3) & = & 1, \\
-  a_{n}(1/3) & = & -\frac{3n+4}{9n}a_{n-1}(1/3),\quad n\ge1.
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(1/3) & = 1, \\
+  a_{n}(1/3) & = -\frac{3n+4}{9n}a_{n-1}(1/3),\quad n\ge1.
+\end{align*}
 By using the product notation introduced in Section~7.2 and proceeding as we did in the examples in
 that section yields
 \[
@@ -7638,10 +7649,10 @@ Therefore
 is a Frobenius solution of \eqref{eq:7.5.21}.
 
 Setting $r=-1$ in \eqref{eq:7.5.22} yields
-\begin{eqnarray*}
-  a_{0}(-1) & = & 1, \\
-  a_{n}(-1) & = & -\frac{n}{3n-4}a_{n-1}(-1),\quad n\ge1,
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(-1) & = 1, \\
+  a_{n}(-1) & = -\frac{n}{3n-4}a_{n-1}(-1),\quad n\ge1,
+\end{align*}
 so
 \[
   a_{n}(-1)=\frac{(-1)^{n}n!}{\prod_{j=1}^{n}(3j-4)}.
@@ -7690,10 +7701,10 @@ these series, we use the recurrence relation \textup{(7.5.24)}; thus,
 \end{equation}
 
 Setting $r=2$ in \eqref{eq:7.5.26} yields
-\begin{eqnarray*}
-  a_{0}(2)  & = & 1, \\
-  a_{2m}(2) & = & \dst\frac{(m+1)(2m+1)}{m(4m+3)}a_{2m-2}(2),\quad m\ge1,
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(2)  & = 1, \\
+  a_{2m}(2) & = \dst\frac{(m+1)(2m+1)}{m(4m+3)}a_{2m-2}(2),\quad m\ge1,
+\end{align*}
 so
 \[
   a_{2m}(2)=(m+1)\prod_{j=1}^{m}\frac{2j+1}{4j+3}.
@@ -7705,10 +7716,10 @@ Therefore
 is a Frobenius solution of \eqref{eq:7.5.25}.
 
 Setting $r=1/2$ in \eqref{eq:7.5.26} yields
-\begin{eqnarray*}
-  a_{0}(1/2)  & = & 1, \\
-  a_{2m}(1/2) & = & \dst\frac{(4m-1)(4m+1)}{8m(4m-3)}a_{2m-2}(1/2),\quad m\ge1,
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(1/2)  & = 1, \\
+  a_{2m}(1/2) & = \dst\frac{(4m-1)(4m+1)}{8m(4m-3)}a_{2m-2}(1/2),\quad m\ge1,
+\end{align*}
 so
 \[
   a_{2m}(1/2)=\frac{1}{8^{m}m!}\prod_{j=1}^{m}\frac{(4j-1)(4j+1)}{4j-3}.
@@ -8145,10 +8156,10 @@ Substituting this into \eqref{eq:7.7.11} yields
 
 To compute the coefficients $a_{0}(-1/2),a_{1}(-1/2)$ and $a_{2}(-1/2)$ in $y_{2}$, we set $r=-1/2$
 in \eqref{eq:7.7.13} and apply the resulting recurrence formula for $n=1$, $2$; thus,
-\begin{eqnarray*}
-  a_{0}(-1/2) & = & 1, \\
-  a_{n}(-1/2) & = & -\frac{2n-1}{4(n-3)}a_{n-1}(-1/2),\,n=1,2.
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(-1/2) & = 1, \\
+  a_{n}(-1/2) & = -\frac{2n-1}{4(n-3)}a_{n-1}(-1/2),\,n=1,2.
+\end{align*}
 The last formula yields
 \[
   a_{1}(-1/2)=1/8\text{\quad and \quad}a_{2}(-1/2)=3/32.
@@ -8188,10 +8199,10 @@ we can rewrite \eqref{eq:7.7.17} as
   a_{n}'(5/2)=-5{\frac{(-1)^{n}\prod_{j=1}^{n}(2j+5)}{4^{n}n!}}\left(\sum_{j=1}^{n}\frac{1}{j(2j+5)}\right).
 \]
 Substituting this into \eqref{eq:7.7.16} yields
-\begin{eqnarray*}
-  y_{2} & = & x^{-1/2}\left(1+\frac{1}{8}x+\frac{3}{32}x^{2}\right)-\frac{15}{128}y_{1}\ln x \\[10pt]
-        &   & \,+\frac{75}{128}x^{5/2}\sum_{n=1}^{\infty}\frac{(-1)^{n}\prod_{j=1}^{n}(2j+5)}{4^{n}n!}\left(\sum_{j=1}^{n}\frac{1}{j(2j+5)}\right)x^{n}.\bbox
-\end{eqnarray*}
+\begin{align*}
+  y_{2} & = x^{-1/2}\left(1+\frac{1}{8}x+\frac{3}{32}x^{2}\right)-\frac{15}{128}y_{1}\ln x \\[10pt]
+        & \quad {}+\frac{75}{128}x^{5/2}\sum_{n=1}^{\infty}\frac{(-1)^{n}\prod_{j=1}^{n}(2j+5)}{4^{n}n!}\left(\sum_{j=1}^{n}\frac{1}{j(2j+5)}\right)x^{n}.\bbox
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{1}
@@ -8257,10 +8268,10 @@ Substituting this into \eqref{eq:7.7.18} yields
 
 To compute the coefficients $a_{0}(-6),\dots,a_{4}(-6)$ in $y_{2}$, we set $r=-6$ in
 \eqref{eq:7.7.20} and apply the resulting recurrence formula for $n=1$, $2$, $3$, $4$; thus,
-\begin{eqnarray*}
-  a_{0}(-6) & = & 1, \\
-  a_{n}(-6) & = & \dst\frac{(n-4)(2n-13)}{n(n-5)}a_{n-1}(-6),\,n=1,2,3,4.
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(-6) & = 1, \\
+  a_{n}(-6) & = \dst\frac{(n-4)(2n-13)}{n(n-5)}a_{n-1}(-6),\,n=1,2,3,4.
+\end{align*}
 The last formula yields
 \[
   a_{1}(-6)=-\frac{33}{4},\,a_{2}(-6)=\frac{99}{4},\,a_{3}(-6)=-\frac{231}{8},\,a_{4}(-6)=0.
@@ -8367,10 +8378,10 @@ we can rewrite \eqref{eq:7.7.30} as
   a_{2m}'(3)=-\frac{3}{2}\frac{(-1)^{m}\prod_{j=1}^{m}(2j+3)}{2^{m}m!}\left(\sum_{j=1}^{m}\frac{1}{j(2j+3)}\right).
 \]
 Substituting this into \eqref{eq:7.7.29} yields
-\begin{eqnarray*}
-  y_{2} & = & x^{-5}\left(1-\frac{1}{2}x^{2}+\frac{1}{8}x^{4}+\frac{1}{16}x^{6}\right)-\frac{3}{16}y_{1}\ln x \\[10pt]
-        &   & \,+\frac{9}{32}x^{3}\sum_{m=1}^{\infty}\frac{(-1)^{m}\prod_{j=1}^{m}(2j+3)}{2^{m}m!}\left(\sum_{j=1}^{m}\frac{1}{j(2j+3)}\right)x^{2m}.
-\end{eqnarray*}
+\begin{align*}
+  y_{2} & = x^{-5}\left(1-\frac{1}{2}x^{2}+\frac{1}{8}x^{4}+\frac{1}{16}x^{6}\right)-\frac{3}{16}y_{1}\ln x \\[10pt]
+        & \quad {}+\frac{9}{32}x^{3}\sum_{m=1}^{\infty}\frac{(-1)^{m}\prod_{j=1}^{m}(2j+3)}{2^{m}m!}\left(\sum_{j=1}^{m}\frac{1}{j(2j+3)}\right)x^{2m}.
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{3}
@@ -8425,10 +8436,10 @@ Substituting this into \eqref{eq:7.7.31} yields
 
 To compute the coefficients $a_{0}(-6)$, $a_{2}(-6)$, and $a_{4}(-6)$ in $y_{2}$, we set $r=-6$ in
 \eqref{eq:7.7.33} and apply the resulting recurrence formula for $m=1$, $2$; thus,
-\begin{eqnarray*}
-  a_{0}(-6)  & = & 1, \\
-  a_{2m}(-6) & = & \dst\frac{4m-9}{2m}a_{2m-2}(-6),\,m=1,2.
-\end{eqnarray*}
+\begin{align*}
+  a_{0}(-6)  & = 1, \\
+  a_{2m}(-6) & = \dst\frac{4m-9}{2m}a_{2m-2}(-6),\,m=1,2.
+\end{align*}
 The last formula yields
 \[
   a_{2}(-6)=-\frac{5}{2}\text{\quad and \quad}a_{4}(-6)=\frac{5}{8}.
@@ -8499,13 +8510,14 @@ or as the transform pair
   \label{eq:8.1.5}F(s)=\int_{0}^{\infty}e^{-st}t\,dt.
 \end{equation}
 If $s\ne0$, integrating by parts yields
-\begin{eqnarray*}
-  \int_{0}^{\infty}e^{-st}t\,dt&=&-\frac{te^{-st}}{s}\bigg|_{0}^{\infty} +\frac{1}{s}\int_{0}^{\infty}e^{-st}\,dt =-\left[\frac{t}{s}+\frac{1}{s^{2}}\right]e^{-st}\bigg|_{0}^{\infty} \\&=&\left\{
+\begin{align*}
+  \int_{0}^{\infty}e^{-st}t\,dt & = -\frac{te^{-st}}{s}\bigg|_{0}^{\infty} +\frac{1}{s}\int_{0}^{\infty}e^{-st}\,dt =-\left[\frac{t}{s}+\frac{1}{s^{2}}\right]e^{-st}\bigg|_{0}^{\infty} \\
+                                & = \left\{
   \begin{array}{rr}
     \dst\frac{1}{s^{2}},\quad s>0, \\
     \infty,\,s<0.
   \end{array}\right.
-\end{eqnarray*}
+\end{align*}
 If $s=0$, the integral in \eqref{eq:8.1.5} becomes
 \[
   \int_{0}^{\infty}t\,dt=\frac{t^{2}}{2}\bigg|_{0}^{\infty}=\infty.
@@ -8802,11 +8814,11 @@ shows that
   e^{at}\leftrightarrow\frac{1}{s-a}\quad\mbox{ and }\quad \sin\omega t\leftrightarrow\frac{\omega}{s^{2}+\omega^{2}}.
 \]
 Theorem~8.2.1 with $a=-5$ and $\omega=\sqrt{3}$ yields
-\begin{eqnarray*}
-  {\cal L}^{-1}\left(\frac{8}{s+5}+\frac{7}{s^{2}+3}\right) & = & 8{\cal L}^{-1}\left(\frac{1}{s+5}\right)+7{\cal L}^{-1}\left(\frac{1}{s^{2}+3}\right)                         \\[10pt]
-                                                            & = & 8{\cal L}^{-1}\left(\frac{1}{s+5}\right)+\frac{7}{\sqrt{3}}{\cal L}^{-1}\left(\frac{\sqrt{3}}{s^{2}+3}\right) \\[10pt]
-                                                            & = & 8e^{-5t}+\frac{7}{\sqrt{3}}\sin\sqrt{3}t.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}\left(\frac{8}{s+5}+\frac{7}{s^{2}+3}\right) & = 8{\cal L}^{-1}\left(\frac{1}{s+5}\right)+7{\cal L}^{-1}\left(\frac{1}{s^{2}+3}\right) \\[10pt]
+                                                            & = 8{\cal L}^{-1}\left(\frac{1}{s+5}\right)+\frac{7}{\sqrt{3}}{\cal L}^{-1}\left(\frac{\sqrt{3}}{s^{2}+3}\right) \\[10pt]
+                                                            & = 8e^{-5t}+\frac{7}{\sqrt{3}}\sin\sqrt{3}t.
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{2}
@@ -8826,11 +8838,11 @@ Because of the form of the denominator, we consider the transform pairs
   e^{-t}\cos2t\leftrightarrow\frac{s+1}{(s+1)^{2}+4}\mbox{\quad and \quad}e^{-t}\sin2t\leftrightarrow\frac{2}{(s+1)^{2}+4},
 \]
 and write
-\begin{eqnarray*}
-  {\cal L}^{-1}\left(\frac{3s+8}{(s+1)^{2}+4}\right) & = & {\cal L}^{-1}\left(\frac{3s+3}{(s+1)^{2}+4}\right)+{\cal L}^{-1}\left(\frac{5}{(s+1)^{2}+4}\right)            \\[10pt]
-                                                     & = & 3{\cal L}^{-1}\left(\frac{s+1}{(s+1)^{2}+4}\right)+\frac{5}{2}{\cal L}^{-1}\left(\frac{2}{(s+1)^{2}+4}\right) \\[10pt]
-                                                     & = & e^{-t}(3\cos2t+\frac{5}{2}\sin2t).
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}\left(\frac{3s+8}{(s+1)^{2}+4}\right) & = {\cal L}^{-1}\left(\frac{3s+3}{(s+1)^{2}+4}\right)+{\cal L}^{-1}\left(\frac{5}{(s+1)^{2}+4}\right) \\[10pt]
+                                                     & = 3{\cal L}^{-1}\left(\frac{s+1}{(s+1)^{2}+4}\right)+\frac{5}{2}{\cal L}^{-1}\left(\frac{2}{(s+1)^{2}+4}\right) \\[10pt]
+                                                     & = e^{-t}(3\cos2t+\frac{5}{2}\sin2t).
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{3}
@@ -8923,10 +8935,10 @@ Therefore
   F(s)=\frac{17}{2}\,\frac{1}{s}-\frac{10}{s-1}+\frac{7}{2}\,\frac{1}{s-2}-\frac{1}{s+1}
 \]
 and
-\begin{eqnarray*}
-  {\cal L}^{-1}(F) & = & \frac{17}{2}{\cal L}^{-1}\left(\frac{1}{s}\right)-10{\cal L}^{-1}\left(\frac{1}{s-1}\right)+\frac{7}{2}{\cal L}^{-1}\left(\frac{1}{s-2}\right)-{\cal L}^{-1}\left(\frac{1}{s+1}\right) \\[1\jot]
-                   & = & \frac{17}{2}-10e^{t}+\frac{7}{2}e^{2t}-e^{-t}.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}(F) & = \frac{17}{2}{\cal L}^{-1}\left(\frac{1}{s}\right)-10{\cal L}^{-1}\left(\frac{1}{s-1}\right)+\frac{7}{2}{\cal L}^{-1}\left(\frac{1}{s-2}\right)-{\cal L}^{-1}\left(\frac{1}{s+1}\right) \\[1\jot]
+                   & = \frac{17}{2}-10e^{t}+\frac{7}{2}e^{2t}-e^{-t}.
+\end{align*}
 
 \remark{We didn't ``multiply out'' the numerator in \eqref{eq:8.2.7} before computing the
 coefficients in \eqref{eq:8.2.8}, since it wouldn't simplify the computations.}
@@ -8966,10 +8978,10 @@ $4A+2B+C=-12$. Since $A=2$ and $C=-8$ this implies that $B=-6$. Therefore
   F(s)=\frac{2}{s+1}-\frac{6}{s+2}-\frac{8}{(s+2)^{2}}
 \]
 and
-\begin{eqnarray*}
-  {\cal L}^{-1}(F) & = & 2{\cal L}^{-1}\left(\frac{1}{s+1}\right)-6{\cal L}^{-1}\left(\frac{1}{s+2}\right)-8{\cal L}^{-1}\left(\frac{1}{(s+2)^{2}}\right) \\[1\jot]
-                   & = & 2e^{-t}-6e^{-2t}-8te^{-2t}.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}(F) & = 2{\cal L}^{-1}\left(\frac{1}{s+1}\right)-6{\cal L}^{-1}\left(\frac{1}{s+2}\right)-8{\cal L}^{-1}\left(\frac{1}{(s+2)^{2}}\right) \\[1\jot]
+                   & = 2e^{-t}-6e^{-2t}-8te^{-2t}.
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{6}
@@ -8990,15 +9002,15 @@ yields
   s^{2}-5s+7=[(s+2)-2]^{2}-5[(s+2)-2]+7=(s+2)^{2}-9(s+2)+21.
 \]
 Therefore
-\begin{eqnarray*}
-  F(s) & = & \frac{(s+2)^{2}-9(s+2)+21}{(s+2)^{3}} \\[10pt]
-       & = & \frac{1}{s+2}-\frac{9}{(s+2)^{2}}+\frac{21}{(s+2)^{3}}
-\end{eqnarray*}
+\begin{align*}
+  F(s) & = \frac{(s+2)^{2}-9(s+2)+21}{(s+2)^{3}} \\[10pt]
+       & = \frac{1}{s+2}-\frac{9}{(s+2)^{2}}+\frac{21}{(s+2)^{3}}
+\end{align*}
 and
-\begin{eqnarray*}
-  {\cal L}^{-1}(F) & = & {\cal L}^{-1}\left(\frac{1}{s+2}\right)-9{\cal L}^{-1}\left(\frac{1}{(s+2)^{2}}\right)+\frac{21}{2}{\cal L}^{-1}\left(\frac{2}{(s+2)^{3}}\right) \\[10pt]
-                   & = & e^{-2t}\left(1-9t+\frac{21}{2}t^{2}\right).
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}(F) & = {\cal L}^{-1}\left(\frac{1}{s+2}\right)-9{\cal L}^{-1}\left(\frac{1}{(s+2)^{2}}\right)+\frac{21}{2}{\cal L}^{-1}\left(\frac{2}{(s+2)^{3}}\right) \\[10pt]
+                   & = e^{-2t}\left(1-9t+\frac{21}{2}t^{2}\right).
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{7}
@@ -9055,10 +9067,10 @@ Hence, from \eqref{eq:8.2.15},
   F(s)=\frac{1}{2s}-\frac{7}{2}\,\frac{s+1}{(s+1)^{2}+1}- \frac{5}{2}\,\frac{1}{(s+1)^{2}+1}.
 \]
 Therefore
-\begin{eqnarray*}
-  {\cal L}^{-1}(F) & = & \frac{1}{2}{\cal L}^{-1}\left(\frac{1}{s}\right)-\frac{7}{2}{\cal L}^{-1}\left(\frac{s+1}{(s+1)^{2}+1}\right)-\frac{5}{2}{\cal L}^{-1}\left(\frac{1}{(s+1)^{2}+1}\right) \\[1\jot]
-                   & = & \frac{1}{2}-\frac{7}{2}e^{-t}\cos t-\frac{5}{2}e^{-t}\sin t.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}^{-1}(F) & = \frac{1}{2}{\cal L}^{-1}\left(\frac{1}{s}\right)-\frac{7}{2}{\cal L}^{-1}\left(\frac{s+1}{(s+1)^{2}+1}\right)-\frac{5}{2}{\cal L}^{-1}\left(\frac{1}{(s+1)^{2}+1}\right) \\[1\jot]
+                   & = \frac{1}{2}-\frac{7}{2}e^{-t}\cos t-\frac{5}{2}e^{-t}\sin t.
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{8}
@@ -9284,10 +9296,10 @@ in \eqref{eq:8.4.2} to obtain
 \end{equation}
 To relate the last integral to a Laplace transform, we make the change of variable $x=t-2$ and
 rewrite the integral as
-\begin{eqnarray*}
-  \int_{2}^{\infty}e^{-st}(t-1)\,dt & = & \int_{0}^{\infty}e^{-s(x+2)}(x+1)\,dx \\[2\jot]
-                                    & = & e^{-2s}\int_{0}^{\infty}e^{-sx}(x+1)\,dx.
-\end{eqnarray*}
+\begin{align*}
+  \int_{2}^{\infty}e^{-st}(t-1)\,dt & = \int_{0}^{\infty}e^{-s(x+2)}(x+1)\,dx \\[2\jot]
+                                    & = e^{-2s}\int_{0}^{\infty}e^{-sx}(x+1)\,dx.
+\end{align*}
 Since the symbol used for the variable of integration has no effect on the value of a definite
 integral, we can now replace $x$ by the more standard $t$ and write
 \[
@@ -9344,11 +9356,11 @@ Theorem~8.4.1 implies that
   f(t)=2t+1+u(t-2)(t-1).
 \]
 Therefore
-\begin{eqnarray*}
-  {\cal L}(f) & = & {\cal L}(2t+1)+{\cal L}\left(u(t-2)(t-1)\right)                                    \\
-              & = & {\cal L}(2t+1)+e^{-2s}{\cal L}(t+1)\quad\mbox{ (from Theorem~8.4.1}) \\
-              & = & \frac{2}{s^{2}}+\frac{1}{s}+e^{-2s}\left(\frac{1}{s^{2}}+\frac{1}{s}\right),
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f) & = {\cal L}(2t+1)+{\cal L}\left(u(t-2)(t-1)\right) \\
+              & = {\cal L}(2t+1)+e^{-2s}{\cal L}(t+1)\quad\mbox{ (from Theorem~8.4.1}) \\
+              & = \frac{2}{s^{2}}+\frac{1}{s}+e^{-2s}\left(\frac{1}{s^{2}}+\frac{1}{s}\right),
+\end{align*}
 which is the result obtained in Example~\ref{example:8.4.1}.\bbox
 \end{examplesolution}
 
@@ -9369,20 +9381,20 @@ which is the result obtained in Example~\ref{example:8.4.1}.\bbox
 \end{example}
 \begin{examplesolution}
 \solution In terms of step functions,
-\begin{eqnarray*}
-  f(t) & = & 1+u(t-2)(-2t+1-1)+u(t-3)(3t+2t-1) \\
-       &   & +u(t-5)(t-1-3t),
-\end{eqnarray*}
+\begin{align*}
+  f(t) & = 1+u(t-2)(-2t+1-1)+u(t-3)(3t+2t-1) \\
+       & \quad {}+u(t-5)(t-1-3t),
+\end{align*}
 or
 \[
   f(t)=1-2u(t-2)t+u(t-3)(5t-1)-u(t-5)(2t+1).
 \]
 Now Theorem~8.4.1 implies that
-\begin{eqnarray*}
-  {\cal L}(f) & = & {\cal L}(1)-2e^{-2s}{\cal L}(t+2)+e^{-3s}{\cal L}\left(5(t+3)-1\right)-e^{-5s}{\cal L}\left(2(t+5)+1\right) \\[1\jot]
-              & = & {\cal L}(1)-2e^{-2s}{\cal L}(t+2)+e^{-3s}{\cal L}(5t+14)-e^{-5s}{\cal L}(2t+11)                             \\[1\jot]
-              & = & \frac{1}{s}-2e^{-2s}\left(\frac{1}{s^{2}}+\frac{2}{s}\right)+e^{-3s}\left(\frac{5}{s^{2}}+\frac{14}{s}\right)-e^{-5s}\left(\frac{2}{s^{2}}+\frac{11}{s}\right).\bbox
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f) & = {\cal L}(1)-2e^{-2s}{\cal L}(t+2)+e^{-3s}{\cal L}\left(5(t+3)-1\right)-e^{-5s}{\cal L}\left(2(t+5)+1\right) \\[1\jot]
+              & = {\cal L}(1)-2e^{-2s}{\cal L}(t+2)+e^{-3s}{\cal L}(5t+14)-e^{-5s}{\cal L}(2t+11) \\[1\jot]
+              & = \frac{1}{s}-2e^{-2s}\left(\frac{1}{s^{2}}+\frac{2}{s}\right)+e^{-3s}\left(\frac{5}{s^{2}}+\frac{14}{s}\right)-e^{-5s}\left(\frac{2}{s^{2}}+\frac{11}{s}\right).\bbox
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{4}
@@ -9422,10 +9434,10 @@ and
   2\cos(t+\pi)+3\sin(t+\pi)=-2\cos t-3\sin t,
 \]
 we see from \eqref{eq:8.4.11} that
-\begin{eqnarray*}
-  {\cal L}(f) & = & {\cal L}(\sin t)-e^{-\pi s/2}{\cal L}(\sin t+4\cos t)-e^{-\pi s}{\cal L}(2\cos t+3\sin t) \\[1\jot]
-              & = & \frac{1}{s^{2}+1}-e^{-\frac{\pi}{2}s}\left(\frac{1+4s}{s^{2}+1}\right)-e^{-\pi s}\left(\frac{3+2s}{s^{2}+1}\right).\bbox
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f) & = {\cal L}(\sin t)-e^{-\pi s/2}{\cal L}(\sin t+4\cos t)-e^{-\pi s}{\cal L}(2\cos t+3\sin t) \\[1\jot]
+              & = \frac{1}{s^{2}+1}-e^{-\frac{\pi}{2}s}\left(\frac{1+4s}{s^{2}+1}\right)-e^{-\pi s}\left(\frac{3+2s}{s^{2}+1}\right).\bbox
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{5}
@@ -9461,11 +9473,11 @@ Then
   g_{0}(t)=t,\;g_{1}(t)=t+2,\;g_{2}(t)=2t^{2}+1.
 \]
 Hence, \textup{(8.4.12)} and the linearity of ${\cal L}^{-1}$ imply that
-\begin{eqnarray*}
-  h(t) & = & {\cal L}^{-1}\left(G_{0}(s)\right)-{\cal L}^{-1}\left(e^{-s}G_{1}(s)\right)+{\cal L}^{-1}\left(e^{-4s}G_{2}(s)\right) \\[1\jot]
-       & = & t-u(t-1)\left[(t-1)+2\right]+u(t-4)\left[2(t-4)^{2}+1\right]                                                          \\[1\jot]
-       & = & t-u(t-1)(t+1)+u(t-4)(2t^{2}-16t+33),
-\end{eqnarray*}
+\begin{align*}
+  h(t) & = {\cal L}^{-1}\left(G_{0}(s)\right)-{\cal L}^{-1}\left(e^{-s}G_{1}(s)\right)+{\cal L}^{-1}\left(e^{-4s}G_{2}(s)\right) \\[1\jot]
+       & = t-u(t-1)\left[(t-1)+2\right]+u(t-4)\left[2(t-4)^{2}+1\right] \\[1\jot]
+       & = t-u(t-1)(t+1)+u(t-4)(2t^{2}-16t+33),
+\end{align*}
 which can also be written as
 \[
   h(t)=\left\{
@@ -9504,10 +9516,10 @@ and
   g_{2}(t)=e^{-3t}(\cos t-2\sin t).
 \]
 Therefore \textup{(8.4.12)} and the linearity of ${\cal L}^{-1}$ imply that
-\begin{eqnarray*}
-  h(t) & = & 2\cos2t-u(t-\pi/2)\left[3\cos3(t-\pi/2)+\frac{1}{3}\sin3\left(t-\frac{\pi}{2}\right)\right] \\[2\jot]
-       &   & +u(t-\pi)e^{-3(t-\pi)}\left[\cos(t-\pi)-2\sin(t-\pi)\right].
-\end{eqnarray*}
+\begin{align*}
+  h(t) & = 2\cos2t-u(t-\pi/2)\left[3\cos3(t-\pi/2)+\frac{1}{3}\sin3\left(t-\frac{\pi}{2}\right)\right] \\[2\jot]
+       & \quad {}+u(t-\pi)e^{-3(t-\pi)}\left[\cos(t-\pi)-2\sin(t-\pi)\right].
+\end{align*}
 Using the trigonometric identities \textup{(8.4.8)} and \textup{(8.4.9)}, we can rewrite this as
 \begin{equation}
   \label{eq:8.4.13}
@@ -9684,11 +9696,11 @@ which is the result obtained in Example~\ref{example:8.5.1}.
   f(t)=t-u(t-1)(t-1),
 \]
 so
-\begin{eqnarray*}
-  {\cal L}(f) & = & {\cal L}(t)-{\cal L}\left(u(t-1)(t-1)\right)                            \\[1\jot]
-              & = & {\cal L}(t)-e^{-s}{\cal L}(t)\mbox{ (from Theorem~8.4.1)} \\[1\jot]
-              & = & \frac{1}{s^{2}}-\frac{e^{-s}}{s^{2}}.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f) & = {\cal L}(t)-{\cal L}\left(u(t-1)(t-1)\right) \\[1\jot]
+              & = {\cal L}(t)-e^{-s}{\cal L}(t)\mbox{ (from Theorem~8.4.1)} \\[1\jot]
+              & = \frac{1}{s^{2}}-\frac{e^{-s}}{s^{2}}.
+\end{align*}
 Since transforming \eqref{eq:8.5.8} yields
 \[
   (s^{2}-1)Y(s)={\cal L}(f)+2-s,
@@ -9746,12 +9758,12 @@ and left at $t_{1}=1$.
   f(t)=u(t-\pi/4)\cos2t-u(t-\pi)\cos2t,
 \]
 so
-\begin{eqnarray*}
-  {\cal L}(f) & = & {\cal L}\left(u(t-\pi/4)\cos2t\right)-{\cal L}\left(u(t-\pi)\cos2t\right)                     \\[1\jot]
-              & = & e^{-{\pi s/4}}{\cal L}\left(\cos2(t+\pi/4)\right)-e^{-\pi s}{\cal L}\left(\cos2(t+\pi)\right) \\[1\jot]
-              & = & -e^{-{\pi s/4}}{\cal L}(\sin2t)-e^{-\pi s}{\cal L}(\cos2t)                                    \\[1\jot]
-              & = & -\frac{2e^{-{\pi s/4}}}{s^{2}+4}-\frac{se^{-\pi s}}{s^{2}+4}.
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f) & = {\cal L}\left(u(t-\pi/4)\cos2t\right)-{\cal L}\left(u(t-\pi)\cos2t\right) \\[1\jot]
+              & = e^{-{\pi s/4}}{\cal L}\left(\cos2(t+\pi/4)\right)-e^{-\pi s}{\cal L}\left(\cos2(t+\pi)\right) \\[1\jot]
+              & = -e^{-{\pi s/4}}{\cal L}(\sin2t)-e^{-\pi s}{\cal L}(\cos2t) \\[1\jot]
+              & = -\frac{2e^{-{\pi s/4}}}{s^{2}+4}-\frac{se^{-\pi s}}{s^{2}+4}.
+\end{align*}
 Since transforming \eqref{eq:8.5.12} yields
 \[
   (s^{2}+1)Y(s)={\cal L}(f),
@@ -9781,15 +9793,15 @@ From \eqref{eq:8.5.13} and Theorem~8.4.2,
   \label{eq:8.5.15}y=u\left(t-\frac{\pi}{4}\right)h_{1}\left(t-\frac{\pi}{4}\right)+ u(t-\pi)h_{2}(t-\pi).
 \end{equation}
 Since
-\begin{eqnarray*}
-  h_{1}\left(t-\frac{\pi}{4}\right) & = & -\frac{2}{3}\sin\left(t-\frac{\pi}{4}\right)+\frac{1}{3}\sin2\left(t-\frac{\pi}{4}\right) \\
-                                    & = & -\frac{\sqrt{2}}{3}(\sin t-\cos t)-\frac{1}{3}\cos2t
-\end{eqnarray*}
+\begin{align*}
+  h_{1}\left(t-\frac{\pi}{4}\right) & = -\frac{2}{3}\sin\left(t-\frac{\pi}{4}\right)+\frac{1}{3}\sin2\left(t-\frac{\pi}{4}\right) \\
+                                    & = -\frac{\sqrt{2}}{3}(\sin t-\cos t)-\frac{1}{3}\cos2t
+\end{align*}
 and
-\begin{eqnarray*}
-  h_{2}(t-\pi) & = & -\frac{1}{3}\cos(t-\pi)+\frac{1}{3}\cos2(t-\pi) \\
-               & = & \frac{1}{3}\cos t+\frac{1}{3}\cos2t,
-\end{eqnarray*}
+\begin{align*}
+  h_{2}(t-\pi) & = -\frac{1}{3}\cos(t-\pi)+\frac{1}{3}\cos2(t-\pi) \\
+               & = \frac{1}{3}\cos t+\frac{1}{3}\cos2t,
+\end{align*}
 \eqref{eq:8.5.15} can be rewritten as
 \[
   y=-\frac{1}{3}u\left(t-\frac{\pi}{4}\right)\left(\sqrt{2}(\sin t-\cos t)+\cos2t\right) +\frac{1}{3}u(t-\pi)(\cos t+\cos2t)
@@ -9840,11 +9852,11 @@ Since
   e^{at}\leftrightarrow\frac{1}{s-a}\quad\mbox{ and }\quad e^{bt}\leftrightarrow\frac{1}{s-b},
 \]
 it follows that
-\begin{eqnarray*}
-  {\cal L}(f\ast g) & = & \frac{1}{a-b}\left[\frac{1}{s-a}-\frac{1}{s-b}\right] \\[10pt]
-                    & = & \frac{1}{(s-a)(s-b)}                                  \\[2\jot]
-                    & = & {\cal L}(e^{at}){\cal L}(e^{bt})={\cal L}(f){\cal L}(g).
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(f\ast g) & = \frac{1}{a-b}\left[\frac{1}{s-a}-\frac{1}{s-b}\right] \\[10pt]
+                    & = \frac{1}{(s-a)(s-b)} \\[2\jot]
+                    & = {\cal L}(e^{at}){\cal L}(e^{bt})={\cal L}(f){\cal L}(g).
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{1}
@@ -9861,10 +9873,10 @@ it follows that
   (s^{2}-2s+1)Y(s)=F(s)+(k_{1}+k_{0}s)-2k_{0}.
 \]
 Therefore
-\begin{eqnarray*}
-  Y(s) & = & \frac{1}{(s-1)^{2}}F(s)+\frac{k_{1}+k_{0}s-2k_{0}}{(s-1)^{2}} \\[2\jot]
-       & = & \frac{1}{(s-1)^{2}}F(s)+\frac{k_{0}}{s-1}+\frac{k_{1}-k_{0}}{(s-1)^{2}}.
-\end{eqnarray*}
+\begin{align*}
+  Y(s) & = \frac{1}{(s-1)^{2}}F(s)+\frac{k_{1}+k_{0}s-2k_{0}}{(s-1)^{2}} \\[2\jot]
+       & = \frac{1}{(s-1)^{2}}F(s)+\frac{k_{0}}{s-1}+\frac{k_{1}-k_{0}}{(s-1)^{2}}.
+\end{align*}
 From the table of Laplace transforms,
 \[
   {\cal L}^{-1}\left(\frac{k_{0}}{s-1}+\frac{k_{1}-k_{0}}{(s-1)^{2}}\right) =e^{t}\left(k_{0}+(k_{1}-k_{0})t\right).
@@ -9933,10 +9945,10 @@ Therefore the solution of \eqref{eq:8.6.8} is
   (s^{2}+2s+2)Y(s)=F(s)+k_{1}+k_{0}s+2k_{0}.
 \]
 Therefore
-\begin{eqnarray*}
-  Y(s) & = & \frac{1}{(s+1)^{2}+1}F(s)+\frac{k_{1}+k_{0}s+2k_{0}}{(s+1)^{2}+1} \\[2\jot]
-       & = & \frac{1}{(s+1)^{2}+1}F(s)+\frac{(k_{1}+k_{0})+k_{0}(s+1)}{(s+1)^{2}+1}.
-\end{eqnarray*}
+\begin{align*}
+  Y(s) & = \frac{1}{(s+1)^{2}+1}F(s)+\frac{k_{1}+k_{0}s+2k_{0}}{(s+1)^{2}+1} \\[2\jot]
+       & = \frac{1}{(s+1)^{2}+1}F(s)+\frac{(k_{1}+k_{0})+k_{0}(s+1)}{(s+1)^{2}+1}.
+\end{align*}
 From the table of Laplace transforms,
 \[
   {\cal L}^{-1}\left(\frac{(k_{1}+k_{0})+k_{0}(s+1)}{(s+1)^{2}+1}\right)= e^{-t}\left((k_{1}+k_{0})\sin t+k_{0}\cos t\right).
@@ -10142,10 +10154,10 @@ Since
   w={\cal L}^{-1}\left(\frac{1}{s^{2}+1}\right)=\sin t,
 \]
 the solution of \eqref{eq:8.7.18} is
-\begin{eqnarray*}
-  y & = & 1-2\cos t+2\sin t+2u(t-\pi)\sin(t-\pi)-3u(t-2\pi)\sin(t-2\pi) \\
-    & = & 1-2\cos t+2\sin t-2u(t-\pi)\sin t-3u(t-2\pi)\sin t,
-\end{eqnarray*}
+\begin{align*}
+  y & = 1-2\cos t+2\sin t+2u(t-\pi)\sin(t-\pi)-3u(t-2\pi)\sin(t-2\pi) \\
+    & = 1-2\cos t+2\sin t-2u(t-\pi)\sin t-3u(t-2\pi)\sin t,
+\end{align*}
 or
 \begin{equation}
   \label{eq:8.7.19}y=\left\{
@@ -10226,11 +10238,11 @@ linearly independent on $(0,\infty)$. Now Theorem~9.1.2 implies that
 is the general solution of \eqref{eq:9.1.5} on $(0,\infty)$. To see that this is also true on
 $(-\infty,0)$, assume that \eqref{eq:9.1.6} holds on $(-\infty,0)$. Setting $x=-1$ in
 \eqref{eq:9.1.7} yields
-\begin{eqnarray*}
-  \phantom{-2}c_{1}-\phantom{3}c_{2}-\phantom{2}c_{3} & = & 0 \\
-  -2c_{1}+3c_{2}-\phantom{2}c_{3}                     & = & 0 \\
-  \phantom{-}2c_{1}-6c_{2}-2c_{3}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{-2}c_{1}-\phantom{3}c_{2}-\phantom{2}c_{3} & = 0 \\
+  -2c_{1}+3c_{2}-\phantom{2}c_{3}                     & = 0 \\
+  \phantom{-}2c_{1}-6c_{2}-2c_{3}                     & = 0.
+\end{align*}
 Since the determinant of this system is
 \[
   \left|
@@ -10686,12 +10698,12 @@ so Theorem~9.2.2 implies that the general solution of \eqref{eq:9.2.19} is
 \end{example}
 \begin{examplesolution}
 \solution The characteristic polynomial of \eqref{eq:9.2.20} is
-\begin{eqnarray*}
-  p(r) & = & r^{4}+4r^{3}+6r^{2}+4r \\
-       & = & r(r^{3}+4r^{2}+6r+4)   \\
-       & = & r(r+2)(r^{2}+2r+2)     \\
-       & = & r(r+2)[(r+1)^{2}+1].
-\end{eqnarray*}
+\begin{align*}
+  p(r) & = r^{4}+4r^{3}+6r^{2}+4r \\
+       & = r(r^{3}+4r^{2}+6r+4) \\
+       & = r(r+2)(r^{2}+2r+2) \\
+       & = r(r+2)[(r+1)^{2}+1].
+\end{align*}
 Therefore \eqref{eq:9.2.20} can be written as
 \[
   [(D+1)^{2}+1](D+2)Dy=0.
@@ -10753,12 +10765,12 @@ respectively. These ten functions form a fundamental set of solutions of \eqref{
 \setcounter{figure}{0}
 \begin{examplesolution}
 \solution Substituting
-\begin{eqnarray*}
-  y    & = & ue^{x},           \\
-  y'   & = & e^{x}(u'+u),      \\
-  y''  & = & e^{x}(u''+2u'+u), \\
-  y''' & = & e^{x}(u'''+3u''+3u'+u)
-\end{eqnarray*}
+\begin{align*}
+  y    & = ue^{x}, \\
+  y'   & = e^{x}(u'+u), \\
+  y''  & = e^{x}(u''+2u'+u), \\
+  y''' & = e^{x}(u'''+3u''+3u'+u)
+\end{align*}
 into \eqref{eq:9.3.2} and canceling $e^{x}$ yields
 \[
   (u'''+3u''+3u'+u)+3(u''+2u'+u)+2(u'+u)-u =21+24x+28x^{2}+5x^{3},
@@ -10773,18 +10785,18 @@ solution of the form
   u_{p}=A+Bx+Cx^{2}+Dx^{3}.
 \]
 Then
-\begin{eqnarray*}
-  u_{p}'   & = & B+2Cx+3Dx^{2} \\
-  u_{p}''  & = & 2C+6Dx        \\
-  u_{p}''' & = & 6D.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'   & = B+2Cx+3Dx^{2} \\
+  u_{p}''  & = 2C+6Dx \\
+  u_{p}''' & = 6D.
+\end{align*}
 Substituting from the last four equations into the left side of \eqref{eq:9.3.3} yields
-\begin{eqnarray*}
-  u_{p}'''+6u_{p}''+11u_{p}'+5u_{p} & = & 6D+6(2C+6Dx)+11(B+2Cx+3Dx^{2}) \\
-                                    &   & +5(A+Bx+Cx^{2}+Dx^{3})         \\
-                                    & = & (5A+11B+12C+6D)+(5B+22C+36D)x  \\
-                                    &   & +(5C+33D)x^{2}+5Dx^{3}.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'''+6u_{p}''+11u_{p}'+5u_{p} & = 6D+6(2C+6Dx)+11(B+2Cx+3Dx^{2}) \\
+                                    & \quad {}+5(A+Bx+Cx^{2}+Dx^{3}) \\
+                                    & = (5A+11B+12C+6D)+(5B+22C+36D)x \\
+                                    & \quad {}+(5C+33D)x^{2}+5Dx^{3}.
+\end{align*}
 Comparing coefficients of like powers of $x$ on the right sides of this equation and
 \eqref{eq:9.3.3} shows that $u_{p}$ satisfies \eqref{eq:9.3.3} if
 \[
@@ -10825,18 +10837,18 @@ is a particular solution of \eqref{eq:9.3.2} (Figure~\ref{figure:9.3.1}).
 \setcounter{figure}{1}
 \begin{examplesolution}
 \solution Substituting
-\begin{eqnarray*}
-  y       & = & ue^{2x},                   \\
-  y'      & = & e^{2x}(u'+2u),             \\
-  y''     & = & e^{2x}(u''+4u'+4u),        \\
-  y'''    & = & e^{2x}(u'''+6u''+12u'+8u), \\
-  y^{(4)} & = & e^{2x}(u^{(4)}+8u'''+24u''+32u'+16u)
-\end{eqnarray*}
+\begin{align*}
+  y       & = ue^{2x}, \\
+  y'      & = e^{2x}(u'+2u), \\
+  y''     & = e^{2x}(u''+4u'+4u), \\
+  y'''    & = e^{2x}(u'''+6u''+12u'+8u), \\
+  y^{(4)} & = e^{2x}(u^{(4)}+8u'''+24u''+32u'+16u)
+\end{align*}
 into \eqref{eq:9.3.4} and canceling $e^{2x}$ yields
-\begin{eqnarray*}
-   &  & (u^{(4)}+8u'''+24u''+32u'+16u)-(u'''+6u''+12u'+8u) \\
-   &  & -6(u''+4u'+4u)+4(u'+2u)+8u=4+19x+6x^{2},
-\end{eqnarray*}
+\begin{align*}
+  & (u^{(4)}+8u'''+24u''+32u'+16u)-(u'''+6u''+12u'+8u) \\
+  & \quad {}-6(u''+4u'+4u)+4(u'+2u)+8u=4+19x+6x^{2},
+\end{align*}
 or
 \begin{equation}
   \label{eq:9.3.5}u^{(4)}+7u'''+12u''=4+19x+6x^{2}.
@@ -10847,17 +10859,17 @@ solution of the form
   \label{eq:9.3.6}u_{p}=Ax^{2}+Bx^{3}+Cx^{4}.
 \end{equation}
 Then
-\begin{eqnarray*}
-  u_{p}'      & = & 2Ax+3Bx^{2}+4Cx^{3} \\
-  u_{p}''     & = & 2A+6Bx+12Cx^{2}     \\
-  u_{p}'''    & = & 6B+24Cx             \\
-  u_{p}^{(4)} & = & 24C.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'      & = 2Ax+3Bx^{2}+4Cx^{3} \\
+  u_{p}''     & = 2A+6Bx+12Cx^{2} \\
+  u_{p}'''    & = 6B+24Cx \\
+  u_{p}^{(4)} & = 24C.
+\end{align*}
 Substituting $u_{p}''$, $u_{p}'''$, and $u_{p}^{(4)}$ into the left side of \eqref{eq:9.3.5} yields
-\begin{eqnarray*}
-  u_{p}^{(4)}+7u_{p}'''+12u_{p}'' & = & 24C+7(6B+24Cx)+12(2A+6Bx+12Cx^{2}) \\
-                                  & = & (24A+42B+24C)+(72B+168C)x+144Cx^{2}.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}^{(4)}+7u_{p}'''+12u_{p}'' & = 24C+7(6B+24Cx)+12(2A+6Bx+12Cx^{2}) \\
+                                  & = (24A+42B+24C)+(72B+168C)x+144Cx^{2}.
+\end{align*}
 Comparing coefficients of like powers of $x$ on the right sides of this equation and
 \eqref{eq:9.3.5} shows that $u_{p}$ satisfies \eqref{eq:9.3.5} if
 \[
@@ -10898,12 +10910,12 @@ is a particular solution of \eqref{eq:9.3.4}. (Figure~\ref{figure:9.3.2}).
 \setcounter{figure}{2}
 \begin{examplesolution}
 \solution Substituting
-\begin{eqnarray*}
-  y    & = & ue^{x},           \\
-  y'   & = & e^{x}(u'+u),      \\
-  y''  & = & e^{x}(u''+2u'+u), \\
-  y''' & = & e^{x}(u'''+3u''+3u'+u)
-\end{eqnarray*}
+\begin{align*}
+  y    & = ue^{x}, \\
+  y'   & = e^{x}(u'+u), \\
+  y''  & = e^{x}(u''+2u'+u), \\
+  y''' & = e^{x}(u'''+3u''+3u'+u)
+\end{align*}
 into \eqref{eq:9.3.7} and canceling $e^{x}$ yields
 \[
   (u'''+3u''+3u'+u)+(u''+2u'+u)-4(u'+u)-4u =(5-5x)\cos x+(2+5x)\sin x,
@@ -10922,9 +10934,11 @@ solution of the form
   \label{eq:9.3.9}u_{p}=(A_{0}+A_{1}x)\cos x+(B_{0}+B_{1}x)\sin x.
 \end{equation}
 Then
-\begin{eqnarray*}
-  u_{p}'=(A_{1}+B_{0}+B_{1}x)\cos x+(B_{1}-A_{0}-A_{1}x)\sin x,\\ u_{p}''=(2B_{1}-A_{0}-A_{1}x)\cos x-(2A_{1}+B_{0}+B_{1}x)\sin x,\\ u_{p}'''=-(3A_{1}+B_{0}+B_{1}x)\cos x-(3B_{1}-A_{0}-A_{1}x)\sin x,\\
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'   & =(A_{1}+B_{0}+B_{1}x)\cos x+(B_{1}-A_{0}-A_{1}x)\sin x, \\
+  u_{p}''  & =(2B_{1}-A_{0}-A_{1}x)\cos x-(2A_{1}+B_{0}+B_{1}x)\sin x, \\
+  u_{p}''' & =-(3A_{1}+B_{0}+B_{1}x)\cos x-(3B_{1}-A_{0}-A_{1}x)\sin x,
+\end{align*}
 so
 \[
   \begin{array}{rcl}
@@ -10945,10 +10959,10 @@ if
 \]
 Solving the first two equations yields $A_{1}=1/2$, $B_{1}=-1/2$. Substituting these into the last
 two equations yields
-\begin{eqnarray*}
-  -10A_{0} & = & 5+2A_{1}-8B_{1}=10\phantom{.} \\
-  -10B_{0} & = & 2+2B_{1}+8A_{1}=5,
-\end{eqnarray*}
+\begin{align*}
+  -10A_{0} & = 5+2A_{1}-8B_{1}=10\phantom{.} \\
+  -10B_{0} & = 2+2B_{1}+8A_{1}=5,
+\end{align*}
 so $A_{0}=-1$, $B_{0}=-1/2$. Substituting $A_{0}=-1$, $A_{1}=1/2$, $B_{0}=-1/2$, $B_{1}=-1/2$ into
 \eqref{eq:9.3.9} shows that
 \[
@@ -10980,12 +10994,12 @@ is a particular solution of \eqref{eq:9.3.7} (Figure~\ref{figure:9.3.3}).
 \setcounter{figure}{3}
 \begin{examplesolution}
 \solution Substituting
-\begin{eqnarray*}
-  y    & = & ue^{-x},           \\
-  y'   & = & e^{-x}(u'-u),      \\
-  y''  & = & e^{-x}(u''-2u'+u), \\
-  y''' & = & e^{-x}(u'''-3u''+3u'-u)
-\end{eqnarray*}
+\begin{align*}
+  y    & = ue^{-x}, \\
+  y'   & = e^{-x}(u'-u), \\
+  y''  & = e^{-x}(u''-2u'+u), \\
+  y''' & = e^{-x}(u'''-3u''+3u'-u)
+\end{align*}
 into \eqref{eq:9.3.10} and canceling $e^{-x}$ yields
 \[
   (u'''-3u''+3u'-u)+4(u''-2u'+u)+6(u'-u)+4u =(1-6x)\cos x-(3+2x)\sin x,
@@ -11005,13 +11019,13 @@ solution of the form
 \end{equation}
 
 Then
-\begin{eqnarray*}
-  u_{p}'   & = & [A_{0}+(2A_{1}+B_{0})x+B_{1}x^{2}]\cos x+[B_{0}+(2B_{1}-A_{0})x-A_{1}x^{2}]\sin x, \\
-  u_{p}''  & = & [2A_{1}+2B_{0}-(A_{0}-4B_{1})x-A_{1}x^{2}]\cos x                                   \\
-           &   & +[2B_{1}-2A_{0}-(B_{0}+4A_{1})x-B_{1}x^{2}]\sin x,                                 \\
-  u_{p}''' & = & -[3A_{0}-6B_{1}+(6A_{1}+B_{0})x+B_{1}x^{2}]\cos x                                  \\
-           &   & -[3B_{0}+6A_{1}+(6B_{1}-A_{0})x-A_{1}x^{2}]\sin x,
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'   & = [A_{0}+(2A_{1}+B_{0})x+B_{1}x^{2}]\cos x+[B_{0}+(2B_{1}-A_{0})x-A_{1}x^{2}]\sin x, \\
+  u_{p}''  & = [2A_{1}+2B_{0}-(A_{0}-4B_{1})x-A_{1}x^{2}]\cos x \\
+           & \quad {}+[2B_{1}-2A_{0}-(B_{0}+4A_{1})x-B_{1}x^{2}]\sin x, \\
+  u_{p}''' & = -[3A_{0}-6B_{1}+(6A_{1}+B_{0})x+B_{1}x^{2}]\cos x \\
+           & \quad {}-[3B_{0}+6A_{1}+(6B_{1}-A_{0})x-A_{1}x^{2}]\sin x,
+\end{align*}
 so
 \[
   \begin{array}{rcl}
@@ -11032,10 +11046,10 @@ corresponding coefficients in \eqref{eq:9.3.11} shows that $u_{p}$ is a solution
 \]
 Solving the first two equations yields $A_{1}=1$, $B_{1}=-1/2$. Substituting these into the last two
 equations yields
-\begin{eqnarray*}
-  -2A_{0}+2B_{0} & = & \phantom{-}1-2A_{1}-6B_{1}=2\phantom{.} \\
-  -2A_{0}-2B_{0} & = & -3+6A_{1}-2B_{1}=4,
-\end{eqnarray*}
+\begin{align*}
+  -2A_{0}+2B_{0} & = \phantom{-}1-2A_{1}-6B_{1}=2\phantom{.} \\
+  -2A_{0}-2B_{0} & = -3+6A_{1}-2B_{1}=4,
+\end{align*}
 
 \begin{figure}[H]
   \centering
@@ -11086,21 +11100,23 @@ The Wronskian of $\{y_{1},y_{2},y_{3}\}$ is
   \end{array}\right|,
 \]
 so
-\begin{eqnarray*}
-  W_{1}&=& \left|
+\begin{align*}
+  W_{1} & = \left|
   \begin{array}{cr}
     e^{x} & e^{-x}  \\
     e^{x} & -e^{-x}
-  \end{array}\right|=-2,\\[10pt] W_{2}&=& \left|
+  \end{array}\right|=-2, \\[10pt]
+  W_{2} & = \left|
   \begin{array}{cr}
     x & e^{-x}  \\
     1 & -e^{-x}
-  \end{array}\right|=-e^{-x}(x+1),\\ W_{3}&=& \left|
+  \end{array}\right|=-e^{-x}(x+1), \\
+  W_{3} & = \left|
   \begin{array}{cc}
     x & e^{x} \\
     1 & e^{x}
   \end{array}\right|=e^{x}(x-1).
-\end{eqnarray*}
+\end{align*}
 Expanding $W$ by cofactors of the last row yields
 \[
   W=0W_{1}-e^{x}W_{2}+e^{-x}W_{3}=0(-2)-e^{x}\left(-e^{-x}(x+1)\right) +e^{-x}e^{x}(x-1)=2x.
@@ -11110,21 +11126,21 @@ Since $F(x)=8x^{2}e^{x}$ and $P_{0}(x)=x$,
   \frac{F}{P_{0}W}=\frac{8x^{2}e^{x}}{x\cdot2x}=4e^{x}.
 \]
 Therefore, from \textup{(9.4.7)}
-\begin{eqnarray*}
-  u'_{1} & = & \phantom{-}4e^{x}W_{1}=\phantom{-}4e^{x}(-2)=-8e^{x}, \\
-  u_{2}' & = & -4e^{x}W_{2}=-4e^{x}\left(-e^{-x}(x+1)\right)=4(x+1), \\
-  u_{3}' & = & \phantom{-}4e^{x}W_{3}=\phantom{-}4e^{x}\left(e^{x}(x-1)\right)=4e^{2x}(x-1).
-\end{eqnarray*}
+\begin{align*}
+  u'_{1} & = \phantom{-}4e^{x}W_{1}=\phantom{-}4e^{x}(-2)=-8e^{x}, \\
+  u_{2}' & = -4e^{x}W_{2}=-4e^{x}\left(-e^{-x}(x+1)\right)=4(x+1), \\
+  u_{3}' & = \phantom{-}4e^{x}W_{3}=\phantom{-}4e^{x}\left(e^{x}(x-1)\right)=4e^{2x}(x-1).
+\end{align*}
 Integrating and taking the constants of integration to be zero yields
 \[
   u_{1}=-8e^{x},\quad u_{2}=2(x+1)^{2},u_{3}=e^{2x}(2x-3).
 \]
 Hence,
-\begin{eqnarray*}
-  y_{p} & = & u_{1}y_{1}+u_{2}y_{2}+u_{3}y_{3}                             \\
-        & = & (-8e^{x})x+e^{x}(2(x+1)^{2})+e^{-x}\left(e^{2x}(2x-3)\right) \\
-        & = & e^{x}(2x^{2}-2x-1).
-\end{eqnarray*}
+\begin{align*}
+  y_{p} & = u_{1}y_{1}+u_{2}y_{2}+u_{3}y_{3} \\
+        & = (-8e^{x})x+e^{x}(2(x+1)^{2})+e^{-x}\left(e^{2x}(2x-3)\right) \\
+        & = e^{x}(2x^{2}-2x-1).
+\end{align*}
 Since $-e^{x}$ is a solution of the complementary equation, we redefine
 \[
   y_{p}=2xe^{x}(x-1).
@@ -11162,55 +11178,58 @@ The Wronskian of $\{y_{1},y_{2},y_{3},y_{4}\}$ is
   \end{array}\right|,
 \]
 so
-\begin{eqnarray*}
-  W_{1}&=& \left|
+\begin{align*}
+  W_{1} & = \left|
   \begin{array}{ccr}
     x^{2} & 1/x      & 1/x^{2}  \\[5pt]
     2x    & -1/x^{2} & -2/x^{3} \\[5pt]
     2     & 2/x^{3}  & 6/x^{4}
-  \end{array}\right|=-\frac{12}{x^{4}},\\[10pt] W_{2}&=& \left|
+  \end{array}\right|=-\frac{12}{x^{4}}, \\[10pt]
+  W_{2} & = \left|
   \begin{array}{ccr}
     x & 1/x      & 1/x^{2}  \\[5pt]
     1 & -1/x^{2} & -2/x^{3} \\[5pt]
     0 & 2/x^{3}  & 6/x^{4}
-  \end{array}\right|=-\frac{6}{x^{5}},\\[10pt] W_{3}&=& \left|
+  \end{array}\right|=-\frac{6}{x^{5}}, \\[10pt]
+  W_{3} & = \left|
   \begin{array}{ccc}
     x & x^{2} & 1/x^{2}  \\[5pt]
     1 & 2x    & -2/x^{3} \\[5pt]
     0 & 2     & 6/x^{4}
-  \end{array}\right|=\frac{12}{x^{2}},\\ W_{4}&=& \left|
+  \end{array}\right|=\frac{12}{x^{2}}, \\
+  W_{4} & = \left|
   \begin{array}{ccc}
     x & x^{2} & 1/x      \\[5pt]
     1 & 2x    & -1/x^{2} \\[5pt]
     0 & 2     & 2/x^{3}
   \end{array}\right|=\frac{6}{x}.
-\end{eqnarray*}
+\end{align*}
 Expanding $W$ by cofactors of the last row yields
-\begin{eqnarray*}
-  W & = & -0W_{1}+0W_{2}-\left(-\frac{6}{x^{4}}\right)W_{3}+\left(-\frac{24}{x^{5}}\right)W_{4} \\
-    & = & \frac{6}{x^{4}}\frac{12}{x^{2}}-\frac{24}{x^{5}}\frac{6}{x}=-\frac{72}{x^{6}}.
-\end{eqnarray*}
+\begin{align*}
+  W & = -0W_{1}+0W_{2}-\left(-\frac{6}{x^{4}}\right)W_{3}+\left(-\frac{24}{x^{5}}\right)W_{4} \\
+    & = \frac{6}{x^{4}}\frac{12}{x^{2}}-\frac{24}{x^{5}}\frac{6}{x}=-\frac{72}{x^{6}}.
+\end{align*}
 Since $F(x)=12x^{2}$ and $P_{0}(x)=x^{4}$,
 \[
   \frac{F}{P_{0}W}=\frac{12x^{2}}{x^{4}}\left(-\frac{x^{6}}{72}\right)=-\frac{x^{4}}{6}.
 \]
 Therefore, from \textup{(9.4.9)},
-\begin{eqnarray*}
-  u'_{1} & = & -\left(-\frac{x^{4}}{6}\right)W_{1}=\frac{x^{4}}{6}\left(-\frac{12}{x^{4}}\right)=-2,       \\[5pt]
-  u_{2}' & = & \phantom{-}-\frac{x^{4}}{6}W_{2}=-\frac{x^{4}}{6}\left(-\frac{6}{x^{5}}\right)=\frac{1}{x}, \\[5pt]
-  u_{3}' & = & -\left(-\frac{x^{4}}{6}\right)W_{3}=\frac{x^{4}}{6}\frac{12}{x^{2}}=2x^{2},                 \\
-  u_{4}' & = & \phantom{-}-\frac{x^{4}}{6}W_{4}=-\frac{x^{4}}{6}\frac{6}{x}=-x^{3}.
-\end{eqnarray*}
+\begin{align*}
+  u'_{1} & = -\left(-\frac{x^{4}}{6}\right)W_{1}=\frac{x^{4}}{6}\left(-\frac{12}{x^{4}}\right)=-2, \\[5pt]
+  u_{2}' & = \phantom{-}-\frac{x^{4}}{6}W_{2}=-\frac{x^{4}}{6}\left(-\frac{6}{x^{5}}\right)=\frac{1}{x}, \\[5pt]
+  u_{3}' & = -\left(-\frac{x^{4}}{6}\right)W_{3}=\frac{x^{4}}{6}\frac{12}{x^{2}}=2x^{2}, \\
+  u_{4}' & = \phantom{-}-\frac{x^{4}}{6}W_{4}=-\frac{x^{4}}{6}\frac{6}{x}=-x^{3}.
+\end{align*}
 Integrating these and taking the constants of integration to be zero yields
 \[
   u_{1}=-2x,\quad u_{2}=\ln|x|,\quad u_{3}=\frac{2x^{3}}{3}, u_{4}=-\frac{x^{4}}{4}.
 \]
 Hence,
-\begin{eqnarray*}
-  y_{p} & = & u_{1}y_{1}+u_{2}y_{2}+u_{3}y_{3}+u_{4}y_{4}                                                   \\
-        & = & (-2x)x+(\ln|x|)x^{2}+\frac{2x^{3}}{3}\frac{1}{x}+\left(-\frac{x^{4}}{4}\right)\frac{1}{x^{2}} \\
-        & = & x^{2}\ln|x|-\frac{19x^{2}}{12}.
-\end{eqnarray*}
+\begin{align*}
+  y_{p} & = u_{1}y_{1}+u_{2}y_{2}+u_{3}y_{3}+u_{4}y_{4} \\
+        & = (-2x)x+(\ln|x|)x^{2}+\frac{2x^{3}}{3}\frac{1}{x}+\left(-\frac{x^{4}}{4}\right)\frac{1}{x^{2}} \\
+        & = x^{2}\ln|x|-\frac{19x^{2}}{12}.
+\end{align*}
 Since $-19x^{2}/12$ is a solution of the complementary equation, we redefine
 \[
   y_{p}=x^{2}\ln|x|.
@@ -11246,10 +11265,10 @@ is the general solution of \eqref{eq:9.4.10} on $(-\infty,0)$ and $(0,\infty)$.
 \begin{examplesolution}
 \solution As in Section~4.2, let \term{rate in} and \term{rate out} denote
 the rates (lb/min) at which salt enters and leaves a tank; thus,
-\begin{eqnarray*}
-  Q_{1}' & = & (\mbox{rate in})_{1}-(\mbox{rate out})_{1}, \\[2\jot]
-  Q_{2}' & = & (\mbox{rate in})_{2}-(\mbox{rate out})_{2}.
-\end{eqnarray*}
+\begin{align*}
+  Q_{1}' & = (\mbox{rate in})_{1}-(\mbox{rate out})_{1}, \\[2\jot]
+  Q_{2}' & = (\mbox{rate in})_{2}-(\mbox{rate out})_{2}.
+\end{align*}
 Note that the volumes of the solutions in $T_{1}$ and $T_{2}$ remain constant at 100~gallons and
 300~gallons, respectively.
 
@@ -11299,10 +11318,10 @@ Eqns.~\eqref{eq:10.1.4} and \eqref{eq:10.1.5} imply that
 
 We say that \eqref{eq:10.1.3} and \eqref{eq:10.1.6} form a \term{system of two first
 order equations in two unknowns}, and write them together as
-\begin{eqnarray*}
-  Q_{1}' & = & \dst{5-\frac{2}{25}Q_{1}+\frac{1}{100}Q_{2}} \\
-  Q_{2}' & = & \dst{8+\frac{1}{50}Q_{1}-\frac{1}{50}Q_{2}}.\quad\bbox
-\end{eqnarray*}
+\begin{align*}
+  Q_{1}' & = \dst{5-\frac{2}{25}Q_{1}+\frac{1}{100}Q_{2}} \\
+  Q_{2}' & = \dst{8+\frac{1}{50}Q_{1}-\frac{1}{50}Q_{2}}.\quad\bbox
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{1}
@@ -11384,10 +11403,10 @@ From \eqref{eq:10.1.7},
   m_{1}g-k_{1}\Delta\ell_{1}+k_{2}\Delta\ell_{2}=-m_{2}g+k_{2}\Delta\ell_{2}=0.
 \]
 Therefore we can rewrite \eqref{eq:10.1.11} and \eqref{eq:10.1.12} as
-\begin{eqnarray*}
-  m_{1}y_{1}'' & = & -(c_{1}+c_{2})y_{1}'+c_{2}y_{2}'-(k_{1}+k_{2})y_{1}+k_{2}y_{2}+F_{1} \\
-  m_{2}y_{2}'' & = & c_{2}y_{1}'-c_{2}y_{2}'+k_{2}y_{1}-k_{2}y_{2}+F_{2}.\quad\bbox
-\end{eqnarray*}
+\begin{align*}
+  m_{1}y_{1}'' & = -(c_{1}+c_{2})y_{1}'+c_{2}y_{2}'-(k_{1}+k_{2})y_{1}+k_{2}y_{2}+F_{1} \\
+  m_{2}y_{2}'' & = c_{2}y_{1}'-c_{2}y_{2}'+k_{2}y_{1}-k_{2}y_{2}+F_{2}.\quad\bbox
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{2}
@@ -11519,12 +11538,12 @@ Then $y^{(4)}=y_{4}'$, so \eqref{eq:10.1.18} can be written as
   y_{4}'+4y_{4}+6y_{3}+4y_{2}+y_{1}=0.
 \]
 Therefore $\{y_{1},y_{2},y_{3},y_{4}\}$ satisfies the system
-\begin{eqnarray*}
-  y_{1}' & = & y_{2} \\
-  y_{2}' & = & y_{3} \\
-  y_{3}' & = & y_{4} \\
-  y_{4}' & = & -4y_{4}-6y_{3}-4y_{2}-y_{1}.\bbox
-\end{eqnarray*}
+\begin{align*}
+  y_{1}' & = y_{2} \\
+  y_{2}' & = y_{3} \\
+  y_{3}' & = y_{4} \\
+  y_{4}' & = -4y_{4}-6y_{3}-4y_{2}-y_{1}.\bbox
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{6}
@@ -11602,12 +11621,12 @@ Since the coefficient matrix and the forcing function are both continuous on $(-
 Theorem~10.2.1 implies that this problem has a unique solution on $(-\infty,\infty)$.
 
 \solutionpart{b} If ${\bf y}$ is given by \eqref{eq:10.2.4}, then
-\begin{eqnarray*}
-  A{\bf y}+{\bf f} & = & \frac{1}{5}\twobytwo1221\twocol87e^{4t}+c_{1}\twobytwo1221\twocol11e^{3t}                     \\[2\jot]
-                   &   & +c_{2}\twobytwo1221\twocol1{-1}e^{-t}+\twocol21e^{4t}                                         \\[2\jot]
-                   & = & \frac{1}{5}\twocol{22}{23}e^{4t}+c_{1}\twocol33e^{3t}+c_{2}\twocol{-1}1e^{-t}+\twocol21e^{4t} \\[2\jot]
-                   & = & \frac{1}{5}\twocol{32}{28}e^{4t}+3c_{1}\twocol11e^{3t}-c_{2}\twocol1{-1}e^{-t}={\bf y}'.
-\end{eqnarray*}
+\begin{align*}
+  A{\bf y}+{\bf f} & = \frac{1}{5}\twobytwo1221\twocol87e^{4t}+c_{1}\twobytwo1221\twocol11e^{3t} \\[2\jot]
+                   & \quad {}+c_{2}\twobytwo1221\twocol1{-1}e^{-t}+\twocol21e^{4t} \\[2\jot]
+                   & = \frac{1}{5}\twocol{22}{23}e^{4t}+c_{1}\twocol33e^{3t}+c_{2}\twocol{-1}1e^{-t}+\twocol21e^{4t} \\[2\jot]
+                   & = \frac{1}{5}\twocol{32}{28}e^{4t}+3c_{1}\twocol11e^{3t}-c_{2}\twocol1{-1}e^{-t}={\bf y}'.
+\end{align*}
 
 \solutionpart{c} We must choose $c_{1}$ and $c_{2}$ in \eqref{eq:10.2.4} so that
 \[
@@ -11696,13 +11715,13 @@ We must show that $c_{1}=c_{2}=c_{3}=0$. Rewriting this equation in matrix form 
   \end{array}\right],\quad a<t<b.
 \]
 Expanding the determinant of this system in cofactors of the entries of the first row yields
-\begin{eqnarray*}
+\begin{align*}
   \left|
   \begin{array}{ccc}
     e^{t}  & 0      & e^{2t} \\
     0      & e^{3t} & e^{3t} \\
     e^{-t} & 1      & 0
-  \end{array}\right|&=&e^{t} \left|
+  \end{array}\right| & = e^{t} \left|
   \begin{array}{cc}
     e^{3t} & e^{3t} \\
     1      & 0
@@ -11714,8 +11733,9 @@ Expanding the determinant of this system in cofactors of the entries of the firs
   \begin{array}{cc}
     0      & e^{3t} \\
     e^{-t} & 1
-  \end{array}\right|\\ &=&e^{t}(-e^{3t})+e^{2t}(-e^{2t})=-2e^{4t}.
-\end{eqnarray*}
+  \end{array}\right| \\
+  & = e^{t}(-e^{3t})+e^{2t}(-e^{2t})=-2e^{4t}.
+\end{align*}
 Since this determinant is never zero, $c_{1}=c_{2}=c_{3}=0$. \bbox
 \end{examplesolution}
 
@@ -11758,9 +11778,9 @@ Since this determinant is never zero, $c_{1}=c_{2}=c_{3}=0$. \bbox
 \solutionpart{a} From \textup{(10.3.5)}
 \begin{equation}
   \label{eq:10.3.9}W(t)=\left|
-  \begin{array}{cc}
-    -e^{2t} & -e^{-t}       \\
-    2e^{2t} & \hfill e^{-t}
+  \begin{array}{cr}
+    -e^{2t} & -e^{-t} \\
+    2e^{2t} & e^{-t}
   \end{array}\right|= e^{2t}e^{-t}\bigl((-1)(1)-(-1)(2)\bigr)=e^{t}.
 \end{equation}
 
@@ -11782,18 +11802,18 @@ which is consistent with \eqref{eq:10.3.9}.
 $\{{\bf y}_{1},{\bf y}_{2}\}$ is a fundamental set of solutions of \eqref{eq:10.3.7} and
 \[
   Y=\left[
-  \begin{array}{cc}
-    -e^{2t} & -e^{-t}       \\
-    2e^{2t} & \hfill e^{-t}
+  \begin{array}{cr}
+    -e^{2t} & -e^{-t} \\
+    2e^{2t} & e^{-t}
   \end{array}\right]
 \]
 is a fundamental matrix for \eqref{eq:10.3.7}. Therefore the general solution of \eqref{eq:10.3.7}
 is
 \begin{equation}
   \label{eq:10.3.10}{\bf y}=c_{1}{\bf y}_{1}+c_{2}{\bf y}_{2}= c_{1}\twocol{-e^{2t}}{2e^{2t}}+c_{2}\twocol{-e^{-t}}{e^{-t}}=\left[
-  \begin{array}{cc}
-    -e^{2t} & -e^{-t}       \\
-    2e^{2t} & \hfill e^{-t}
+  \begin{array}{cr}
+    -e^{2t} & -e^{-t} \\
+    2e^{2t} & e^{-t}
   \end{array}\right] \left[
   \begin{array}{c}
     c_{1} \\
@@ -11819,10 +11839,10 @@ is
   \end{array}\right].
 \]
 Thus,
-\begin{eqnarray*}
-  -c_{1}-c_{2} & = & \phantom{-}4 \\
-  2c_{1}+c_{2} & = & -5.
-\end{eqnarray*}
+\begin{align*}
+  -c_{1}-c_{2} & = \phantom{-}4 \\
+  2c_{1}+c_{2} & = -5.
+\end{align*}
 The solution of this system is $c_{1}=-1$, $c_{2}=-3$. Substituting these values into
 \eqref{eq:10.3.10} yields
 \[
@@ -11873,13 +11893,15 @@ as the solution of \eqref{eq:10.3.8}.
 \setcounter{equation}{9}
 \begin{examplesolution}
 \solutionpart{a} The characteristic polynomial of the coefficient matrix $A$ in \eqref{eq:10.4.8} is
-\begin{eqnarray*}
+\begin{align*}
   \left|
   \begin{array}{cc}
     2-\lambda & 4         \\
     4         & 2-\lambda
-  \end{array}\right| &=&(\lambda-2)^{2}-16\\ &=&(\lambda-2-4)(\lambda-2+4)\\ &=&(\lambda-6)(\lambda+2).
-\end{eqnarray*}
+  \end{array}\right| & = (\lambda-2)^{2}-16 \\
+  & = (\lambda-2-4)(\lambda-2+4) \\
+  & = (\lambda-6)(\lambda+2).
+\end{align*}
 Hence, $\lambda_{1}=6$ and $\lambda_{2}=-2$ are eigenvalues of $A$. To obtain the eigenvectors, we
 must solve the system
 \begin{equation}
@@ -11995,10 +12017,10 @@ $c_{2}$ in \eqref{eq:10.4.11} so that
   \end{array}\right].
 \]
 This is equivalent to the system
-\begin{eqnarray*}
-  c_{1}-c_{2} & = & \phantom{-}5 \\
-  c_{1}+c_{2} & = & -1,
-\end{eqnarray*}
+\begin{align*}
+  c_{1}-c_{2} & = \phantom{-}5 \\
+  c_{1}+c_{2} & = -1,
+\end{align*}
 so $c_{1}=2$, $c_{2}=-3$. Therefore the solution of \eqref{eq:10.4.9} is
 \[
   {\bf y}=2\left[
@@ -12226,8 +12248,8 @@ $c_{2}$, $c_{3}$ in \eqref{eq:10.4.15} so that
 \]
 Solving this system yields $c_{1}=3$, $c_{2}=-2$, $c_{3}=1$. Hence, the solution of
 \eqref{eq:10.4.13} is
-\begin{eqnarray*}
-  {\bf y}&=&\left[
+\begin{align*}
+  {\bf y} & = \left[
   \begin{array}{ccc}
     e^{2t} & e^{3t}  & e^{-t}   \\
     0      & -e^{3t} & -3e^{-t} \\
@@ -12238,7 +12260,8 @@ Solving this system yields $c_{1}=3$, $c_{2}=-2$, $c_{3}=1$. Hence, the solution
     3  \\
     -2 \\
     1
-  \end{array}\right]\\ &=&3\left[
+  \end{array}\right] \\
+          & = 3\left[
   \begin{array}{r}
     1 \\
     0 \\
@@ -12255,7 +12278,7 @@ Solving this system yields $c_{1}=3$, $c_{2}=-2$, $c_{3}=1$. Hence, the solution
     7
   \end{array}
   \right]e^{-t}.
-\end{eqnarray*}
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{2}
@@ -12398,10 +12421,10 @@ solution of \eqref{eq:10.4.16} is
 \end{example}
 \begin{examplesolution}
 \solution The characteristic polynomial of $A$ is
-\begin{eqnarray*}
-  \twochar{11}{-25}4{-9} & = & (\lambda-11)(\lambda+9)+100 \\
-                         & = & \lambda^{2}-2\lambda+1=(\lambda-1)^{2}.
-\end{eqnarray*}
+\begin{align*}
+  \twochar{11}{-25}4{-9} & = (\lambda-11)(\lambda+9)+100 \\
+                         & = \lambda^{2}-2\lambda+1=(\lambda-1)^{2}.
+\end{align*}
 Hence, $\lambda=1$ is the only eigenvalue of $A$. The augmented matrix of the system
 $(A-I){\bf x}={\bf0}$ is
 \[
@@ -12726,10 +12749,10 @@ Therefore
 is a solution of \eqref{eq:10.5.11}. Since ${\bf y}_{1}$, ${\bf y}_{2}$, and ${\bf y}_{3}$ are
 linearly independent by Theorem~10.5.2, they form a fundamental set of solutions of
 \eqref{eq:10.5.11}. Therefore the general solution of \eqref{eq:10.5.11} is
-\begin{eqnarray*}
-  {\bf y} & = & \dst{c_{1}\threecol101e^{2t}+c_{2}\left(\threecol{-1}10{\frac{e^{2t}}{2}}+\threecol101te^{2t}\right)} \\[2\jot]
-          &   & +c_{3}\dst{\left(\threecol100{\frac{e^{2t}}{2}}+\threecol{-1}10{\frac{te^{2t}}{2}}+\threecol101{\frac{t^{2}e^{2t}}{2}}\right)}.
-\end{eqnarray*}
+\begin{align*}
+  {\bf y} & = \dst{c_{1}\threecol101e^{2t}+c_{2}\left(\threecol{-1}10{\frac{e^{2t}}{2}}+\threecol101te^{2t}\right)} \\[2\jot]
+          & \quad {}+c_{3}\dst{\left(\threecol100{\frac{e^{2t}}{2}}+\threecol{-1}10{\frac{te^{2t}}{2}}+\threecol101{\frac{t^{2}e^{2t}}{2}}\right)}.
+\end{align*}
 \end{examplesolution}
 
 \setcounter{example}{4}
@@ -13411,10 +13434,10 @@ which can also be written as
 where ${\bf c}$ is an arbitrary constant vector.
 
 Writing \eqref{eq:10.7.5} in terms of coordinates yields
-\begin{eqnarray*}
-  y_{1} & = & \frac{8}{5}e^{4t}+c_{1}e^{3t}+c_{2}e^{-t} \\[2\jot]
-  y_{2} & = & \frac{7}{5}e^{4t}+c_{1}e^{3t}-c_{2}e^{-t},
-\end{eqnarray*}
+\begin{align*}
+  y_{1} & = \frac{8}{5}e^{4t}+c_{1}e^{3t}+c_{2}e^{-t} \\[2\jot]
+  y_{2} & = \frac{7}{5}e^{4t}+c_{1}e^{3t}-c_{2}e^{-t},
+\end{align*}
 so our result is consistent with Example~\ref{example:10.2.1}. \bbox
 \end{examplesolution}
 
@@ -13945,7 +13968,7 @@ is a particular solution of \eqref{eq:10.7.10}.
   way is $\lambda_{n}=n^{2}\pi^{2}/L^{2}$, and each such eigenvalue has the linearly independent
   associated eigenfunctions
   \[
-    \cos\frac{n\pi x}{L}\mbox{\quad and \quad}\sin\frac{n\pi x}{L}. \eqno{\bbox}
+    \cos\frac{n\pi x}{L}\mbox{\quad and \quad}\sin\frac{n\pi x}{L}. \tag*{\bbox}
   \]
 \end{example}
 
@@ -14064,15 +14087,15 @@ We compute the Fourier coefficients as follows:
   a_{0}=\frac{1}{4}\int_{-2}^{2}f(x)\,dx=\frac{1}{4}\left[\int_{-2}^{0}(-x)\,dx +\int_{0}^{2}\frac{1}{2}\,dx\right] =\frac{3}{4}.
 \]
 If $n\ge1$, then
-\begin{eqnarray*}
-  a_{n} & = & \frac{1}{2}\int_{-2}^{2}f(x)\cos\frac{n\pi x}{2}\,dx=\frac{1}{2}\left[\int_{-2}^{0}(-x)\cos\frac{n\pi x}{2}\,dx+\int_{0}^{2}\frac{1}{2}\cos\frac{n\pi x}{2}\,dx\right] \\
-        & = & \frac{2}{n^{2}\pi^{2}}(\cos n\pi-1),
-\end{eqnarray*}
+\begin{align*}
+  a_{n} & = \frac{1}{2}\int_{-2}^{2}f(x)\cos\frac{n\pi x}{2}\,dx=\frac{1}{2}\left[\int_{-2}^{0}(-x)\cos\frac{n\pi x}{2}\,dx+\int_{0}^{2}\frac{1}{2}\cos\frac{n\pi x}{2}\,dx\right] \\
+        & = \frac{2}{n^{2}\pi^{2}}(\cos n\pi-1),
+\end{align*}
 and
-\begin{eqnarray*}
-  b_{n} & = & \frac{1}{2}\int_{-2}^{2}f(x)\sin\frac{n\pi x}{2}\,dx=\frac{1}{2}\left[\int_{-2}^{0}(-x)\sin\frac{n\pi x}{2}\,dx+\int_{0}^{2}\frac{1}{2}\sin\frac{n\pi x}{2}\,dx\right] \\
-        & = & \frac{1}{2n\pi}(1+3\cos n\pi).
-\end{eqnarray*}
+\begin{align*}
+  b_{n} & = \frac{1}{2}\int_{-2}^{2}f(x)\sin\frac{n\pi x}{2}\,dx=\frac{1}{2}\left[\int_{-2}^{0}(-x)\sin\frac{n\pi x}{2}\,dx+\int_{0}^{2}\frac{1}{2}\sin\frac{n\pi x}{2}\,dx\right] \\
+        & = \frac{1}{2n\pi}(1+3\cos n\pi).
+\end{align*}
 Therefore
 \[
   F(x)=\frac{3}{4}+\frac{2}{\pi^{2}}\sum_{n=1}^{\infty}\frac{\cos n\pi-1}{n^{2}}\cos\frac{n\pi x}{2}+\frac{1}{2\pi}\sum_{n=1}^{\infty}\frac{1+3\cos n\pi}{n}\sin\frac{n\pi x}{2}.
@@ -14126,16 +14149,16 @@ $u(x)=x^{2}$ and $v(x)=x$; thus, from \eqref{eq:11.2.9},
   a_{0}=\frac{1}{2}\int_{0}^{2}x^{2}\,dx=\frac{x^{3}}{6}\lims02=\frac{4}{3}.
 \]
 From \eqref{eq:11.2.10},
-\begin{eqnarray*}
-  a_{n} & = & \int_{0}^{2}x^{2}\cos\frac{n\pi x}{2}\,dx=\frac{2}{n\pi}\left[x^{2}\sin\frac{n\pi x}{2}\lims02-2\int_{0}^{2}x\sin\frac{n\pi x}{2}\,dx\right] \\
-        & = & \frac{8}{n^{2}\pi^{2}}\left[x\cos\frac{n\pi x}{2}\lims02-\int_{0}^{2}\cos\frac{n\pi x}{2}\,dx\right]                                         \\
-        & = & \frac{8}{n^{2}\pi^{2}}\left[2\cos n\pi-\frac{2}{n\pi}\sin\frac{n\pi x}{2}\lims02\right]=(-1)^{n}\frac{16}{n^{2}\pi^{2}}.
-\end{eqnarray*}
+\begin{align*}
+  a_{n} & = \int_{0}^{2}x^{2}\cos\frac{n\pi x}{2}\,dx=\frac{2}{n\pi}\left[x^{2}\sin\frac{n\pi x}{2}\lims02-2\int_{0}^{2}x\sin\frac{n\pi x}{2}\,dx\right] \\
+        & = \frac{8}{n^{2}\pi^{2}}\left[x\cos\frac{n\pi x}{2}\lims02-\int_{0}^{2}\cos\frac{n\pi x}{2}\,dx\right] \\
+        & = \frac{8}{n^{2}\pi^{2}}\left[2\cos n\pi-\frac{2}{n\pi}\sin\frac{n\pi x}{2}\lims02\right]=(-1)^{n}\frac{16}{n^{2}\pi^{2}}.
+\end{align*}
 From \eqref{eq:11.2.11},
-\begin{eqnarray*}
-  b_{n} & = & -\int_{0}^{2}x\sin\frac{n\pi x}{2}\,dx=\frac{2}{n\pi}\left[x\cos\frac{n\pi x}{2}\lims02-\int_{0}^{2}\cos\frac{n\pi x}{2}\,dx\right] \\
-        & = & \frac{2}{n\pi}\left[2\cos n\pi-\frac{2}{n\pi}\sin\frac{n\pi x}{2}\lims02\right]=(-1)^{n}\frac{4}{n\pi}.
-\end{eqnarray*}
+\begin{align*}
+  b_{n} & = -\int_{0}^{2}x\sin\frac{n\pi x}{2}\,dx=\frac{2}{n\pi}\left[x\cos\frac{n\pi x}{2}\lims02-\int_{0}^{2}\cos\frac{n\pi x}{2}\,dx\right] \\
+        & = \frac{2}{n\pi}\left[2\cos n\pi-\frac{2}{n\pi}\sin\frac{n\pi x}{2}\lims02\right]=(-1)^{n}\frac{4}{n\pi}.
+\end{align*}
 Therefore
 \[
   F(x)=\frac{4}{3}+\frac{16}{\pi^{2}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n^{2}}\cos\frac{n\pi x}{2}+\frac{4}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n}\sin\frac{n\pi x}{2}.
@@ -14175,10 +14198,10 @@ approximates $f(x)$ for $m=5$ (dotted curve), $m=10$ (dashed curve), and $m=15$ 
   F(x)=\sum_{n=1}^{\infty}b_{n}\sin nx
 \]
 where
-\begin{eqnarray*}
-  b_{n} & = & \frac{2}{\pi}\int_{0}^{\pi}x\sin nx\,dx=-\frac{2}{n\pi}\left[x\cos nx\lims0\pi-\int_{0}^{\pi}\cos nx\,dx\right] \\
-        & = & -\frac{2}{n}\cos n\pi+\frac{2}{n^{2}\pi}\sin nx\lims0\pi=(-1)^{n+1}\frac{2}{n}.
-\end{eqnarray*}
+\begin{align*}
+  b_{n} & = \frac{2}{\pi}\int_{0}^{\pi}x\sin nx\,dx=-\frac{2}{n\pi}\left[x\cos nx\lims0\pi-\int_{0}^{\pi}\cos nx\,dx\right] \\
+        & = -\frac{2}{n}\cos n\pi+\frac{2}{n^{2}\pi}\sin nx\lims0\pi=(-1)^{n+1}\frac{2}{n}.
+\end{align*}
 Therefore
 \[
   F(x)=-2\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n}\sin nx.
@@ -14221,10 +14244,10 @@ Since $f(x)=x$ if $x\ge0$,
   a_{0}=\frac{1}{\pi}\int_{0}^{\pi}x\,dx=\frac{x^{2}}{2\pi}\lims0\pi=\frac{\pi}{2}
 \]
 and, if $n\ge1$,
-\begin{eqnarray*}
-  a_{n} & = & \frac{2}{\pi}\int_{0}^{\pi}x\cos nx\,dx=\frac{2}{n\pi}\left[x\sin nx\lims0\pi-\int_{0}^{\pi}\sin nx\,dx\right] \\
-        & = & \frac{2}{n^{2}\pi}\cos nx\lims0\pi=\frac{2}{n^{2}\pi}(\cos n\pi-1)=\frac{2}{n^{2}\pi}[(-1)^{n}-1].
-\end{eqnarray*}
+\begin{align*}
+  a_{n} & = \frac{2}{\pi}\int_{0}^{\pi}x\cos nx\,dx=\frac{2}{n\pi}\left[x\sin nx\lims0\pi-\int_{0}^{\pi}\sin nx\,dx\right] \\
+        & = \frac{2}{n^{2}\pi}\cos nx\lims0\pi=\frac{2}{n^{2}\pi}(\cos n\pi-1)=\frac{2}{n^{2}\pi}[(-1)^{n}-1].
+\end{align*}
 Therefore
 \begin{equation}
   \label{eq:11.2.12}F(x)=\frac{\pi}{2}+\frac{2}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^{n}-1}{n^{2}}\cos nx.
@@ -14262,12 +14285,12 @@ $F(x)=|x|$ for all $x$ in $[-\pi,\pi]$.
   F(x)=\sum_{n=1}^{\infty}b_{n}\sin\frac{n\pi x}{L},
 \]
 where
-\begin{eqnarray*}
-  b_{n} & = & \frac{2}{L}\int_{0}^{L}x(x^{2}-L^{2})\sin\frac{n\pi x}{L}\,dx                                                            \\
-        & = & -\frac{2}{n\pi}\left[x(x^{2}-L^{2})\cos\frac{n\pi x}{L}\lims0L-\int_{0}^{L}(3x^{2}-L^{2})\cos\frac{n\pi x}{L}\,dx\right] \\
-        & = & \frac{2L}{n^{2}\pi^{2}}\left[(3x^{2}-L^{2})\sin\frac{n\pi x}{L}\lims0L-6\int_{0}^{L}x\sin\frac{n\pi x}{L}\,dx\right]     \\
-        & = & \frac{12L^{2}}{n^{3}\pi^{3}}\left[x\cos\frac{n\pi x}{L}\lims0L-\int_{0}^{L}\cos\frac{n\pi x}{L}\,dx\right]=(-1)^{n}\frac{12L^{3}}{n^{3}\pi^{3}}.
-\end{eqnarray*}
+\begin{align*}
+  b_{n} & = \frac{2}{L}\int_{0}^{L}x(x^{2}-L^{2})\sin\frac{n\pi x}{L}\,dx \\
+        & = -\frac{2}{n\pi}\left[x(x^{2}-L^{2})\cos\frac{n\pi x}{L}\lims0L-\int_{0}^{L}(3x^{2}-L^{2})\cos\frac{n\pi x}{L}\,dx\right] \\
+        & = \frac{2L}{n^{2}\pi^{2}}\left[(3x^{2}-L^{2})\sin\frac{n\pi x}{L}\lims0L-6\int_{0}^{L}x\sin\frac{n\pi x}{L}\,dx\right] \\
+        & = \frac{12L^{2}}{n^{3}\pi^{3}}\left[x\cos\frac{n\pi x}{L}\lims0L-\int_{0}^{L}\cos\frac{n\pi x}{L}\,dx\right]=(-1)^{n}\frac{12L^{3}}{n^{3}\pi^{3}}.
+\end{align*}
 Therefore
 \[
   F(x)=\frac{12L^{3}}{\pi^{3}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n^{3}}\sin\frac{n\pi x}{L}.
@@ -14348,13 +14371,15 @@ Theorem~11.2.4 implies that $F(x)=x(x^{2}-L^{2})$ for all $x$ in $[-L,L]$.
   a_{0}=\frac{1}{L}\int_{0}^{L}x\,dx=\frac{1}{L}\frac{x^{2}}{2}\lims0L=\frac{L}{2}
 \]
 and, if $n\ge1$
-\begin{eqnarray*}
-  a_{n}&=&\frac{2}{L}\int_{0}^{L}x\cos\frac{n\pi x}{L}\,dx =\frac{2}{n\pi}\left[x\sin\frac{n\pi x}{L}\lims0L- \int_{0}^{L} \sin\frac{n\pi x}{L}\,dx\right]\\ &=&-\frac{2}{n\pi}\int_{0}^{L} \sin\frac{n\pi x}{L}\,dx =\frac{2L}{n^{2}\pi^{2}}\cos\frac{n\pi x}{L}\lims0L =\frac{2L}{n^{2}\pi^{2}}[(-1)^{n}-1]\\ &=& \left\{
+\begin{align*}
+  a_{n} & = \frac{2}{L}\int_{0}^{L}x\cos\frac{n\pi x}{L}\,dx =\frac{2}{n\pi}\left[x\sin\frac{n\pi x}{L}\lims0L- \int_{0}^{L} \sin\frac{n\pi x}{L}\,dx\right] \\
+        & = -\frac{2}{n\pi}\int_{0}^{L} \sin\frac{n\pi x}{L}\,dx =\frac{2L}{n^{2}\pi^{2}}\cos\frac{n\pi x}{L}\lims0L =\frac{2L}{n^{2}\pi^{2}}[(-1)^{n}-1] \\
+        & = \left\{
   \begin{array}{cl}
     \dst-\frac{4L}{(2m-1)^{2}\pi^{2}} & \mbox{if $n=2m-1$}, \\
     0                                 & \mbox{if $n=2m$}.
   \end{array}\right.
-\end{eqnarray*}
+\end{align*}
 Therefore
 \[
   C(x)=\dst\frac{L}{2}-\frac{4L}{\pi^{2}}\sum_{n=1}^{\infty}\frac{1}{(2n-1)^{2}}\cos\frac{(2n-1)\pi x}{L}.
@@ -14371,10 +14396,10 @@ Theorem~11.3.1 implies that
 \end{example}
 \begin{examplesolution}
 \solution The coefficients are
-\begin{eqnarray*}
-  b_{n} & = & \frac{2}{L}\int_{0}^{L}x\sin\frac{n\pi x}{L}\,dx=-\frac{2}{n\pi}\left[x\cos\frac{n\pi x}{L}\lims0L-\int_{0}^{L}\cos\frac{n\pi x}{L}\,dx\right] \\
-        & = & (-1)^{n+1}\frac{2L}{n\pi}+\frac{2L}{n^{2}\pi^{2}}\sin\frac{n\pi x}{L}\lims0L=(-1)^{n+1}\frac{2L}{n\pi}.
-\end{eqnarray*}
+\begin{align*}
+  b_{n} & = \frac{2}{L}\int_{0}^{L}x\sin\frac{n\pi x}{L}\,dx=-\frac{2}{n\pi}\left[x\cos\frac{n\pi x}{L}\lims0L-\int_{0}^{L}\cos\frac{n\pi x}{L}\,dx\right] \\
+        & = (-1)^{n+1}\frac{2L}{n\pi}+\frac{2L}{n^{2}\pi^{2}}\sin\frac{n\pi x}{L}\lims0L=(-1)^{n+1}\frac{2L}{n\pi}.
+\end{align*}
 Therefore
 \[
   S(x)=\dst-\frac{2L}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n}\sin\frac{n\pi x}{L}.
@@ -14395,11 +14420,11 @@ Theorem~11.3.2 implies that
 \end{example}
 \begin{examplesolution}
 \solution The coefficients are
-\begin{eqnarray*}
-  c_{n} & = & \frac{2}{L}\int_{0}^{L}(x-L)\cos\frac{(2n-1)\pi x}{2L}\,dx                                                        \\
-        & = & \frac{4}{(2n-1)\pi}\left[(x-L)\sin\frac{(2n-1)\pi x}{2L}\lims0L-\int_{0}^{L}\sin\frac{(2n-1)\pi x}{2L}\,dx\right] \\
-        & = & \frac{8L}{(2n-1)^{2}\pi^{2}}\cos\frac{(2n-1)\pi x}{2L}\lims0L=-\frac{8L}{(2n-1)^{2}\pi^{2}}.
-\end{eqnarray*}
+\begin{align*}
+  c_{n} & = \frac{2}{L}\int_{0}^{L}(x-L)\cos\frac{(2n-1)\pi x}{2L}\,dx \\
+        & = \frac{4}{(2n-1)\pi}\left[(x-L)\sin\frac{(2n-1)\pi x}{2L}\lims0L-\int_{0}^{L}\sin\frac{(2n-1)\pi x}{2L}\,dx\right] \\
+        & = \frac{8L}{(2n-1)^{2}\pi^{2}}\cos\frac{(2n-1)\pi x}{2L}\lims0L=-\frac{8L}{(2n-1)^{2}\pi^{2}}.
+\end{align*}
 Therefore
 \[
   C_{M}(x)=-\frac{8L}{\pi^{2}}\sum_{n=1}^{\infty}\frac{1}{(2n-1)^{2}}\cos\frac{(2n-1)\pi x}{2L}.
@@ -14416,12 +14441,12 @@ Theorem~11.3.3 implies that
 \end{example}
 \begin{examplesolution}
 \solution The coefficients are
-\begin{eqnarray*}
-  d_{n} & = & \frac{2}{L}\int_{0}^{L}x\sin\frac{(2n-1)\pi x}{2L}\,dx                                                         \\
-        & = & -\frac{4}{(2n-1)\pi}\left[x\cos\frac{(2n-1)\pi x}{2L}\lims0L-\int_{0}^{L}\cos\frac{(2n-1)\pi x}{2L}\,dx\right] \\
-        & = & \frac{4}{(2n-1)\pi}\int_{0}^{L}\cos\frac{(2n-1)\pi x}{2L}\,dx                                                  \\
-        & = & \frac{8L}{(2n-1)^{2}\pi^{2}}\sin\frac{(2n-1)\pi x}{2L}\lims0L=(-1)^{n+1}\frac{8L}{(2n-1)^{2}\pi^{2}}.
-\end{eqnarray*}
+\begin{align*}
+  d_{n} & = \frac{2}{L}\int_{0}^{L}x\sin\frac{(2n-1)\pi x}{2L}\,dx \\
+        & = -\frac{4}{(2n-1)\pi}\left[x\cos\frac{(2n-1)\pi x}{2L}\lims0L-\int_{0}^{L}\cos\frac{(2n-1)\pi x}{2L}\,dx\right] \\
+        & = \frac{4}{(2n-1)\pi}\int_{0}^{L}\cos\frac{(2n-1)\pi x}{2L}\,dx \\
+        & = \frac{8L}{(2n-1)^{2}\pi^{2}}\sin\frac{(2n-1)\pi x}{2L}\lims0L=(-1)^{n+1}\frac{8L}{(2n-1)^{2}\pi^{2}}.
+\end{align*}
 Therefore
 \[
   S_{M}(x)=-\frac{8L}{\pi^{2}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{(2n-1)^{2}}\sin\frac{(2n-1)\pi x}{2L}.
@@ -14447,13 +14472,14 @@ and
 \]
 Evaluating this integral directly is laborious. However, since $f'(x)=6Lx-6x^{2}$, we see that
 $f'(0)=f'(L)=0$. Since $f'''(x)=-12$, we see from (11.3.4) that if $n\ge1$ then
-\begin{eqnarray*}
-  a_{n}&=&-\frac{24L^{2}}{n^{3}\pi^{3}}\int_{0}^{L}\sin\frac{n\pi x}{L}\,dx =\frac{24L^{3}}{n^{4}\pi^{4}}\cos\frac{n\pi x}{L}\lims0L=\frac{24L^{3}}{n^{4}\pi^{4}}[(-1)^{n}-1]\\ &=& \left\{
+\begin{align*}
+  a_{n} & = -\frac{24L^{2}}{n^{3}\pi^{3}}\int_{0}^{L}\sin\frac{n\pi x}{L}\,dx =\frac{24L^{3}}{n^{4}\pi^{4}}\cos\frac{n\pi x}{L}\lims0L=\frac{24L^{3}}{n^{4}\pi^{4}}[(-1)^{n}-1] \\
+        & = \left\{
   \begin{array}{cl}
     \dst-\frac{48L^{3}}{(2m-1)^{4}\pi^{4}} & \mbox{if $n=2m-1$}, \\
     0                                      & \mbox{if $n=2m$.}
   \end{array}\right.
-\end{eqnarray*}
+\end{align*}
 Therefore
 \[
   C(x)=\frac{L^{3}}{2}-\frac{48L^{3}}{\pi^{4}}\sum_{n=1}^{\infty}\frac{1}{(2n-1)^{4}}\cos\frac{(2n-1)\pi x}{L}.
@@ -14467,11 +14493,11 @@ Therefore
 \end{example}
 \begin{examplesolution}
 \solution Since $f(0)=f(L)=0$ and $f''(x)=6(x-L)$, we see from (11.3.5) that
-\begin{eqnarray*}
-  b_{n} & = & -\frac{12L}{n^{2}\pi^{2}}\int_{0}^{L}(x-L)\sin\frac{n\pi x}{L}\,dx                                             \\
-        & = & \frac{12L^{2}}{n^{3}\pi^{3}}\left[(x-L)\cos\frac{n\pi x}{L}\lims0L-\int_{0}^{L}\cos\frac{n\pi x}{L}\,dx\right] \\
-        & = & \frac{12L^{2}}{n^{3}\pi^{3}}\left[L-\frac{L}{n\pi}\sin\frac{n\pi x}{L}\lims0L\right]=\frac{12L^{3}}{n^{3}\pi^{3}}.
-\end{eqnarray*}
+\begin{align*}
+  b_{n} & = -\frac{12L}{n^{2}\pi^{2}}\int_{0}^{L}(x-L)\sin\frac{n\pi x}{L}\,dx \\
+        & = \frac{12L^{2}}{n^{3}\pi^{3}}\left[(x-L)\cos\frac{n\pi x}{L}\lims0L-\int_{0}^{L}\cos\frac{n\pi x}{L}\,dx\right] \\
+        & = \frac{12L^{2}}{n^{3}\pi^{3}}\left[L-\frac{L}{n\pi}\sin\frac{n\pi x}{L}\lims0L\right]=\frac{12L^{3}}{n^{3}\pi^{3}}.
+\end{align*}
 Therefore
 \[
   S(x)=\dst\frac{12L^{3}}{\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{n^{3}}\sin\frac{n\pi x}{L}.
@@ -14485,12 +14511,12 @@ Therefore
 \end{example}
 \begin{examplesolution}
 \solution Since $f'(0)=f(L)=0$ and $f''(x)=2(9x-4L)$, we see from (11.3.6) that
-\begin{eqnarray*}
-  c_{n} & = & -\frac{16L}{(2n-1)^{2}\pi^{2}}\int_{0}^{L}(9x-4L)\cos\frac{(2n-1)\pi x}{2L}\,dx                                                     \\
-        & = & -\frac{32L^{2}}{(2n-1)^{3}\pi^{3}}\left[(9x-4L)\sin\frac{(2n-1)\pi x}{2L}\lims0L-9\int_{0}^{L}\sin\frac{(2n-1)\pi x}{2L}\,dx\right] \\
-        & = & -\frac{32L^{2}}{(2n-1)^{3}\pi^{3}}\left[(-1)^{n+1}5L+\frac{18L}{(2n-1)\pi}\cos\frac{(2n-1)\pi x}{2L}\lims0L\right]                  \\
-        & = & \frac{32L^{3}}{(2n-1)^{3}\pi^{3}}\left[(-1)^{n}5+\frac{18}{(2n-1)\pi}\right].
-\end{eqnarray*}
+\begin{align*}
+  c_{n} & = -\frac{16L}{(2n-1)^{2}\pi^{2}}\int_{0}^{L}(9x-4L)\cos\frac{(2n-1)\pi x}{2L}\,dx \\
+        & = -\frac{32L^{2}}{(2n-1)^{3}\pi^{3}}\left[(9x-4L)\sin\frac{(2n-1)\pi x}{2L}\lims0L-9\int_{0}^{L}\sin\frac{(2n-1)\pi x}{2L}\,dx\right] \\
+        & = -\frac{32L^{2}}{(2n-1)^{3}\pi^{3}}\left[(-1)^{n+1}5L+\frac{18L}{(2n-1)\pi}\cos\frac{(2n-1)\pi x}{2L}\lims0L\right] \\
+        & = \frac{32L^{3}}{(2n-1)^{3}\pi^{3}}\left[(-1)^{n}5+\frac{18}{(2n-1)\pi}\right].
+\end{align*}
 Therefore
 \[
   C_{M}(x)=\dst\frac{32L^{3}}{\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{(2n-1)^{3}}\left[ (-1)^{n}5+\frac{18}{(2n-1)\pi}\right]\cos\frac{(2n-1)\pi x}{2L}.
@@ -14507,12 +14533,12 @@ Therefore
 \end{example}
 \begin{examplesolution}
 \solution Since $f(0)=f'(L)=0$, and $f''(x)=6(2x-3L)$, we see from (11.3.7) that
-\begin{eqnarray*}
-  d_{n} & = & -\dst\frac{48L}{(2n-1)^{2}\pi^{2}}\int_{0}^{L}(2x-3L)\sin\frac{(2n-1)\pi x}{2L}\,dx                                                    \\
-        & = & \dst\frac{96L^{2}}{(2n-1)^{3}\pi^{3}}\left[(2x-3L)\cos\frac{(2n-1)\pi x}{2L}\lims0L-2\int_{0}^{L}\cos\frac{(2n-1)\pi x}{2L}\,dx\right] \\
-        & = & \dst\frac{96L^{2}}{(2n-1)^{3}\pi^{3}}\left[3L-\frac{4L}{(2n-1)\pi}\sin\frac{(2n-1)\pi x}{2L}\lims0L\right]                             \\
-        & = & \dst\frac{96L^{3}}{(2n-1)^{3}\pi^{3}}\left[3+(-1)^{n}\frac{4}{(2n-1)\pi}\right].
-\end{eqnarray*}
+\begin{align*}
+  d_{n} & = -\dst\frac{48L}{(2n-1)^{2}\pi^{2}}\int_{0}^{L}(2x-3L)\sin\frac{(2n-1)\pi x}{2L}\,dx \\
+        & = \dst\frac{96L^{2}}{(2n-1)^{3}\pi^{3}}\left[(2x-3L)\cos\frac{(2n-1)\pi x}{2L}\lims0L-2\int_{0}^{L}\cos\frac{(2n-1)\pi x}{2L}\,dx\right] \\
+        & = \dst\frac{96L^{2}}{(2n-1)^{3}\pi^{3}}\left[3L-\frac{4L}{(2n-1)\pi}\sin\frac{(2n-1)\pi x}{2L}\lims0L\right] \\
+        & = \dst\frac{96L^{3}}{(2n-1)^{3}\pi^{3}}\left[3+(-1)^{n}\frac{4}{(2n-1)\pi}\right].
+\end{align*}
 Therefore
 \[
   S_{M}(x) =\dst\frac{96L^{3}}{\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{(2n-1)^{3}}\left[3+(-1)^{n}\frac{4}{(2n-1)\pi}\right]\sin\frac{(2n-1)\pi x}{2L}.
@@ -14536,7 +14562,7 @@ Therefore
 \]
 Therefore
 \[
-  u(x,t)=\dst\frac{12L^{3}}{\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{n^{3}}e^{-n^{2}\pi^{2}a^{2}t/L^{2}}\sin\frac{n\pi x}{L}. \eqno{\bbox}
+  u(x,t)=\dst\frac{12L^{3}}{\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{n^{3}}e^{-n^{2}\pi^{2}a^{2}t/L^{2}}\sin\frac{n\pi x}{L}. \tag*{\bbox}
 \]
 \end{examplesolution}
 
@@ -14551,7 +14577,7 @@ Therefore
 \]
 Therefore
 \[
-  u(x,t)=\frac{L}{2}-\frac{4L}{\pi^{2}}\sum_{n=1}^{\infty}\frac{1}{(2n-1)^{2}}e^{-(2n-1)^{2}\pi^{2}a^{2}t/L^{2}}\cos\frac{(2n-1)\pi x}{L}. \eqno{\bbox}
+  u(x,t)=\frac{L}{2}-\frac{4L}{\pi^{2}}\sum_{n=1}^{\infty}\frac{1}{(2n-1)^{2}}e^{-(2n-1)^{2}\pi^{2}a^{2}t/L^{2}}\cos\frac{(2n-1)\pi x}{L}. \tag*{\bbox}
 \]
 \end{examplesolution}
 
@@ -14567,7 +14593,7 @@ Therefore
 \]
 Therefore
 \[
-  u(x,t)=-\frac{8L}{\pi^{2}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{(2n-1)^{2}}e^{-(2n-1)^{2}\pi^{2}a^{2}t/4L^{2}}\sin\frac{(2n-1)\pi x}{2L}. \eqno{\bbox}
+  u(x,t)=-\frac{8L}{\pi^{2}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{(2n-1)^{2}}e^{-(2n-1)^{2}\pi^{2}a^{2}t/4L^{2}}\sin\frac{(2n-1)\pi x}{2L}. \tag*{\bbox}
 \]
 
 Figure~\ref{figure:12.1.2} shows a graph of $u=u(x,t)$ plotted with respect to $x$ for various
@@ -14637,7 +14663,7 @@ Therefore
   \]
   Therefore
   \[
-    u(x,t)=x^{2}+x-1+ \frac{12}{\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{n^{3}}e^{-n^{2}\pi^{2}t}\sin n\pi x. \eqno{\bbox}
+    u(x,t)=x^{2}+x-1+ \frac{12}{\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{n^{3}}e^{-n^{2}\pi^{2}t}\sin n\pi x. \tag*{\bbox}
   \]
 \end{example}
 
@@ -14751,7 +14777,7 @@ where
 \]
 is the Fourier sine series of $f$ on $[0,a]$; that is,
 \[
-  \alpha_{n}=\frac{2}{a}\int_{0}^{a}f(x)\sin\frac{n\pi x}{a}\,dx,\quad n=1,2,3,\dots. \eqno{\bbox}
+  \alpha_{n}=\frac{2}{a}\int_{0}^{a}f(x)\sin\frac{n\pi x}{a}\,dx,\quad n=1,2,3,\dots. \tag*{\bbox}
 \]
 
 If $y<b$ then
@@ -15115,7 +15141,7 @@ is the mixed Fourier cosine series of $g$ on $[0,b]$; that is,
 \]
 Therefore
 \[
-  u(x,y)=-\frac{16b^{2}}{\pi^{3}}\sum_{n=1}^{\infty}\frac{\cosh(2n-1)\pi x/2b}{(2n-1)^{3}\sinh(2n-1)\pi a/2b}\cos\frac{(2n-1)\pi y}{2b}. \eqno{\bbox}
+  u(x,y)=-\frac{16b^{2}}{\pi^{3}}\sum_{n=1}^{\infty}\frac{\cosh(2n-1)\pi x/2b}{(2n-1)^{3}\sinh(2n-1)\pi a/2b}\cos\frac{(2n-1)\pi y}{2b}. \tag*{\bbox}
 \]
 \end{examplesolution}
 
@@ -15379,10 +15405,10 @@ Then
   y'=3x^{2}+c_{1}+2c_{2}x,
 \]
 and imposing the boundary conditions yields the system
-\begin{eqnarray*}
-  c_{1}+\phantom{4}c_{2} & = & \phantom{-}3 \\
-  c_{1}+4c_{2}           & = & -9,
-\end{eqnarray*}
+\begin{align*}
+  c_{1}+\phantom{4}c_{2} & = \phantom{-}3 \\
+  c_{1}+4c_{2}           & = -9,
+\end{align*}
 so $c_{1}=7$ and $c_{2}=-4$. Therefore
 \[
   y=x^{3}+7x-4x^{2}
@@ -15449,15 +15475,15 @@ and
   B_{1}(y)=y(0)+y'(0)\text{\; and\; \; }B_{2}(y)=y(\pi)-y'(\pi).
 \]
 Let $\{z_{1},z_{2}\}=\{\cos x,\sin x\}$, which is a fundamental set of solutions of $y''+y=0$. Then
-\begin{eqnarray*}
-  B_{1}(z_{1}) & = & (\cos x-\sin x)\big|_{x=0}=\phantom{-}1 \\
-  B_{2}(z_{1}) & = & (\cos x+\sin x)\big|_{x=\pi}=-1
-\end{eqnarray*}
+\begin{align*}
+  B_{1}(z_{1}) & = (\cos x-\sin x)\big|_{x=0}=\phantom{-}1 \\
+  B_{2}(z_{1}) & = (\cos x+\sin x)\big|_{x=\pi}=-1
+\end{align*}
 and
-\begin{eqnarray*}
-  B_{1}(z_{2}) & = & (\sin x+\cos x)\big|_{x=0}=1 \\
-  B_{2}(z_{2}) & = & (\sin x-\cos x)\big|_{x=\pi}=1.
-\end{eqnarray*}
+\begin{align*}
+  B_{1}(z_{2}) & = (\sin x+\cos x)\big|_{x=0}=1 \\
+  B_{2}(z_{2}) & = (\sin x-\cos x)\big|_{x=\pi}=1.
+\end{align*}
 Therefore
 \[
   B_{1}(z_{1})B_{2}(z_{2})-B_{1}(z_{2})B_{2}(z_{1})=2,
@@ -15479,10 +15505,10 @@ Then $B_{1}(y_{1})=0$, $B_{2}(y_{2})=0$, and the Wronskian of $\{y_{1},y_{2}\}$ 
   \end{array}\right|=2.
 \]
 Since $P_{0}=1$, \textup{(13.1.17)} yields the solution
-\begin{eqnarray*}
-  y(x) & = & \dst{\frac{\cos x-\sin x}{2}}\int_{x}^{\pi}F(t)(\cos t+\sin t)\,dt \\
-       &   & +\dst{\frac{\cos x+\sin x}{2}}\int_{0}^{x}F(t)(\cos t-\sin t)\,dt.
-\end{eqnarray*}
+\begin{align*}
+  y(x) & = \dst{\frac{\cos x-\sin x}{2}}\int_{x}^{\pi}F(t)(\cos t+\sin t)\,dt \\
+       & \quad {}+\dst{\frac{\cos x+\sin x}{2}}\int_{0}^{x}F(t)(\cos t-\sin t)\,dt.
+\end{align*}
 The Green's function is
 \[
   G(x,t)=
@@ -15559,10 +15585,10 @@ differential equation in \eqref{eq:13.2.2} is
   y=c_{1}e^{r_{1}x}+c_{2}e^{r_{2}x}.
 \]
 The boundary conditions require that
-\begin{eqnarray*}
-  c_{1}\phantom{e^{r_{1}}}+c_{2}\phantom{e^{r_{2}}} & = & 0 \\
-  c_{1}e^{r_{1}}+c_{2}e^{r_{2}}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  c_{1}\phantom{e^{r_{1}}}+c_{2}\phantom{e^{r_{2}}} & = 0 \\
+  c_{1}e^{r_{1}}+c_{2}e^{r_{2}}                     & = 0.
+\end{align*}
 Since the determinant of this system is $e^{r_{2}}-e^{r_{1}}\ne0$, the system has only the trivial
 solution. Therefore $\lambda$ isn't an eigenvalue of \eqref{eq:13.2.2}.
 
@@ -15626,10 +15652,10 @@ Therefore
   y=c_{1}x^{k}+c_{2}x^{-k}.
 \]
 The boundary conditions require that
-\begin{eqnarray*}
-  \phantom{2^{k}}c_{1}+\phantom{2^{-k}}c_{2} & = & 0 \\
-  2^{k}c_{1}+2^{-k}c_{2}                     & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{2^{k}}c_{1}+\phantom{2^{-k}}c_{2} & = 0 \\
+  2^{k}c_{1}+2^{-k}c_{2}                     & = 0.
+\end{align*}
 Since the determinant of this system is $2^{-k}-2^{k}\ne0$, $c_{1}=c_{2}=0$. Therefore
 \eqref{eq:13.2.4} has no negative eigenvalues.
 
@@ -15724,10 +15750,10 @@ Since
 \begin{examplesolution}
 \solution If $\lambda=0$, the differential equation in \eqref{eq:13.2.15} reduces to $y''=0$, with
 general solution $y=c_{1}+c_{2}x$. The boundary conditions require that
-\begin{eqnarray*}
-  c_{1}+\phantom{4}c_{2} & = & 0 \\
-  c_{1}+4c_{2}           & = & 0,
-\end{eqnarray*}
+\begin{align*}
+  c_{1}+\phantom{4}c_{2} & = 0 \\
+  c_{1}+4c_{2}           & = 0,
+\end{align*}
 so $c_{1}=c_{2}=0$. Therefore zero isn't an eigenvalue of \eqref{eq:13.2.15}.
 
 If $\lambda<0$, we write $\lambda=-k^{2}$ where $k>0$, and the differential equation in
@@ -15747,13 +15773,14 @@ The boundary conditions require that
   \end{gathered}
 \end{equation}
 The determinant of this system is
-\begin{eqnarray*}
-  D_{N}(k)&=& \left|
+\begin{align*}
+  D_{N}(k) & = \left|
   \begin{array}{cccccc}
     1                 & k                 \\
     \cosh k+3k\sinh k & \sinh k+3k\cosh k
-  \end{array}\right|\\ &=&(1-3k^{2})\sinh k+2k\cosh k.
-\end{eqnarray*}
+  \end{array}\right| \\
+           & = (1-3k^{2})\sinh k+2k\cosh k.
+\end{align*}
 Therefore the system \eqref{eq:13.2.17} has a nontrivial solution if and only if $D_{N}(k)=0$ or,
 equivalently,
 \begin{equation}
@@ -15795,13 +15822,14 @@ The boundary conditions require that
   \end{gathered}
 \end{equation}
 The determinant of this system is
-\begin{eqnarray*}
-  D_{P}(k)&=& \left|
+\begin{align*}
+  D_{P}(k) & = \left|
   \begin{array}{cccccc}
     1               & k               \\
     \cos k-3k\sin k & \sin k+3k\cos k
-  \end{array}\right|\\ &=&(1+3k^{2})\sin k+2k\cos k.
-\end{eqnarray*}
+  \end{array}\right| \\
+           & = (1+3k^{2})\sin k+2k\cos k.
+\end{align*}
 The system \eqref{eq:13.2.20} has a nontrivial solution if and only if $D_{P}(k)=0$ or,
 equivalently,
 \[
@@ -15811,19 +15839,19 @@ Figure~\ref{figure:13.2.2} shows the graphs of the two sides of this equation. Y
 figure that the graphs intersect at infinitely many points $k_{n}\approx n\pi$ ($n=1$, $2$,
 $3$,\dots), where the error in this approximation approaches zero as $n\to\infty$. Given this
 estimate, you can use Newton's method to compute $k_{n}$ more accurately. We computed
-\begin{eqnarray*}
-  k_{1} & \approx & \phantom{1}2.9256856, \\
-  k_{2} & \approx & \phantom{1}6.1765914, \\
-  k_{3} & \approx & \phantom{1}9.3538959, \\
-  k_{4} & \approx & 12.5132570.
-\end{eqnarray*}
+\begin{align*}
+  k_{1} & \approx \phantom{1}2.9256856, \\
+  k_{2} & \approx \phantom{1}6.1765914, \\
+  k_{3} & \approx \phantom{1}9.3538959, \\
+  k_{4} & \approx 12.5132570.
+\end{align*}
 The estimates of the corresponding eigenvalues $\lambda_{n}=k_{n}^{2}$ are
-\begin{eqnarray*}
-  \lambda_{1} & \approx & \phantom{15}8.5596361, \\
-  \lambda_{2} & \approx & \phantom{5}38.1502809, \\
-  \lambda_{3} & \approx & \phantom{5}87.4953676, \\
-  \lambda_{4} & \approx & 156.5815998.
-\end{eqnarray*}
+\begin{align*}
+  \lambda_{1} & \approx \phantom{15}8.5596361, \\
+  \lambda_{2} & \approx \phantom{5}38.1502809, \\
+  \lambda_{3} & \approx \phantom{5}87.4953676, \\
+  \lambda_{4} & \approx 156.5815998.
+\end{align*}
 From \eqref{eq:13.2.19} and the first equation in \eqref{eq:13.2.20},
 \[
   y_{n}=k_{n}\cos k_{n}x-\sin k_{n}x

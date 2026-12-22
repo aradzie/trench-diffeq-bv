@@ -138,10 +138,10 @@ value problems is more complicated than for initial value problems.
 \medskip
 \proof Recall that $B_{1}(z)=\alpha z(a)+\beta z'(a)$ and $\alpha^{2}+\beta^{2}\ne0$. Therefore, if
 $B_{1}(z_{1})=B_{1}(z_{2})=0$ then $(\alpha,\beta)$ is a nontrivial solution of the system
-\begin{eqnarray*}
-  \alpha z_{1}(a)+\beta z_{1}'(a) & = & 0 \\
-  \alpha z_{2}(a)+\beta z_{2}'(a)  & = & 0.
-\end{eqnarray*}
+\begin{align*}
+  \alpha z_{1}(a)+\beta z_{1}'(a) & = 0 \\
+  \alpha z_{2}(a)+\beta z_{2}'(a) & = 0.
+\end{align*}
 This implies that
 \[
   z_{1}(a)z_{2}'(a)-z_{1}'(a)z_{2}(a)=0,
@@ -246,10 +246,10 @@ the general solution of $Ly=F$ is
 \]
 where $c_{1}$ and $c_{2}$ are arbitrary constants and $y_{p}$ is a particular solution of $Ly=F$. To
 satisfy the boundary conditions, we must choose $c_{1}$ and $c_{2}$ so that
-\begin{eqnarray*}
-  k_{1} & = & B_{1}(y_{p})+c_{1}B_{1}(y_{1})+c_{2}B_{1}(y_{2}) \\
-  k_{2} & = & B_{2}(y_{p})+c_{1}B_{2}(y_{1})+c_{2}B_{2}(y_{2}),
-\end{eqnarray*}
+\begin{align*}
+  k_{1} & = B_{1}(y_{p})+c_{1}B_{1}(y_{1})+c_{2}B_{1}(y_{2}) \\
+  k_{2} & = B_{2}(y_{p})+c_{1}B_{2}(y_{1})+c_{2}B_{2}(y_{2}),
+\end{align*}
 (recall \eqref{eq:13.1.7}), which is equivalent to
 \[
   \begin{aligned}
@@ -268,10 +268,10 @@ with $F=0$ and $k_{1}=k_{2}=0$, it's the only solution.
 \]
 Then $B_{1}(z_{1})=0$ and $B_{2}(z_{2})=0$. To see that $z_{1}$ and $z_{2}$ are linearly
 independent, note that
-\begin{eqnarray*}
-  a_{1}z_{1}+a_{2}z_{2} & = & a_{1}[B_{1}(y_{2})y_{1}-B_{1}(y_{1})y_{2}]+a_{2}[B_{2}(y_{2})y_{1}-B_{2}(y_{1})y_{2}] \\
-                        & = & [B_{1}(y_{2})a_{1}+B_{2}(y_{2})a_{2}]y_{1}-[B_{1}(y_{1})a_{1}+B_{2}(y_{1})a_{2}]y_{2}.
-\end{eqnarray*}
+\begin{align*}
+  a_{1}z_{1}+a_{2}z_{2} & = a_{1}[B_{1}(y_{2})y_{1}-B_{1}(y_{1})y_{2}]+a_{2}[B_{2}(y_{2})y_{1}-B_{2}(y_{1})y_{2}] \\
+                        & = [B_{1}(y_{2})a_{1}+B_{2}(y_{2})a_{2}]y_{1}-[B_{1}(y_{1})a_{1}+B_{2}(y_{1})a_{2}]y_{2}.
+\end{align*}
 Therefore, since $y_{1}$ and $y_{2}$ are linearly independent, $a_{1}z_{1}+a_{2}z_{2}=0$ if and only
 if
 \[
@@ -334,10 +334,10 @@ Then
   y'=3x^{2}+c_{1}+2c_{2}x,
 \]
 and imposing the boundary conditions yields the system
-\begin{eqnarray*}
-  c_{1}+\phantom{4}c_{2} & = & \phantom{-}3 \\
-  c_{1}+4c_{2}           & = & -9,
-\end{eqnarray*}
+\begin{align*}
+  c_{1}+\phantom{4}c_{2} & = \phantom{-}3 \\
+  c_{1}+4c_{2}           & = -9,
+\end{align*}
 so $c_{1}=7$ and $c_{2}=-4$. Therefore
 \[
   y=x^{3}+7x-4x^{2}
@@ -417,10 +417,10 @@ theorem addresses this question.
   \label{eq:13.1.18}y=u_{1}y_{1}+u_{2}y_{2}
 \end{equation}
 where
-\begin{eqnarray*}
-  u_{1}'y_{1}+u_{2}'y_{2}   & = & 0 \\
-  u_{1}'y_{1}'+u_{2}'y_{2}' & = & F/P_{0},
-\end{eqnarray*}
+\begin{align*}
+  u_{1}'y_{1}+u_{2}'y_{2}   & = 0 \\
+  u_{1}'y_{1}'+u_{2}'y_{2}' & = F/P_{0},
+\end{align*}
 then $Ly=F$. Solving for $u_{1}'$ and $u_{2}'$ yields
 \[
   u_{1}'=-\frac{Fy_{2}}{P_{0}W}\text{\; and\; \; }u_{2}'=\frac{Fy_{1}}{P_{0}W},
@@ -492,15 +492,15 @@ is
   B_{1}(y)=y(0)+y'(0)\text{\; and\; \; }B_{2}(y)=y(\pi)-y'(\pi).
 \]
 Let $\{z_{1},z_{2}\}=\{\cos x,\sin x\}$, which is a fundamental set of solutions of $y''+y=0$. Then
-\begin{eqnarray*}
-  B_{1}(z_{1}) & = & (\cos x-\sin x)\big|_{x=0}=\phantom{-}1 \\
-  B_{2}(z_{1}) & = & (\cos x+\sin x)\big|_{x=\pi}=-1
-\end{eqnarray*}
+\begin{align*}
+  B_{1}(z_{1}) & = (\cos x-\sin x)\big|_{x=0}=\phantom{-}1 \\
+  B_{2}(z_{1}) & = (\cos x+\sin x)\big|_{x=\pi}=-1
+\end{align*}
 and
-\begin{eqnarray*}
-  B_{1}(z_{2}) & = & (\sin x+\cos x)\big|_{x=0}=1 \\
-  B_{2}(z_{2}) & = & (\sin x-\cos x)\big|_{x=\pi}=1.
-\end{eqnarray*}
+\begin{align*}
+  B_{1}(z_{2}) & = (\sin x+\cos x)\big|_{x=0}=1 \\
+  B_{2}(z_{2}) & = (\sin x-\cos x)\big|_{x=\pi}=1.
+\end{align*}
 Therefore
 \[
   B_{1}(z_{1})B_{2}(z_{2})-B_{1}(z_{2})B_{2}(z_{1})=2,
@@ -522,10 +522,10 @@ Then $B_{1}(y_{1})=0$, $B_{2}(y_{2})=0$, and the Wronskian of $\{y_{1},y_{2}\}$ 
   \end{array}\right|=2.
 \]
 Since $P_{0}=1$, \eqref{eq:13.1.17} yields the solution
-\begin{eqnarray*}
-  y(x) & = & \dst{\frac{\cos x-\sin x}{2}}\int_{x}^{\pi}F(t)(\cos t+\sin t)\,dt \\
-       &   & +\dst{\frac{\cos x+\sin x}{2}}\int_{0}^{x}F(t)(\cos t-\sin t)\,dt.
-\end{eqnarray*}
+\begin{align*}
+  y(x) & = \dst{\frac{\cos x-\sin x}{2}}\int_{x}^{\pi}F(t)(\cos t+\sin t)\,dt \\
+       & \quad {}+\dst{\frac{\cos x+\sin x}{2}}\int_{0}^{x}F(t)(\cos t-\sin t)\,dt.
+\end{align*}
 The Green's function is
 \[
   G(x,t)=
@@ -573,17 +573,17 @@ Therefore the general solution of $Ly=F$ is of the form
   y=y_{p}+c_{1}y_{1}+c_{2}y_{2},
 \]
 where $c_{1}$ and $c_{2}$ are constants. Then
-\begin{eqnarray*}
-  B_{1}(y) & = & B_{1}(y_{p}+c_{1}y_{1}+c_{2}y_{2})=B_{1}(y_{p})+c_{1}B_{1}(y_{1})+c_{2}B_{1}(y_{2}) \\
-           & = & B_{1}(y_{1})\int_{a}^{b}\frac{F(t)y_{2}(t)}{P_{0}(t)W(t)}\,dt+c_{1}B_{1}(y_{1})+c_{2}B_{1}(y_{2}) \\
-           & = & c_{2}B_{1}(y_{2})
-\end{eqnarray*}
+\begin{align*}
+  B_{1}(y) & = B_{1}(y_{p}+c_{1}y_{1}+c_{2}y_{2})=B_{1}(y_{p})+c_{1}B_{1}(y_{1})+c_{2}B_{1}(y_{2}) \\
+           & = B_{1}(y_{1})\int_{a}^{b}\frac{F(t)y_{2}(t)}{P_{0}(t)W(t)}\,dt+c_{1}B_{1}(y_{1})+c_{2}B_{1}(y_{2}) \\
+           & = c_{2}B_{1}(y_{2})
+\end{align*}
 Since $B_{1}(y_{1})=0$, Theorem~\ref{thmtype:13.1.1} implies that $B_{1}(y_{2})\ne0$; hence,
 $B_{1}(y)=0$ if and only if $c_{2}=0$. Therefore $y=y_{p}+c_{1}y_{1}$ and
-\begin{eqnarray*}
-  B_{2}(y) & = & B_{2}(y_{p}+c_{1}y_{1})=B_{2}(y_{2})\int_{a}^{b}\frac{F(t)y_{1}(t)}{P_{0}(t)W(t)}\,dt+c_{1}B_{2}(y_{1}) \\
-           & = & B_{2}(y_{2})\int_{a}^{b}\frac{F(t)y_{1}(t)}{P_{0}(t)W(t)}\,dt,
-\end{eqnarray*}
+\begin{align*}
+  B_{2}(y) & = B_{2}(y_{p}+c_{1}y_{1})=B_{2}(y_{2})\int_{a}^{b}\frac{F(t)y_{1}(t)}{P_{0}(t)W(t)}\,dt+c_{1}B_{2}(y_{1}) \\
+           & = B_{2}(y_{2})\int_{a}^{b}\frac{F(t)y_{1}(t)}{P_{0}(t)W(t)}\,dt,
+\end{align*}
 since $B_{2}(y_{1})=0$. From Theorem~\ref{thmtype:13.1.1}, $B_{2}(y_{2})\ne0$ (since
 $B_{2}(y_{1})=0$). Therefore $B_{2}(y)=0$ if and only if \eqref{eq:13.1.23} holds. This completes the
 proof.

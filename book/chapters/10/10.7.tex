@@ -75,11 +75,11 @@ of the form
   \label{eq:10.7.2}{\bf y}_{p}=Y{\bf u},
 \end{equation}
 where ${\bf u}$ is to be determined. Differentiating \eqref{eq:10.7.2} yields
-\begin{eqnarray*}
-  {\bf y}_{p}' & = & Y'{\bf u}+Y{\bf u}'                        \\
-               & = & AY{\bf u}+Y{\bf u}'\mbox{ (since $Y'=AY$)} \\
-               & = & A{\bf y}_{p}+Y{\bf u}'\mbox{ (since $Y{\bf u}={\bf y}_{p}$)}.
-\end{eqnarray*}
+\begin{align*}
+  {\bf y}_{p}' & = Y'{\bf u}+Y{\bf u}' \\
+               & = AY{\bf u}+Y{\bf u}'\mbox{ (since $Y'=AY$)} \\
+               & = A{\bf y}_{p}+Y{\bf u}'\mbox{ (since $Y{\bf u}={\bf y}_{p}$)}.
+\end{align*}
 Comparing this with \eqref{eq:10.7.1} shows that ${\bf y}_{p}=Y{\bf u}$ is a solution of
 \eqref{eq:10.7.1} if and only if
 \[
@@ -237,10 +237,10 @@ which can also be written as
 where ${\bf c}$ is an arbitrary constant vector.
 
 Writing \eqref{eq:10.7.5} in terms of coordinates yields
-\begin{eqnarray*}
-  y_{1} & = & \frac{8}{5}e^{4t}+c_{1}e^{3t}+c_{2}e^{-t} \\[2\jot]
-  y_{2} & = & \frac{7}{5}e^{4t}+c_{1}e^{3t}-c_{2}e^{-t},
-\end{eqnarray*}
+\begin{align*}
+  y_{1} & = \frac{8}{5}e^{4t}+c_{1}e^{3t}+c_{2}e^{-t} \\[2\jot]
+  y_{2} & = \frac{7}{5}e^{4t}+c_{1}e^{3t}-c_{2}e^{-t},
+\end{align*}
 so our result is consistent with Example~\ref{example:10.2.1}. \bbox
 \end{examplesolution}
 
@@ -727,22 +727,22 @@ is a particular solution of \eqref{eq:10.7.10}.
     \item % (a)
     Convert the scalar equation
     \[
-      P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y=F(t) \eqno{\rm(A)}
+      P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y=F(t) \tag{A}
     \]
     into an equivalent $n\times n$ system
     \[
-      {\bf y}'=A(t){\bf y}+{\bf f}(t). \eqno{\rm(B)}
+      {\bf y}'=A(t){\bf y}+{\bf f}(t). \tag{B}
     \]
 
     \item % (b)
     Suppose (A) is normal on an interval $(a,b)$ and $\{y_{1},y_{2},\dots,y_{n}\}$ is a fundamental
     set of solutions of
     \[
-      P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y=0 \eqno{\rm(C)}
+      P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y=0 \tag{C}
     \]
     on $(a,b)$. Find a corresponding fundamental matrix $Y$ for
     \[
-      {\bf y}'=A(t){\bf y}\eqno{\rm(D)}
+      {\bf y}'=A(t){\bf y}\tag{D}
     \]
     on $(a,b)$ such that
     \[

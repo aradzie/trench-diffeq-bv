@@ -14,12 +14,12 @@ method, the most widely used method, for which $k=4$. The magnitude of the local
 depends on derivatives of both $f$ and the solution of the initial value problem.
 The Runge-Kutta method computes approximate values $y_{1}$, $y_{2}$, \dots, $y_{n}$ of the solution
 of \eqref{eq:3.3.1} at $x_{0}$, $x_{0}+h$, \dots, $x_{0}+nh$ as follows: Given $y_{i}$, compute
-\begin{eqnarray*}
-  k_{1i} & = & f(x_{i},y_{i}),                                          \\
-  k_{2i} & = & f\left(x_{i}+\frac{h}{2},y_{i}+\frac{h}{2}k_{1i}\right), \\
-  k_{3i} & = & f\left(x_{i}+\frac{h}{2},y_{i}+\frac{h}{2}k_{2i}\right), \\
-  k_{4i} & = & f(x_{i}+h,y_{i}+hk_{3i}),
-\end{eqnarray*}
+\begin{align*}
+  k_{1i} & = f(x_{i},y_{i}), \\
+  k_{2i} & = f\left(x_{i}+\frac{h}{2},y_{i}+\frac{h}{2}k_{1i}\right), \\
+  k_{3i} & = f\left(x_{i}+\frac{h}{2},y_{i}+\frac{h}{2}k_{2i}\right), \\
+  k_{4i} & = f(x_{i}+h,y_{i}+hk_{3i}),
+\end{align*}
 and
 \[
   y_{i+1}=y_{i}+\frac{h}{6}(k_{1i}+2k_{2i}+2k_{3i}+k_{4i}).
@@ -49,27 +49,27 @@ which is of the form \eqref{eq:3.3.1}, with
 \]
 
 The Runge-Kutta method yields
-\begin{eqnarray*}
-  k_{10} & = & f(x_{0},y_{0})=f(0,1)=-2,                                                         \\
-  k_{20} & = & f(x_{0}+h/2,y_{0}+hk_{10}/2)=f(.05,1+(.05)(-2))                                   \\
-         & = & f(.05,.9)=-2(.9)+(.05)^{3}e^{-.1}=-1.799886895,                                   \\
-  k_{30} & = & f(x_{0}+h/2,y_{0}+hk_{20}/2)=f(.05,1+(.05)(-1.799886895))                         \\
-         & = & f(.05,.910005655)=-2(.910005655)+(.05)^{3}e^{-.1}=-1.819898206,                   \\
-  k_{40} & = & f(x_{0}+h,y_{0}+hk_{30})=f(.1,1+(.1)(-1.819898206))                               \\
-         & = & f(.1,.818010179)=-2(.818010179)+(.1)^{3}e^{-.2}=-1.635201628,                     \\
-  y_{1}  & = & y_{0}+\frac{h}{6}(k_{10}+2k_{20}+2k_{30}+k_{40}),                                 \\
-         & = & 1+\frac{.1}{6}(-2+2(-1.799886895)+2(-1.819898206)-1.635201628)=.818753803,        \\[4\jot]
-  k_{11} & = & f(x_{1},y_{1})=f(.1,.818753803)=-2(.818753803)+(.1)^{3}e^{-.2}=-1.636688875,     \\
-  k_{21} & = & f(x_{1}+h/2,y_{1}+hk_{11}/2)=f(.15,.818753803+(.05)(-1.636688875))                \\
-         & = & f(.15,.736919359)=-2(.736919359)+(.15)^{3}e^{-.3}=-1.471338457,                   \\
-  k_{31} & = & f(x_{1}+h/2,y_{1}+hk_{21}/2)=f(.15,.818753803+(.05)(-1.471338457))                \\
-         & = & f(.15,.745186880)=-2(.745186880)+(.15)^{3}e^{-.3}=-1.487873498,                   \\
-  k_{41} & = & f(x_{1}+h,y_{1}+hk_{31})=f(.2,.818753803+(.1)(-1.487873498))                      \\
-         & = & f(.2,.669966453)=-2(.669966453)+(.2)^{3}e^{-.4}=-1.334570346,                     \\
-  y_{2}  & = & y_{1}+\frac{h}{6}(k_{11}+2k_{21}+2k_{31}+k_{41}),                                 \\
-         & = & .818753803+\frac{.1}{6}(-1.636688875+2(-1.471338457)+2(-1.487873498)-1.334570346) \\
-         & = & .670592417.
-\end{eqnarray*}
+\begin{align*}
+  k_{10} & = f(x_{0},y_{0})=f(0,1)=-2, \\
+  k_{20} & = f(x_{0}+h/2,y_{0}+hk_{10}/2)=f(.05,1+(.05)(-2)) \\
+         & = f(.05,.9)=-2(.9)+(.05)^{3}e^{-.1}=-1.799886895, \\
+  k_{30} & = f(x_{0}+h/2,y_{0}+hk_{20}/2)=f(.05,1+(.05)(-1.799886895)) \\
+         & = f(.05,.910005655)=-2(.910005655)+(.05)^{3}e^{-.1}=-1.819898206, \\
+  k_{40} & = f(x_{0}+h,y_{0}+hk_{30})=f(.1,1+(.1)(-1.819898206)) \\
+         & = f(.1,.818010179)=-2(.818010179)+(.1)^{3}e^{-.2}=-1.635201628, \\
+  y_{1}  & = y_{0}+\frac{h}{6}(k_{10}+2k_{20}+2k_{30}+k_{40}), \\
+         & = 1+\frac{.1}{6}(-2+2(-1.799886895)+2(-1.819898206)-1.635201628)=.818753803, \\[4\jot]
+  k_{11} & = f(x_{1},y_{1})=f(.1,.818753803)=-2(.818753803)+(.1)^{3}e^{-.2}=-1.636688875, \\
+  k_{21} & = f(x_{1}+h/2,y_{1}+hk_{11}/2)=f(.15,.818753803+(.05)(-1.636688875)) \\
+         & = f(.15,.736919359)=-2(.736919359)+(.15)^{3}e^{-.3}=-1.471338457, \\
+  k_{31} & = f(x_{1}+h/2,y_{1}+hk_{21}/2)=f(.15,.818753803+(.05)(-1.471338457)) \\
+         & = f(.15,.745186880)=-2(.745186880)+(.15)^{3}e^{-.3}=-1.487873498, \\
+  k_{41} & = f(x_{1}+h,y_{1}+hk_{31})=f(.2,.818753803+(.1)(-1.487873498)) \\
+         & = f(.2,.669966453)=-2(.669966453)+(.2)^{3}e^{-.4}=-1.334570346, \\
+  y_{2}  & = y_{1}+\frac{h}{6}(k_{11}+2k_{21}+2k_{31}+k_{41}), \\
+         & = .818753803+\frac{.1}{6}(-1.636688875+2(-1.471338457)+2(-1.487873498)-1.334570346) \\
+         & = .670592417.
+\end{align*}
 \end{examplesolution}
 
 The Runge-Kutta method is sufficiently accurate for most applications.
@@ -385,7 +385,7 @@ $x_{0}$ is the point where the initial condition is imposed and $i=1$, $2$.}
   \]
   is an implicit solution of the initial value problem
   \[
-    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \eqno{\rm(A)}
+    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
   \]
   Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
   values of the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$. Present your results
@@ -402,7 +402,7 @@ $x_{0}$ is the point where the initial condition is imposed and $i=1$, $2$.}
   \]
   is an implicit solution of the initial value problem
   \[
-    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \eqno{\rm(A)}
+    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
   \]
   Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
   values of the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Present your results
@@ -536,7 +536,7 @@ $x_{0}$ is the point where the initial condition is imposed and $i=1$, $2$.}
     \item % (a)
     Derive the quadrature formula
     \[
-      \int_{a}^{b}f(x)\,dx\approx\frac{h}{6}(f(a)+f(b))+ \frac{h}{3}\sum_{i=1}^{n-1}f(a+ih)+\frac{2h}{3}\sum_{i=1}^{n}f\left(a+(2i-1)h/2\right) \eqno{\rm(A)}
+      \int_{a}^{b}f(x)\,dx\approx\frac{h}{6}(f(a)+f(b))+ \frac{h}{3}\sum_{i=1}^{n-1}f(a+ih)+\frac{2h}{3}\sum_{i=1}^{n}f\left(a+(2i-1)h/2\right) \tag{A}
     \]
     (where $h=(b-a)/n$) by applying the Runge-Kutta method to the initial value problem
     \[

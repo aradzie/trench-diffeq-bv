@@ -28,10 +28,10 @@ will restrict our attention to some commonly occurring special cases.
 
 \begin{examplesolution}
 \solution The characteristic polynomial of $A$ is
-\begin{eqnarray*}
-  \twochar{11}{-25}4{-9} & = & (\lambda-11)(\lambda+9)+100 \\
-                         & = & \lambda^{2}-2\lambda+1=(\lambda-1)^{2}.
-\end{eqnarray*}
+\begin{align*}
+  \twochar{11}{-25}4{-9} & = (\lambda-11)(\lambda+9)+100 \\
+                         & = \lambda^{2}-2\lambda+1=(\lambda-1)^{2}.
+\end{align*}
 Hence, $\lambda=1$ is the only eigenvalue of $A$. The augmented matrix of the system
 $(A-I){\bf x}={\bf0}$ is
 \[
@@ -92,10 +92,10 @@ this without proof and verify the other assertions of the theorem.
 
 We already know that ${\bf y}_{1}$ in \eqref{eq:10.5.3} is a solution of ${\bf y}'=A{\bf y}$. To see
 that ${\bf y}_{2}$ is also a solution, we compute
-\begin{eqnarray*}
-  {\bf y}_{2}'-A{\bf y}_{2} & = & \lambda_{1}{\bf u}e^{\lambda_{1}t}+{\bf x}e^{\lambda_{1}t}+\lambda_{1}{\bf x}te^{\lambda_{1}t}-A{\bf u}e^{\lambda_{1}t}-A{\bf x}te^{\lambda_{1}t} \\
-                            & = & (\lambda_{1}{\bf u}+{\bf x}-A{\bf u})e^{\lambda_{1}t}+(\lambda_{1}{\bf x}-A{\bf x})te^{\lambda_{1}t}.
-\end{eqnarray*}
+\begin{align*}
+  {\bf y}_{2}'-A{\bf y}_{2} & = \lambda_{1}{\bf u}e^{\lambda_{1}t}+{\bf x}e^{\lambda_{1}t}+\lambda_{1}{\bf x}te^{\lambda_{1}t}-A{\bf u}e^{\lambda_{1}t}-A{\bf x}te^{\lambda_{1}t} \\
+                            & = (\lambda_{1}{\bf u}+{\bf x}-A{\bf u})e^{\lambda_{1}t}+(\lambda_{1}{\bf x}-A{\bf x})te^{\lambda_{1}t}.
+\end{align*}
 Since $A{\bf x}=\lambda_{1}{\bf x}$, this can be written as
 \[
   {\bf y}_{2}'-A{\bf y}_{2}=- \left((A-\lambda_{1}I){\bf u}-{\bf x}\right)e^{\lambda_{1}t},
@@ -315,11 +315,11 @@ Therefore the general solution of \eqref{eq:10.5.7} is
   \end{equation}
   If ${\bf u}$ satisfies \eqref{eq:10.5.9} and ${\bf v}$ satisfies \eqref{eq:10.5.10},
   then
-  \begin{eqnarray*}
-    {\bf y}_{1} & = & {\bf x}e^{\lambda_{1}t},                                      \\
-    {\bf y}_{2} & = & {\bf u}e^{\lambda_{1}t}+{\bf x}te^{\lambda_{1}t},\mbox{ and } \\
-    {\bf y}_{3} & = & {\bf v}e^{\lambda_{1}t}+{\bf u}te^{\lambda_{1}t}+{\bf x}{\frac{t^{2}e^{\lambda_{1}t}}{2}}
-  \end{eqnarray*}
+  \begin{align*}
+    {\bf y}_{1} & = {\bf x}e^{\lambda_{1}t}, \\
+    {\bf y}_{2} & = {\bf u}e^{\lambda_{1}t}+{\bf x}te^{\lambda_{1}t},\mbox{ and } \\
+    {\bf y}_{3} & = {\bf v}e^{\lambda_{1}t}+{\bf u}te^{\lambda_{1}t}+{\bf x}{\frac{t^{2}e^{\lambda_{1}t}}{2}}
+  \end{align*}
   are linearly independent solutions of ${\bf y}'=A{\bf y}$.
 \end{theorem}
 
@@ -439,10 +439,10 @@ Therefore
 is a solution of \eqref{eq:10.5.11}. Since ${\bf y}_{1}$, ${\bf y}_{2}$, and ${\bf y}_{3}$ are
 linearly independent by Theorem~\ref{thmtype:10.5.2}, they form a fundamental set of solutions of
 \eqref{eq:10.5.11}. Therefore the general solution of \eqref{eq:10.5.11} is
-\begin{eqnarray*}
-  {\bf y} & = & \dst{c_{1}\threecol101e^{2t}+c_{2}\left(\threecol{-1}10{\frac{e^{2t}}{2}}+\threecol101te^{2t}\right)} \\[2\jot]
-          &   & +c_{3}\dst{\left(\threecol100{\frac{e^{2t}}{2}}+\threecol{-1}10{\frac{te^{2t}}{2}}+\threecol101{\frac{t^{2}e^{2t}}{2}}\right)}.
-\end{eqnarray*}
+\begin{align*}
+  {\bf y} & = \dst{c_{1}\threecol101e^{2t}+c_{2}\left(\threecol{-1}10{\frac{e^{2t}}{2}}+\threecol101te^{2t}\right)} \\[2\jot]
+          & \quad {}+c_{3}\dst{\left(\threecol100{\frac{e^{2t}}{2}}+\threecol{-1}10{\frac{te^{2t}}{2}}+\threecol101{\frac{t^{2}e^{2t}}{2}}\right)}.
+\end{align*}
 \end{examplesolution}
 
 \begin{theorem}
@@ -459,11 +459,11 @@ linearly independent by Theorem~\ref{thmtype:10.5.2}, they form a fundamental se
     \label{eq:10.5.13}(A-\lambda_{1}I){\bf u}={\bf x}_{3}.
   \end{equation}
   If ${\bf u}$ satisfies \eqref{eq:10.5.13}, then
-  \begin{eqnarray}
-    {\bf y}_{1} & = & {\bf x}_{1}e^{\lambda_{1}t},\nonumber            \\
-    {\bf y}_{2} & = & {\bf x}_{2}e^{\lambda_{1}t},\mbox{and }\nonumber \\
-    {\bf y}_{3} & = & {\bf u}e^{\lambda_{1}t}+{\bf x}_{3}te^{\lambda_{1}t}\label{eq:10.5.14},
-  \end{eqnarray}
+  \begin{align}
+    {\bf y}_{1} & = {\bf x}_{1}e^{\lambda_{1}t},\nonumber \\
+    {\bf y}_{2} & = {\bf x}_{2}e^{\lambda_{1}t},\mbox{and }\nonumber \\
+    {\bf y}_{3} & = {\bf u}e^{\lambda_{1}t}+{\bf x}_{3}te^{\lambda_{1}t}\label{eq:10.5.14},
+  \end{align}
   are linearly independent solutions of ${\bf y}'=A{\bf y}$.
 \end{theorem}
 
@@ -804,11 +804,11 @@ patterns, and reveal the following principle:
   ${\bf y}_{1}={\bf x}e^{\lambda_{1}t}$.
 
   \item\label{exer:10.5.34} Under the assumptions of Theorem~\ref{thmtype:10.5.2}, let
-  \begin{eqnarray*}
-    {\bf y}_{1} & = & {\bf x}e^{\lambda_{1}t},                                      \\
-    {\bf y}_{2} & = & {\bf u}e^{\lambda_{1}t}+{\bf x}te^{\lambda_{1}t},\mbox{ and } \\
-    {\bf y}_{3} & = & {\bf v}e^{\lambda_{1}t}+{\bf u}te^{\lambda_{1}t}+{\bf x}{\frac{t^{2}e^{\lambda_{1}t}}{2}}.
-  \end{eqnarray*}
+  \begin{align*}
+    {\bf y}_{1} & = {\bf x}e^{\lambda_{1}t}, \\
+    {\bf y}_{2} & = {\bf u}e^{\lambda_{1}t}+{\bf x}te^{\lambda_{1}t},\mbox{ and } \\
+    {\bf y}_{3} & = {\bf v}e^{\lambda_{1}t}+{\bf u}te^{\lambda_{1}t}+{\bf x}{\frac{t^{2}e^{\lambda_{1}t}}{2}}.
+  \end{align*}
   Complete the proof of Theorem~\ref{thmtype:10.5.2} by showing that ${\bf y}_{3}$ is a solution of
   ${\bf y}'=A{\bf y}$ and that $\{{\bf y}_{1},{\bf y}_{2},{\bf y}_{3}\}$ is linearly independent.
 

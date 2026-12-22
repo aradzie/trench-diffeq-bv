@@ -162,13 +162,13 @@ and
   y''=(c_{1}+c_{2}x)e^{-x}-2c_{2}e^{-x},
 \]
 so
-\begin{eqnarray*}
-  y''+2y'+y & = & (c_{1}+c_{2}x)e^{-x}-2c_{2}e^{-x}                  \\
-            &   & +2\left[-(c_{1}+c_{2}x)e^{-x}+c_{2}e^{-x}+2\right] \\
-            &   & +(c_{1}+c_{2}x)e^{-x}+2x-4                         \\
-            & = & (1-2+1)(c_{1}+c_{2}x)e^{-x}+(-2+2)c_{2}e^{-x}      \\
-            &   & +4+2x-4=2x
-\end{eqnarray*}
+\begin{align*}
+  y''+2y'+y & = (c_{1}+c_{2}x)e^{-x}-2c_{2}e^{-x} \\
+            & \quad {}+2\left[-(c_{1}+c_{2}x)e^{-x}+c_{2}e^{-x}+2\right] \\
+            & \quad {}+(c_{1}+c_{2}x)e^{-x}+2x-4 \\
+            & = (1-2+1)(c_{1}+c_{2}x)e^{-x}+(-2+2)c_{2}e^{-x} \\
+            & \quad {}+4+2x-4=2x
+\end{align*}
 for all values of $x$. Therefore $y$ is a solution of \eqref{eq:1.2.8} on $(-\infty,\infty)$.
 \end{examplesolution}
 
@@ -364,10 +364,10 @@ altitude and velocity when $t=0$, then $y$ is a solution of the initial value pr
 \end{equation}
 
 \solutionpart{b} Integrating \eqref{eq:1.2.17} twice yields
-\begin{eqnarray*}
-  y' & = & -gt+c_{1}, \\
-  y  & = & -\frac{gt^{2}}{2}+c_{1}t+c_{2}.
-\end{eqnarray*}
+\begin{align*}
+  y' & = -gt+c_{1}, \\
+  y  & = -\frac{gt^{2}}{2}+c_{1}t+c_{2}.
+\end{align*}
 Imposing the initial conditions $y(0)=y_{0}$ and $y'(0)=v_{0}$ in these two equations shows that
 $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value problem
 \eqref{eq:1.2.17} is
@@ -509,11 +509,11 @@ $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value pro
     \item % (a)
     Verify that if $c$ is an arbitrary constant then
     \[
-      y=(x-c)^{a}\eqno{\rm(A)}
+      y=(x-c)^{a}\tag{A}
     \]
     is a solution of
     \[
-      y'=ay^{(a-1)/a}\eqno{\rm(B)}
+      y'=ay^{(a-1)/a}\tag{B}
     \]
     on $(c,\infty)$.
 
@@ -540,11 +540,11 @@ $c_{1}=v_{0}$ and $c_{2}=y_{0}$. Therefore the solution of the initial value pro
     \item % (a)
     Verify that if $c$ is any real number then
     \[
-      y=c^{2}+cx+2c+1 \eqno{\rm(A)}
+      y=c^{2}+cx+2c+1 \tag{A}
     \]
     satisfies
     \[
-      y'=\frac{-(x+2)+\sqrt{x^{2}+4x+4y}}{2}\eqno{\rm(B)}
+      y'=\frac{-(x+2)+\sqrt{x^{2}+4x+4y}}{2}\tag{B}
     \]
     on some open interval. Identify the open interval.
 

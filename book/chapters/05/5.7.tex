@@ -91,10 +91,10 @@ We'll now show that you can always solve \eqref{eq:5.7.9} for $u_{1}'$ and $u_{2
 that we use here will always work, but simpler methods usually work when you're dealing with
 specific equations.) To obtain $u_{1}'$, multiply the first equation in \eqref{eq:5.7.9} by $y_{2}'$
 and the second equation by $y_{2}$. This yields
-\begin{eqnarray*}
-  u_{1}'y_{1}y_{2}'+u_{2}'y_{2}y_{2}' & = & 0 \\
-  u_{1}'y_{1}'y_{2}+u_{2}'y_{2}'y_{2} & = & \frac{Fy_{2}}{P_{0}}.
-\end{eqnarray*}
+\begin{align*}
+  u_{1}'y_{1}y_{2}'+u_{2}'y_{2}y_{2}' & = 0 \\
+  u_{1}'y_{1}'y_{2}+u_{2}'y_{2}'y_{2} & = \frac{Fy_{2}}{P_{0}}.
+\end{align*}
 Subtracting the second equation from the first yields
 \begin{equation}
   \label{eq:5.7.10}u_{1}'(y_{1}y_{2}'-y_{1}'y_{2})=-\frac{Fy_{2}}{P_{0}}.
@@ -164,10 +164,10 @@ to rederive the whole procedure for every specific problem. We recommend a compr
   y_{p}=u_{1}x+u_{2}x^{2},
 \]
 where
-\begin{eqnarray*}
-  u_{1}'x+\phantom{2}u_{2}'x^{2}           & = & 0 \\
-  u_{1}'\phantom{x}+2u_{2}'x\phantom{^{2}} & = & \frac{x^{9/2}}{x^{2}}=x^{5/2}.
-\end{eqnarray*}
+\begin{align*}
+  u_{1}'x+\phantom{2}u_{2}'x^{2}           & = 0 \\
+  u_{1}'\phantom{x}+2u_{2}'x\phantom{^{2}} & = \frac{x^{9/2}}{x^{2}}=x^{5/2}.
+\end{align*}
 From the first equation, $u_{1}'=-u_{2}'x$. Substituting this into the second equation yields
 $u_{2}'x=x^{5/2}$, so $u_{2}'=x^{3/2}$ and therefore $u_{1}'=-u_{2}'x=-x^{5/2}$. Integrating and
 taking the constants of integration to be zero yields
@@ -202,10 +202,10 @@ and the general solution of \eqref{eq:5.7.15} is
   y_{p}=u_{1}x+u_{2}e^{x},
 \]
 where
-\begin{eqnarray*}
-  u_{1}'x+u_{2}'e^{x}           & = & 0 \\
-  u_{1}'\phantom{x}+u_{2}'e^{x} & = & \frac{(x-1)^{2}}{x-1}=x-1.
-\end{eqnarray*}
+\begin{align*}
+  u_{1}'x+u_{2}'e^{x}           & = 0 \\
+  u_{1}'\phantom{x}+u_{2}'e^{x} & = \frac{(x-1)^{2}}{x-1}=x-1.
+\end{align*}
 Subtracting the first equation from the second yields $-u_{1}'(x-1)=x-1$, so $u_{1}'=-1$. From this
 and the first equation, $u_{2}'=-xe^{-x}u_{1}'=xe^{-x}$. Integrating and taking the constants of
 integration to be zero yields
@@ -261,10 +261,10 @@ solutions of \eqref{eq:5.7.20}. We look for a particular solution of \eqref{eq:5
   y_{p}=u_{1}e^{-x}+u_{2}e^{-2x},
 \]
 where
-\begin{eqnarray*}
-  \phantom{-}u_{1}'e^{-x}+\phantom{2}u_{2}'e^{-2x} & = & 0 \\
-  -u_{1}'e^{-x}-2u_{2}'e^{-2x}                     & = & \frac{1}{1+e^{x}}.
-\end{eqnarray*}
+\begin{align*}
+  \phantom{-}u_{1}'e^{-x}+\phantom{2}u_{2}'e^{-2x} & = 0 \\
+  -u_{1}'e^{-x}-2u_{2}'e^{-2x}                     & = \frac{1}{1+e^{x}}.
+\end{align*}
 Adding these two equations yields
 \[
   -u_{2}'e^{-2x}=\frac{1}{1+e^{x}},\mbox{\quad so \quad}u_{2}'=-\frac{e^{2x}}{1+e^{x}}.
@@ -279,15 +279,15 @@ zero yields
   u_{1}=\int\frac{e^{x}}{1+e^{x}}\,dx=\int\frac{dv}{1+v}=\ln(1+v)=\ln(1+e^{x})
 \]
 and
-\begin{eqnarray*}
-  u_{2} & = & -\int\frac{e^{2x}}{1+e^{x}}\,dx=-\int\frac{v}{1+v}\,dv=\int\left[\frac{1}{1+v}-1\right]\,dv \\[2\jot]
-        & = & \ln(1+v)-v=\ln(1+e^{x})-e^{x}.
-\end{eqnarray*}
+\begin{align*}
+  u_{2} & = -\int\frac{e^{2x}}{1+e^{x}}\,dx=-\int\frac{v}{1+v}\,dv=\int\left[\frac{1}{1+v}-1\right]\,dv \\[2\jot]
+        & = \ln(1+v)-v=\ln(1+e^{x})-e^{x}.
+\end{align*}
 Therefore
-\begin{eqnarray*}
-  y_{p} & = & u_{1}e^{-x}+u_{2}e^{-2x} \\
-        & = & [\ln(1+e^{x})]e^{-x}+\left[\ln(1+e^{x})-e^{x}\right]e^{-2x},
-\end{eqnarray*}
+\begin{align*}
+  y_{p} & = u_{1}e^{-x}+u_{2}e^{-2x} \\
+        & = [\ln(1+e^{x})]e^{-x}+\left[\ln(1+e^{x})-e^{x}\right]e^{-2x},
+\end{align*}
 so
 \[
   y_{p}=\left(e^{-x}+e^{-2x}\right)\ln(1+e^{x})-e^{-x}.
@@ -327,10 +327,10 @@ on $(-1,1)$ in the form
   y_{p}=\frac{u_{1}}{x-1}+\frac{u_{2}}{x+1},
 \]
 where
-\begin{eqnarray}
-  \phantom{-}{\frac{u_{1}'}{\phantom{(}x-1\phantom{)^{2}}}}+\frac{u_{2}'}{\phantom{(}x+1\phantom{)^{2}}} & = & 0\label{eq:5.7.22} \\
-  -\frac{u_{1}'}{(x-1)^{2}}-\frac{u_{2}'}{(x+1)^{2}}                                                     & = & \frac{2}{(x+1)(x^{2}-1)}.\nonumber
-\end{eqnarray}
+\begin{align}
+  \phantom{-}{\frac{u_{1}'}{\phantom{(}x-1\phantom{)^{2}}}}+\frac{u_{2}'}{\phantom{(}x+1\phantom{)^{2}}} & = 0\label{eq:5.7.22} \\
+  -\frac{u_{1}'}{(x-1)^{2}}-\frac{u_{2}'}{(x+1)^{2}} & = \frac{2}{(x+1)(x^{2}-1)}.\nonumber
+\end{align}
 Multiplying the first equation by $1/(x-1)$ and adding the result to the second equation yields
 \begin{equation}
   \label{eq:5.7.23}\left[\frac{1}{x^{2}-1}-\frac{1}{(x+1)^{2}}\right]u_{2}'=\frac{2}{(x+1)(x^{2}-1)}.
@@ -344,19 +344,19 @@ Since
   u_{1}'=-\frac{x-1}{x+1}u_{2}'=-\frac{x-1}{x+1}.
 \]
 Integrating and taking the constants of integration to be zero yields
-\begin{eqnarray*}
-  u_{1} & = & -\int\frac{x-1}{x+1}\,dx=-\int\frac{x+1-2}{x+1}\,dx \\
-        & = & \int\left[\frac{2}{x+1}-1\right]\,dx=2\ln(x+1)-x
-\end{eqnarray*}
+\begin{align*}
+  u_{1} & = -\int\frac{x-1}{x+1}\,dx=-\int\frac{x+1-2}{x+1}\,dx \\
+        & = \int\left[\frac{2}{x+1}-1\right]\,dx=2\ln(x+1)-x
+\end{align*}
 and
 \[
   u_{2}=\int\,dx=x.
 \]
 Therefore
-\begin{eqnarray*}
-  y_{p} & = & \frac{u_{1}}{x-1}+\frac{u_{2}}{x+1}=\left[2\ln(x+1)-x\right]{\frac{1}{x-1}}+x\frac{1}{x+1} \\
-        & = & \frac{2\ln(x+1)}{x-1}+x\left[\frac{1}{x+1}-\frac{1}{x-1}\right]=\frac{2\ln(x+1)}{x-1}-\frac{2x}{(x+1)(x-1)}.
-\end{eqnarray*}
+\begin{align*}
+  y_{p} & = \frac{u_{1}}{x-1}+\frac{u_{2}}{x+1}=\left[2\ln(x+1)-x\right]{\frac{1}{x-1}}+x\frac{1}{x+1} \\
+        & = \frac{2\ln(x+1)}{x-1}+x\left[\frac{1}{x+1}-\frac{1}{x-1}\right]=\frac{2\ln(x+1)}{x-1}-\frac{2x}{(x+1)(x-1)}.
+\end{align*}
 However, since
 \[
   \frac{2x}{(x+1)(x-1)}=\left[\frac{1}{x+1}+\frac{1}{x-1}\right]
@@ -375,16 +375,16 @@ Differentiating this yields
 \]
 Setting $x=0$ in the last two equations and imposing the initial conditions $y(0)=-1$ and $y'(0)=-5$
 yields the system
-\begin{eqnarray*}
-  -c_{1}+c_{2}   & = & -1\phantom{.} \\
-  -2-c_{1}-c_{2} & = & -5.
-\end{eqnarray*}
+\begin{align*}
+  -c_{1}+c_{2}   & = -1\phantom{.} \\
+  -2-c_{1}-c_{2} & = -5.
+\end{align*}
 The solution of this system is $c_{1}=2$, $c_{2}=1$. Substituting these into \eqref{eq:5.7.24}
 yields
-\begin{eqnarray*}
-  y & = & \frac{2\ln(x+1)}{x-1}+\frac{2}{x-1}+\frac{1}{x+1} \\
-    & = & \frac{2\ln(x+1)}{x-1}+\frac{3x+1}{x^{2}-1}
-\end{eqnarray*}
+\begin{align*}
+  y & = \frac{2\ln(x+1)}{x-1}+\frac{2}{x-1}+\frac{1}{x+1} \\
+    & = \frac{2\ln(x+1)}{x-1}+\frac{3x+1}{x^{2}-1}
+\end{align*}
 as the solution of \eqref{eq:5.7.21}. Figure~\ref{figure:5.7.1} is a graph of the solution.
 
 \begin{figure}[tbp]
@@ -534,7 +534,7 @@ solutions of the complementary equation.
   \]
   is a particular solution of
   \[
-    P_{0}(x)y''+P_{1}(x)y'+P_{2}(x)y=F(x), \eqno{\rm(A)}
+    P_{0}(x)y''+P_{1}(x)y'+P_{2}(x)y=F(x), \tag{A}
   \]
   where $y_{1}$ and $y_{2}$ are solutions of the complementary equation
   \[
@@ -586,7 +586,10 @@ solutions of the complementary equation.
     \[
       y''+y=f(x),\quad y(0)=k_{0},\quad y'(0)=k_{1}.
     \]
-    \hint{You will need the addition formulas for the sine and cosine: \begin{eqnarray*}\sin(A+B)&=&\sin A\cos B+\cos A\sin B\\ \cos(A+B)&=&\cos A\cos B-\sin A\sin B.\end{eqnarray*}}
+    \hint{You will need the addition formulas for the sine and cosine: \begin{align*}
+      \sin(A+B) & = \sin A\cos B+\cos A\sin B \\
+      \cos(A+B) & = \cos A\cos B-\sin A\sin B.
+    \end{align*}}
   \end{alist}
 
   For the rest of this exercise assume that the improper integral $\int_{0}^{\infty}f(t)\,dt$ is
@@ -597,15 +600,15 @@ solutions of the complementary equation.
     \item % (b)
     Show that if $y$ is a solution of
     \[
-      y''+y=f(x) \eqno{\rm(A)}
+      y''+y=f(x) \tag{A}
     \]
     on $(a,\infty)$, then
     \[
-      \lim_{x\to\infty}\left(y(x)-A_{0}\cos x-A_{1}\sin x\right)=0 \eqno{\rm(B)}
+      \lim_{x\to\infty}\left(y(x)-A_{0}\cos x-A_{1}\sin x\right)=0 \tag{B}
     \]
     and
     \[
-      \lim_{x\to\infty}\left(y'(x)+A_{0}\sin x-A_{1}\cos x\right)=0, \eqno{\rm(C)}
+      \lim_{x\to\infty}\left(y'(x)+A_{0}\sin x-A_{1}\cos x\right)=0, \tag{C}
     \]
     where
     \[

@@ -123,11 +123,12 @@ In the special case where $x_{0}=0$, this series is also called the
 Taylor series for most of the common elementary functions converge to the functions on their open
 intervals of convergence. For example, you are probably familiar with the following Maclaurin
 series:
-\begin{eqnarray}
-  e^x&=&\sum_{n=0}^\infty {\frac{x^{n}}{n!}},\quad -\infty<x<\infty,\label{eq:7.1.2}\\ \sin x&=&\sum_{n=0}^\infty(-1)^n \frac{x^{2n+1}}{(2n+1)!},\quad -\infty<x<\infty, \label{eq:7.1.3}\\ %dummy \eqref{eq:7.1.3}
-  \cos x&=&\sum_{n=0}^\infty(-1)^n \frac{x^{2n}}{(2n)!},\quad -\infty<x<\infty, \label{eq:7.1.4}\\ %dummy \eqref{eq:7.1.4}
-  {\frac{1}{1-x}}&=&\sum_{n=0}^\infty x^n,\quad-1<x<1.\label{eq:7.1.5}
-\end{eqnarray}
+\begin{align}
+  e^x             & = \sum_{n=0}^\infty {\frac{x^{n}}{n!}},\quad -\infty<x<\infty,\label{eq:7.1.2} \\
+  \sin x          & = \sum_{n=0}^\infty(-1)^n \frac{x^{2n+1}}{(2n+1)!},\quad -\infty<x<\infty, \label{eq:7.1.3} \\
+  \cos x          & = \sum_{n=0}^\infty(-1)^n \frac{x^{2n}}{(2n)!},\quad -\infty<x<\infty, \label{eq:7.1.4} \\
+  {\frac{1}{1-x}} & = \sum_{n=0}^\infty x^n,\quad-1<x<1.\label{eq:7.1.5}
+\end{align}
 
 \boxit{Differentiation of Power Series}
 
@@ -153,12 +154,12 @@ of the derivatives.
   with positive radius of convergence $R$ has derivatives of all orders in its open interval of
   convergence, and successive derivatives can be obtained by repeatedly differentiating term by
   term; that is,
-  \begin{eqnarray}
-    f'(x)      & =      & \dst{\sum_{n=1}^{\infty}na_{n}(x-x_{0})^{n-1}}\label{eq:7.1.6},      \\[10pt]
-    f''(x)     & =      & \dst{\sum_{n=2}^{\infty}n(n-1)a_{n}(x-x_{0})^{n-2}},\label{eq:7.1.7} \\
-               & \vdots & \nonumber                                                            \\
-    f^{(k)}(x) & =      & \dst{\sum_{n=k}^{\infty}n(n-1)\cdots(n-k+1)a_{n}(x-x_{0})^{n-k}}\label{eq:7.1.8}.
-  \end{eqnarray}
+  \begin{align}
+    f'(x)      & = \dst{\sum_{n=1}^{\infty}na_{n}(x-x_{0})^{n-1}}\label{eq:7.1.6}, \\[10pt]
+    f''(x)     & = \dst{\sum_{n=2}^{\infty}n(n-1)a_{n}(x-x_{0})^{n-2}},\label{eq:7.1.7} \\
+               & \vdots \nonumber \\
+    f^{(k)}(x) & = \dst{\sum_{n=k}^{\infty}n(n-1)\cdots(n-k+1)a_{n}(x-x_{0})^{n-k}}\label{eq:7.1.8}.
+  \end{align}
   Moreover, all of these series have the same radius of convergence $R$.
 \end{theorem}
 
@@ -497,30 +498,31 @@ From \eqref{eq:7.1.6} and \eqref{eq:7.1.7} with $x_{0}=1$,
   y'=\sum_{n=1}^{\infty}na_{n}(x-1)^{n-1}\quad\mbox{ and }\quad y''=\sum_{n=2}^{\infty}n(n-1)a_{n}(x-1)^{n-2}.
 \]
 Therefore
-\begin{eqnarray*}
-  2y''         & = & \sum_{n=2}^{\infty}2n(n-1)a_{n}(x-1)^{n-2}, \\
-  (x-1)y''     & = & \sum_{n=2}^{\infty}n(n-1)a_{n}(x-1)^{n-1},  \\
-  2(x-1)^{2}y' & = & \sum_{n=1}^{\infty}2na_{n}(x-1)^{n+1},      \\
-  3y           & = & \sum_{n=0}^{\infty}3a_{n}(x-1)^{n}.
-\end{eqnarray*}
+\begin{align*}
+  2y''         & = \sum_{n=2}^{\infty}2n(n-1)a_{n}(x-1)^{n-2}, \\
+  (x-1)y''     & = \sum_{n=2}^{\infty}n(n-1)a_{n}(x-1)^{n-1}, \\
+  2(x-1)^{2}y' & = \sum_{n=1}^{\infty}2na_{n}(x-1)^{n+1}, \\
+  3y           & = \sum_{n=0}^{\infty}3a_{n}(x-1)^{n}.
+\end{align*}
 Before adding these four series we shift indices in the first three so that their general terms
 become constant multiples of $(x-1)^{n}$. This yields
-\begin{eqnarray}
-  2y ''&=&\sum_{n=0}^\infty 2(n+2)(n+1)a_{n+2}(x-1)^n,\label{eq:7.1.20}\\ (x-1)y''&=&\sum_{n=0}^\infty (n+1)na_{n+1}(x-1)^n, \label{eq:7.1.21}\\ 2(x-1)^2y'&=&\sum_{n=1}^\infty 2(n-1)a_{n-1}(x-1)^n,\label{eq:7.1.22}\\
-  %dummy \eqref{eq:7.1.22}
-  3y&=&\sum_{n=0}^\infty 3a_n (x-1)^n, \label{eq:7.1.23}
-\end{eqnarray}
+\begin{align}
+  2y ''      & = \sum_{n=0}^\infty 2(n+2)(n+1)a_{n+2}(x-1)^n,\label{eq:7.1.20} \\
+  (x-1)y''   & = \sum_{n=0}^\infty (n+1)na_{n+1}(x-1)^n, \label{eq:7.1.21} \\
+  2(x-1)^2y' & = \sum_{n=1}^\infty 2(n-1)a_{n-1}(x-1)^n,\label{eq:7.1.22} \\
+  3y         & = \sum_{n=0}^\infty 3a_n (x-1)^n, \label{eq:7.1.23}
+\end{align}
 where we added initial zero terms to the series in \eqref{eq:7.1.21} and \eqref{eq:7.1.22}. Adding
 \eqref{eq:7.1.20}--\eqref{eq:7.1.23} yields
-\begin{eqnarray*}
-  (1+x)y''+2(x-1)^{2}y'+3y & = & 2y''+(x-1)y''+2(x-1)^{2}y'+3y \\[5pt]
-                           & = & \sum_{n=0}^{\infty}b_{n}(x-1)^{n},
-\end{eqnarray*}
+\begin{align*}
+  (1+x)y''+2(x-1)^{2}y'+3y & = 2y''+(x-1)y''+2(x-1)^{2}y'+3y \\[5pt]
+                           & = \sum_{n=0}^{\infty}b_{n}(x-1)^{n},
+\end{align*}
 where
-\begin{eqnarray}
-  b_{0} & = & 4a_{2}+3a_{0},\label{eq:7.1.24} \\
-  b_{n} & = & 2(n+2)(n+1)a_{n+2}+(n+1)na_{n+1}+2(n-1)a_{n-1}+3a_{n},\,n\ge1\label{eq:7.1.25}.
-\end{eqnarray}
+\begin{align}
+  b_{0} & = 4a_{2}+3a_{0},\label{eq:7.1.24} \\
+  b_{n} & = 2(n+2)(n+1)a_{n+2}+(n+1)na_{n+1}+2(n-1)a_{n-1}+3a_{n},\,n\ge1\label{eq:7.1.25}.
+\end{align}
 The formula \eqref{eq:7.1.24} for $b_{0}$ can't be obtained by setting $n=0$ in \eqref{eq:7.1.25},
 since the summation in \eqref{eq:7.1.22} begins with $n=1$, while those in \eqref{eq:7.1.20},
 \eqref{eq:7.1.21}, and \eqref{eq:7.1.23} begin with $n=0$.
@@ -678,12 +680,12 @@ since the summation in \eqref{eq:7.1.22} begins with $n=1$, while those in \eqre
   \]
   on $(0,R)$. Use Theorem~\ref{thmtype:7.1.4} and the rule for differentiating the product of two
   functions to show that
-  \begin{eqnarray*}
-    y'(x)      & =      & \dst{\sum_{n=0}^{\infty}(n+r)a_{n}x^{n+r-1}},        \\[10pt]
-    y''(x)     & =      & \dst{\sum_{n=0}^{\infty}(n+r)(n+r-1)a_{n}x^{n+r-2}}, \\
-               & \vdots &                                                      \\
-    y^{(k)}(x) & =      & \dst{\sum_{n=0}^{\infty}(n+r)(n+r-1)\cdots(n+r-k+1)a_{n}x^{n+r-k}}
-  \end{eqnarray*}
+  \begin{align*}
+    y'(x)      & = \dst{\sum_{n=0}^{\infty}(n+r)a_{n}x^{n+r-1}}, \\[10pt]
+    y''(x)     & = \dst{\sum_{n=0}^{\infty}(n+r)(n+r-1)a_{n}x^{n+r-2}}, \\
+               & \vdots \\
+    y^{(k)}(x) & = \dst{\sum_{n=0}^{\infty}(n+r)(n+r-1)\cdots(n+r-k+1)a_{n}x^{n+r-k}}
+  \end{align*}
   on $(0,R)$
 
   \exercisetext{In Exercises~\ref{exer:7.1.21}--\ref{exer:7.1.26} let $y$ be as defined in

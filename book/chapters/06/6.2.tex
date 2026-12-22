@@ -339,11 +339,11 @@ The solution of an initial value problem
   my''+cy'+ky=F_{0}\cos\omega t,\quad y(0)=y_{0},\quad y'(0)=v_{0},
 \]
 is of the form $y=y_{c}+y_{p}$, where $y_{c}$ has one of the three forms
-\begin{eqnarray*}
-  y_{c} & = & e^{-ct/2m}(c_{1}\cos\omega_{1}t+c_{2}\sin\omega_{1}t), \\
-  y_{c} & = & e^{-ct/2m}(c_{1}+c_{2}t),                              \\
-  y_{c} & = & c_{1}e^{r_{1}t}+c_{2}e^{r_{2}t}\,(r_{1},r_{2}<0).
-\end{eqnarray*}
+\begin{align*}
+  y_{c} & = e^{-ct/2m}(c_{1}\cos\omega_{1}t+c_{2}\sin\omega_{1}t), \\
+  y_{c} & = e^{-ct/2m}(c_{1}+c_{2}t), \\
+  y_{c} & = c_{1}e^{r_{1}t}+c_{2}e^{r_{2}t}\,(r_{1},r_{2}<0).
+\end{align*}
 In all three cases $\lim_{t\to\infty}y_{c}(t)=0$ for any choice of $c_{1}$ and $c_{2}$. For this
 reason we say that $y_{c}$ is the \term{transient component} of the solution $y$. The
 behavior of $y$ for large $t$ is determined by $y_{p}$, which we call the \term{steady

@@ -87,12 +87,12 @@ But
   (r{\bf e}_{1})'=r'{\bf e}_{1}+r{\bf e}_{1}'=r'{\bf e}_{1}+r\theta'{\bf e}_{2}
 \]
 (from \eqref{eq:6.4.4}), and
-\begin{eqnarray*}
-  (r{\bf e}_{1})'' & = & (r'{\bf e}_{1}+r\theta'{\bf e}_{2})'                                                                                               \\
-                   & = & r''{\bf e}_{1}+r'{\bf e}_{1}'+(r\theta''+r'\theta'){\bf e}_{2}+r\theta'{\bf e}_{2}'                                                \\
-                   & = & r''{\bf e}_{1}+r'\theta'{\bf e}_{2}+(r\theta''+r'\theta'){\bf e}_{2}-r(\theta')^{2}{\bf e}_{1}\mbox{\quad (from \eqref{eq:6.4.4})} \\
-                   & = & \left(r''-r(\theta')^{2}\right){\bf e}_{1}+(r\theta''+2r'\theta'){\bf e}_{2}.
-\end{eqnarray*}
+\begin{align*}
+  (r{\bf e}_{1})'' & = (r'{\bf e}_{1}+r\theta'{\bf e}_{2})' \\
+                   & = r''{\bf e}_{1}+r'{\bf e}_{1}'+(r\theta''+r'\theta'){\bf e}_{2}+r\theta'{\bf e}_{2}' \\
+                   & = r''{\bf e}_{1}+r'\theta'{\bf e}_{2}+(r\theta''+r'\theta'){\bf e}_{2}-r(\theta')^{2}{\bf e}_{1}\mbox{\quad (from \eqref{eq:6.4.4})} \\
+                   & = \left(r''-r(\theta')^{2}\right){\bf e}_{1}+(r\theta''+2r'\theta'){\bf e}_{2}.
+\end{align*}
 Substituting this into \eqref{eq:6.4.5} yields
 \[
   m\left(r''-r(\theta')^{2}\right){\bf e}_{1}+m(r\theta''+2r'\theta'){\bf e}_{2}=f(r){\bf e}_{1}.
@@ -231,10 +231,10 @@ hyperbola if $e>1$.
 \end{figure}
 
 If the orbit is an ellipse, then the minimum and maximum values of $r$ are
-\begin{eqnarray*}
-  r_{\min} & = & \frac{\rho}{1+e}\quad\mbox{(the \term{periapsis distance}, attained when $\theta=\phi$)} \\
-  r_{\max} & = & \frac{\rho}{1-e}\quad\mbox{(the \term{apoapsis distance}, attained when $\theta=\phi+\pi$)}.
-\end{eqnarray*}
+\begin{align*}
+  r_{\min} & = \frac{\rho}{1+e}\quad\mbox{(the \term{periapsis distance}, attained when $\theta=\phi$)} \\
+  r_{\max} & = \frac{\rho}{1-e}\quad\mbox{(the \term{apoapsis distance}, attained when $\theta=\phi+\pi$)}.
+\end{align*}
 Figure~\ref{figure:6.4.4} shows a typical elliptic orbit. The point $P$ on the orbit where
 $r=r_{\min}$ is the \term{periapsis} and the point $A$ where $r=r_{\max}$ is the
 \term{apoapsis}.
@@ -249,7 +249,7 @@ nonrecurring type) have parabolic or hyperbolic orbits.
 \begin{exerciselist}
   \item\label{exer:6.4.1} Find the equation of the curve
   \[
-    r=\frac{\rho}{1+e\cos(\theta-\phi)}\eqno{\rm(A)}
+    r=\frac{\rho}{1+e\cos(\theta-\phi)}\tag{A}
   \]
   in terms of $(X,Y)=\left(r\cos(\theta-\phi),r\sin(\theta-\phi)\right)$, which are rectangular
   coordinates with respect to the axes shown in Figure~\ref{figure:6.4.5}. Use your results to

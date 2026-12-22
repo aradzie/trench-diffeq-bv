@@ -93,13 +93,14 @@ or as the transform pair
   \label{eq:8.1.5}F(s)=\int_{0}^{\infty}e^{-st}t\,dt.
 \end{equation}
 If $s\ne0$, integrating by parts yields
-\begin{eqnarray*}
-  \int_{0}^{\infty}e^{-st}t\,dt&=&-\frac{te^{-st}}{s}\bigg|_{0}^{\infty} +\frac{1}{s}\int_{0}^{\infty}e^{-st}\,dt =-\left[\frac{t}{s}+\frac{1}{s^{2}}\right]e^{-st}\bigg|_{0}^{\infty} \\&=&\left\{
+\begin{align*}
+  \int_{0}^{\infty}e^{-st}t\,dt & = -\frac{te^{-st}}{s}\bigg|_{0}^{\infty} +\frac{1}{s}\int_{0}^{\infty}e^{-st}\,dt =-\left[\frac{t}{s}+\frac{1}{s^{2}}\right]e^{-st}\bigg|_{0}^{\infty} \\
+                                & = \left\{
   \begin{array}{rr}
     \dst\frac{1}{s^{2}},\quad s>0, \\
     \infty,\,s<0.
   \end{array}\right.
-\end{eqnarray*}
+\end{align*}
 If $s=0$, the integral in \eqref{eq:8.1.5} becomes
 \[
   \int_{0}^{\infty}t\,dt=\frac{t^{2}}{2}\bigg|_{0}^{\infty}=\infty.
@@ -228,11 +229,11 @@ The next theorem presents an important property of the Laplace transform.
 \end{theorem}
 
 \proof We give the proof for the case where $n=2$. If $s>s_{0}$ then
-\begin{eqnarray*}
-  {\cal L}(c_{1}f_{1}+c_{2}f_{2}) & = & \int_{0}^{\infty}e^{-st}\left(c_{1}f_{1}(t)+c_{2}f_{2}(t))\right)\,dt               \\
-                                  & = & c_{1}\int_{0}^{\infty}e^{-st}f_{1}(t)\,dt+c_{2}\int_{0}^{\infty}e^{-st}f_{2}(t)\,dt \\
-                                  & = & c_{1}{\cal L}(f_{1})+c_{2}{\cal L}(f_{2}).
-\end{eqnarray*}
+\begin{align*}
+  {\cal L}(c_{1}f_{1}+c_{2}f_{2}) & = \int_{0}^{\infty}e^{-st}\left(c_{1}f_{1}(t)+c_{2}f_{2}(t))\right)\,dt \\
+                                  & = c_{1}\int_{0}^{\infty}e^{-st}f_{1}(t)\,dt+c_{2}\int_{0}^{\infty}e^{-st}f_{2}(t)\,dt \\
+                                  & = c_{1}{\cal L}(f_{1})+c_{2}{\cal L}(f_{2}).
+\end{align*}
 
 \begin{example}
   \label{example:8.1.6} Use Theorem~\ref{thmtype:8.1.2} and the known Laplace transform

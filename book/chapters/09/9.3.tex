@@ -43,12 +43,12 @@ We first consider equations of the form
 
 \begin{examplesolution}
 \solution Substituting
-\begin{eqnarray*}
-  y    & = & ue^{x},           \\
-  y'   & = & e^{x}(u'+u),      \\
-  y''  & = & e^{x}(u''+2u'+u), \\
-  y''' & = & e^{x}(u'''+3u''+3u'+u)
-\end{eqnarray*}
+\begin{align*}
+  y    & = ue^{x}, \\
+  y'   & = e^{x}(u'+u), \\
+  y''  & = e^{x}(u''+2u'+u), \\
+  y''' & = e^{x}(u'''+3u''+3u'+u)
+\end{align*}
 into \eqref{eq:9.3.2} and canceling $e^{x}$ yields
 \[
   (u'''+3u''+3u'+u)+3(u''+2u'+u)+2(u'+u)-u =21+24x+28x^{2}+5x^{3},
@@ -63,18 +63,18 @@ solution of the form
   u_{p}=A+Bx+Cx^{2}+Dx^{3}.
 \]
 Then
-\begin{eqnarray*}
-  u_{p}'   & = & B+2Cx+3Dx^{2} \\
-  u_{p}''  & = & 2C+6Dx        \\
-  u_{p}''' & = & 6D.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'   & = B+2Cx+3Dx^{2} \\
+  u_{p}''  & = 2C+6Dx \\
+  u_{p}''' & = 6D.
+\end{align*}
 Substituting from the last four equations into the left side of \eqref{eq:9.3.3} yields
-\begin{eqnarray*}
-  u_{p}'''+6u_{p}''+11u_{p}'+5u_{p} & = & 6D+6(2C+6Dx)+11(B+2Cx+3Dx^{2}) \\
-                                    &   & +5(A+Bx+Cx^{2}+Dx^{3})         \\
-                                    & = & (5A+11B+12C+6D)+(5B+22C+36D)x  \\
-                                    &   & +(5C+33D)x^{2}+5Dx^{3}.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'''+6u_{p}''+11u_{p}'+5u_{p} & = 6D+6(2C+6Dx)+11(B+2Cx+3Dx^{2}) \\
+                                    & \quad {}+5(A+Bx+Cx^{2}+Dx^{3}) \\
+                                    & = (5A+11B+12C+6D)+(5B+22C+36D)x \\
+                                    & \quad {}+(5C+33D)x^{2}+5Dx^{3}.
+\end{align*}
 Comparing coefficients of like powers of $x$ on the right sides of this equation and
 \eqref{eq:9.3.3} shows that $u_{p}$ satisfies \eqref{eq:9.3.3} if
 \[
@@ -112,18 +112,18 @@ is a particular solution of \eqref{eq:9.3.2} (Figure~\ref{figure:9.3.1}).
 
 \begin{examplesolution}
 \solution Substituting
-\begin{eqnarray*}
-  y       & = & ue^{2x},                   \\
-  y'      & = & e^{2x}(u'+2u),             \\
-  y''     & = & e^{2x}(u''+4u'+4u),        \\
-  y'''    & = & e^{2x}(u'''+6u''+12u'+8u), \\
-  y^{(4)} & = & e^{2x}(u^{(4)}+8u'''+24u''+32u'+16u)
-\end{eqnarray*}
+\begin{align*}
+  y       & = ue^{2x}, \\
+  y'      & = e^{2x}(u'+2u), \\
+  y''     & = e^{2x}(u''+4u'+4u), \\
+  y'''    & = e^{2x}(u'''+6u''+12u'+8u), \\
+  y^{(4)} & = e^{2x}(u^{(4)}+8u'''+24u''+32u'+16u)
+\end{align*}
 into \eqref{eq:9.3.4} and canceling $e^{2x}$ yields
-\begin{eqnarray*}
-   &  & (u^{(4)}+8u'''+24u''+32u'+16u)-(u'''+6u''+12u'+8u) \\
-   &  & -6(u''+4u'+4u)+4(u'+2u)+8u=4+19x+6x^{2},
-\end{eqnarray*}
+\begin{align*}
+  & (u^{(4)}+8u'''+24u''+32u'+16u)-(u'''+6u''+12u'+8u) \\
+  & \quad {}-6(u''+4u'+4u)+4(u'+2u)+8u=4+19x+6x^{2},
+\end{align*}
 or
 \begin{equation}
   \label{eq:9.3.5}u^{(4)}+7u'''+12u''=4+19x+6x^{2}.
@@ -134,17 +134,17 @@ solution of the form
   \label{eq:9.3.6}u_{p}=Ax^{2}+Bx^{3}+Cx^{4}.
 \end{equation}
 Then
-\begin{eqnarray*}
-  u_{p}'      & = & 2Ax+3Bx^{2}+4Cx^{3} \\
-  u_{p}''     & = & 2A+6Bx+12Cx^{2}     \\
-  u_{p}'''    & = & 6B+24Cx             \\
-  u_{p}^{(4)} & = & 24C.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'      & = 2Ax+3Bx^{2}+4Cx^{3} \\
+  u_{p}''     & = 2A+6Bx+12Cx^{2} \\
+  u_{p}'''    & = 6B+24Cx \\
+  u_{p}^{(4)} & = 24C.
+\end{align*}
 Substituting $u_{p}''$, $u_{p}'''$, and $u_{p}^{(4)}$ into the left side of \eqref{eq:9.3.5} yields
-\begin{eqnarray*}
-  u_{p}^{(4)}+7u_{p}'''+12u_{p}'' & = & 24C+7(6B+24Cx)+12(2A+6Bx+12Cx^{2}) \\
-                                  & = & (24A+42B+24C)+(72B+168C)x+144Cx^{2}.
-\end{eqnarray*}
+\begin{align*}
+  u_{p}^{(4)}+7u_{p}'''+12u_{p}'' & = 24C+7(6B+24Cx)+12(2A+6Bx+12Cx^{2}) \\
+                                  & = (24A+42B+24C)+(72B+168C)x+144Cx^{2}.
+\end{align*}
 Comparing coefficients of like powers of $x$ on the right sides of this equation and
 \eqref{eq:9.3.5} shows that $u_{p}$ satisfies \eqref{eq:9.3.5} if
 \[
@@ -191,12 +191,12 @@ where $P$ and $Q$ are polynomials.
 
 \begin{examplesolution}
 \solution Substituting
-\begin{eqnarray*}
-  y    & = & ue^{x},           \\
-  y'   & = & e^{x}(u'+u),      \\
-  y''  & = & e^{x}(u''+2u'+u), \\
-  y''' & = & e^{x}(u'''+3u''+3u'+u)
-\end{eqnarray*}
+\begin{align*}
+  y    & = ue^{x}, \\
+  y'   & = e^{x}(u'+u), \\
+  y''  & = e^{x}(u''+2u'+u), \\
+  y''' & = e^{x}(u'''+3u''+3u'+u)
+\end{align*}
 into \eqref{eq:9.3.7} and canceling $e^{x}$ yields
 \[
   (u'''+3u''+3u'+u)+(u''+2u'+u)-4(u'+u)-4u =(5-5x)\cos x+(2+5x)\sin x,
@@ -215,9 +215,11 @@ solution of the form
   \label{eq:9.3.9}u_{p}=(A_{0}+A_{1}x)\cos x+(B_{0}+B_{1}x)\sin x.
 \end{equation}
 Then
-\begin{eqnarray*}
-  u_{p}'=(A_{1}+B_{0}+B_{1}x)\cos x+(B_{1}-A_{0}-A_{1}x)\sin x,\\ u_{p}''=(2B_{1}-A_{0}-A_{1}x)\cos x-(2A_{1}+B_{0}+B_{1}x)\sin x,\\ u_{p}'''=-(3A_{1}+B_{0}+B_{1}x)\cos x-(3B_{1}-A_{0}-A_{1}x)\sin x,\\
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'   & =(A_{1}+B_{0}+B_{1}x)\cos x+(B_{1}-A_{0}-A_{1}x)\sin x, \\
+  u_{p}''  & =(2B_{1}-A_{0}-A_{1}x)\cos x-(2A_{1}+B_{0}+B_{1}x)\sin x, \\
+  u_{p}''' & =-(3A_{1}+B_{0}+B_{1}x)\cos x-(3B_{1}-A_{0}-A_{1}x)\sin x,
+\end{align*}
 so
 \[
   \begin{array}{rcl}
@@ -238,10 +240,10 @@ if
 \]
 Solving the first two equations yields $A_{1}=1/2$, $B_{1}=-1/2$. Substituting these into the last
 two equations yields
-\begin{eqnarray*}
-  -10A_{0} & = & 5+2A_{1}-8B_{1}=10\phantom{.} \\
-  -10B_{0} & = & 2+2B_{1}+8A_{1}=5,
-\end{eqnarray*}
+\begin{align*}
+  -10A_{0} & = 5+2A_{1}-8B_{1}=10\phantom{.} \\
+  -10B_{0} & = 2+2B_{1}+8A_{1}=5,
+\end{align*}
 so $A_{0}=-1$, $B_{0}=-1/2$. Substituting $A_{0}=-1$, $A_{1}=1/2$, $B_{0}=-1/2$, $B_{1}=-1/2$ into
 \eqref{eq:9.3.9} shows that
 \[
@@ -270,12 +272,12 @@ is a particular solution of \eqref{eq:9.3.7} (Figure~\ref{figure:9.3.3}).
 
 \begin{examplesolution}
 \solution Substituting
-\begin{eqnarray*}
-  y    & = & ue^{-x},           \\
-  y'   & = & e^{-x}(u'-u),      \\
-  y''  & = & e^{-x}(u''-2u'+u), \\
-  y''' & = & e^{-x}(u'''-3u''+3u'-u)
-\end{eqnarray*}
+\begin{align*}
+  y    & = ue^{-x}, \\
+  y'   & = e^{-x}(u'-u), \\
+  y''  & = e^{-x}(u''-2u'+u), \\
+  y''' & = e^{-x}(u'''-3u''+3u'-u)
+\end{align*}
 into \eqref{eq:9.3.10} and canceling $e^{-x}$ yields
 \[
   (u'''-3u''+3u'-u)+4(u''-2u'+u)+6(u'-u)+4u =(1-6x)\cos x-(3+2x)\sin x,
@@ -295,13 +297,13 @@ solution of the form
 \end{equation}
 
 Then
-\begin{eqnarray*}
-  u_{p}'   & = & [A_{0}+(2A_{1}+B_{0})x+B_{1}x^{2}]\cos x+[B_{0}+(2B_{1}-A_{0})x-A_{1}x^{2}]\sin x, \\
-  u_{p}''  & = & [2A_{1}+2B_{0}-(A_{0}-4B_{1})x-A_{1}x^{2}]\cos x                                   \\
-           &   & +[2B_{1}-2A_{0}-(B_{0}+4A_{1})x-B_{1}x^{2}]\sin x,                                 \\
-  u_{p}''' & = & -[3A_{0}-6B_{1}+(6A_{1}+B_{0})x+B_{1}x^{2}]\cos x                                  \\
-           &   & -[3B_{0}+6A_{1}+(6B_{1}-A_{0})x-A_{1}x^{2}]\sin x,
-\end{eqnarray*}
+\begin{align*}
+  u_{p}'   & = [A_{0}+(2A_{1}+B_{0})x+B_{1}x^{2}]\cos x+[B_{0}+(2B_{1}-A_{0})x-A_{1}x^{2}]\sin x, \\
+  u_{p}''  & = [2A_{1}+2B_{0}-(A_{0}-4B_{1})x-A_{1}x^{2}]\cos x \\
+           & \quad {}+[2B_{1}-2A_{0}-(B_{0}+4A_{1})x-B_{1}x^{2}]\sin x, \\
+  u_{p}''' & = -[3A_{0}-6B_{1}+(6A_{1}+B_{0})x+B_{1}x^{2}]\cos x \\
+           & \quad {}-[3B_{0}+6A_{1}+(6B_{1}-A_{0})x-A_{1}x^{2}]\sin x,
+\end{align*}
 so
 \[
   \begin{array}{rcl}
@@ -322,10 +324,10 @@ corresponding coefficients in \eqref{eq:9.3.11} shows that $u_{p}$ is a solution
 \]
 Solving the first two equations yields $A_{1}=1$, $B_{1}=-1/2$. Substituting these into the last two
 equations yields
-\begin{eqnarray*}
-  -2A_{0}+2B_{0} & = & \phantom{-}1-2A_{1}-6B_{1}=2\phantom{.} \\
-  -2A_{0}-2B_{0} & = & -3+6A_{1}-2B_{1}=4,
-\end{eqnarray*}
+\begin{align*}
+  -2A_{0}+2B_{0} & = \phantom{-}1-2A_{1}-6B_{1}=2\phantom{.} \\
+  -2A_{0}-2B_{0} & = -3+6A_{1}-2B_{1}=4,
+\end{align*}
 
 \begin{figure}[H]
   \centering
@@ -511,11 +513,11 @@ is a particular solution of \eqref{eq:9.3.11}, so
   \item\label{exer:9.3.75} Prove: A function $y$ is a solution of the constant coefficient
         nonhomogeneous equation
   \[
-    a_{0}y^{(n)}+a_{1}y^{(n-1)}+\cdots+a_{n}y=e^{\alpha x}G(x) \eqno{\rm(A)}
+    a_{0}y^{(n)}+a_{1}y^{(n-1)}+\cdots+a_{n}y=e^{\alpha x}G(x) \tag{A}
   \]
   if and only if $y=ue^{\alpha x}$, where $u$ satisfies the differential equation
   \[
-    a_{0}u^{(n)}+\frac{p^{(n-1)}(\alpha)}{(n-1)!}u^{(n-1)}+ \frac{p^{(n-2)}(\alpha)}{(n-2)!}u^{(n-2)}+\cdots+p(\alpha)u=G(x) \eqno{\rm(B)}
+    a_{0}u^{(n)}+\frac{p^{(n-1)}(\alpha)}{(n-1)!}u^{(n-1)}+ \frac{p^{(n-2)}(\alpha)}{(n-2)!}u^{(n-2)}+\cdots+p(\alpha)u=G(x) \tag{B}
   \]
   and
   \[
@@ -536,7 +538,7 @@ is a particular solution of \eqref{eq:9.3.11}, so
                      & = & \left(p_{0}+p_{1}x+\cdots+p_{k}x^{k}\right)\cos \omega x                                                       \\
                      &   & \,+\left(q_{0}+q_{1}x+\cdots+q_{k}x^{k}\right)\sin\omega x
       \end{array}
-      \eqno{\rm(A)}
+      \tag{A}
     \]
     has a particular solution of the form
     \[

@@ -67,6 +67,9 @@ TECHNOLOGY}\par}
 \newlist{numberlist}{enumerate}{1}
 \setlist[numberlist]{label=\textbf{\arabic*.},ref=\arabic*}
 
+% Exercises, or parts of one, side by side in the given number of columns, separated by &.
+\newenvironment{columns}[1]{\begin{tabular}[t]{*{#1}{@{}p{\dimexpr 336pt/#1\relax}}}}{\end{tabular}}
+
 % Interrupt an exercise list with a line of text; numbering continues.
 \newcommand{\exercisetext}[1]{\end{exerciselist}{\itshape #1}\begin{exerciselist}[resume]}
 

@@ -427,12 +427,33 @@ export class PageRenderer {
       this.usedAnswers.add(key);
       details =
         '<details class="answer"><summary>Answer</summary>' +
-        `<div>${this.blocks(answer)}</div></details>`;
+        `<div>${this.answer(answer)}</div></details>`;
     }
     return (
       `<div class="exercise${width}" id="${escapeHtml(label)}">` +
       `<span class="number">${this.context.references.number(label)}.</span>` +
       `${this.blocks(rest)}${details}</div>`
+    );
+  }
+
+  /** An answer: what comes before its parts, and the parts, which share lines if they are short. */
+  private answer(nodes: Node[]): string {
+    const parts: { letter: string; body: Node[] }[] = [];
+    const intro: Node[] = [];
+    for (const node of nodes) {
+      if (node.type === "command" && node.name === "answerpart") {
+        parts.push({ letter: node.args[0] as string, body: [] });
+      } else {
+        (parts.at(-1)?.body ?? intro).push(node);
+      }
+    }
+    const items = parts.map(
+      ({ letter, body }) =>
+        `<div><b>(${escapeHtml(letter)})</b><div>${this.blocks(body)}</div></div>`,
+    );
+    return (
+      (intro.some(isContent) ? this.blocks(intro) : "") +
+      (items.length ? `<div class="answerparts">${items.join("")}</div>` : "")
     );
   }
 

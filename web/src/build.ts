@@ -89,14 +89,13 @@ function readAnswers(page: Page): { file: string; answers: Map<string, Node[]> }
   const file = page.file.replace(/\.tex$/, "-answers.tex");
   const answers = new Map<string, Node[]>();
   if (page.name.includes(".") && existsSync(file)) {
-    let current: Node[] = [];
-    for (const node of parse(file)) {
-      if (node.type === "command" && node.name === "answer") {
-        const key = node.args[0] as string;
+    for (const node of parse(file).filter(isContent)) {
+      if (node.type === "environment" && node.name === "answer") {
+        const key = node.args[0];
         if (answers.has(key)) problems.push(`${file}: two answers to ${key}`);
-        answers.set(key, (current = []));
+        answers.set(key, node.body);
       } else if (!isCommand(node, "answers")) {
-        current.push(node);
+        problems.push(`${file}: content outside the answers`);
       }
     }
   }

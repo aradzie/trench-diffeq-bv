@@ -48,9 +48,10 @@ Use `uv` for any Python script, including throwaway checks (e.g. `uv run --with 
 
 ## Conventions
 
-- Cross-references use typed labels that encode the number: `eq:2.1.3`, `example:`, `exer:2.1.7`, `figure:`, `table:`, `thmtype:` (theorems and definitions). Answers (`\answer{2.1.7}`) and the index depend on these labels, so do not rename them. Put `\label` after `\caption`.
+- Cross-references use typed labels that encode the number: `eq:2.1.3`, `example:`, `exer:2.1.7`, `figure:`, `table:`, `thmtype:` (theorems and definitions). Answers (`\begin{answer}{2.1.7}`) and the index depend on these labels, so do not rename them. Put `\label` after `\caption`.
 - Worked solutions of examples are wrapped in `examplesolution` (prints nothing), and an example without one is followed by a `% no solution` comment; `scripts/extract-examples.py` uses these for `examples.pdf`.
 - Exercise lists use the `exerciselist`/`alist`/`rmlist` environments (enumitem); `\exercisetext{...}` interrupts a list and resumes numbering.
+- An answer is `\begin{answer}{2.1.7}`, with `\answerpart{a}` before each part. The files of answers have no manual spacing or line breaks: the macros under "Answers" in `macros.tex` lay them out in a grid, and `render.ts` does it for the web pages. Use `\part{a}` only to refer to a part in the text.
 - `index.tex` is a hand-written `theindex` whose page numbers are `\pageref`s to labels, not `\index{}` markers.
 - Formatting follows `.editorconfig` (2 spaces, 100 columns). Sources were formatted with Prettier and mathfmt.
 - Blue text (the `accent` color) for defined terms and theorem bodies is intentional; red was removed. Use `\term{...}` for a defined term, and the `highlight` or `statement` (italic) environment for a whole passage, rather than color and font switches.

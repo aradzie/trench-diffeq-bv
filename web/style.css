@@ -516,6 +516,25 @@ figcaption {
   margin: 0 0 0.5rem;
 }
 
+.answerparts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 2.5rem;
+}
+
+.answerparts > div {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  max-width: 100%;
+}
+
+.answerparts > div > div {
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
 .neighbours {
   display: grid;
   grid-template-columns: 1fr 1fr;

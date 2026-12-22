@@ -83,10 +83,6 @@ TECHNOLOGY}\par}
 % Exercises and solutions
 % ---------------------------------------------------------------------------
 \renewcommand{\part}[1]{{\bf (#1)}}
-\newcommand{\answer}[1]{\;{\bf $\mathbf{#1}$ (p.~\pageref{exer:#1})}\;}
-% \answers{section}{first exercise}{last exercise}: the heading of the answers of a section.
-\newcommand{\answers}[3]{\medskip{\bf Section~#1 Answers,
-pp.~\pageref{exer:#2}--\pageref{exer:#3}}\medskip}
 \newcommand{\solution}{\vskip10pt\noindent\textbf{Solution}\ }
 \newcommand{\solutionpart}[1]{\vskip10pt\noindent\textbf{Solution (#1)}\ }
 % Marks the full worked solution of the preceding example so that scripts can collect it; prints
@@ -98,6 +94,139 @@ pp.~\pageref{exer:#2}--\pageref{exer:#3}}\medskip}
 \newcommand{\Cex}{\fbox{\textcolor{red}{C}}\, }
 \newcommand{\CGex}{\fbox{\textcolor{red}{C/G}}\, }
 \newcommand{\Lex}{\fbox{\textcolor{red}{L}}\, }
+
+% ---------------------------------------------------------------------------
+% Answers
+% ---------------------------------------------------------------------------
+
+% \begin{answer}{exercise}: an answer, with \answerpart{letter} before each of its parts. Short
+% answers and parts share the lines of a grid: each takes a quarter, a half or the whole of a line,
+% and \gridend prints the last line. Longer ones are ordinary paragraphs.
+\NewDocumentEnvironment{answer}{m +b}{\typesetanswer{#1}{#2}}{}
+
+% \answers{section}{first exercise}{last exercise}: the heading of the answers of a section.
+\newcommand{\answers}[3]{%
+  \gridend
+  \subsection*{Section~#1 Answers, pp.~\pageref{exer:#2}--\pageref{exer:#3}}%
+}
+
+% The font and the spacing of the answers.
+\newcommand{\answerlayout}{%
+  \small\raggedright
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{4pt plus 1pt}%
+  \setlength{\lineskiplimit}{2pt}%
+  \setlength{\lineskip}{4pt}%
+}
+
+\newcommand{\answernumber}[1]{\hyperref[exer:#1]{\textbf{#1}}}
+\newlength{\answerlabelwidth}
+\newsavebox{\answerbox}
+\newsavebox{\gridline}
+
+\ExplSyntaxOn
+\seq_new:N \l_answer_parts_seq
+\tl_new:N \l_answer_intro_tl
+\int_new:N \l_answer_columns_int
+\int_new:N \g_answer_used_int % The columns taken in \gridline.
+
+\cs_new_protected:Npn \typesetanswer #1#2
+  {
+    \seq_set_split:Nnn \l_answer_parts_seq { \answerpart } {#2}
+    \settowidth \answerlabelwidth { \textbf { 10.10.10 } \enspace }
+    \int_compare:nNnTF { \seq_count:N \l_answer_parts_seq } = { 1 }
+      { \gridcell { \answernumber {#1} } {#2} }
+      {
+        \gridend
+        \begin { list } { }
+          {
+            \leftmargin \answerlabelwidth \labelwidth \answerlabelwidth \labelsep 0pt
+            \topsep 0pt \partopsep 0pt \itemsep 0pt \parsep \parskip
+          }
+        \item [ \answernumber {#1} \hfill ]
+        \seq_pop_left:NN \l_answer_parts_seq \l_answer_intro_tl
+        \tl_if_blank:VF \l_answer_intro_tl { \l_answer_intro_tl \par }
+        \settowidth \answerlabelwidth { \textbf { (m) } \enspace }
+        \seq_map_inline:Nn \l_answer_parts_seq { \answer_part:nw ##1 \q_stop }
+        \gridend
+        \end { list }
+      }
+  }
+\cs_new_protected:Npn \answer_part:nw #1#2 \q_stop { \gridcell { \textbf { (#1) } } {#2} }
+
+% \gridcell{label}{text}: in the current line if it fits there, or else in the next one.
+\cs_new_protected:Npn \gridcell #1#2
+  {
+    \regex_match:nnTF { \c{\[} | \c{par} | align | center } {#2}
+      { \int_set:Nn \l_answer_columns_int { 5 } }
+      {
+        \sbox \answerbox { \ignorespaces #2 \unskip }
+        \regex_match:nnT { tabular } {#2} { \answer_shrink: }
+        \int_set:Nn \l_answer_columns_int
+          {
+            1 + \int_div_truncate:nn
+              { \dim_to_decimal_in_sp:n { \answerlabelwidth + \wd \answerbox + 1em } }
+              { \dim_to_decimal_in_sp:n { .25 \linewidth } }
+          }
+        \int_compare:nNnT \l_answer_columns_int = { 3 }
+          { \int_set:Nn \l_answer_columns_int { 4 } }
+        % The last column doesn't need the space after it.
+        \dim_compare:nNnF { \answerlabelwidth + \wd \answerbox } > { \linewidth }
+          { \int_set:Nn \l_answer_columns_int { \int_min:nn { \l_answer_columns_int } { 4 } } }
+        \bool_lazy_and:nnT
+          { \int_if_odd_p:n { \g_answer_used_int } }
+          { \int_compare_p:nNn \l_answer_columns_int = { 2 } }
+          { \gridskip }
+      }
+    \int_compare:nNnT { \g_answer_used_int + \l_answer_columns_int } > { 4 } { \gridend }
+    \int_compare:nNnTF \l_answer_columns_int > { 4 }
+      {
+        \group_begin:
+          \dim_add:Nn \leftskip { \answerlabelwidth }
+          \answer_shift_number:
+          \noindent \llap { \makebox [ \answerlabelwidth ] [ l ] {#1} } \ignorespaces #2 \par
+        \group_end:
+      }
+      {
+        \global \setbox \gridline \hbox
+          {
+            \unhbox \gridline
+            \hbox_to_wd:nn { \dim_eval:n { .25 \linewidth * \l_answer_columns_int } }
+              { \makebox [ \answerlabelwidth ] [ l ] {#1} \unhbox \answerbox \hfil }
+          }
+        \int_gadd:Nn \g_answer_used_int { \l_answer_columns_int }
+      }
+  }
+\makeatletter
+\cs_new_protected:Npn \answer_shift_number: % Keeps the number before a part (a) at the margin.
+  {
+    \legacy_if:nT { @inlabel }
+      {
+        \global \setbox \@labels \hbox
+          { \skip_horizontal:n { -\leftskip } \unhbox \@labels \skip_horizontal:n { \leftskip } }
+      }
+  }
+\makeatother
+\cs_new_protected:Npn \answer_shrink: % Scales down a table that is wider than the line.
+  {
+    \dim_compare:nNnT { \answerlabelwidth + \wd \answerbox } > { \linewidth }
+      {
+        \sbox \answerbox
+          { \resizebox { \dim_eval:n { \linewidth - \answerlabelwidth - 1pt } } { ! } { \usebox \answerbox } }
+      }
+  }
+\cs_new_protected:Npn \gridskip % Leaves a column empty.
+  {
+    \global \setbox \gridline \hbox { \unhbox \gridline \skip_horizontal:n { .25 \linewidth } }
+    \int_gincr:N \g_answer_used_int
+  }
+\cs_new_protected:Npn \gridend
+  {
+    \int_compare:nNnT \g_answer_used_int > { 0 } { \noindent \unhbox \gridline }
+    \par
+    \int_gzero:N \g_answer_used_int
+  }
+\ExplSyntaxOff
 
 % ---------------------------------------------------------------------------
 % Figures

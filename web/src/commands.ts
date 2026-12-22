@@ -19,7 +19,7 @@ export const COMMANDS: Record<string, Command> = {
   input: plain("r"),
   hypertarget: plain("rr"),
   answers: plain("rrr"),
-  answer: plain("r"),
+  answerpart: plain("r"),
   exercisetext: plain("c"),
 
   // References
@@ -82,6 +82,7 @@ export const COMMANDS: Record<string, Command> = {
 
 /** The raw arguments of each environment, written as for commands. */
 export const ENVIRONMENTS: Record<string, string> = {
+  answer: "r",
   example: "",
   examplesolution: "",
   theorem: "",

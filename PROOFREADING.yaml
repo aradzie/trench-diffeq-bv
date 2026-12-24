@@ -84,6 +84,7 @@ sections:
       - "Answers 1-37 checked with sympy (ODE residual and initial conditions); 38-45 and 48 checked by hand."
       - "Ex 44, 45, 46, 47, 48, 49 worked by hand and found correct."
       - "Figures not inspected."
+      - "Exercises and answers reviewed again on 2026-12-24 (formula answers checked numerically, the rest by hand); no corrections needed."
   "2.2":
     text: done
     answers: done
@@ -103,9 +104,16 @@ sections:
       - {kind: answer, where: "Ans 23", note: "interval of validity (-inf,2) -> (-1,2)"}
       - {kind: answer, where: "Ans 30", note: "\"q\\ne Rs\", \"q<rs\" -> rS"}
       - {kind: answer, where: "Ans 36", note: "missing +/- before the square root"}
+      - {kind: math, where: "Ex 27, 28", note: "signs of the constants not stated -> a, b > 0 in Ex 27; a, alpha > 0 in Ex 28"}
+      - {kind: math, where: "Ex 29", note: "I(0)=I_0 -> I(0)=I_0>0 (the limit S fails for I_0=0)"}
+      - {kind: math, where: "Ex 31(a)-(c)", note: "y(t)=-inf for some finite value of t -> lim_{t->T-} y(t)=-inf for some finite T>0"}
+      - {kind: answer, where: "Ans 6", note: "missing condition x/(1+cx)>0 -> added"}
+      - {kind: answer, where: "Ans 24", note: "missing solution y=-1/x -> added"}
+      - {kind: answer, where: "Ans 25", note: "missing condition x sin c + sqrt(1-x^2) cos c >= 0 -> added"}
+      - {kind: prose, where: "Ans 30", note: "missing period between the cases q<rS and q>rS"}
     remarks:
       - "All answers checked (by hand and sympy residuals); exercises 24-26, 31-39 worked by hand."
-      - "Ans 24 family y=(x+c)/(1-cx) omits the solution y=-1/x (limit c->infinity); left as the author wrote it."
+      - "Exercises and answers reviewed again on 2026-12-24 (formula answers checked numerically, the rest by hand)."
   "2.3":
     text: done
     answers: done
@@ -116,9 +124,11 @@ sections:
       - {kind: typeset, where: "Thm 2.3.1 discussion", note: "(a,b) outside math mode"}
       - {kind: typeset, where: "Example 2.3.4", note: "stray period inside the sentence after f_y(x,y)=4xy"}
       - {kind: prose, where: "Ans 16", note: "\"is a solution,\" -> period"}
+      - {kind: math, where: "Ex 21(b)", note: "rectangle containing only (x_0,y_0) does not give uniqueness on all of (a,b) -> rectangle containing every (x,y_0) with a<x<b"}
     remarks:
       - "All answers checked; 2.3.20(a) interval (0,inf) is correct (solution can branch off at x=0)."
       - "Ex 14, 15, 21 reasoned through; no errors found."
+      - "Exercises and answers reviewed again on 2026-12-24 (formula answers checked numerically, the rest by hand)."
   "2.4":
     text: done
     answers: done
@@ -134,9 +144,13 @@ sections:
       - {kind: prose, where: "Ex 35(e)", note: "\"where is a finite positive number\" -> \"where a is\""}
       - {kind: answer, where: "Ans 21", note: "y=+-x ln(ln|x|+c) -> y=+-x sqrt(ln(ln|x|+c))"}
       - {kind: answer, where: "Ans 41", note: "(y+2x+1)^4(2y-6x-3)=c etc. does not solve the ODE -> (y-3x)(y+2x+5)^4=c; y=3x; y=-2x-5"}
+      - {kind: math, where: "Example 2.4.1", note: "missing solution y=0 (u=0) -> added"}
+      - {kind: answer, where: "Ans 1, 3, 5, 6", note: "missing solution y=0 -> added"}
+      - {kind: answer, where: "Ans 3", note: "missing condition c-1/x >= 0 -> added"}
+      - {kind: answer, where: "Ans 10", note: "(2e^x-1)^2 is a solution only for x >= -ln 2 -> added y=0 for x < -ln 2"}
     remarks:
       - "Answers 1-13, 15-34, 41-53, 56-59 checked with sympy (residuals/ICs, implicit by -F_x/F_y)."
-      - "Example 2.4.1 omits the solution y=0 (u=0); left as the author wrote it."
+      - "Exercises and answers reviewed again on 2026-12-24 (formula answers checked numerically, the rest by hand)."
   "2.5":
     text: done
     answers: done
@@ -151,9 +165,14 @@ sections:
       - {kind: prose, where: "Ex 37", note: "\"the these exact equations\""}
       - {kind: answer, where: "Ans 30(b)", note: "x/y + 2y sin x -> x/y - 2cos x"}
       - {kind: answer, where: "Ans 37(a)", note: "2x^2+x^4y^4+y^2 -> ...+2y^2"}
+      - {kind: math, where: "Ex 20", note: "y(0)=0 has no differentiable solution (the equation gives -1=0 there) -> y(0)=-1"}
+      - {kind: answer, where: "Ans 20", note: "((e^x-1)/(e^x+1))^{1/3} -> ((e^x-3)/(e^x+1))^{1/3}, for the new initial condition"}
+      - {kind: prose, where: "Ex 28(c)", note: "'From the plot determine, the' -> 'From the plot, determine the'"}
+      - {kind: prose, where: "Ex 41", note: "missing final period"}
     remarks:
       - "All answers checked (by hand; 18-22, 38-40 also by sympy)."
       - "Ex 12 as printed is not exact, matching its answer (\"Not exact\"); not an error."
+      - "Exercises and answers reviewed again on 2026-12-24 (formula answers checked numerically, the rest by hand)."
   "2.6":
     text: done
     answers: done
@@ -165,8 +184,13 @@ sections:
       - {kind: typeset, where: "Proof of Thm 2.6.1(b)", note: "missing backslash: \"eqref{eq:2.6.8}\" printed literally"}
       - {kind: prose, where: "Example 2.6.1", note: "missing period after \"for (2.6.13)\""}
       - {kind: prose, where: "Ex 2(b)", note: "missing period"}
+      - {kind: prose, where: "Ex 3-16 instructions", note: "'an integrating factor; that is a function' -> 'an integrating factor that is a function'"}
+      - {kind: answer, where: "Ans 16", note: "missing integrating factor mu(y)=1/sin^2 y -> added"}
+      - {kind: answer, where: "Ans 17", note: "ln x -> ln|x|"}
+      - {kind: answer, where: "Ans 24", note: "missing solution x=0 -> added"}
     remarks:
       - "All answers 3-27 verified (exactness of mu*M dx + mu*N dy and F_x, F_y)."
+      - "Exercises and answers reviewed again on 2026-12-24 (formula answers checked numerically, the rest by hand)."
   "3.1":
     text: done
     answers: done

@@ -470,15 +470,17 @@ find the interval of validity of the solution.}
 
   \item\label{exer:2.2.27} Solve the initial value problem
   \[
-    y'=ay-by^{2},\quad y(0)=y_{0}.
+    y'=ay-by^{2},\quad y(0)=y_{0},
   \]
+  where $a$ and $b$ are positive constants.
   Discuss the behavior of the solution if \part{a} $y_{0}\ge0$; \part{b} $y_{0}<0$.
 
   \item\label{exer:2.2.28} The population $P=P(t)$ of a species satisfies the logistic equation
   \[
     P'=aP(1-\alpha P)
   \]
-  and $P(0)=P_{0}>0$. Find $P$ for $t>0$, and find $\lim_{t\to\infty}P(t)$.
+  and $P(0)=P_{0}>0$, where $a$ and $\alpha$ are positive constants.
+  Find $P$ for $t>0$, and find $\lim_{t\to\infty}P(t)$.
 
   \item\label{exer:2.2.29} An epidemic spreads through a population at a rate proportional to the
         product of the number of people already infected and the number of people susceptible, but
@@ -487,8 +489,8 @@ find the interval of validity of the solution.}
   \[
     I'=rI(S-I),
   \]
-  where $r$ is a positive constant. Assuming that $I(0)=I_{0}$, find $I(t)$ for $t>0$, and show that
-  $\lim_{t\to\infty}I(t)=S$.
+  where $r$ is a positive constant.
+  Assuming that $I(0)=I_{0}>0$, find $I(t)$ for $t>0$, and show that $\lim_{t\to\infty}I(t)=S$.
 
   \item\label{exer:2.2.30} \Lex The result of Exercise~\ref{exer:2.2.29} is discouraging: if any
         susceptible member of the group is initially infected, then in the long run all susceptible
@@ -532,18 +534,18 @@ find the interval of validity of the solution.}
     \]
     in the $(t,y)$-plane, discover that there are numbers $y_{1}$ and $y_{2}$ with $y_{1}<y_{2}$
     such that if $y_{0}>y_{1}$ then $\lim_{t\to\infty}y(t)=y_{2}$, and if $y_{0}<y_{1}$ then
-    $y(t)=-\infty$ for some finite value of~$t$. (What happens if $y_{0}=y_{1}$?)
+    $\lim_{t\to T-}y(t)=-\infty$ for some finite $T>0$. (What happens if $y_{0}=y_{1}$?)
 
     \item % (b)
     Choose $a$ and $b$ positive and $q=a^{2}/4b$. By plotting direction fields and solutions of (A)
     on suitable rectangular grids of the form (B), discover that there's a number $y_{1}$ such that
     if $y_{0}\ge y_{1}$ then $\lim_{t\to\infty}y(t)=y_{1}$, while if $y_{0}<y_{1}$ then
-    $y(t)=-\infty$ for some finite value of $t$.
+    $\lim_{t\to T-}y(t)=-\infty$ for some finite $T>0$.
 
     \item % (c)
     Choose positive $a$, $b$ and $q>a^{2}/4b$. By plotting direction fields and solutions of (A) on
     suitable rectangular grids of the form (B), discover that no matter what $y_{0}$ is,
-    $y(t)=-\infty$ for some finite value of $t$.
+    $\lim_{t\to T-}y(t)=-\infty$ for some finite $T>0$.
 
     \item % (d)
     Verify your experimental results analytically. Start by separating variables in (A) to obtain

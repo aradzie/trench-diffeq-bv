@@ -1,9 +1,9 @@
 :root {
-  --text: #1c1e21;
-  --muted: #62666d;
-  --rule: #d9dce1;
+  --text: #000;
+  --muted: #666;
+  --rule: #ddd;
   --page: #fff;
-  --panel: #f5f6f8;
+  --panel: #f6f6f6;
   --blue: #1a3fc4;
   --target: #fff3c4;
   --font: Stix, serif;
@@ -11,11 +11,11 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #dfe1e5;
-    --muted: #9a9fa8;
-    --rule: #363a41;
-    --page: #17191c;
-    --panel: #1f2226;
+    --text: #e1e1e1;
+    --muted: #9f9f9f;
+    --rule: #3a3a3a;
+    --page: #191919;
+    --panel: #222;
     --blue: #92abff;
     --target: #453c17;
   }
@@ -48,7 +48,7 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 2px solid var(--blue);
+  outline: 1px solid currentColor;
   outline-offset: 2px;
 }
 
@@ -72,9 +72,8 @@ a:hover {
   top: 0;
   height: 100vh;
   overflow-y: auto;
-  padding: 1.5rem;
+  padding: 1rem;
   background: var(--panel);
-  font: 0.875rem/1.4 var(--font);
 }
 
 .contents > summary {
@@ -82,7 +81,6 @@ a:hover {
 }
 
 .book-title {
-  margin: 0 0 1.25rem;
   font-weight: 600;
 }
 
@@ -99,18 +97,14 @@ a:hover {
 
 .contents li,
 .full-contents li {
-  padding: 0.2rem 0;
+  margin: 1rem 0;
   color: var(--muted);
 }
 
 .contents .entry,
 .full-contents .entry {
   display: grid;
-  grid-template-columns: 2.4rem 1fr;
-}
-
-.sidebar .chapter > .entry {
-  margin-top: 0.4rem;
+  grid-template-columns: 2rem 1fr;
 }
 
 .sidebar .chapter.current > .entry,
@@ -120,7 +114,7 @@ a:hover {
 }
 
 .sidebar .subsections {
-  padding-left: 2.4rem;
+  padding-left: 2rem;
 }
 
 .full-contents .entry {
@@ -168,7 +162,7 @@ h2 {
 }
 
 h1 {
-  margin: 0 0 2rem;
+  margin: 0 0 2rem 0;
   font-size: 2rem;
 }
 
@@ -179,20 +173,23 @@ h1 .number {
 }
 
 h2 {
-  margin: 3rem 0 1rem;
+  margin: 3rem 0 1rem 0;
   font-size: 1.35rem;
 }
 
 .chapter-name {
-  margin: 0 0 0.25rem;
+  margin: 0 0 1rem 0;
   color: var(--muted);
-  font: 0.95rem var(--font);
 }
 
 p,
 ol,
 ul {
-  margin: 0 0 1rem;
+  margin: 1rem 0;
+}
+
+p {
+  text-wrap: pretty;
 }
 
 .term {
@@ -211,15 +208,13 @@ blockquote {
   margin: 1rem 0 1rem 2rem;
 }
 
-.steps > ul {
+.steps {
   padding: 0;
   list-style: none;
 }
 
 .steps li {
-  overflow-x: auto;
-  overflow-y: hidden;
-  margin-bottom: 0.6rem;
+  margin: 1rem 0;
 }
 
 .qed {
@@ -231,7 +226,7 @@ blockquote {
 
 .table {
   overflow-x: auto;
-  margin: 1.5rem 0;
+  margin: 1rem 0;
 }
 
 table {
@@ -298,10 +293,7 @@ td.left {
 
 .equation {
   display: block;
-  overflow-x: auto;
-  overflow-y: hidden;
   margin: 1rem 0;
-  padding: 0.15rem 0;
 }
 
 /* The size of the text; the default is larger. */
@@ -315,27 +307,6 @@ td.left {
 
 .equation .katex-display {
   margin: 0;
-}
-
-/* The number stays clear of a wide equation, which moves to the left, or scrolls with it. */
-.equation .katex-display > .katex > .katex-html:has(> .katex-tag) {
-  display: flex;
-  align-items: baseline;
-  width: max-content;
-  min-width: 100%;
-}
-
-.equation .katex-html:has(> .katex-tag)::before,
-.equation .katex-display > .katex > .katex-html > .katex-tag {
-  content: "";
-  position: static;
-  flex: 1 0 0;
-}
-
-.equation .katex-display > .katex > .katex-html > .katex-tag {
-  min-width: max-content;
-  padding-left: 1em;
-  text-align: right;
 }
 
 .equation:target,
@@ -353,67 +324,32 @@ figure:target {
   font-weight: 600;
 }
 
-.example,
-.theorem,
-.definition {
-  margin: 1.75rem 0 1rem;
-}
-
-.theorem,
-.definition,
-.highlight {
-  padding: 1rem 1.25rem;
-  border: 1px solid var(--blue);
-  border-radius: 4px;
-}
-
-.highlight {
-  margin: 1.5rem 0;
-}
-
-.examplesolution {
-  margin: 0 0 2rem;
-  padding-left: 1.25rem;
-  border-left: 1px solid var(--rule);
-}
-
-.example > :last-child,
-.theorem > :last-child,
-.definition > :last-child,
-.highlight > :last-child,
-.remark > :last-child,
-.examplesolution > :last-child,
-.exercise > :last-child,
-li > :last-child {
-  margin-bottom: 0;
-}
-
-.alist > ol,
-.rmlist > ol {
+.alist,
+.rmlist {
   padding: 0;
   list-style: none;
 }
 
-.alist > ol > li,
-.rmlist > ol > li {
+.alist > li,
+.rmlist > li {
   position: relative;
-  margin-bottom: 0.6rem;
+  margin-bottom: 1rem;
   padding-left: 2.25rem;
 }
 
-.alist > ol > li::before,
-.rmlist > ol > li::before {
+.alist > li::before,
+.rmlist > li::before {
   position: absolute;
   left: 0;
   font-weight: 700;
   counter-increment: list-item 0;
 }
 
-.alist > ol > li::before {
+.alist > li::before {
   content: "(" counter(list-item, lower-alpha) ")";
 }
 
-.rmlist > ol > li::before {
+.rmlist > li::before {
   content: "(" counter(list-item, lower-roman) ")";
 }
 
@@ -428,12 +364,10 @@ figure img {
   width: 100%;
   max-width: 36rem;
   height: auto;
-  background: #fff;
 }
 
 figcaption {
-  margin-top: 0.5rem;
-  font-size: 0.95rem;
+  margin: 1rem 0;
 }
 
 /* Exercises */
@@ -450,7 +384,7 @@ figcaption {
 }
 
 .exercises > .exercise-text {
-  margin-top: 1.25rem;
+  margin-top: 1rem;
   font-style: italic;
 }
 
@@ -463,14 +397,10 @@ figcaption {
   margin-block: 0.5rem;
 }
 
-.exercise-text p {
-  margin: 0;
-}
-
 .exercise {
   position: relative;
   min-width: 0;
-  padding-left: 2.5rem;
+  padding-left: 2rem;
 }
 
 .exercise.of2 {
@@ -488,12 +418,6 @@ figcaption {
   font-weight: 700;
 }
 
-.exercise p {
-  overflow-x: auto;
-  overflow-y: hidden;
-  margin-bottom: 0.6rem;
-}
-
 .technology {
   padding: 0 0.3em;
   border: 1px solid currentColor;
@@ -505,8 +429,8 @@ figcaption {
 .partsfour {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.6rem 2rem;
-  margin-bottom: 0.6rem;
+  gap: 1rem 2rem;
+  margin: 1rem 0;
 }
 
 .partsthree {
@@ -519,12 +443,10 @@ figcaption {
 
 .part {
   min-width: 0;
-  overflow-x: auto;
-  overflow-y: hidden;
 }
 
-.part p {
-  margin: 0;
+.answer {
+  margin: 1rem 0;
 }
 
 .answer > summary {
@@ -535,13 +457,7 @@ figcaption {
 }
 
 .answer > div {
-  overflow-x: auto;
-  overflow-y: hidden;
   padding: 0.5rem 0;
-}
-
-.answer p {
-  margin: 0 0 0.5rem;
 }
 
 .answerparts {
@@ -559,8 +475,23 @@ figcaption {
 
 .answerparts > div > div {
   min-width: 0;
-  overflow-x: auto;
-  overflow-y: hidden;
+}
+
+/* Containers whose content starts and ends without a margin. The first child of an exercise is
+   its number. */
+
+.exercise > .number + * {
+  margin-top: 0;
+}
+
+:where(.exercise-text, .exercise, .part, .answer > div, .answerparts > div > div, li)
+  > :first-child {
+  margin-top: 0;
+}
+
+:where(.exercise-text, .exercise, .part, .answer > div, .answerparts > div > div, li)
+  > :last-child {
+  margin-bottom: 0;
 }
 
 .neighbours {
@@ -568,13 +499,12 @@ figcaption {
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
   margin-top: 4rem;
-  font: 0.95rem/1.4 var(--font);
+  font-size: 0.875rem;
 }
 
 .neighbours span {
   display: block;
   color: var(--muted);
-  font-size: 0.85rem;
 }
 
 .neighbours .next {
@@ -587,7 +517,7 @@ footer {
   padding-top: 1rem;
   border-top: 1px solid var(--rule);
   color: var(--muted);
-  font: 0.85rem/1.5 var(--font);
+  font-size: 0.875rem;
 }
 
 @media (max-width: 60rem) {
@@ -613,23 +543,6 @@ footer {
 
   main {
     padding: 1.5rem 1.25rem;
-  }
-}
-
-@media (max-width: 40rem) {
-  .exercise.of2,
-  .exercise.of3 {
-    grid-column: 1 / -1;
-  }
-
-  .partstwo,
-  .partsthree,
-  .partsfour {
-    grid-template-columns: 1fr;
-  }
-
-  .examplesolution {
-    padding-left: 0.75rem;
   }
 }
 

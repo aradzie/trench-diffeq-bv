@@ -409,10 +409,10 @@ export class PageRenderer {
     }
     const items = node.items.map(({ body }) => `<li>${this.blocks(body)}</li>`).join("");
     if (node.name === "itemize") return `<ul>${items}</ul>`;
-    if (node.name === "steps") return `<div class="steps"><ul>${items}</ul></div>`;
+    if (node.name === "steps") return `<ul class="steps">${items}</ul>`;
     const start = /^start=(\d+)$/.exec(node.args[0] ?? "");
     const attribute = start ? ` start="${start[1]}"` : "";
-    return `<div class="${node.name}"><ol${attribute}>${items}</ol></div>`;
+    return `<ol class="${node.name}"${attribute}>${items}</ol>`;
   }
 
   private exercise(nodes: Node[], width: string): string {

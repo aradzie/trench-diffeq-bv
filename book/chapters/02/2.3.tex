@@ -33,19 +33,19 @@ the scope of this book.
   \vspace*{-5pt}
   \begin{alist}
     \item % (a)
-    If $f$ is continuous on an open rectangle
-    \[
-      R:\{a<x<b,c<y<d\}
-    \]
-    that contains $(x_{0},y_{0})$ then the initial value problem
-    \begin{equation}
-      \label{eq:2.3.1}y'=f(x,y),\quad y(x_{0})=y_{0}
-    \end{equation}
-    has at least one solution on some open subinterval of $(a,b)$ that contains $x_{0}$.
+      If $f$ is continuous on an open rectangle
+      \[
+        R:\{a<x<b,c<y<d\}
+      \]
+      that contains $(x_{0},y_{0})$ then the initial value problem
+      \begin{equation}
+        \label{eq:2.3.1}y'=f(x,y),\quad y(x_{0})=y_{0}
+      \end{equation}
+      has at least one solution on some open subinterval of $(a,b)$ that contains $x_{0}$.
 
     \item % (b)
-    If both $f$ and $f_{y}$ are continuous on $R$ then \eqref{eq:2.3.1} has a unique solution on
-    some open subinterval of $(a,b)$ that contains $x_{0}$.
+      If both $f$ and $f_{y}$ are continuous on $R$ then \eqref{eq:2.3.1} has a unique solution on
+      some open subinterval of $(a,b)$ that contains $x_{0}$.
   \end{alist}
 \end{theorem}
 
@@ -70,13 +70,14 @@ It's important to understand exactly what Theorem~\ref{thmtype:2.3.1} says.
         Example~\ref{example:2.3.7} and Figure~\ref{figure:2.3.3}). In this case, continuity implies
         that $y_{1}(b)=y_{2}(b)$ (call their common value $\overline{y}$), and $y_{1}$ and $y_{2}$
         are both solutions of the initial value problem
-    \begin{equation}
-      \label{eq:2.3.2}y'=f(x,y),\quad y(b)=\overline{y}
-    \end{equation}
-    that differ on every open interval that contains $b$. Therefore $f$ or $f_{y}$ must have a
-    discontinuity at some point in each open rectangle that contains $(b,\overline{y})$, since if
-    this were not so, \eqref{eq:2.3.2} would have a unique solution on some open interval that
-    contains $b$. We leave it to you to give a similar analysis of the case where $a>-\infty$.
+        \begin{equation}
+          \label{eq:2.3.2}y'=f(x,y),\quad y(b)=\overline{y}
+        \end{equation}
+        that differ on every open interval that contains $b$. Therefore $f$ or $f_{y}$ must have a
+        discontinuity at some point in each open rectangle that contains $(b,\overline{y})$, since
+        if this were not so, \eqref{eq:2.3.2} would have a unique solution on some open interval
+        that contains $b$. We leave it to you to give a similar analysis of the case where
+        $a>-\infty$.
 \end{itemize}
 
 \begin{example}
@@ -165,12 +166,12 @@ some open interval that contains $x_{0}$.
   \end{equation}
   \begin{alist}
     \item % (a)
-    For what points $(x_{0},y_{0})$ does Theorem~\ref{thmtype:2.3.1}\part{a} imply that
-    \eqref{eq:2.3.8} has a solution?
+      For what points $(x_{0},y_{0})$ does Theorem~\ref{thmtype:2.3.1}\part{a} imply that
+      \eqref{eq:2.3.8} has a solution?
 
     \item % (b)
-    For what points $(x_{0},y_{0})$ does Theorem~\ref{thmtype:2.3.1}\part{b} imply that
-    \eqref{eq:2.3.8} has a unique solution on some open interval that contains $x_{0}$?
+      For what points $(x_{0},y_{0})$ does Theorem~\ref{thmtype:2.3.1}\part{b} imply that
+      \eqref{eq:2.3.8} has a unique solution on some open interval that contains $x_{0}$?
   \end{alist}
 \end{example}
 
@@ -359,111 +360,112 @@ Theorem~\ref{thmtype:2.3.1} implies that the initial value problem $y'=f(x,y)$, 
   \item\label{exer:2.3.13} $\dst{y'=\frac{\tan y}{x-1}}$
 
   \item\label{exer:2.3.14} Apply Theorem~\ref{thmtype:2.3.1} to the initial value problem
-  \[
-    y'+p(x)y=q(x),\quad y(x_{0})=y_{0}
-  \]
-  for a linear equation, and compare the conclusions that can be drawn from it to those that follow
-  from Theorem 2.1.2.
+        \[
+          y'+p(x)y=q(x),\quad y(x_{0})=y_{0}
+        \]
+        for a linear equation, and compare the conclusions that can be drawn from it to those that
+        follow from Theorem 2.1.2.
 
   \item\label{exer:2.3.15}
-  \begin{alist}
-    \item % (a)
-    Verify that the function
-    \[
-      y=\left\{
-      \begin{array}{cl}
-        (x^{2}-1)^{5/3}, & -1<x<1,  \\[6pt]
-        0,               & |x|\ge1,
-      \end{array}\right.
-    \]
-    is a solution of the initial value problem
-    \[
-      y'=\frac{10}{3}xy^{2/5},\quad y(0)=-1
-    \]
-    on $(-\infty,\infty)$. \hint{You'll need the
-    definition \[y'(\overline{x})=\lim_{x\to\overline{x}}\frac{y(x)-y(\overline{x})}{x-\overline{x}}\]
-    to verify that $y$ satisfies the differential equation at $\overline{x}=\pm1$.}
+    \begin{alist}
+      \item % (a)
+        Verify that the function
+        \[
+          y=\left\{
+          \begin{array}{cl}
+            (x^{2}-1)^{5/3}, & -1<x<1,  \\[6pt]
+            0,               & |x|\ge1,
+          \end{array}\right.
+        \]
+        is a solution of the initial value problem
+        \[
+          y'=\frac{10}{3}xy^{2/5},\quad y(0)=-1
+        \]
+        on $(-\infty,\infty)$. \hint{You'll need the
+        definition \[y'(\overline{x})=\lim_{x\to\overline{x}}\frac{y(x)-y(\overline{x})}{x-\overline{x}}\]
+        to verify that $y$ satisfies the differential equation at $\overline{x}=\pm1$.}
 
-    \item % (b)
-    Verify that if $\epsilon_{i}=0$ or $1$ for $i=1$, $2$ and $a$, $b>1$, then the function
-    \[
-      y=\left\{
-      \begin{array}{cl}
-        \epsilon_{1}(x^{2}-a^{2})^{5/3}, & -\infty<x<-a, \\[6pt]
-        0,                               & -a\le x\le-1, \\[6pt]
-        (x^{2}-1)^{5/3},                 & -1<x<1,       \\[6pt]
-        0,                               & 1\le x\le b,  \\[6pt]
-        \epsilon_{2}(x^{2}-b^{2})^{5/3}, & b<x<\infty,
-      \end{array}\right.
-    \]
-    is a solution of the initial value problem of \part{a} on $(-\infty,\infty)$.
-  \end{alist}
+      \item % (b)
+        Verify that if $\epsilon_{i}=0$ or $1$ for $i=1$, $2$ and $a$, $b>1$, then the function
+        \[
+          y=\left\{
+          \begin{array}{cl}
+            \epsilon_{1}(x^{2}-a^{2})^{5/3}, & -\infty<x<-a, \\[6pt]
+            0,                               & -a\le x\le-1, \\[6pt]
+            (x^{2}-1)^{5/3},                 & -1<x<1,       \\[6pt]
+            0,                               & 1\le x\le b,  \\[6pt]
+            \epsilon_{2}(x^{2}-b^{2})^{5/3}, & b<x<\infty,
+          \end{array}\right.
+        \]
+        is a solution of the initial value problem of \part{a} on $(-\infty,\infty)$.
+    \end{alist}
 
   \item\label{exer:2.3.16} Use the ideas developed in Exercise~\ref{exer:2.3.15} to find infinitely
         many solutions of the initial value problem
-  \[
-    y'=y^{2/5},\quad y(0)=1
-  \]
-  on $(-\infty,\infty)$.
+        \[
+          y'=y^{2/5},\quad y(0)=1
+        \]
+        on $(-\infty,\infty)$.
 
   \item\label{exer:2.3.17} Consider the initial value problem
-  \[
-    y'=3x(y-1)^{1/3},\quad y(x_{0})=y_{0}. \tag{A}
-  \]
+        \[
+          y'=3x(y-1)^{1/3},\quad y(x_{0})=y_{0}. \tag{A}
+        \]
 
-  \begin{alist}
-    \item % (a)
-    For what points $(x_{0},y_{0})$ does Theorem~\ref{thmtype:2.3.1} imply that (A) has a solution?
+        \begin{alist}
+          \item % (a)
+            For what points $(x_{0},y_{0})$ does Theorem~\ref{thmtype:2.3.1} imply that (A) has a
+            solution?
 
-    \item % (b)
-    For what points $(x_{0},y_{0})$ does Theorem~\ref{thmtype:2.3.1} imply that (A) has a unique
-    solution on some open interval that contains $x_{0}$?
-  \end{alist}
+          \item % (b)
+            For what points $(x_{0},y_{0})$ does Theorem~\ref{thmtype:2.3.1} imply that (A) has a
+            unique solution on some open interval that contains $x_{0}$?
+        \end{alist}
 
   \item\label{exer:2.3.18} Find nine solutions of the initial value problem
-  \[
-    y'=3x(y-1)^{1/3},\quad y(0)=1
-  \]
-  that are all defined on $(-\infty,\infty)$ and differ from each other for values of $x$ in every
-  open interval that contains $x_{0}=0$.
+        \[
+          y'=3x(y-1)^{1/3},\quad y(0)=1
+        \]
+        that are all defined on $(-\infty,\infty)$ and differ from each other for values of $x$ in
+        every open interval that contains $x_{0}=0$.
 
   \item\label{exer:2.3.19} From Theorem~\ref{thmtype:2.3.1}, the initial value problem
-  \[
-    y'=3x(y-1)^{1/3},\quad y(0)=9
-  \]
-  has a unique solution on an open interval that contains $x_{0}=0$. Find the solution and determine
-  the largest open interval on which it's unique.
+        \[
+          y'=3x(y-1)^{1/3},\quad y(0)=9
+        \]
+        has a unique solution on an open interval that contains $x_{0}=0$. Find the solution and
+        determine the largest open interval on which it's unique.
 
   \item\label{exer:2.3.20}
-  \begin{alist}
-    \item % (a)
-    From Theorem~\ref{thmtype:2.3.1}, the initial value problem
-    \[
-      y'=3x(y-1)^{1/3},\quad y(3)=-7 \tag{A}
-    \]
-    has a unique solution on some open interval that contains $x_{0}=3$. Determine the largest such
-    open interval, and find the solution on this interval.
+    \begin{alist}
+      \item % (a)
+        From Theorem~\ref{thmtype:2.3.1}, the initial value problem
+        \[
+          y'=3x(y-1)^{1/3},\quad y(3)=-7 \tag{A}
+        \]
+        has a unique solution on some open interval that contains $x_{0}=3$. Determine the largest
+        such open interval, and find the solution on this interval.
 
-    \item % (b)
-    Find infinitely many solutions of (A), all defined on $(-\infty,\infty)$.
-  \end{alist}
+      \item % (b)
+        Find infinitely many solutions of (A), all defined on $(-\infty,\infty)$.
+    \end{alist}
 
   \item\label{exer:2.3.21} Prove:
-  \begin{alist}
-    \item % (a)
-    If
-    \[
-      f(x,y_{0})=0,\quad a<x<b, \tag{A}
-    \]
-    and $x_{0}$ is in $(a,b)$, then $y\equiv y_{0}$ is a solution of
-    \[
-      y'=f(x,y),\quad y(x_{0})=y_{0}
-    \]
-    on $(a,b)$.
+        \begin{alist}
+          \item % (a)
+            If
+            \[
+              f(x,y_{0})=0,\quad a<x<b, \tag{A}
+            \]
+            and $x_{0}$ is in $(a,b)$, then $y\equiv y_{0}$ is a solution of
+            \[
+              y'=f(x,y),\quad y(x_{0})=y_{0}
+            \]
+            on $(a,b)$.
 
-    \item % (b)
-    If $f$ and $f_{y}$ are continuous on an open rectangle that contains every point $(x,y_{0})$
-    with $a<x<b$, and (A) holds, no solution of $y'=f(x,y)$ other than $y\equiv y_{0}$ can
-    equal $y_{0}$ at any point in $(a,b)$.
-  \end{alist}
+          \item % (b)
+            If $f$ and $f_{y}$ are continuous on an open rectangle that contains every point
+            $(x,y_{0})$ with $a<x<b$, and (A) holds, no solution of $y'=f(x,y)$ other than
+            $y\equiv y_{0}$ can equal $y_{0}$ at any point in $(a,b)$.
+        \end{alist}
 \end{exerciselist}

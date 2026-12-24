@@ -130,19 +130,19 @@ where $k$ is a nonzero constant:
 
 \begin{alist}
   \item % (a)
-  If $e^{\alpha x}$ isn't a solution of the complementary equation
-  \begin{equation}
-    \label{eq:5.4.8}ay''+by'+cy=0,
-  \end{equation}
-  then $y_{p}=Ae^{\alpha x}$, where $A$ is a constant. (See Example~\ref{example:5.4.1}).
+    If $e^{\alpha x}$ isn't a solution of the complementary equation
+    \begin{equation}
+      \label{eq:5.4.8}ay''+by'+cy=0,
+    \end{equation}
+    then $y_{p}=Ae^{\alpha x}$, where $A$ is a constant. (See Example~\ref{example:5.4.1}).
 
   \item % (b)
-  If $e^{\alpha x}$ is a solution of (\ref{eq:5.4.8}) but $xe^{\alpha x}$ is not, then
-  $y_{p}=Axe^{\alpha x}$, where $A$ is a constant. (See Example~\ref{example:5.4.2}.)
+    If $e^{\alpha x}$ is a solution of (\ref{eq:5.4.8}) but $xe^{\alpha x}$ is not, then
+    $y_{p}=Axe^{\alpha x}$, where $A$ is a constant. (See Example~\ref{example:5.4.2}.)
 
   \item % (c)
-  If both $e^{\alpha x}$ and $xe^{\alpha x}$ are solutions of (\ref{eq:5.4.8}), then
-  $y_{p}=Ax^{2}e^{\alpha x}$, where $A$ is a constant. (See Example~\ref{example:5.4.3}.)
+    If both $e^{\alpha x}$ and $xe^{\alpha x}$ are solutions of (\ref{eq:5.4.8}), then
+    $y_{p}=Ax^{2}e^{\alpha x}$, where $A$ is a constant. (See Example~\ref{example:5.4.3}.)
 \end{alist}
 See Exercise~\ref{exer:5.4.30} for the proofs of these facts.
 
@@ -330,22 +330,22 @@ coefficient equation of the form
 where $G$ is a polynomial (see Exercise~\ref{exer:5.4.30}):
 \begin{alist}
   \item % (a)
-  If $e^{\alpha x}$ isn't a solution of the complementary equation
-  \begin{equation}
-    \label{eq:5.4.16}ay''+by'+cy=0,
-  \end{equation}
-  then $y_{p}=e^{\alpha x}Q(x)$, where $Q$ is a polynomial of the same degree as $G$. (See
-  Example~\ref{example:5.4.4}).
+    If $e^{\alpha x}$ isn't a solution of the complementary equation
+    \begin{equation}
+      \label{eq:5.4.16}ay''+by'+cy=0,
+    \end{equation}
+    then $y_{p}=e^{\alpha x}Q(x)$, where $Q$ is a polynomial of the same degree as $G$. (See
+    Example~\ref{example:5.4.4}).
 
   \item % (b)
-  If $e^{\alpha x}$ is a solution of (\ref{eq:5.4.16}) but $xe^{\alpha x}$ is not, then
-  $y_{p}=xe^{\alpha x}Q(x)$, where $Q$ is a polynomial of the same degree as $G$. (See
-  Example~\ref{example:5.4.5}.)
+    If $e^{\alpha x}$ is a solution of (\ref{eq:5.4.16}) but $xe^{\alpha x}$ is not, then
+    $y_{p}=xe^{\alpha x}Q(x)$, where $Q$ is a polynomial of the same degree as $G$. (See
+    Example~\ref{example:5.4.5}.)
 
   \item % (c)
-  If both $e^{\alpha x}$ and $xe^{\alpha x}$ are solutions of (\ref{eq:5.4.16}), then
-  $y_{p}=x^{2}e^{\alpha x}Q(x)$, where $Q$ is a polynomial of the same degree as $G$. (See
-  Example~\ref{example:5.4.6}.)
+    If both $e^{\alpha x}$ and $xe^{\alpha x}$ are solutions of (\ref{eq:5.4.16}), then
+    $y_{p}=x^{2}e^{\alpha x}Q(x)$, where $Q$ is a polynomial of the same degree as $G$. (See
+    Example~\ref{example:5.4.6}.)
 \end{alist}
 
 In all three cases, you can just substitute the appropriate form for $y_{p}$ and its derivatives
@@ -489,46 +489,46 @@ to find a particular solution.}
   \item\label{exer:5.4.29} $y''+y=e^{-x}(2-4x+2x^{2})+e^{3x}(8-12x-10x^{2})$
 
   \item\label{exer:5.4.30}
-  \begin{alist}
-    \item % (a)
-    Prove that $y$ is a solution of the constant coefficient equation
-    \[
-      ay''+by'+cy=e^{\alpha x}G(x) \tag{A}
-    \]
-    if and only if $y=ue^{\alpha x}$, where $u$ satisfies
-    \[
-      au''+p'(\alpha)u'+p(\alpha)u=G(x) \tag{B}
-    \]
-    and $p(r)=ar^{2}+br+c$ is the characteristic polynomial of the complementary equation
-    \[
-      ay''+by'+cy=0.
-    \]
+    \begin{alist}
+      \item % (a)
+        Prove that $y$ is a solution of the constant coefficient equation
+        \[
+          ay''+by'+cy=e^{\alpha x}G(x) \tag{A}
+        \]
+        if and only if $y=ue^{\alpha x}$, where $u$ satisfies
+        \[
+          au''+p'(\alpha)u'+p(\alpha)u=G(x) \tag{B}
+        \]
+        and $p(r)=ar^{2}+br+c$ is the characteristic polynomial of the complementary equation
+        \[
+          ay''+by'+cy=0.
+        \]
 
-    For the rest of this exercise, let $G$ be a polynomial. Give the requested proofs for the case
-    where
-    \[
-      G(x)=g_{0}+g_{1}x+g_{2}x^{2}+g_{3}x^{3}.
-    \]
+        For the rest of this exercise, let $G$ be a polynomial. Give the requested proofs for the
+        case where
+        \[
+          G(x)=g_{0}+g_{1}x+g_{2}x^{2}+g_{3}x^{3}.
+        \]
 
-    \item % (b)
-    Prove that if $e^{\alpha x}$ isn't a solution of the complementary equation then (B) has a
-    particular solution of the form $u_{p}=A(x)$, where $A$ is a polynomial of the same degree as
-    $G$, as in Example~\ref{example:5.4.4}. Conclude that (A) has a particular solution of the form
-    $y_{p}=e^{\alpha x}A(x)$.
+      \item % (b)
+        Prove that if $e^{\alpha x}$ isn't a solution of the complementary equation then (B) has a
+        particular solution of the form $u_{p}=A(x)$, where $A$ is a polynomial of the same degree
+        as $G$, as in Example~\ref{example:5.4.4}. Conclude that (A) has a particular solution of
+        the form $y_{p}=e^{\alpha x}A(x)$.
 
-    \item % (c)
-    Show that if $e^{\alpha x}$ is a solution of the complementary equation and $xe^{\alpha x}$
-    isn't , then (B) has a particular solution of the form $u_{p}=xA(x)$, where $A$ is a polynomial
-    of the same degree as $G$, as in Example~\ref{example:5.4.5}. Conclude that (A) has a particular
-    solution of the form $y_{p}=xe^{\alpha x}A(x)$.
+      \item % (c)
+        Show that if $e^{\alpha x}$ is a solution of the complementary equation and $xe^{\alpha x}$
+        isn't , then (B) has a particular solution of the form $u_{p}=xA(x)$, where $A$ is a
+        polynomial of the same degree as $G$, as in Example~\ref{example:5.4.5}. Conclude that (A)
+        has a particular solution of the form $y_{p}=xe^{\alpha x}A(x)$.
 
-    \item % (d)
-    Show that if $e^{\alpha x}$ and $xe^{\alpha x}$ are both solutions of the complementary equation
-    then (B) has a particular solution of the form $u_{p}=x^{2}A(x)$, where $A$ is a polynomial of
-    the same degree as $G$, and $x^{2}A(x)$ can be obtained by integrating $G/a$ twice, taking the
-    constants of integration to be zero, as in Example~\ref{example:5.4.6}. Conclude that (A) has a
-    particular solution of the form $y_{p}=x^{2}e^{\alpha x}A(x)$.
-  \end{alist}
+      \item % (d)
+        Show that if $e^{\alpha x}$ and $xe^{\alpha x}$ are both solutions of the complementary
+        equation then (B) has a particular solution of the form $u_{p}=x^{2}A(x)$, where $A$ is a
+        polynomial of the same degree as $G$, and $x^{2}A(x)$ can be obtained by integrating $G/a$
+        twice, taking the constants of integration to be zero, as in Example~\ref{example:5.4.6}.
+        Conclude that (A) has a particular solution of the form $y_{p}=x^{2}e^{\alpha x}A(x)$.
+    \end{alist}
 \end{exerciselist}
 
 \exercisetext{Exercises~\ref{exer:5.4.31}--\ref{exer:5.4.36} treat the equations considered in
@@ -540,85 +540,85 @@ the same results in Examples~\ref{example:5.4.1}--\ref{example:5.4.6}.}
 
 \begin{exerciselist}[resume]
   \item\label{exer:5.4.31} Compare with Example~\ref{example:5.4.1}:
-  \[
-    y''-7y'+12y=4e^{2x};\quad y_{p}=Ae^{2x}
-  \]
+        \[
+          y''-7y'+12y=4e^{2x};\quad y_{p}=Ae^{2x}
+        \]
 
   \item\label{exer:5.4.32} Compare with Example~\ref{example:5.4.2}:
-  \[
-    y''-7y'+12y=5e^{4x};\quad y_{p}=Axe^{4x}
-  \]
+        \[
+          y''-7y'+12y=5e^{4x};\quad y_{p}=Axe^{4x}
+        \]
 
   \item\label{exer:5.4.33} Compare with Example~\ref{example:5.4.3}.
-  \[
-    y''-8y'+16y=2e^{4x};\quad y_{p}=Ax^{2}e^{4x}
-  \]
+        \[
+          y''-8y'+16y=2e^{4x};\quad y_{p}=Ax^{2}e^{4x}
+        \]
 
   \item\label{exer:5.4.34} Compare with Example~\ref{example:5.4.4}:
-  \[
-    y''-3y'+2y=e^{3x}(-1+2x+x^{2}),\quad y_{p}=e^{3x}(A+Bx+Cx^{2})
-  \]
+        \[
+          y''-3y'+2y=e^{3x}(-1+2x+x^{2}),\quad y_{p}=e^{3x}(A+Bx+Cx^{2})
+        \]
 
   \item\label{exer:5.4.35} Compare with Example~\ref{example:5.4.5}:
-  \[
-    y''-4y'+3y=e^{3x}(6+8x+12x^{2}),\quad y_{p}=e^{3x}(Ax+Bx^{2}+Cx^{3})
-  \]
+        \[
+          y''-4y'+3y=e^{3x}(6+8x+12x^{2}),\quad y_{p}=e^{3x}(Ax+Bx^{2}+Cx^{3})
+        \]
 
   \item\label{exer:5.4.36} Compare with Example~\ref{example:5.4.6}:
-  \[
-    4y''+4y'+y=e^{-x/2}(-8+48x+144x^{2}),\quad y_{p}=e^{-x/2}(Ax^{2}+Bx^{3}+Cx^{4})
-  \]
+        \[
+          4y''+4y'+y=e^{-x/2}(-8+48x+144x^{2}),\quad y_{p}=e^{-x/2}(Ax^{2}+Bx^{3}+Cx^{4})
+        \]
 
   \item\label{exer:5.4.37} Write $y=ue^{\alpha x}$ to find the general solution.
 
-  \begin{columns}{2}
-    \part{a} $y''+2y'+y=\dst\frac{e^{-x}}{\sqrt{x}}$ & \part{b} $y''+6y'+9y=e^{-3x}\ln x$                              \\
-    \part{c} $y''-4y'+4y=\dst\frac{e^{2x}}{1+x}$     & \part{d} $4y''+4y'+y=\dst{4e^{-x/2}\left(\frac{1}{x}+x\right)}$
-  \end{columns}
+        \begin{columns}{2}
+          \part{a} $y''+2y'+y=\dst\frac{e^{-x}}{\sqrt{x}}$ & \part{b} $y''+6y'+9y=e^{-3x}\ln x$                              \\
+          \part{c} $y''-4y'+4y=\dst\frac{e^{2x}}{1+x}$     & \part{d} $4y''+4y'+y=\dst{4e^{-x/2}\left(\frac{1}{x}+x\right)}$
+        \end{columns}
 
   \item\label{exer:5.4.38} Suppose $\alpha\ne0$ and $k$ is a positive integer. In most calculus
         books integrals like $\int x^{k}e^{\alpha x}\,dx$ are evaluated by integrating by parts $k$
         times. This exercise presents another method. Let
-  \[
-    y=\int e^{\alpha x}P(x)\,dx
-  \]
-  with
-  \[
-    P(x)=p_{0}+p_{1}x+\cdots+p_{k}x^{k},\mbox{\quad (where $p_{k}\ne0$)}.
-  \]
-  \begin{alist}
-    \item % (a)
-    Show that $y=e^{\alpha x}u$, where
-    \[
-      u'+\alpha u=P(x). \tag{A}
-    \]
+        \[
+          y=\int e^{\alpha x}P(x)\,dx
+        \]
+        with
+        \[
+          P(x)=p_{0}+p_{1}x+\cdots+p_{k}x^{k},\mbox{\quad (where $p_{k}\ne0$)}.
+        \]
+        \begin{alist}
+          \item % (a)
+            Show that $y=e^{\alpha x}u$, where
+            \[
+              u'+\alpha u=P(x). \tag{A}
+            \]
 
-    \item % (b)
-    Show that (A) has a particular solution of the form
-    \[
-      u_{p}=A_{0}+A_{1}x+\cdots+A_{k}x^{k},
-    \]
-    where $A_{k}$, $A_{k-1}$, \dots, $A_{0}$ can be computed successively by equating coefficients
-    of $x^{k},x^{k-1},\dots,1$ on both sides of the equation
-    \[
-      u_{p}'+\alpha u_{p}=P(x).
-    \]
+          \item % (b)
+            Show that (A) has a particular solution of the form
+            \[
+              u_{p}=A_{0}+A_{1}x+\cdots+A_{k}x^{k},
+            \]
+            where $A_{k}$, $A_{k-1}$, \dots, $A_{0}$ can be computed successively by equating
+            coefficients of $x^{k},x^{k-1},\dots,1$ on both sides of the equation
+            \[
+              u_{p}'+\alpha u_{p}=P(x).
+            \]
 
-    \item % (c)
-    Conclude that
-    \[
-      \int e^{\alpha x}P(x)\,dx=\left(A_{0}+A_{1}x+\cdots+A_{k}x^{k}\right)e^{\alpha x}+c,
-    \]
-    where $c$ is a constant of integration.
-  \end{alist}
+          \item % (c)
+            Conclude that
+            \[
+              \int e^{\alpha x}P(x)\,dx=\left(A_{0}+A_{1}x+\cdots+A_{k}x^{k}\right)e^{\alpha x}+c,
+            \]
+            where $c$ is a constant of integration.
+        \end{alist}
 
   \item\label{exer:5.4.39} Use the method of Exercise~\ref{exer:5.4.38} to evaluate the integral.
 
-  \begin{columns}{2}
-    \part{a} $\int e^{x}(4+x)\,dx$              & \part{b} $\int e^{-x}(-1+x^{2})\,dx$                \\[10pt]
-    \part{c} $\int x^{3}e^{-2x}\,dx$            & \part{d} $\int e^{x}(1+x)^{2}\,dx$                  \\[10pt]
-    \part{e} $\int e^{3x}(-14+30x+27x^{2})\,dx$ & \part{f} $\int e^{-x}(1+6x^{2}-14x^{3}+3x^{4})\,dx$
-  \end{columns}
+        \begin{columns}{2}
+          \part{a} $\int e^{x}(4+x)\,dx$              & \part{b} $\int e^{-x}(-1+x^{2})\,dx$                \\[10pt]
+          \part{c} $\int x^{3}e^{-2x}\,dx$            & \part{d} $\int e^{x}(1+x)^{2}\,dx$                  \\[10pt]
+          \part{e} $\int e^{3x}(-14+30x+27x^{2})\,dx$ & \part{f} $\int e^{-x}(1+6x^{2}-14x^{3}+3x^{4})\,dx$
+        \end{columns}
 
   \item\label{exer:5.4.40} Use the method suggested in Exercise~\ref{exer:5.4.38} to evaluate
         $\int x^{k}e^{\alpha x}\,dx$, where $k$ is an arbitrary positive integer and $\alpha\ne0$.

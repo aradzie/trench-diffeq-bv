@@ -111,16 +111,16 @@ equation. The next example recalls a familiar result from calculus.
   \label{example:2.1.3} Let $a$ be a constant.
   \begin{alist}
     \item % (a)
-    Find the general solution of
-    \begin{equation}
-      y'-ay=0.\label{eq:2.1.6}
-    \end{equation}
+      Find the general solution of
+      \begin{equation}
+        y'-ay=0.\label{eq:2.1.6}
+      \end{equation}
 
     \item % (b)
-    Solve the initial value problem
-    \[
-      y'-ay=0,\quad y(x_{0})=y_{0}.
-    \]
+      Solve the initial value problem
+      \[
+        y'-ay=0,\quad y(x_{0})=y_{0}.
+      \]
   \end{alist}
 \end{example}
 
@@ -179,16 +179,16 @@ values of $a$.
 
   \begin{alist}
     \item % (a)
-    Find the general solution of
-    \begin{equation}
-      xy'+y=0.\label{eq:2.1.8}
-    \end{equation}
+      Find the general solution of
+      \begin{equation}
+        xy'+y=0.\label{eq:2.1.8}
+      \end{equation}
 
     \item % (b)
-    Solve the initial value problem
-    \begin{equation}
-      xy'+y=0,\quad y(1)=3.\label{eq:2.1.9}
-    \end{equation}
+      Solve the initial value problem
+      \begin{equation}
+        xy'+y=0,\quad y(1)=3.\label{eq:2.1.9}
+      \end{equation}
   \end{alist}
 \end{example}
 
@@ -397,16 +397,16 @@ Figure~\ref{figure:2.1.3} shows a direction field and some integral curves for \
   \label{example:2.1.6} \liststart
   \begin{alist}
     \item % (a)
-    Find the general solution
-    of \begin{equation}
-      \label{eq:2.1.20}y'+(\cot x)y=x\csc x.
-    \end{equation}
+      Find the general solution
+      of \begin{equation}
+        \label{eq:2.1.20}y'+(\cot x)y=x\csc x.
+      \end{equation}
 
     \item % (b)
-    Solve the initial value problem
-    \begin{equation}
-      \label{eq:2.1.21}y'+(\cot x)y=x\csc x,\quad y(\pi/2)=1.
-    \end{equation}
+      Solve the initial value problem
+      \begin{equation}
+        \label{eq:2.1.21}y'+(\cot x)y=x\csc x,\quad y(\pi/2)=1.
+      \end{equation}
   \end{alist}
 \end{example}
 
@@ -491,27 +491,27 @@ as follows:
 \begin{highlight}
   \begin{alist}
     \item % (a)
-    Find a function $y_{1}$ such that
-    \[
-      \frac{y_{1}'}{y_{1}}=-p(x).
-    \]
-    For convenience, take the constant of integration to be zero.
+      Find a function $y_{1}$ such that
+      \[
+        \frac{y_{1}'}{y_{1}}=-p(x).
+      \]
+      For convenience, take the constant of integration to be zero.
 
     \item % (b)
-    Write
-    \begin{equation}
-      \label{eq:2.1.27}y=uy_{1}
-    \end{equation}
-    to remind yourself of what you're doing.
+      Write
+      \begin{equation}
+        \label{eq:2.1.27}y=uy_{1}
+      \end{equation}
+      to remind yourself of what you're doing.
 
     \item % (c)
-    Write $u'y_{1}=f$ and solve for $u'$; thus, $u'=f/y_{1}$.
+      Write $u'y_{1}=f$ and solve for $u'$; thus, $u'=f/y_{1}$.
 
     \item % (d
-    Integrate $u'$ to obtain $u$, with an arbitrary constant of integration.
+      Integrate $u'$ to obtain $u$, with an arbitrary constant of integration.
 
     \item % (e)
-    Substitute $u$ into \eqref{eq:2.1.27} to obtain $y$.
+      Substitute $u$ into \eqref{eq:2.1.27} to obtain $y$.
   \end{alist}
 \end{highlight}
 
@@ -533,16 +533,16 @@ terms of elementary functions. In this case the solution must be left in terms o
   \label{example:2.1.7} \liststart
   \begin{alist}
     \item % (a)
-    Find the general solution of
-    \[
-      y'-2xy=1.
-    \]
+      Find the general solution of
+      \[
+        y'-2xy=1.
+      \]
 
     \item % (b)
-    Solve the initial value problem
-    \begin{equation}
-      \label{eq:2.1.28}y'-2xy=1,\quad y(0)=y_{0}.
-    \end{equation}
+      Solve the initial value problem
+      \begin{equation}
+        \label{eq:2.1.28}y'-2xy=1,\quad y(0)=y_{0}.
+      \end{equation}
   \end{alist}
 \end{example}
 
@@ -609,26 +609,26 @@ The method of variation of parameters leads to this theorem.
   on $(a,b)$. Then:
   \begin{alist}
     \item % (a)
-    The general solution of the nonhomogeneous equation
-    \begin{equation}
-      \label{eq:2.1.31}y'+p(x)y=f(x)
-    \end{equation}
-    on $(a,b)$ is
-    \begin{equation}
-      \label{eq:2.1.32}y=y_{1}(x)\left(c+\int f(x)/y_{1}(x)\,dx\right).
-    \end{equation}
+      The general solution of the nonhomogeneous equation
+      \begin{equation}
+        \label{eq:2.1.31}y'+p(x)y=f(x)
+      \end{equation}
+      on $(a,b)$ is
+      \begin{equation}
+        \label{eq:2.1.32}y=y_{1}(x)\left(c+\int f(x)/y_{1}(x)\,dx\right).
+      \end{equation}
 
     \item % (b)
-    If $x_{0}$ is an arbitrary point in $(a,b)$ and $y_{0}$ is an arbitrary real number, then the
-    initial value problem
-    \[
-      y'+p(x)y=f(x),\quad y(x_{0})=y_{0}
-    \]
-    has the unique solution
-    \[
-      y=y_{1}(x)\left(\frac{y_{0}}{y_{1}(x_{0})}+\int^{x}_{x_{0}}\frac{f(t)}{y_{1}(t)}\,dt\right)
-    \]
-    on $(a,b)$.
+      If $x_{0}$ is an arbitrary point in $(a,b)$ and $y_{0}$ is an arbitrary real number, then the
+      initial value problem
+      \[
+        y'+p(x)y=f(x),\quad y(x_{0})=y_{0}
+      \]
+      has the unique solution
+      \[
+        y=y_{1}(x)\left(\frac{y_{0}}{y_{1}(x_{0})}+\int^{x}_{x_{0}}\frac{f(t)}{y_{1}(t)}\,dt\right)
+      \]
+      on $(a,b)$.
   \end{alist}
 \end{theorem}
 
@@ -637,12 +637,12 @@ $(a,b)$, we must prove that:
 
 \begin{rmlist}
   \item % (i)
-  If $c$ is any constant, the function $y$ in \eqref{eq:2.1.32} is a solution of \eqref{eq:2.1.31}
-  on $(a,b)$.
+    If $c$ is any constant, the function $y$ in \eqref{eq:2.1.32} is a solution of \eqref{eq:2.1.31}
+    on $(a,b)$.
 
   \item % (ii)
-  If $y$ is a solution of \eqref{eq:2.1.31} on $(a,b)$ then $y$ is of the form \eqref{eq:2.1.32} for
-  some constant~$c$.
+    If $y$ is a solution of \eqref{eq:2.1.31} on $(a,b)$ then $y$ is of the form \eqref{eq:2.1.32}
+    for some constant~$c$.
 \end{rmlist}
 
 To prove \part{i}, we first observe that any function of the form \eqref{eq:2.1.32} is defined on
@@ -781,7 +781,7 @@ sketch the graph of the solution.}
 
 \begin{exerciselist}[resume]
   \item\label{exer:2.1.30}
-        $\dst{(x-1)y'+3y=\frac{1}{(x-1)^{3}}+ \frac{\sin x}{(x-1)^{2}},\quad y(0)=1}$
+    $\dst{(x-1)y'+3y=\frac{1}{(x-1)^{3}}+ \frac{\sin x}{(x-1)^{2}},\quad y(0)=1}$
 
   \item\label{exer:2.1.31} $xy'+2y=8x^{2},\quad y(1)=3$
 
@@ -815,147 +815,150 @@ by methods discussed in Chapter~3.)}
 
   \item\label{exer:2.1.43}
 
-  Experiments indicate that glucose is absorbed by the body at a rate proportional to the amount of
-  glucose present in the bloodstream. Let $\lambda$ denote the (positive) constant of
-  proportionality. Now suppose glucose is injected into a patient's bloodstream at a constant rate
-  of $r$ units per unit of time. Let $G=G(t)$ be the number of units in the patient's bloodstream at
-  time $t>0$. Then
-  \[
-    G'=-\lambda G+r,
-  \]
-  where the first term on the right is due to the absorption of the glucose by the patient's body
-  and the second term is due to the injection. Determine $G$ for $t>0$, given that $G(0)=G_{0}$.
-  Also, find $\lim_{t\to\infty}G(t)$.
+    Experiments indicate that glucose is absorbed by the body at a rate proportional to the amount
+    of glucose present in the bloodstream. Let $\lambda$ denote the (positive) constant of
+    proportionality. Now suppose glucose is injected into a patient's bloodstream at a constant rate
+    of $r$ units per unit of time. Let $G=G(t)$ be the number of units in the patient's bloodstream
+    at time $t>0$. Then
+    \[
+      G'=-\lambda G+r,
+    \]
+    where the first term on the right is due to the absorption of the glucose by the patient's body
+    and the second term is due to the injection. Determine $G$ for $t>0$, given that $G(0)=G_{0}$.
+    Also, find $\lim_{t\to\infty}G(t)$.
 
   \item\label{exer:2.1.44}
-  \begin{alist}
-    \item % (a)
-    \Lex Plot a direction field and some integral curves for
-    \[
-      xy'-2y=-1 \tag{A}
-    \]
-    on the rectangular region $\{-1\le x\le1,-.5\le y\le1.5\}$. What do all the integral curves have
-    in common?
+    \begin{alist}
+      \item % (a)
+        \Lex Plot a direction field and some integral curves for
+        \[
+          xy'-2y=-1 \tag{A}
+        \]
+        on the rectangular region $\{-1\le x\le1,-.5\le y\le1.5\}$. What do all the integral curves
+        have in common?
 
-    \item % (b)
-    Show that the general solution of (A) on $(-\infty,0)$ and $(0,\infty)$ is
-    \[
-      y=\frac{1}{2}+cx^{2}.
-    \]
+      \item % (b)
+        Show that the general solution of (A) on $(-\infty,0)$ and $(0,\infty)$ is
+        \[
+          y=\frac{1}{2}+cx^{2}.
+        \]
 
-    \item % (c)
-    Show that $y$ is a solution of (A) on $(-\infty,\infty)$ if and only if
-    \[
-      y=\left\{
-      \begin{array}{ll}
-        \dst{\frac{1}{2}+c_{1}x^{2}}, & x \ge0, \\[2\jot]
-        \dst{\frac{1}{2}+c_{2}x^{2}}, & x<0,
-      \end{array}\right.
-    \]
-    where $c_{1}$ and $c_{2}$ are arbitrary constants.
+      \item % (c)
+        Show that $y$ is a solution of (A) on $(-\infty,\infty)$ if and only if
+        \[
+          y=\left\{
+          \begin{array}{ll}
+            \dst{\frac{1}{2}+c_{1}x^{2}}, & x \ge0, \\[2\jot]
+            \dst{\frac{1}{2}+c_{2}x^{2}}, & x<0,
+          \end{array}\right.
+        \]
+        where $c_{1}$ and $c_{2}$ are arbitrary constants.
 
-    \item % (c)
-    Conclude from \part{c} that all solutions of (A) on $(-\infty,\infty)$ are solutions of the
-    initial value problem
-    \[
-      xy'-2y=-1,\quad y(0)=\frac{1}{2}.
-    \]
+      \item % (c)
+        Conclude from \part{c} that all solutions of (A) on $(-\infty,\infty)$ are solutions of the
+        initial value problem
+        \[
+          xy'-2y=-1,\quad y(0)=\frac{1}{2}.
+        \]
 
-    \item % (d)
-    Use \part{b} to show that if $x_{0}\ne0$ and $y_{0}$ is arbitrary, then the initial value
-    problem
-    \[
-      xy'-2y=-1,\quad y(x_{0})=y_{0}
-    \]
-    has infinitely many solutions on ($-\infty,\infty$). Explain why this doesn't contradict
-    Theorem~\ref{thmtype:2.1.2}\part{b}.
-  \end{alist}
+      \item % (d)
+        Use \part{b} to show that if $x_{0}\ne0$ and $y_{0}$ is arbitrary, then the initial value
+        problem
+        \[
+          xy'-2y=-1,\quad y(x_{0})=y_{0}
+        \]
+        has infinitely many solutions on ($-\infty,\infty$). Explain why this doesn't contradict
+        Theorem~\ref{thmtype:2.1.2}\part{b}.
+    \end{alist}
 
   \item\label{exer:2.1.45} Suppose $f$ is continuous on an open interval $(a,b)$ and $\alpha$ is a
         constant.
-  \begin{alist}
-    \item % (a)
-    Derive a formula for the solution of the initial value problem
-    \[
-      y'+\alpha y=f(x),\quad y(x_{0})=y_{0}, \tag{A}
-    \]
-    where $x_{0}$ is in $(a,b)$ and $y_{0}$ is an arbitrary real number.
+        \begin{alist}
+          \item % (a)
+            Derive a formula for the solution of the initial value problem
+            \[
+              y'+\alpha y=f(x),\quad y(x_{0})=y_{0}, \tag{A}
+            \]
+            where $x_{0}$ is in $(a,b)$ and $y_{0}$ is an arbitrary real number.
 
-    \item % (b)
-    Suppose $(a,b)=(a,\infty)$, $\alpha>0$ and $\displaystyle{\lim_{x\to\infty}f(x)=L}$. Show that
-    if $y$ is the solution of (A), then $\displaystyle{\lim_{x\to \infty}y(x)=L/\alpha}$.
-  \end{alist}
+          \item % (b)
+            Suppose $(a,b)=(a,\infty)$, $\alpha>0$ and $\displaystyle{\lim_{x\to\infty}f(x)=L}$.
+            Show that if $y$ is the solution of (A), then
+            $\displaystyle{\lim_{x\to \infty}y(x)=L/\alpha}$.
+        \end{alist}
 
   \item\label{exer:2.1.46} Assume that all functions in this exercise are defined on a common
         interval $(a,b)$.
-  \begin{alist}
-    \item % (a)
-    Prove: If $y_{1}$ and $y_{2}$ are solutions of
-    \[
-      y'+p(x)y=f_{1}(x)
-    \]
-    and
-    \[
-      y'+p(x)y=f_{2}(x)
-    \]
-    respectively, and $c_{1}$ and $c_{2}$ are constants, then $y=c_{1}y_{1}+c_{2}y_{2}$ is a
-    solution of
-    \[
-      y'+p(x)y=c_{1}f_{1}(x)+c_{2}f_{2}(x).
-    \]
-    (This is the \emph{principle of superposition.})
+        \begin{alist}
+          \item % (a)
+            Prove: If $y_{1}$ and $y_{2}$ are solutions of
+            \[
+              y'+p(x)y=f_{1}(x)
+            \]
+            and
+            \[
+              y'+p(x)y=f_{2}(x)
+            \]
+            respectively, and $c_{1}$ and $c_{2}$ are constants, then $y=c_{1}y_{1}+c_{2}y_{2}$ is a
+            solution of
+            \[
+              y'+p(x)y=c_{1}f_{1}(x)+c_{2}f_{2}(x).
+            \]
+            (This is the \emph{principle of superposition.})
 
-    \item % (b)
-    Use \part{a} to show that if $y_{1}$ and $y_{2}$ are solutions of the nonhomogeneous equation
-    \[
-      y'+p(x)y=f(x), \tag{A}
-    \]
-    then $y_{1}-y_{2}$ is a solution of the homogeneous equation
-    \[
-      y'+p(x)y=0. \tag{B}
-    \]
+          \item % (b)
+            Use \part{a} to show that if $y_{1}$ and $y_{2}$ are solutions of the nonhomogeneous
+            equation
+            \[
+              y'+p(x)y=f(x), \tag{A}
+            \]
+            then $y_{1}-y_{2}$ is a solution of the homogeneous equation
+            \[
+              y'+p(x)y=0. \tag{B}
+            \]
 
-    \item % (c)
-    Use \part{a} to show that if $y_{1}$ is a solution of (A) and $y_{2}$ is a solution of (B), then
-    $y_{1}+y_{2}$ is a solution of (A).
-  \end{alist}
+          \item % (c)
+            Use \part{a} to show that if $y_{1}$ is a solution of (A) and $y_{2}$ is a solution of
+            (B), then $y_{1}+y_{2}$ is a solution of (A).
+        \end{alist}
 
   \item\label{exer:2.1.47} Some nonlinear equations can be transformed into linear equations by
         changing the dependent variable. Show that if
-  \[
-    g'(y)y'+p(x)g(y)=f(x)
-  \]
-  where $y$ is a function of $x$ and $g$ is a function of $y$, then the new dependent variable
-  $z=g(y)$ satisfies the linear equation
-  \[
-    z'+p(x)z=f(x).
-  \]
+        \[
+          g'(y)y'+p(x)g(y)=f(x)
+        \]
+        where $y$ is a function of $x$ and $g$ is a function of $y$, then the new dependent variable
+        $z=g(y)$ satisfies the linear equation
+        \[
+          z'+p(x)z=f(x).
+        \]
 
   \item\label{exer:2.1.48} Solve by the method discussed in Exercise~\ref{exer:2.1.47}.
 
-  \vspace*{6pt}
-  \begin{columns}{2}
-    \part{a} $(\sec^{2}y)y'-3\tan y=-1$ & \part{b} $\dst{e^{y^{2}}\left(2yy'+ \frac{2}{x}\right)=\frac{1}{x^{2}}}$
-  \end{columns}
+        \vspace*{6pt}
+        \begin{columns}{2}
+          \part{a} $(\sec^{2}y)y'-3\tan y=-1$ & \part{b} $\dst{e^{y^{2}}\left(2yy'+ \frac{2}{x}\right)=\frac{1}{x^{2}}}$
+        \end{columns}
 
-  \begin{columns}{2}
-    \part{c} $\dst{\frac{xy'}{y}+2\ln y=4x^{2}}$ & \part{d} $\dst{\frac{y'}{(1+y)^{2}}- \frac{1}{x(1+y)}=-\frac{3}{x^{2}}}$
-  \end{columns}
+        \begin{columns}{2}
+          \part{c} $\dst{\frac{xy'}{y}+2\ln y=4x^{2}}$ & \part{d} $\dst{\frac{y'}{(1+y)^{2}}- \frac{1}{x(1+y)}=-\frac{3}{x^{2}}}$
+        \end{columns}
 
   \item\label{exer:2.1.49} We've shown that if $p$ and $f$ are continuous on $(a,b)$ then every
         solution of
-  \[
-    y'+p(x)y=f(x) \tag{A}
-  \]
-  on $(a,b)$ can be written as $y=uy_{1}$, where $y_{1}$ is a nontrivial solution of the
-  complementary equation for (A) and $u'=f/y_{1}$. Now suppose $f$, $f'$, \dots, $f^{(m)}$ and $p$,
-  $p'$, \dots, $p^{(m-1)}$ are continuous on $(a,b)$, where $m$ is a positive integer, and define
-  \begin{align*}
-    f_{0} & = f, \\
-    f_{j} & = f_{j-1}'+pf_{j-1},\quad1\le j\le m.
-  \end{align*}
-  Show that
-  \[
-    u^{(j+1)}=\frac{f_{j}}{y_{1}},\quad0\le j\le m.
-  \]
+        \[
+          y'+p(x)y=f(x) \tag{A}
+        \]
+        on $(a,b)$ can be written as $y=uy_{1}$, where $y_{1}$ is a nontrivial solution of the
+        complementary equation for (A) and $u'=f/y_{1}$. Now suppose $f$, $f'$, \dots, $f^{(m)}$ and
+        $p$, $p'$, \dots, $p^{(m-1)}$ are continuous on $(a,b)$, where $m$ is a positive integer,
+        and define
+        \begin{align*}
+          f_{0} & = f, \\
+          f_{j} & = f_{j-1}'+pf_{j-1},\quad1\le j\le m.
+        \end{align*}
+        Show that
+        \[
+          u^{(j+1)}=\frac{f_{j}}{y_{1}},\quad0\le j\le m.
+        \]
 \end{exerciselist}

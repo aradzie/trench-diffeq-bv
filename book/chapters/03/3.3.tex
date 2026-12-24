@@ -345,97 +345,97 @@ $x_{i}=x_{0}+ih$, where $x_{0}$ is the point where the initial condition is impo
 
   \item\label{exer:3.3.6} \Cex Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of the initial value problem
-  \[
-    y'+3y=7e^{4x},\quad y(0)=2,
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the values of
-  the exact solution $y=e^{4x}+e^{-3x}$, which can be obtained by the method of Section~2.1. Present
-  your results in a table like Table~\ref{table:3.3.1}.
+        \[
+          y'+3y=7e^{4x},\quad y(0)=2,
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the
+        values of the exact solution $y=e^{4x}+e^{-3x}$, which can be obtained by the method of
+        Section~2.1. Present your results in a table like Table~\ref{table:3.3.1}.
 
   \item\label{exer:3.3.7} \Cex Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of the initial value problem
-  \[
-    y'+\frac{2}{x}y=\frac{3}{x^{3}}+1,\quad y(1)=1
-  \]
-  at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Compare these approximate values with the values of
-  the exact solution
-  \[
-    y=\frac{1}{3x^{2}}(9\ln x+x^{3}+2),
-  \]
-  which can be obtained by the method of Section~2.1. Present your results in a table like
-  Table~\ref{table:3.3.1}.
+        \[
+          y'+\frac{2}{x}y=\frac{3}{x^{3}}+1,\quad y(1)=1
+        \]
+        at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Compare these approximate values with the
+        values of the exact solution
+        \[
+          y=\frac{1}{3x^{2}}(9\ln x+x^{3}+2),
+        \]
+        which can be obtained by the method of Section~2.1. Present your results in a table like
+        Table~\ref{table:3.3.1}.
 
   \item\label{exer:3.3.8} \Cex Use the Runge-Kutta method with step sizes $h=0.05$, $h=0.025$, and
         $h=0.0125$ to find approximate values of the solution of the initial value problem
-  \[
-    y'=\frac{y^{2}+xy-x^{2}}{x^{2}},\quad y(1)=2
-  \]
-  at $x=1.0$, $1.05$, $1.10$, $1.15$ \dots, $1.5$. Compare these approximate values with the values
-  of the exact solution
-  \[
-    y=\frac{x(1+x^{2}/3)}{1-x^{2}/3},
-  \]
-  which was obtained in Example~\ref{example:2.4.3}. Present your results in a table like
-  Table~\ref{table:3.3.1}.
+        \[
+          y'=\frac{y^{2}+xy-x^{2}}{x^{2}},\quad y(1)=2
+        \]
+        at $x=1.0$, $1.05$, $1.10$, $1.15$ \dots, $1.5$. Compare these approximate values with the
+        values of the exact solution
+        \[
+          y=\frac{x(1+x^{2}/3)}{1-x^{2}/3},
+        \]
+        which was obtained in Example~\ref{example:2.4.3}. Present your results in a table like
+        Table~\ref{table:3.3.1}.
 
   \item\label{exer:3.3.9} \Cex In Example~\ref{example:2.2.3} it was shown that
-  \[
-    y^{5}+y=x^{2}+x-4
-  \]
-  is an implicit solution of the initial value problem
-  \[
-    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
-  \]
-  Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
-  values of the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$. Present your results
-  in tabular form. To check the error in these approximate values, construct another table of values
-  of the residual
-  \[
-    R(x,y)=y^{5}+y-x^{2}-x+4
-  \]
-  for each value of $(x,y)$ appearing in the first table.
+        \[
+          y^{5}+y=x^{2}+x-4
+        \]
+        is an implicit solution of the initial value problem
+        \[
+          y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
+        \]
+        Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find
+        approximate values of the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$.
+        Present your results in tabular form. To check the error in these approximate values,
+        construct another table of values of the residual
+        \[
+          R(x,y)=y^{5}+y-x^{2}-x+4
+        \]
+        for each value of $(x,y)$ appearing in the first table.
 
   \item\label{exer:3.3.10} \Cex You can see from Example~\ref{example:2.5.1} that
-  \[
-    x^{4}y^{3}+x^{2}y^{5}+2xy=4
-  \]
-  is an implicit solution of the initial value problem
-  \[
-    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
-  \]
-  Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
-  values of the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Present your results
-  in tabular form. To check the error in these approximate values, construct another table of values
-  of the residual
-  \[
-    R(x,y)=x^{4}y^{3}+x^{2}y^{5}+2xy-4
-  \]
-  for each value of $(x,y)$ appearing in the first table.
+        \[
+          x^{4}y^{3}+x^{2}y^{5}+2xy=4
+        \]
+        is an implicit solution of the initial value problem
+        \[
+          y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
+        \]
+        Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find
+        approximate values of the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$.
+        Present your results in tabular form. To check the error in these approximate values,
+        construct another table of values of the residual
+        \[
+          R(x,y)=x^{4}y^{3}+x^{2}y^{5}+2xy-4
+        \]
+        for each value of $(x,y)$ appearing in the first table.
 
   \item\label{exer:3.3.11} \Cex Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of the initial value problem
-  \[
-    (3y^{2}+4y)y'+2x+\cos x=0,\quad y(0)=1\mbox{\
-(Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.13})},
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$.
+        \[
+          (3y^{2}+4y)y'+2x+\cos x=0,\quad y(0)=1\mbox{\
+      (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.13})},
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$.
 
   \item\label{exer:3.3.12} \Cex Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of the initial value problem
-  \[
-    y'+\frac{(y+1)(y-1)(y-2)}{x+1}=0,\quad y(1)=0 \mbox{\ (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.14})},
-  \]
-  at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$.
+        \[
+          y'+\frac{(y+1)(y-1)(y-2)}{x+1}=0,\quad y(1)=0 \mbox{\ (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.14})},
+        \]
+        at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$.
 
   \item\label{exer:3.3.13} \Cex Use the Runge-Kutta method and the Runge-Kutta semilinear method
         with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate values of the solution
         of the initial value problem
-  \[
-    y'+3y=e^{-3x}(1-4x+3x^{2}-4x^{3}),\quad y(0)=-3
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the values of
-  the exact solution $y=-e^{-3x}(3-x+2x^{2}-x^{3}+x^{4})$, which can be obtained by the method of
-  Section~2.1. Do you notice anything special about the results? Explain.
+        \[
+          y'+3y=e^{-3x}(1-4x+3x^{2}-4x^{3}),\quad y(0)=-3
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the
+        values of the exact solution $y=-e^{-3x}(3-x+2x^{2}-x^{3}+x^{4})$, which can be obtained by
+        the method of Section~2.1. Do you notice anything special about the results? Explain.
 \end{exerciselist}
 
 \exercisetext{The linear initial value problems in Exercises~\ref{exer:3.3.14}--\ref{exer:3.3.19}
@@ -481,81 +481,82 @@ in the interval.}
 
   \item\label{exer:3.3.23} \Cex Suppose $a<x_{0}$, so that $-x_{0}<-a$. Use the chain rule to show
         that if $z$ is a solution of
-  \[
-    z'=-f(-x,z),\quad z(-x_{0})=y_{0},
-  \]
-  on $[-x_{0},-a]$, then $y=z(-x)$ is a solution of
-  \[
-    y'=f(x,y),\quad y(x_{0})=y_{0},
-  \]
-  on $[a,x_{0}]$.
+        \[
+          z'=-f(-x,z),\quad z(-x_{0})=y_{0},
+        \]
+        on $[-x_{0},-a]$, then $y=z(-x)$ is a solution of
+        \[
+          y'=f(x,y),\quad y(x_{0})=y_{0},
+        \]
+        on $[a,x_{0}]$.
 
   \item\label{exer:3.3.24} \Cex Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of
-  \[
-    y'=\frac{y^{2}+xy-x^{2}}{x^{2}},\quad y(2)=-1
-  \]
-  at $x=1.1$, $1.2$, $1.3$, \dots $2.0$. Compare these approximate values with the values of the
-  exact solution
-  \[
-    y=\frac{x(4-3x^{2})}{4+3x^{2}},
-  \]
-  which can be obtained by referring to Example~\ref{example:2.4.3}.
+        \[
+          y'=\frac{y^{2}+xy-x^{2}}{x^{2}},\quad y(2)=-1
+        \]
+        at $x=1.1$, $1.2$, $1.3$, \dots $2.0$. Compare these approximate values with the values of
+        the exact solution
+        \[
+          y=\frac{x(4-3x^{2})}{4+3x^{2}},
+        \]
+        which can be obtained by referring to Example~\ref{example:2.4.3}.
 
   \item\label{exer:3.3.25} \Cex Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of
-  \[
-    y'=-x^{2}y-xy^{2},\quad y(1)=1
-  \]
-  at $x=0$, $0.1$, $0.2$, \dots, $1$.
+        \[
+          y'=-x^{2}y-xy^{2},\quad y(1)=1
+        \]
+        at $x=0$, $0.1$, $0.2$, \dots, $1$.
 
   \item\label{exer:3.3.26} \Cex Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of
-  \[
-    y'+\frac{1}{x}y=\frac{7}{x^{2}}+3,\quad y(1)=\frac{3}{2}
-  \]
-  at $x=0.5$, $0.6$,\dots, $1.5$. Compare these approximate values with the values of the exact
-  solution
-  \[
-    y=\frac{7\ln x}{x}+\frac{3x}{2},
-  \]
-  which can be obtained by the method discussed in Section~2.1.
+        \[
+          y'+\frac{1}{x}y=\frac{7}{x^{2}}+3,\quad y(1)=\frac{3}{2}
+        \]
+        at $x=0.5$, $0.6$,\dots, $1.5$. Compare these approximate values with the values of the
+        exact solution
+        \[
+          y=\frac{7\ln x}{x}+\frac{3x}{2},
+        \]
+        which can be obtained by the method discussed in Section~2.1.
 
   \item\label{exer:3.3.27} \Cex Use the Runge-Kutta method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of
-  \[
-    xy'+2y=8x^{2},\quad y(2)=5
-  \]
-  at $x=1.0$, $1.1$, $1.2$, \dots, $3.0$. Compare these approximate values with the values of the
-  exact solution
-  \[
-    y=2x^{2}-\frac{12}{x^{2}},
-  \]
-  which can be obtained by the method discussed in Section~2.1.
+        \[
+          xy'+2y=8x^{2},\quad y(2)=5
+        \]
+        at $x=1.0$, $1.1$, $1.2$, \dots, $3.0$. Compare these approximate values with the values of
+        the exact solution
+        \[
+          y=2x^{2}-\frac{12}{x^{2}},
+        \]
+        which can be obtained by the method discussed in Section~2.1.
 
   \item\label{exer:3.3.28} \textsc{Numerical Quadrature} (see
         Exercise~3.1.~\hspace*{-3pt}\ref{exer:3.1.23}).
-  \begin{alist}
-    \item % (a)
-    Derive the quadrature formula
-    \[
-      \int_{a}^{b}f(x)\,dx\approx\frac{h}{6}(f(a)+f(b))+ \frac{h}{3}\sum_{i=1}^{n-1}f(a+ih)+\frac{2h}{3}\sum_{i=1}^{n}f\left(a+(2i-1)h/2\right) \tag{A}
-    \]
-    (where $h=(b-a)/n$) by applying the Runge-Kutta method to the initial value problem
-    \[
-      y'=f(x),\quad y(a)=0.
-    \]
-    This quadrature formula is called
-    \href{https://mathshistory.st-andrews.ac.uk/Biographies/Simpson/}{\emph{Simpson's Rule}}.
+        \begin{alist}
+          \item % (a)
+            Derive the quadrature formula
+            \[
+              \int_{a}^{b}f(x)\,dx\approx\frac{h}{6}(f(a)+f(b))+ \frac{h}{3}\sum_{i=1}^{n-1}f(a+ih)+\frac{2h}{3}\sum_{i=1}^{n}f\left(a+(2i-1)h/2\right) \tag{A}
+            \]
+            (where $h=(b-a)/n$) by applying the Runge-Kutta method to the initial value problem
+            \[
+              y'=f(x),\quad y(a)=0.
+            \]
+            This quadrature formula is called
+            \href{https://mathshistory.st-andrews.ac.uk/Biographies/Simpson/}{\emph{Simpson's
+            Rule}}.
 
-    \item % (b)
-    \Lex For several choices of $a$, $b$, $A$, $B$, $C$, and $D$ apply (A) to $f(x)=A+Bx+Cx^{2}+Dx^{3}$,
-    with $n=10$, $20$, $40$, $80$, $160$, $320$. Compare your results with the exact answers and
-    explain what you find.
+          \item % (b)
+            \Lex For several choices of $a$, $b$, $A$, $B$, $C$, and $D$ apply (A) to
+            $f(x)=A+Bx+Cx^{2}+Dx^{3}$, with $n=10$, $20$, $40$, $80$, $160$, $320$. Compare your
+            results with the exact answers and explain what you find.
 
-    \item % (d)
-    \Lex For several choices of $a$, $b$, $A$, $B$, $C$, $D$, and $E$ apply (A) to
-    $f(x)=A+Bx+Cx^{2}+Dx^{3}+Ex^{4}$, with $n=10,20,40,80,160,320$. Compare your results with the
-    exact answers and explain what you find.
-  \end{alist}
+          \item % (d)
+            \Lex For several choices of $a$, $b$, $A$, $B$, $C$, $D$, and $E$ apply (A) to
+            $f(x)=A+Bx+Cx^{2}+Dx^{3}+Ex^{4}$, with $n=10,20,40,80,160,320$. Compare your results
+            with the exact answers and explain what you find.
+        \end{alist}
 \end{exerciselist}

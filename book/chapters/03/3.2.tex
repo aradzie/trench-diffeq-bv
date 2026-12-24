@@ -471,97 +471,97 @@ $3$.}
 
   \item\label{exer:3.2.6} \Cex Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of the initial value problem
-  \[
-    y'+3y=7e^{4x},\quad y(0)=2
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the values of
-  the exact solution $y=e^{4x}+e^{-3x}$, which can be obtained by the method of Section~2.1. Present
-  your results in a table like Table~\ref{table:3.2.2}.
+        \[
+          y'+3y=7e^{4x},\quad y(0)=2
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the
+        values of the exact solution $y=e^{4x}+e^{-3x}$, which can be obtained by the method of
+        Section~2.1. Present your results in a table like Table~\ref{table:3.2.2}.
 
   \item\label{exer:3.2.7} \Cex Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of the initial value problem
-  \[
-    y'+\frac{2}{x}y=\frac{3}{x^{3}}+1,\quad y(1)=1
-  \]
-  at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Compare these approximate values with the values of
-  the exact solution
-  \[
-    y=\frac{1}{3x^{2}}(9\ln x+x^{3}+2)
-  \]
-  which can be obtained by the method of Section~2.1. Present your results in a table like
-  Table~\ref{table:3.2.2}.
+        \[
+          y'+\frac{2}{x}y=\frac{3}{x^{3}}+1,\quad y(1)=1
+        \]
+        at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Compare these approximate values with the
+        values of the exact solution
+        \[
+          y=\frac{1}{3x^{2}}(9\ln x+x^{3}+2)
+        \]
+        which can be obtained by the method of Section~2.1. Present your results in a table like
+        Table~\ref{table:3.2.2}.
 
   \item\label{exer:3.2.8} \Cex Use the improved Euler method with step sizes $h=0.05$, $h=0.025$,
         and $h=0.0125$ to find approximate values of the solution of the initial value problem
-  \[
-    y'=\frac{y^{2}+xy-x^{2}}{x^{2}},\quad y(1)=2,
-  \]
-  at $x=1.0$, $1.05$, $1.10$, $1.15$, \dots, $1.5$. Compare these approximate values with the values
-  of the exact solution
-  \[
-    y=\frac{x(1+x^{2}/3)}{1-x^{2}/3}
-  \]
-  obtained in Example~\ref{example:2.4.3}. Present your results in a table like
-  Table~\ref{table:3.2.2}.
+        \[
+          y'=\frac{y^{2}+xy-x^{2}}{x^{2}},\quad y(1)=2,
+        \]
+        at $x=1.0$, $1.05$, $1.10$, $1.15$, \dots, $1.5$. Compare these approximate values with the
+        values of the exact solution
+        \[
+          y=\frac{x(1+x^{2}/3)}{1-x^{2}/3}
+        \]
+        obtained in Example~\ref{example:2.4.3}. Present your results in a table like
+        Table~\ref{table:3.2.2}.
 
   \item\label{exer:3.2.9} \Cex In Example~\ref{example:2.2.3} it was shown that
-  \[
-    y^{5}+y=x^{2}+x-4
-  \]
-  is an implicit solution of the initial value problem
-  \[
-    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
-  \]
-  Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
-  values of the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$. Present your results
-  in tabular form. To check the error in these approximate values, construct another table of values
-  of the residual
-  \[
-    R(x,y)=y^{5}+y-x^{2}-x+4
-  \]
-  for each value of $(x,y)$ appearing in the first table.
+        \[
+          y^{5}+y=x^{2}+x-4
+        \]
+        is an implicit solution of the initial value problem
+        \[
+          y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
+        \]
+        Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find
+        approximate values of the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$.
+        Present your results in tabular form. To check the error in these approximate values,
+        construct another table of values of the residual
+        \[
+          R(x,y)=y^{5}+y-x^{2}-x+4
+        \]
+        for each value of $(x,y)$ appearing in the first table.
 
   \item\label{exer:3.2.10} \Cex You can see from Example~\ref{example:2.5.1} that
-  \[
-    x^{4}y^{3}+x^{2}y^{5}+2xy=4
-  \]
-  is an implicit solution of the initial value problem
-  \[
-    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
-  \]
-  Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
-  values of the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Present your results
-  in tabular form. To check the error in these approximate values, construct another table of values
-  of the residual
-  \[
-    R(x,y)=x^{4}y^{3}+x^{2}y^{5}+2xy-4
-  \]
-  for each value of $(x,y)$ appearing in the first table.
+        \[
+          x^{4}y^{3}+x^{2}y^{5}+2xy=4
+        \]
+        is an implicit solution of the initial value problem
+        \[
+          y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
+        \]
+        Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find
+        approximate values of the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$.
+        Present your results in tabular form. To check the error in these approximate values,
+        construct another table of values of the residual
+        \[
+          R(x,y)=x^{4}y^{3}+x^{2}y^{5}+2xy-4
+        \]
+        for each value of $(x,y)$ appearing in the first table.
 
   \item\label{exer:3.2.11} \Cex Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of the initial value problem
-  \[
-    (3y^{2}+4y)y'+2x+\cos x=0,\quad y(0)=1\mbox{\
-(Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.13})}
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$.
+        \[
+          (3y^{2}+4y)y'+2x+\cos x=0,\quad y(0)=1\mbox{\
+      (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.13})}
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$.
 
   \item\label{exer:3.2.12} \Cex Use the improved Euler method with step sizes $h=0.1$, $h=0.05$, and
         $h=0.025$ to find approximate values of the solution of the initial value problem
-  \[
-    y'+\frac{(y+1)(y-1)(y-2)}{x+1}=0,\quad y(1)=0 \mbox{\  (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.14})}
-  \]
-  at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$.
+        \[
+          y'+\frac{(y+1)(y-1)(y-2)}{x+1}=0,\quad y(1)=0 \mbox{\  (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.14})}
+        \]
+        at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$.
 
   \item\label{exer:3.2.13} \Cex Use the improved Euler method and the improved Euler semilinear
         method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate values of the
         solution of the initial value problem
-  \[
-    y'+3y=e^{-3x}(1-2x),\quad y(0)=2,
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the values of
-  the exact solution $y=e^{-3x}(2+x-x^{2})$, which can be obtained by the method of Section~2.1. Do
-  you notice anything special about the results? Explain.
+        \[
+          y'+3y=e^{-3x}(1-2x),\quad y(0)=2,
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the
+        values of the exact solution $y=e^{-3x}(2+x-x^{2})$, which can be obtained by the method of
+        Section~2.1. Do you notice anything special about the results? Explain.
 \end{exerciselist}
 
 \exercisetext{The linear initial value problems in Exercises~\ref{exer:3.2.14}--\ref{exer:3.2.19}
@@ -631,35 +631,36 @@ the interval.}
 
   \item\label{exer:3.2.31} Show that if $f$, $f_{x}$, $f_{y}$, $f_{xx}$, $f_{yy}$, and $f_{xy}$ are
         continuous and bounded for all $(x,y)$ and $y$ is the solution of the initial value problem
-  \[
-    y'=f(x,y),\quad y(x_{0})=y_{0},
-  \]
-  then $y''$ and $y'''$ are bounded.
+        \[
+          y'=f(x,y),\quad y(x_{0})=y_{0},
+        \]
+        then $y''$ and $y'''$ are bounded.
 
   \item\label{exer:3.2.32} \textsc{Numerical Quadrature} (see
         Exercise~3.1.~\hspace*{-3pt}\ref{exer:3.1.23}).
-  \begin{alist}
-    \item % (a)
-    Derive the quadrature formula
-    \[
-      \int_{a}^{b}f(x)\,dx\approx.5h(f(a)+f(b))+ h\sum_{i=1}^{n-1}f(a+ih)\mbox{\quad(where $h=(b-a)/n$)}\tag{A}
-    \]
-    by applying the improved Euler method to the initial value problem
-    \[
-      y'=f(x),\quad y(a)=0.
-    \]
+        \begin{alist}
+          \item % (a)
+            Derive the quadrature formula
+            \[
+              \int_{a}^{b}f(x)\,dx\approx.5h(f(a)+f(b))+ h\sum_{i=1}^{n-1}f(a+ih)\mbox{\quad(where $h=(b-a)/n$)}\tag{A}
+            \]
+            by applying the improved Euler method to the initial value problem
+            \[
+              y'=f(x),\quad y(a)=0.
+            \]
 
-    \item % (b)
-    The quadrature formula (A) is called \term{the trapezoid rule}. Draw a figure that
-    justifies this terminology.
+          \item % (b)
+            The quadrature formula (A) is called \term{the trapezoid rule}. Draw a figure that
+            justifies this terminology.
 
-    \item % (c)
-    \Lex For several choices of $a$, $b$, $A$, and $B$, apply (A) to $f(x)=A+Bx$, with
-    $n=10,20,40,80,160,320$. Compare your results with the exact answers and explain what you find.
+          \item % (c)
+            \Lex For several choices of $a$, $b$, $A$, and $B$, apply (A) to $f(x)=A+Bx$, with
+            $n=10,20,40,80,160,320$. Compare your results with the exact answers and explain what
+            you find.
 
-    \item % (d)
-    \Lex For several choices of $a$, $b$, $A$, $B$, and $C$, apply (A) to $f(x)=A+Bx+Cx^{2}$, with
-    $n=10$, $20$, $40$, $80$, $160$, $320$. Compare your results with the exact answers and explain
-    what you find.
-  \end{alist}
+          \item % (d)
+            \Lex For several choices of $a$, $b$, $A$, $B$, and $C$, apply (A) to
+            $f(x)=A+Bx+Cx^{2}$, with $n=10$, $20$, $40$, $80$, $160$, $320$. Compare your results
+            with the exact answers and explain what you find.
+        \end{alist}
 \end{exerciselist}

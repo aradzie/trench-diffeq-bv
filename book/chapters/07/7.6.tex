@@ -637,158 +637,158 @@ solutions. Give explicit formulas for the coefficients.}
 
   \item\label{exer:7.6.53} Under the assumptions of Theorem~\ref{thmtype:7.6.2}, suppose the power
         series
-  \[
-    \sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}\quad\mbox{ and }\quad \sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}
-  \]
-  converge on $(-\rho,\rho)$.
-  \begin{alist}
-    \item % (a)
-    Show that
-    \[
-      y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}\quad\mbox{ and }\quad y_{2}=y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}
-    \]
-    are linearly independent on $(0,\rho)$. \hint{Show that if $c_{1}$ and $c_{2}$ are constants
-    such that $c_{1}y_{1}+c_{2}y_{2}\equiv0$ on $(0,\rho)$, then \[(c_{1}+c_{2}\ln
-    x)\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}+
-    c_{2}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}=0,\quad0<x<\rho.\] Then let $x\to0+$ to conclude that
-    $c_{2}=0$.}
+        \[
+          \sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}\quad\mbox{ and }\quad \sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}
+        \]
+        converge on $(-\rho,\rho)$.
+        \begin{alist}
+          \item % (a)
+            Show that
+            \[
+              y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}\quad\mbox{ and }\quad y_{2}=y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}
+            \]
+            are linearly independent on $(0,\rho)$. \hint{Show that if $c_{1}$ and $c_{2}$ are
+            constants
+            such that $c_{1}y_{1}+c_{2}y_{2}\equiv0$ on $(0,\rho)$, then \[(c_{1}+c_{2}\ln
+            x)\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}+
+            c_{2}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}=0,\quad0<x<\rho.\] Then let $x\to0+$ to conclude that
+            $c_{2}=0$.}
 
-    \item % (b)
-    Use the result of \part{a} to complete the proof of Theorem~\ref{thmtype:7.6.2}.
-  \end{alist}
+          \item % (b)
+            Use the result of \part{a} to complete the proof of Theorem~\ref{thmtype:7.6.2}.
+        \end{alist}
 
   \item\label{exer:7.6.54} Let
-  \[
-    Ly=x^{2}(\alpha_{0}+\alpha_{1}x)y''+x(\beta_{0}+\beta_{1}x)y'+(\gamma_{0}+\gamma_{1}x)y
-  \]
-  and define
-  \[
-    p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}\quad\mbox{ and }\quad p_{1}(r)=\alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}.
-  \]
-  Theorem~\ref{thmtype:7.6.1} and Exercise~7.5.~\hspace*{-3pt}\ref{exer:7.5.55}\part{a} imply that
-  if
-  \[
-    y(x,r)=x^{r}\sum_{n=0}^{\infty}a_{n}(r)x^{n}
-  \]
-  where
-  \[
-    a_{n}(r)=(-1)^{n}\prod_{j=1}^{n}\frac{p_{1}(j+r-1)}{p_{0}(j+r)},
-  \]
-  then
-  \[
-    Ly(x,r)=p_{0}(r)x^{r}.
-  \]
-  Now suppose $p_{0}(r)=\alpha_{0}(r-r_{1})^{2}$ and $p_{1}(k+r_{1})\ne0$ if $k$ is a nonnegative
-  integer.
-  \begin{alist}
-    \item % (a)
-    Show that $Ly=0$ has the solution
-    \[
-      y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n},
-    \]
-    where
-    \[
-      a_{n}(r_{1})=\frac{(-1)^{n}}{\alpha_{0}^{n}(n!)^{2}}\prod_{j=1}^{n}p_{1}(j+r_{1}-1).
-    \]
+        \[
+          Ly=x^{2}(\alpha_{0}+\alpha_{1}x)y''+x(\beta_{0}+\beta_{1}x)y'+(\gamma_{0}+\gamma_{1}x)y
+        \]
+        and define
+        \[
+          p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}\quad\mbox{ and }\quad p_{1}(r)=\alpha_{1}r(r-1)+\beta_{1}r+\gamma_{1}.
+        \]
+        Theorem~\ref{thmtype:7.6.1} and Exercise~7.5.~\hspace*{-3pt}\ref{exer:7.5.55}\part{a} imply
+        that if
+        \[
+          y(x,r)=x^{r}\sum_{n=0}^{\infty}a_{n}(r)x^{n}
+        \]
+        where
+        \[
+          a_{n}(r)=(-1)^{n}\prod_{j=1}^{n}\frac{p_{1}(j+r-1)}{p_{0}(j+r)},
+        \]
+        then
+        \[
+          Ly(x,r)=p_{0}(r)x^{r}.
+        \]
+        Now suppose $p_{0}(r)=\alpha_{0}(r-r_{1})^{2}$ and $p_{1}(k+r_{1})\ne0$ if $k$ is a
+        nonnegative integer.
+        \begin{alist}
+          \item % (a)
+            Show that $Ly=0$ has the solution
+            \[
+              y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n},
+            \]
+            where
+            \[
+              a_{n}(r_{1})=\frac{(-1)^{n}}{\alpha_{0}^{n}(n!)^{2}}\prod_{j=1}^{n}p_{1}(j+r_{1}-1).
+            \]
 
-    \item % (b)
-    Show that $Ly=0$ has the second solution
-    \[
-      y_{2}=y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}(r_{1})J_{n}x^{n},
-    \]
-    where
-    \[
-      J_{n}=\sum_{j=1}^{n}\frac{p_{1}'(j+r_{1}-1)}{p_{1}(j+r_{1}-1)}-2\sum_{j=1}^{n}\frac{1}{j}.
-    \]
+          \item % (b)
+            Show that $Ly=0$ has the second solution
+            \[
+              y_{2}=y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}(r_{1})J_{n}x^{n},
+            \]
+            where
+            \[
+              J_{n}=\sum_{j=1}^{n}\frac{p_{1}'(j+r_{1}-1)}{p_{1}(j+r_{1}-1)}-2\sum_{j=1}^{n}\frac{1}{j}.
+            \]
 
-    \item % (c)
-    Conclude from \part{a} and \part{b} that if $\gamma_{1}\ne0$ then
-    \[
-      y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{(n!)^{2}}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
-    \]
-    and
-    \[
-      y_{2}=y_{1}\ln x-2x^{r_{1}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{(n!)^{2}}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}\left(\sum_{j=1}^{n}\frac{1}{j}\right)x^{n}
-    \]
-    are solutions of
-    \[
-      \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{1}x)y=0.
-    \]
-    (The conclusion is also valid if $\gamma_{1}=0$. Why?)
-  \end{alist}
+          \item % (c)
+            Conclude from \part{a} and \part{b} that if $\gamma_{1}\ne0$ then
+            \[
+              y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{(n!)^{2}}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
+            \]
+            and
+            \[
+              y_{2}=y_{1}\ln x-2x^{r_{1}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{(n!)^{2}}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}\left(\sum_{j=1}^{n}\frac{1}{j}\right)x^{n}
+            \]
+            are solutions of
+            \[
+              \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{1}x)y=0.
+            \]
+            (The conclusion is also valid if $\gamma_{1}=0$. Why?)
+        \end{alist}
 
   \item\label{exer:7.6.55} Let
-  \[
-    Ly=x^{2}(\alpha_{0}+\alpha_{q}x^{q})y''+x(\beta_{0}+\beta_{q}x^{q})y'+(\gamma_{0}+\gamma_{q}x^{q})y
-  \]
-  where $q$ is a positive integer, and define
-  \[
-    p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}\quad\mbox{ and }\quad p_{q}(r)=\alpha_{q}r(r-1)+\beta_{q}r+\gamma_{q}.
-  \]
-  Suppose
-  \[
-    p_{0}(r)=\alpha_{0}(r-r_{1})^{2}\quad\mbox{ and }\quad p_{q}(r)\not\equiv0.
-  \]
-  \begin{alist}
-    \item % (a)
-    Recall from Exercise~7.5.~\hspace*{-3pt}\ref{exer:7.5.59} that $Ly~=0$ has the solution
-    \[
-      y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{qm}(r_{1})x^{qm},
-    \]
-    where
-    \[
-      a_{qm}(r_{1})=\frac{(-1)^{m}}{(q^{2}\alpha_{0})^{m}(m!)^{2}}\prod_{j=1}^{m}p_{q}\left(q(j-1)+r_{1}\right).
-    \]
+        \[
+          Ly=x^{2}(\alpha_{0}+\alpha_{q}x^{q})y''+x(\beta_{0}+\beta_{q}x^{q})y'+(\gamma_{0}+\gamma_{q}x^{q})y
+        \]
+        where $q$ is a positive integer, and define
+        \[
+          p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}\quad\mbox{ and }\quad p_{q}(r)=\alpha_{q}r(r-1)+\beta_{q}r+\gamma_{q}.
+        \]
+        Suppose
+        \[
+          p_{0}(r)=\alpha_{0}(r-r_{1})^{2}\quad\mbox{ and }\quad p_{q}(r)\not\equiv0.
+        \]
+        \begin{alist}
+          \item % (a)
+            Recall from Exercise~7.5.~\hspace*{-3pt}\ref{exer:7.5.59} that $Ly~=0$ has the solution
+            \[
+              y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{qm}(r_{1})x^{qm},
+            \]
+            where
+            \[
+              a_{qm}(r_{1})=\frac{(-1)^{m}}{(q^{2}\alpha_{0})^{m}(m!)^{2}}\prod_{j=1}^{m}p_{q}\left(q(j-1)+r_{1}\right).
+            \]
 
-    \item % (b)
-    Suppose $p_{q}(q(j-1)+r_{1})\ne0$ for every positive integer $j$.
-    Show that $Ly=0$ has the second solution
-    \[
-      y_{2}=y_{1}\ln x+x^{r_{1}}\sum_{m=1}^{\infty}a_{qm}(r_{1})J_{m}x^{qm},
-    \]
-    where
-    \[
-      J_{m}=\sum_{j=1}^{m}\frac{p_{q}'\left(q(j-1)+r_{1}\right)}{p_{q}\left(q(j-1)+r_{1}\right)}-\frac{2}{q}\sum_{j=1}^{m}\frac{1}{j}.
-    \]
+          \item % (b)
+            Suppose $p_{q}(q(j-1)+r_{1})\ne0$ for every positive integer $j$.
+            Show that $Ly=0$ has the second solution
+            \[
+              y_{2}=y_{1}\ln x+x^{r_{1}}\sum_{m=1}^{\infty}a_{qm}(r_{1})J_{m}x^{qm},
+            \]
+            where
+            \[
+              J_{m}=\sum_{j=1}^{m}\frac{p_{q}'\left(q(j-1)+r_{1}\right)}{p_{q}\left(q(j-1)+r_{1}\right)}-\frac{2}{q}\sum_{j=1}^{m}\frac{1}{j}.
+            \]
 
-    \item % (c)
-    Conclude from \part{a} and \part{b} that if $\gamma_{q}\ne0$ then
-    \[
-      y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{(m!)^{2}}\left(\frac{\gamma_{q}}{q^{2}\alpha_{0}}\right)^{m}x^{qm}
-    \]
-    and
-    \[
-      y_{2}=y_{1}\ln x-\frac{2}{q}x^{r_{1}}\sum_{m=1}^{\infty}\frac{(-1)^{m}}{(m!)^{2}}\left(\frac{\gamma_{q}}{q^{2}\alpha_{0}}\right)^{m}\left(\sum_{j=1}^{m}\frac{1}{j}\right)x^{qm}
-    \]
-    are solutions of
-    \[
-      \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{q}x^{q})y=0.
-    \]
-  \end{alist}
+          \item % (c)
+            Conclude from \part{a} and \part{b} that if $\gamma_{q}\ne0$ then
+            \[
+              y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{(m!)^{2}}\left(\frac{\gamma_{q}}{q^{2}\alpha_{0}}\right)^{m}x^{qm}
+            \]
+            and
+            \[
+              y_{2}=y_{1}\ln x-\frac{2}{q}x^{r_{1}}\sum_{m=1}^{\infty}\frac{(-1)^{m}}{(m!)^{2}}\left(\frac{\gamma_{q}}{q^{2}\alpha_{0}}\right)^{m}\left(\sum_{j=1}^{m}\frac{1}{j}\right)x^{qm}
+            \]
+            are solutions of
+            \[
+              \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{q}x^{q})y=0.
+            \]
+        \end{alist}
 
   \item\label{exer:7.6.56} The equation
-  \[
-    xy''+y'+xy=0
-  \]
-  is
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel's equation of order zero.}}
-  (See Exercise~\ref{exer:7.5.53}.) Find two linearly independent Frobenius solutions of this
-  equation.
+        \[
+          xy''+y'+xy=0
+        \]
+        is \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel's equation
+        of order zero.}} (See Exercise~\ref{exer:7.5.53}.) Find two linearly independent Frobenius
+        solutions of this equation.
 
   \item\label{exer:7.6.57} Suppose the assumptions of Exercise~\ref{exer:7.5.60}
         hold, except that
-  \[
-    p_{0}(r)=\alpha_{0}(r-r_{1})^{2}.
-  \]
-  Show that
-  \[
-    y_{1}=\frac{x^{r_{1}}}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}\quad\mbox{ and }\quad y_{2}=\frac{x^{r_{1}}\ln x}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}
-  \]
-  are linearly independent Frobenius solutions of
-  \[
-    x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y'+ (\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y=0
-  \]
-  on any interval $(0,\rho)$ on which $\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}$ has no zeros.
+        \[
+          p_{0}(r)=\alpha_{0}(r-r_{1})^{2}.
+        \]
+        Show that
+        \[
+          y_{1}=\frac{x^{r_{1}}}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}\quad\mbox{ and }\quad y_{2}=\frac{x^{r_{1}}\ln x}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}
+        \]
+        are linearly independent Frobenius solutions of
+        \[
+          x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y'+ (\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y=0
+        \]
+        on any interval $(0,\rho)$ on which $\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}$ has no zeros.
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:7.6.58}--\ref{exer:7.6.65} use the method suggested by
@@ -812,23 +812,23 @@ Exercise~\ref{exer:7.6.57} to find the general solution on some interval $(0,\rh
   \item\label{exer:7.6.65} $9x^{2}(1+x+x^{2})y''+3x(1+7x+13x^{2})y'+(1+4x+25x^{2})y=0$
 
   \item\label{exer:7.6.66}
-  \begin{alist}
-    \item % (a)
-    Let $L$ and $y(x,r)$ be as in Exercises~\ref{exer:7.5.57} and \ref{exer:7.5.58}. Extend
-    Theorem~\ref{thmtype:7.6.1} by showing that
-    \[
-      L\left(\frac{\partial y}{\partial r}(x,r)\right)=p'_{0}(r)x^{r}+x^{r}p_{0}(r)\ln x.
-    \]
+    \begin{alist}
+      \item % (a)
+        Let $L$ and $y(x,r)$ be as in Exercises~\ref{exer:7.5.57} and \ref{exer:7.5.58}. Extend
+        Theorem~\ref{thmtype:7.6.1} by showing that
+        \[
+          L\left(\frac{\partial y}{\partial r}(x,r)\right)=p'_{0}(r)x^{r}+x^{r}p_{0}(r)\ln x.
+        \]
 
-    \item % (b)
-    Show that if
-    \[
-      p_{0}(r)=\alpha_{0}(r-r_{1})^{2}
-    \]
-    then
-    \[
-      y_{1}=y(x,r_{1})\mbox{\quad and \quad}y_{2}=\frac{\partial y}{\partial r}(x,r_{1})
-    \]
-    are solutions of $Ly=0$.
-  \end{alist}
+      \item % (b)
+        Show that if
+        \[
+          p_{0}(r)=\alpha_{0}(r-r_{1})^{2}
+        \]
+        then
+        \[
+          y_{1}=y(x,r_{1})\mbox{\quad and \quad}y_{2}=\frac{\partial y}{\partial r}(x,r_{1})
+        \]
+        are solutions of $Ly=0$.
+    \end{alist}
 \end{exerciselist}

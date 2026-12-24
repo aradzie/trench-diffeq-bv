@@ -506,7 +506,7 @@ by \CGex, graph the inverse transform.}
         $\dst{H(s)=\left(\frac{2}{s}+\frac{1}{s^{2}}\right) +e^{-s}\left(\frac{3}{s}-\frac{1}{s^{2}}\right)+e^{-3s}\left(\frac{1}{s}+\frac{1}{s^{2}}\right)}$
 
   \item\label{exer:8.4.23}
-        $\dst{H(s)=\left(\frac{5}{s}-\frac{1}{s^{2}}\right) +e^{-3s}\left(\frac{6}{s}+\frac{7}{s^{2}}\right)+\frac{3e^{-6s}}{s^{3}}}$
+    $\dst{H(s)=\left(\frac{5}{s}-\frac{1}{s^{2}}\right) +e^{-3s}\left(\frac{6}{s}+\frac{7}{s^{2}}\right)+\frac{3e^{-6s}}{s^{3}}}$
 
   \item\label{exer:8.4.24} $\dst{H(s)=\frac{e^{-\pi s}(1-2s)}{s^{2}+4s+5}}$
 
@@ -514,13 +514,13 @@ by \CGex, graph the inverse transform.}
         $\dst{H(s)=\left(\frac{1}{s}-\frac{s}{s^{2}+1}\right)+e^{-\frac{\pi}{2}s}\left(\frac{3s-1}{s^{2}+1}\right)}$
 
   \item\label{exer:8.4.26}
-        $\dst{H(s)= e^{-2s}\left[\frac{3(s-3)}{(s+1)(s-2)}-\frac{s+1}{(s-1)(s-2)}\right]}$
+    $\dst{H(s)= e^{-2s}\left[\frac{3(s-3)}{(s+1)(s-2)}-\frac{s+1}{(s-1)(s-2)}\right]}$
 
   \item\label{exer:8.4.27}
-        $\dst{H(s)=\frac{1}{s}+\frac{1}{s^{2}}+e^{-s}\left(\frac{3}{s}+\frac{2}{s^{2}}\right)+e^{-3s}\left(\frac{4}{s}+\frac{3}{s^{2}}\right)}$
+    $\dst{H(s)=\frac{1}{s}+\frac{1}{s^{2}}+e^{-s}\left(\frac{3}{s}+\frac{2}{s^{2}}\right)+e^{-3s}\left(\frac{4}{s}+\frac{3}{s^{2}}\right)}$
 
   \item\label{exer:8.4.28}
-        $\dst{H(s)=\frac{1}{s}-\frac{2}{s^{3}}+e^{-2s}\left(\frac{3}{s}-\frac{1}{s^{3}}\right)+\frac{e^{-4s}}{s^{2}}}$
+    $\dst{H(s)=\frac{1}{s}-\frac{2}{s^{3}}+e^{-2s}\left(\frac{3}{s}-\frac{1}{s^{3}}\right)+\frac{e^{-4s}}{s^{2}}}$
 
   \item\label{exer:8.4.29} Find ${\cal L}\left(u(t-\tau)\right)$.
 
@@ -528,64 +528,64 @@ by \CGex, graph the inverse transform.}
         $t_{0}=0$, $t_{m+1}>t_{m}$, and $\lim_{m\to\infty}t_{m}=\infty$. For each nonnegative
         integer $m$, let $f_{m}$ be continuous on $[t_{m},\infty)$, and let $f$ be defined on
         $[0,\infty)$ by
-  \[
-    f(t)=f_{m}(t),\,t_{m}\le t<t_{m+1}\quad(m=0,1,\dots).
-  \]
-  Show that $f$ is piecewise continuous on $[0,\infty)$ and that it has the step function
-  representation
-  \[
-    f(t)=f_{0}(t)+\sum_{m=1}^{\infty}u(t-t_{m})\left(f_{m}(t)-f_{m-1}(t)\right),\, 0\le t<\infty.
-  \]
-  How do we know that the series on the right converges for all $t$ in $[0,\infty)$?
+        \[
+          f(t)=f_{m}(t),\,t_{m}\le t<t_{m+1}\quad(m=0,1,\dots).
+        \]
+        Show that $f$ is piecewise continuous on $[0,\infty)$ and that it has the step function
+        representation
+        \[
+          f(t)=f_{0}(t)+\sum_{m=1}^{\infty}u(t-t_{m})\left(f_{m}(t)-f_{m-1}(t)\right),\, 0\le t<\infty.
+        \]
+        How do we know that the series on the right converges for all $t$ in $[0,\infty)$?
 
   \item\label{exer:8.4.31} In addition to the assumptions of Exercise~\ref{exer:8.4.30}, assume that
-  \[
-    |f_{m}(t)|\le Me^{s_{0}t},\,t\ge t_{m},\,m=0,1,\dots, \tag{A}
-  \]
-  and that the series
-  \[
-    \sum_{m=0}^{\infty}e^{-\rho t_{m}}\tag{B}
-  \]
-  converges for some $\rho>0$. Using the steps listed below, show that ${\cal L}(f)$ is defined for
-  $s>s_{0}$ and
-  \[
-    {\cal L}(f)={\cal L}(f_{0})+\sum_{m=1}^{\infty}e^{-st_{m}}{\cal L}(g_{m}) \tag{C}
-  \]
-  for $s>s_{0}+\rho$, where
-  \[
-    g_{m}(t)=f_{m}(t+t_{m})-f_{m-1}(t+t_{m}).
-  \]
+        \[
+          |f_{m}(t)|\le Me^{s_{0}t},\,t\ge t_{m},\,m=0,1,\dots, \tag{A}
+        \]
+        and that the series
+        \[
+          \sum_{m=0}^{\infty}e^{-\rho t_{m}}\tag{B}
+        \]
+        converges for some $\rho>0$. Using the steps listed below, show that ${\cal L}(f)$ is
+        defined for $s>s_{0}$ and
+        \[
+          {\cal L}(f)={\cal L}(f_{0})+\sum_{m=1}^{\infty}e^{-st_{m}}{\cal L}(g_{m}) \tag{C}
+        \]
+        for $s>s_{0}+\rho$, where
+        \[
+          g_{m}(t)=f_{m}(t+t_{m})-f_{m-1}(t+t_{m}).
+        \]
 
-  \begin{alist} % (a)
-    \item Use (A) and Theorem~8.1.6 to show that
-    \[
-      {\cal L}(f)=\sum_{m=0}^{\infty}\int_{t_{m}}^{t_{m+1}}e^{-st}f_{m}(t)\,dt \tag{D}
-    \]
-    is defined for $s>s_{0}$.
+        \begin{alist} % (a)
+          \item Use (A) and Theorem~8.1.6 to show that
+                \[
+                  {\cal L}(f)=\sum_{m=0}^{\infty}\int_{t_{m}}^{t_{m+1}}e^{-st}f_{m}(t)\,dt \tag{D}
+                \]
+                is defined for $s>s_{0}$.
 
-    \item % (b)
-    Show that (D) can be rewritten as
-    \[
-      {\cal L}(f)=\sum_{m=0}^{\infty}\left(\int_{t_{m}}^{\infty}e^{-st}f_{m}(t)\,dt -\int_{t_{m+1}}^{\infty}e^{-st}f_{m}(t)\,dt\right). \tag{E}
-    \]
+          \item % (b)
+            Show that (D) can be rewritten as
+            \[
+              {\cal L}(f)=\sum_{m=0}^{\infty}\left(\int_{t_{m}}^{\infty}e^{-st}f_{m}(t)\,dt -\int_{t_{m+1}}^{\infty}e^{-st}f_{m}(t)\,dt\right). \tag{E}
+            \]
 
-    \item % (c)
-    Use (A), the assumed convergence of (B), and the comparison test to show that the series
-    \[
-      \sum_{m=0}^{\infty}\int_{t_{m}}^{\infty}e^{-st}f_{m}(t)\,dt\mbox{\quad and \quad}\sum_{m=0}^{\infty}\int_{t_{m+1}}^{\infty}e^{-st}f_{m}(t)\,dt
-    \]
-    both converge (absolutely) if $s>s_{0}+\rho$.
+          \item % (c)
+            Use (A), the assumed convergence of (B), and the comparison test to show that the series
+            \[
+              \sum_{m=0}^{\infty}\int_{t_{m}}^{\infty}e^{-st}f_{m}(t)\,dt\mbox{\quad and \quad}\sum_{m=0}^{\infty}\int_{t_{m+1}}^{\infty}e^{-st}f_{m}(t)\,dt
+            \]
+            both converge (absolutely) if $s>s_{0}+\rho$.
 
-    \item % (d)
-    Show that (E) can be rewritten as
-    \[
-      {\cal L}(f)={\cal L}(f_{0})+\sum_{m=1}^{\infty}\int_{t_{m}}^{\infty}e^{-st}\left(f_{m}(t)-f_{m-1}(t)\right)\,dt
-    \]
-    if $s>s_{0}+\rho$.
+          \item % (d)
+            Show that (E) can be rewritten as
+            \[
+              {\cal L}(f)={\cal L}(f_{0})+\sum_{m=1}^{\infty}\int_{t_{m}}^{\infty}e^{-st}\left(f_{m}(t)-f_{m-1}(t)\right)\,dt
+            \]
+            if $s>s_{0}+\rho$.
 
-    \item % (e)
-    Complete the proof of (C).
-  \end{alist}
+          \item % (e)
+            Complete the proof of (C).
+        \end{alist}
 
   \item\label{exer:8.4.32} Suppose $\{t_{m}\}_{m=0}^{\infty}$ and $\{f_{m}\}_{m=0}^{\infty}$ satisfy
         the assumptions of Exercises~\ref{exer:8.4.30} and \ref{exer:8.4.31}, and there's a positive

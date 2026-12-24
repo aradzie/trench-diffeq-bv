@@ -582,23 +582,24 @@ solutions. Compute $a_{0}$, $a_{1}$ \dots, $a_{N}$ for $N$ at least $7$ in each 
   \item\label{exer:7.5.10} \Cex $10x^{2}(1+x+2x^{2})y''+x(13+13x+66x^{2})y'-(1+4x+10x^{2})y=0$
 
   \item\label{exer:7.5.11} \Lex The Frobenius solutions of
-  \[
-    2x^{2}(1+x+x^{2})y''+x(9+11x+11x^{2})y'+(6+10x+7x^{2})y=0
-  \]
-  obtained in Example~\ref{example:7.5.1} are defined on $(0,\rho)$, where $\rho$ is defined in
-  Theorem~\ref{thmtype:7.5.2}. Find $\rho$. Then do the following experiments for each Frobenius
-  solution, with $M=20$ and $\delta=.5\rho$, $.7\rho$, and $.9\rho$ in the verification procedure
-  described at the end of this section.
-  \begin{alist}
-    \item % (a)
-    Compute $\sigma_{N}(\delta)$ (see Eqn.~\eqref{eq:7.5.28}) for $N=5$, $10$, $15$,\dots, $50$.
+        \[
+          2x^{2}(1+x+x^{2})y''+x(9+11x+11x^{2})y'+(6+10x+7x^{2})y=0
+        \]
+        obtained in Example~\ref{example:7.5.1} are defined on $(0,\rho)$, where $\rho$ is defined
+        in Theorem~\ref{thmtype:7.5.2}. Find $\rho$. Then do the following experiments for each
+        Frobenius solution, with $M=20$ and $\delta=.5\rho$, $.7\rho$, and $.9\rho$ in the
+        verification procedure described at the end of this section.
+        \begin{alist}
+          \item % (a)
+            Compute $\sigma_{N}(\delta)$ (see Eqn.~\eqref{eq:7.5.28}) for $N=5$, $10$, $15$,\dots,
+            $50$.
 
-    \item % (b)
-    Find $N$ such that $\sigma_{N}(\delta)<10^{-5}$.
+          \item % (b)
+            Find $N$ such that $\sigma_{N}(\delta)<10^{-5}$.
 
-    \item % (b)
-    Find $N$ such that $\sigma_{N}(\delta)<10^{-10}$.
-  \end{alist}
+          \item % (b)
+            Find $N$ such that $\sigma_{N}(\delta)<10^{-10}$.
+        \end{alist}
 
   \item\label{exer:7.5.12} \Lex By Theorem~\ref{thmtype:7.5.2} the Frobenius solutions of the
         equation in Exercise~\ref{exer:7.5.4} are defined on $(0,\infty)$. Do experiments \part{a},
@@ -717,293 +718,296 @@ solutions. Compute the coefficients $a_{0}$, \dots, $a_{2M}$ for $M$ at least $7
   \item\label{exer:7.5.51} \Cex $8x^{2}(1+2x^{2})y''+2x(5+34x^{2})y'-(1-30x^{2})y=0$
 
   \item\label{exer:7.5.52} Suppose $r_{1}>r_{2}$, $a_{0}=b_{0}=1$, and the Frobenius series
-  \[
-    y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}x^{n}\quad\mbox{ and }\quad y_{2}=x^{r_{2}}\sum_{n=0}^{\infty}b_{n}x^{n}
-  \]
-  both converge on an interval $(0,\rho)$.
+        \[
+          y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}x^{n}\quad\mbox{ and }\quad y_{2}=x^{r_{2}}\sum_{n=0}^{\infty}b_{n}x^{n}
+        \]
+        both converge on an interval $(0,\rho)$.
 
-  \begin{alist}
-    \item % (a)
-    Show that $y_{1}$ and $y_{2}$ are linearly independent on $(0,\rho)$. \hint{Show that if $c_{1}$
-    and $c_{2}$ are constants such that $c_{1}y_{1}+c_{2}y_{2}\equiv0$ on $(0,\rho)$,
-    then \[c_{1}x^{r_{1}-r_{2}}\sum_{n=0}^{\infty}a_{n}x^{n}+
-    c_{2}\sum_{n=0}^{\infty}b_{n}x^{n}=0,\quad0<x<\rho.\] Then let $x\to0+$ to conclude that
-    $c_{2}=0$.}
+        \begin{alist}
+          \item % (a)
+            Show that $y_{1}$ and $y_{2}$ are linearly independent on $(0,\rho)$. \hint{Show that if
+            $c_{1}$ and $c_{2}$ are constants such that $c_{1}y_{1}+c_{2}y_{2}\equiv0$ on
+            $(0,\rho)$,
+            then \[c_{1}x^{r_{1}-r_{2}}\sum_{n=0}^{\infty}a_{n}x^{n}+
+            c_{2}\sum_{n=0}^{\infty}b_{n}x^{n}=0,\quad0<x<\rho.\] Then let $x\to0+$ to conclude that
+            $c_{2}=0$.}
 
-    \item % (b)
-    Use the result of \part{a} to complete the proof of Theorem~\ref{thmtype:7.5.3}.
-  \end{alist}
+          \item % (b)
+            Use the result of \part{a} to complete the proof of Theorem~\ref{thmtype:7.5.3}.
+        \end{alist}
 
   \item\label{exer:7.5.53} The equation
-  \begin{equation}
-    \label{eq:7.5.53A}\tag{A}x^{2}y''+xy'+(x^{2}-\nu^{2})y=0
-  \end{equation}
-  is \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel's equation of order~$\nu$}}. (Here $\nu$ is a parameter, and this use of ``order''
-  should not be confused with its usual use as in ``the order of the equation.'') The solutions of
-  \eqref{eq:7.5.53A} are
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel functions of order}} $\nu$.
-  \begin{alist}
-    \item % (a)
-    Assuming that $\nu$ isn't an integer, find a fundamental set of Frobenius solutions of
-    \eqref{eq:7.5.53A}.
+        \begin{equation}
+          \label{eq:7.5.53A}\tag{A}x^{2}y''+xy'+(x^{2}-\nu^{2})y=0
+        \end{equation}
+        is \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel's equation
+        of order~$\nu$}}. (Here $\nu$ is a parameter, and this use of ``order'' should not be
+        confused with its usual use as in ``the order of the equation.'') The solutions of
+        \eqref{eq:7.5.53A} are
+        \href{https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/}{\emph{Bessel functions of
+        order}} $\nu$.
+        \begin{alist}
+          \item % (a)
+            Assuming that $\nu$ isn't an integer, find a fundamental set of Frobenius solutions of
+            \eqref{eq:7.5.53A}.
 
-    \item % (b)
-    If $\nu=1/2$, the solutions of \eqref{eq:7.5.53A} reduce to familiar elementary
-    functions. Identify these functions.
-  \end{alist}
+          \item % (b)
+            If $\nu=1/2$, the solutions of \eqref{eq:7.5.53A} reduce to familiar elementary
+            functions. Identify these functions.
+        \end{alist}
 
   \item\label{exer:7.5.54}
-  \begin{alist}
-    \item % (a)
-    Verify that
-    \[
-      \frac{d}{dx}\left(|x|^{r}x^{n}\right)=(n+r)|x|^{r}x^{n-1}\mbox{\quad and \quad}{\frac{d^{2}}{dx^{2}}}\left(|x|^{r}x^{n}\right)=(n+r)(n+r-1)|x|^{r}x^{n-2}
-    \]
-    if $x\ne0$.
+    \begin{alist}
+      \item % (a)
+        Verify that
+        \[
+          \frac{d}{dx}\left(|x|^{r}x^{n}\right)=(n+r)|x|^{r}x^{n-1}\mbox{\quad and \quad}{\frac{d^{2}}{dx^{2}}}\left(|x|^{r}x^{n}\right)=(n+r)(n+r-1)|x|^{r}x^{n-2}
+        \]
+        if $x\ne0$.
 
-    \item % (b)
-    Let
-    \[
-      Ly= x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y=0.
-    \]
-    Show that if $x^{r}\sum_{n=0}^{\infty}a_{n}x^{n}$ is a solution of $Ly=0$ on $(0,\rho)$ then
-    $|x|^{r}\sum_{n=0}^{\infty}a_{n}x^{n}$ is a solution on $(-\rho,0)$ and $(0,\rho)$.
-  \end{alist}
+      \item % (b)
+        Let
+        \[
+          Ly= x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y' +(\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y=0.
+        \]
+        Show that if $x^{r}\sum_{n=0}^{\infty}a_{n}x^{n}$ is a solution of $Ly=0$ on $(0,\rho)$ then
+        $|x|^{r}\sum_{n=0}^{\infty}a_{n}x^{n}$ is a solution on $(-\rho,0)$ and $(0,\rho)$.
+    \end{alist}
 
   \item\label{exer:7.5.55}
-  \begin{alist}
-    \item % (a)
-    Deduce from Eqn.~\eqref{eq:7.5.20} that
-    \[
-      a_{n}(r)=(-1)^{n}\prod_{j=1}^{n}\frac{p_{1}(j+r-1)}{p_{0}(j+r)}.
-    \]
+    \begin{alist}
+      \item % (a)
+        Deduce from Eqn.~\eqref{eq:7.5.20} that
+        \[
+          a_{n}(r)=(-1)^{n}\prod_{j=1}^{n}\frac{p_{1}(j+r-1)}{p_{0}(j+r)}.
+        \]
 
-    \item % (b)
-    Conclude that if $p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})$ where $r_{1}-r_{2}$ is not an integer,
-    then
-    \[
-      y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}\quad\mbox{ and }\quad y_{2}=x^{r_{2}}\sum_{n=0}^{\infty}a_{n}(r_{2})x^{n}
-    \]
-    form a fundamental set of Frobenius solutions of
-    \[
-      x^{2}(\alpha_{0}+\alpha_{1}x)y''+x(\beta_{0}+\beta_{1}x)y'+(\gamma_{0}+\gamma_{1}x)y=0.
-    \]
+      \item % (b)
+        Conclude that if $p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})$ where $r_{1}-r_{2}$ is not an
+        integer, then
+        \[
+          y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}\quad\mbox{ and }\quad y_{2}=x^{r_{2}}\sum_{n=0}^{\infty}a_{n}(r_{2})x^{n}
+        \]
+        form a fundamental set of Frobenius solutions of
+        \[
+          x^{2}(\alpha_{0}+\alpha_{1}x)y''+x(\beta_{0}+\beta_{1}x)y'+(\gamma_{0}+\gamma_{1}x)y=0.
+        \]
 
-    \item % (c)
-    Show that if $p_{0}$ satisfies the hypotheses of \part{b} then
-    \[
-      y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+r_{1}-r_{2})}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
-    \]
-    and
-    \[
-      y_{2}=x^{r_{2}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+r_{2}-r_{1})}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
-    \]
-    form a fundamental set of Frobenius solutions of
-    \[
-      \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{1}x)y=0.
-    \]
-  \end{alist}
+      \item % (c)
+        Show that if $p_{0}$ satisfies the hypotheses of \part{b} then
+        \[
+          y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+r_{1}-r_{2})}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
+        \]
+        and
+        \[
+          y_{2}=x^{r_{2}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+r_{2}-r_{1})}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
+        \]
+        form a fundamental set of Frobenius solutions of
+        \[
+          \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{1}x)y=0.
+        \]
+    \end{alist}
 
   \item\label{exer:7.5.56} Let
-  \[
-    Ly=x^{2}(\alpha_{0}+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{2}x^{2})y'+ (\gamma_{0}+\gamma_{2}x^{2})y=0
-  \]
-  and define
-  \[
-    p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}\quad\mbox{ and }\quad p_{2}(r)=\alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
-  \]
-  \begin{alist}
-    \item % (a)
-    Use Theorem~\ref{thmtype:7.5.2} to show that if
-    \begin{equation}
-      \label{eq:7.5.56A}\tag{A}
-      \begin{array}{rcl}
-        a_{0}(r)                                      & = & 1,             \\
-        p_{0}(2m+r)a_{2m}(r)+p_{2}(2m+r-2)a_{2m-2}(r) & = & 0,\quad m\ge1,
-      \end{array}
-    \end{equation}
-    then the Frobenius series $y(x,r)=x^{r}\sum_{m=0}^{\infty}a_{2m}x^{2m}$ satisfies
-    $Ly(x,r)=p_{0}(r)x^{r}$.
+        \[
+          Ly=x^{2}(\alpha_{0}+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{2}x^{2})y'+ (\gamma_{0}+\gamma_{2}x^{2})y=0
+        \]
+        and define
+        \[
+          p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}\quad\mbox{ and }\quad p_{2}(r)=\alpha_{2}r(r-1)+\beta_{2}r+\gamma_{2}.
+        \]
+        \begin{alist}
+          \item % (a)
+            Use Theorem~\ref{thmtype:7.5.2} to show that if
+            \begin{equation}
+              \label{eq:7.5.56A}\tag{A}
+              \begin{array}{rcl}
+                a_{0}(r)                                      & = & 1,             \\
+                p_{0}(2m+r)a_{2m}(r)+p_{2}(2m+r-2)a_{2m-2}(r) & = & 0,\quad m\ge1,
+              \end{array}
+            \end{equation}
+            then the Frobenius series $y(x,r)=x^{r}\sum_{m=0}^{\infty}a_{2m}x^{2m}$ satisfies
+            $Ly(x,r)=p_{0}(r)x^{r}$.
 
-    \item % (b)
-    Deduce from \eqref{eq:7.5.56A} that if $p_{0}(2m+r)$ is nonzero for every positive
-    integer $m$ then
-    \[
-      a_{2m}(r)=(-1)^{m}\prod_{j=1}^{m}\frac{p_{2}(2j+r-2)}{p_{0}(2j+r)}.
-    \]
+          \item % (b)
+            Deduce from \eqref{eq:7.5.56A} that if $p_{0}(2m+r)$ is nonzero for every positive
+            integer $m$ then
+            \[
+              a_{2m}(r)=(-1)^{m}\prod_{j=1}^{m}\frac{p_{2}(2j+r-2)}{p_{0}(2j+r)}.
+            \]
 
-    \item % (c)
-    Conclude that if $p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})$ where $r_{1}-r_{2}$ is not an even
-    integer, then
-    \[
-      y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{2m}(r_{1})x^{2m}\quad\mbox{ and }\quad y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}a_{2m}(r_{2})x^{2m}
-    \]
-    form a fundamental set of Frobenius solutions of $Ly=0$.
+          \item % (c)
+            Conclude that if $p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})$ where $r_{1}-r_{2}$ is not an
+            even integer, then
+            \[
+              y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{2m}(r_{1})x^{2m}\quad\mbox{ and }\quad y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}a_{2m}(r_{2})x^{2m}
+            \]
+            form a fundamental set of Frobenius solutions of $Ly=0$.
 
-    \item % (d)
-    Show that if $p_{0}$ satisfies the hypotheses of \part{c} then
-    \[
-      y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{2^{m}m!\prod_{j=1}^{m}(2j+r_{1}-r_{2})}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m}
-    \]
-    and
-    \[
-      y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{2^{m}m!\prod_{j=1}^{m}(2j+r_{2}-r_{1})}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m}
-    \]
-    form a fundamental set of Frobenius solutions of
-    \[
-      \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{2}x^{2})y=0.
-    \]
-  \end{alist}
+          \item % (d)
+            Show that if $p_{0}$ satisfies the hypotheses of \part{c} then
+            \[
+              y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{2^{m}m!\prod_{j=1}^{m}(2j+r_{1}-r_{2})}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m}
+            \]
+            and
+            \[
+              y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{2^{m}m!\prod_{j=1}^{m}(2j+r_{2}-r_{1})}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m}
+            \]
+            form a fundamental set of Frobenius solutions of
+            \[
+              \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{2}x^{2})y=0.
+            \]
+        \end{alist}
 
   \item\label{exer:7.5.57} Let
-  \[
-    Ly=x^{2}q_{0}(x)y''+xq_{1}(x)y'+q_{2}(x)y,
-  \]
-  where
-  \[
-    q_{0}(x)=\sum_{j=0}^{\infty}\alpha_{j}x^{j},\quad q_{1}(x)=\sum_{j=0}^{\infty}\beta_{j}x^{j},\quad q_{2}(x)=\sum_{j=0}^{\infty}\gamma_{j}x^{j},
-  \]
-  and define
-  \[
-    p_{j}(r)=\alpha_{j}r(r-1)+\beta_{j}r+\gamma_{j},\quad j=0,1,\dots.
-  \]
-  Let $y=x^{r}\sum_{n=0}^{\infty}a_{n}x^{n}$. Show that
-  \[
-    Ly=x^{r}\sum_{n=0}^{\infty}b_{n}x^{n},
-  \]
-  where
-  \[
-    b_{n}=\sum_{j=0}^{n}p_{j}(n+r-j)a_{n-j}.
-  \]
+        \[
+          Ly=x^{2}q_{0}(x)y''+xq_{1}(x)y'+q_{2}(x)y,
+        \]
+        where
+        \[
+          q_{0}(x)=\sum_{j=0}^{\infty}\alpha_{j}x^{j},\quad q_{1}(x)=\sum_{j=0}^{\infty}\beta_{j}x^{j},\quad q_{2}(x)=\sum_{j=0}^{\infty}\gamma_{j}x^{j},
+        \]
+        and define
+        \[
+          p_{j}(r)=\alpha_{j}r(r-1)+\beta_{j}r+\gamma_{j},\quad j=0,1,\dots.
+        \]
+        Let $y=x^{r}\sum_{n=0}^{\infty}a_{n}x^{n}$. Show that
+        \[
+          Ly=x^{r}\sum_{n=0}^{\infty}b_{n}x^{n},
+        \]
+        where
+        \[
+          b_{n}=\sum_{j=0}^{n}p_{j}(n+r-j)a_{n-j}.
+        \]
 
   \item\label{exer:7.5.58}
-  \begin{alist}
-    \item % (a)
-    Let $L$ be as in Exercise~\ref{exer:7.5.57}, and suppose $p_{0}(n+r)\ne0$ for every positive
-    integer $n$. Show that if
-    \[
-      y(x,r)=x^{r}\sum_{n=0}^{\infty}a_{n}(r)x^{n}
-    \]
-    where
-    \begin{align*}
-      a_{0}(r) & = 1, \\
-      a_{n}(r) & = -\dst\frac{1}{p_{0}(n+r)}\sum_{j=1}^{n}p_{j}(n+r-j)a_{n-j}(r),\quad n\ge1,
-    \end{align*}
-    then
-    \[
-      Ly(x,r)=p_{0}(r)x^{r}.
-    \]
+    \begin{alist}
+      \item % (a)
+        Let $L$ be as in Exercise~\ref{exer:7.5.57}, and suppose $p_{0}(n+r)\ne0$ for every positive
+        integer $n$. Show that if
+        \[
+          y(x,r)=x^{r}\sum_{n=0}^{\infty}a_{n}(r)x^{n}
+        \]
+        where
+        \begin{align*}
+          a_{0}(r) & = 1, \\
+          a_{n}(r) & = -\dst\frac{1}{p_{0}(n+r)}\sum_{j=1}^{n}p_{j}(n+r-j)a_{n-j}(r),\quad n\ge1,
+        \end{align*}
+        then
+        \[
+          Ly(x,r)=p_{0}(r)x^{r}.
+        \]
 
-    \item % (b)
-    Conclude that if
-    \[
-      p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})
-    \]
-    where $r_{1}-r_{2}$ isn't an integer then $y_{1}=y(x,r_{1})$ and $y_{2}=y(x,r_{2})$ are
-    solutions of $Ly=0$.
-  \end{alist}
+      \item % (b)
+        Conclude that if
+        \[
+          p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})
+        \]
+        where $r_{1}-r_{2}$ isn't an integer then $y_{1}=y(x,r_{1})$ and $y_{2}=y(x,r_{2})$ are
+        solutions of $Ly=0$.
+    \end{alist}
 
   \item\label{exer:7.5.59} Let
-  \[
-    Ly=x^{2}(\alpha_{0}+\alpha_{q}x^{q})y''+x(\beta_{0}+\beta_{q}x^{q})y'+ (\gamma_{0}+\gamma_{q}x^{q})y
-  \]
-  where $q$ is a positive integer, and define
-  \[
-    p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}\quad\mbox{ and }\quad p_{q}(r)=\alpha_{q}r(r-1)+\beta_{q}r+\gamma_{q}.
-  \]
-  \begin{alist}
-    \item % (a)
-    Show that if
-    \[
-      y(x,r)=x^{r}\sum_{m=0}^{\infty}a_{qm}(r)x^{qm}
-    \]
-    where
-    \begin{equation}
-      \label{eq:7.5.59A}\tag{A}
-      \begin{array}{rcl}
-        a_{0}(r)  & = & 1,                                                                            \\
-        a_{qm}(r) & = & -\dst\frac{p_{q}\left(q(m-1)+r\right)}{p_{0}(qm+r)}a_{q(m-1)}(r),\quad m\ge1,
-      \end{array}
-    \end{equation}
-    then
-    \[
-      Ly(x,r)=p_{0}(r)x^{r}.
-    \]
+        \[
+          Ly=x^{2}(\alpha_{0}+\alpha_{q}x^{q})y''+x(\beta_{0}+\beta_{q}x^{q})y'+ (\gamma_{0}+\gamma_{q}x^{q})y
+        \]
+        where $q$ is a positive integer, and define
+        \[
+          p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}\quad\mbox{ and }\quad p_{q}(r)=\alpha_{q}r(r-1)+\beta_{q}r+\gamma_{q}.
+        \]
+        \begin{alist}
+          \item % (a)
+            Show that if
+            \[
+              y(x,r)=x^{r}\sum_{m=0}^{\infty}a_{qm}(r)x^{qm}
+            \]
+            where
+            \begin{equation}
+              \label{eq:7.5.59A}\tag{A}
+              \begin{array}{rcl}
+                a_{0}(r)  & = & 1,                                                                            \\
+                a_{qm}(r) & = & -\dst\frac{p_{q}\left(q(m-1)+r\right)}{p_{0}(qm+r)}a_{q(m-1)}(r),\quad m\ge1,
+              \end{array}
+            \end{equation}
+            then
+            \[
+              Ly(x,r)=p_{0}(r)x^{r}.
+            \]
 
-    \item % (b)
-    Deduce from \eqref{eq:7.5.59A} that
-    \[
-      a_{qm}(r)=(-1)^{m}\prod_{j=1}^{m}\frac{p_{q}\left(q(j-1)+r\right)}{p_{0}(qj+r)}.
-    \]
+          \item % (b)
+            Deduce from \eqref{eq:7.5.59A} that
+            \[
+              a_{qm}(r)=(-1)^{m}\prod_{j=1}^{m}\frac{p_{q}\left(q(j-1)+r\right)}{p_{0}(qj+r)}.
+            \]
 
-    \item % (c)
-    Conclude that if $p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})$ where $r_{1}-r_{2}$ is not an integer
-    multiple of $q$, then
-    \[
-      y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{qm}(r_{1})x^{qm}\quad\mbox{ and }\quad y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}a_{qm}(r_{2})x^{qm}
-    \]
-    form a fundamental set of Frobenius solutions of $Ly=0$.
+          \item % (c)
+            Conclude that if $p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})$ where $r_{1}-r_{2}$ is not an
+            integer multiple of $q$, then
+            \[
+              y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}a_{qm}(r_{1})x^{qm}\quad\mbox{ and }\quad y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}a_{qm}(r_{2})x^{qm}
+            \]
+            form a fundamental set of Frobenius solutions of $Ly=0$.
 
-    \item % (d)
-    Show that if $p_{0}$ satisfies the hypotheses of \part{c} then
-    \[
-      y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{q^{m}m!\prod_{j=1}^{m}(qj+r_{1}-r_{2})}\left(\frac{\gamma_{q}}{\alpha_{0}}\right)^{m}x^{qm}
-    \]
-    and
-    \[
-      y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{q^{m}m!\prod_{j=1}^{m}(qj+r_{2}-r_{1})}\left(\frac{\gamma_{q}}{\alpha_{0}}\right)^{m}x^{qm}
-    \]
-    form a fundamental set of Frobenius solutions of
-    \[
-      \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{q}x^{q})y=0.
-    \]
-  \end{alist}
+          \item % (d)
+            Show that if $p_{0}$ satisfies the hypotheses of \part{c} then
+            \[
+              y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{q^{m}m!\prod_{j=1}^{m}(qj+r_{1}-r_{2})}\left(\frac{\gamma_{q}}{\alpha_{0}}\right)^{m}x^{qm}
+            \]
+            and
+            \[
+              y_{2}=x^{r_{2}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{q^{m}m!\prod_{j=1}^{m}(qj+r_{2}-r_{1})}\left(\frac{\gamma_{q}}{\alpha_{0}}\right)^{m}x^{qm}
+            \]
+            form a fundamental set of Frobenius solutions of
+            \[
+              \alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{q}x^{q})y=0.
+            \]
+        \end{alist}
 
   \item\label{exer:7.5.60}
-  \begin{alist}
-    \item % (a)
-    Suppose $\alpha_{0}$, $\alpha_{1}$, and $\alpha_{2}$ are real numbers with $\alpha_{0}\ne0$, and
-    $\{a_{n}\}_{n=0}^{\infty}$ is defined by
-    \[
-      \alpha_{0}a_{1}+\alpha_{1}a_{0}=0
-    \]
-    and
-    \[
-      \alpha_{0}a_{n}+\alpha_{1}a_{n-1}+\alpha_{2}a_{n-2}=0,\quad n\ge2.
-    \]
-    Show that
-    \[
-      (\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})\sum_{n=0}^{\infty}a_{n}x^{n}=\alpha_{0}a_{0},
-    \]
-    and infer that
-    \[
-      \sum_{n=0}^{\infty}a_{n}x^{n}=\frac{\alpha_{0}a_{0}}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}.
-    \]
+    \begin{alist}
+      \item % (a)
+        Suppose $\alpha_{0}$, $\alpha_{1}$, and $\alpha_{2}$ are real numbers with $\alpha_{0}\ne0$,
+        and $\{a_{n}\}_{n=0}^{\infty}$ is defined by
+        \[
+          \alpha_{0}a_{1}+\alpha_{1}a_{0}=0
+        \]
+        and
+        \[
+          \alpha_{0}a_{n}+\alpha_{1}a_{n-1}+\alpha_{2}a_{n-2}=0,\quad n\ge2.
+        \]
+        Show that
+        \[
+          (\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})\sum_{n=0}^{\infty}a_{n}x^{n}=\alpha_{0}a_{0},
+        \]
+        and infer that
+        \[
+          \sum_{n=0}^{\infty}a_{n}x^{n}=\frac{\alpha_{0}a_{0}}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}.
+        \]
 
-    \item % (b)
-    With $\alpha_{0}$, $\alpha_{1}$, and $\alpha_{2}$ as in \part{a}, consider the equation
-    \begin{equation}
-      \label{eq:7.5.60A}\tag{A}x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y'+ (\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y=0,
-    \end{equation}
-    and define
-    \[
-      p_{j}(r)=\alpha_{j}r(r-1)+\beta_{j}r+\gamma_{j},\quad j=0,1,2.
-    \]
-    Suppose
-    \[
-      \frac{p_{1}(r-1)}{p_{0}(r)}= \frac{\alpha_{1}}{\alpha_{0}},\qquad \frac{p_{2}(r-2)}{p_{0}(r)}= \frac{\alpha_{2}}{\alpha_{0}},
-    \]
-    and
-    \[
-      p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2}),
-    \]
-    where $r_{1}>r_{2}$. Show that
-    \[
-      y_{1}=\frac{x^{r_{1}}}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}\quad\mbox{ and }\quad y_{2}=\frac{x^{r_{2}}}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}
-    \]
-    form a fundamental set of Frobenius solutions of \eqref{eq:7.5.60A} on any interval
-    $(0,\rho)$ on which $\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}$ has no zeros.
-  \end{alist}
+      \item % (b)
+        With $\alpha_{0}$, $\alpha_{1}$, and $\alpha_{2}$ as in \part{a}, consider the equation
+        \begin{equation}
+          \label{eq:7.5.60A}\tag{A}x^{2}(\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2})y''+x(\beta_{0}+\beta_{1}x+\beta_{2}x^{2})y'+ (\gamma_{0}+\gamma_{1}x+\gamma_{2}x^{2})y=0,
+        \end{equation}
+        and define
+        \[
+          p_{j}(r)=\alpha_{j}r(r-1)+\beta_{j}r+\gamma_{j},\quad j=0,1,2.
+        \]
+        Suppose
+        \[
+          \frac{p_{1}(r-1)}{p_{0}(r)}= \frac{\alpha_{1}}{\alpha_{0}},\qquad \frac{p_{2}(r-2)}{p_{0}(r)}= \frac{\alpha_{2}}{\alpha_{0}},
+        \]
+        and
+        \[
+          p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2}),
+        \]
+        where $r_{1}>r_{2}$. Show that
+        \[
+          y_{1}=\frac{x^{r_{1}}}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}\quad\mbox{ and }\quad y_{2}=\frac{x^{r_{2}}}{\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}}
+        \]
+        form a fundamental set of Frobenius solutions of \eqref{eq:7.5.60A} on any interval
+        $(0,\rho)$ on which $\alpha_{0}+\alpha_{1}x+\alpha_{2}x^{2}$ has no zeros.
+    \end{alist}
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:7.5.61}--\ref{exer:7.5.68} use the method suggested by

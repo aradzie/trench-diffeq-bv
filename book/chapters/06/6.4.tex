@@ -248,99 +248,101 @@ nonrecurring type) have parabolic or hyperbolic orbits.
 \exercises
 \begin{exerciselist}
   \item\label{exer:6.4.1} Find the equation of the curve
-  \[
-    r=\frac{\rho}{1+e\cos(\theta-\phi)}\tag{A}
-  \]
-  in terms of $(X,Y)=\left(r\cos(\theta-\phi),r\sin(\theta-\phi)\right)$, which are rectangular
-  coordinates with respect to the axes shown in Figure~\ref{figure:6.4.5}. Use your results to
-  verify that (A) is the equation of an ellipse if $0<e<1$, a parabola if $e=1$, or a hyperbola if
-  $e>1$. If $e<1$, leave your answer in the form
-  \[
-    \frac{(X-X_{0})^{2}}{a^{2}}+\frac{(Y-Y_{0})^{2}}{b^{2}}=1,
-  \]
-  and show that the area of the ellipse is
-  \[
-    A=\frac{\pi\rho^{2}}{(1-e^{2})^{3/2}}.
-  \]
-  Then use Theorem~\ref{thmtype:6.4.1} to show that the time required for the object to traverse the
-  entire orbit is
-  \[
-    T=\frac{2\pi\rho^{2}}{|h|(1-e^{2})^{3/2}}.
-  \]
-  (This is \href{https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/}{\emph{Kepler's third law}}; $T$ is called the \term{period} of the orbit.)
+        \[
+          r=\frac{\rho}{1+e\cos(\theta-\phi)}\tag{A}
+        \]
+        in terms of $(X,Y)=\left(r\cos(\theta-\phi),r\sin(\theta-\phi)\right)$, which are
+        rectangular coordinates with respect to the axes shown in Figure~\ref{figure:6.4.5}. Use
+        your results to verify that (A) is the equation of an ellipse if $0<e<1$, a parabola if
+        $e=1$, or a hyperbola if $e>1$. If $e<1$, leave your answer in the form
+        \[
+          \frac{(X-X_{0})^{2}}{a^{2}}+\frac{(Y-Y_{0})^{2}}{b^{2}}=1,
+        \]
+        and show that the area of the ellipse is
+        \[
+          A=\frac{\pi\rho^{2}}{(1-e^{2})^{3/2}}.
+        \]
+        Then use Theorem~\ref{thmtype:6.4.1} to show that the time required for the object to
+        traverse the entire orbit is
+        \[
+          T=\frac{2\pi\rho^{2}}{|h|(1-e^{2})^{3/2}}.
+        \]
+        (This is \href{https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/}{\emph{Kepler's
+        third law}}; $T$ is called the \term{period} of the orbit.)
 
-  \begin{figure}[H]
-    \centering
-    \drawing{fig060405}
-    \caption{}
-    \label{figure:6.4.5}
-  \end{figure}
+        \begin{figure}[H]
+          \centering
+          \drawing{fig060405}
+          \caption{}
+          \label{figure:6.4.5}
+        \end{figure}
 
   \item\label{exer:6.4.2} Suppose an object with mass $m$ moves in the $xy$-plane under the central
         force
-  \[
-    {\bf F}(r,\theta)=-\frac{mk}{r^{2}}(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}),
-  \]
-  where $k$ is a positive constant. As we've shown, the orbit of the object is given by
-  \[
-    r=\frac{\rho}{1+e\cos(\theta-\phi)}.
-  \]
-  Determine $\rho$, $e$, and $\phi$ in terms of the initial conditions
-  \[
-    r(0)=r_{0},\quad r'(0)=r_{0}',\text{\; and \;}\theta(0)=\theta_{0},\quad \theta'(0)=\theta_{0}'.
-  \]
-  Assume that the initial position and velocity vectors are not collinear.
+        \[
+          {\bf F}(r,\theta)=-\frac{mk}{r^{2}}(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}),
+        \]
+        where $k$ is a positive constant. As we've shown, the orbit of the object is given by
+        \[
+          r=\frac{\rho}{1+e\cos(\theta-\phi)}.
+        \]
+        Determine $\rho$, $e$, and $\phi$ in terms of the initial conditions
+        \[
+          r(0)=r_{0},\quad r'(0)=r_{0}',\text{\; and \;}\theta(0)=\theta_{0},\quad \theta'(0)=\theta_{0}'.
+        \]
+        Assume that the initial position and velocity vectors are not collinear.
 
   \item\label{exer:6.4.3} Suppose we wish to put a satellite with mass $m$ into an elliptical orbit
         around Earth. Assume that the only force acting on the object is Earth's gravity, given by
-  \[
-    {\bf F}(r,\theta)=-mg\left(\frac{R^{2}}{r^{2}}\right)(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}),
-  \]
-  where $R$ is Earth's radius, $g$ is the acceleration due to gravity at Earth's surface, and $r$
-  and $\theta$ are polar coordinates in the plane of the orbit, with the origin at Earth's center.
+        \[
+          {\bf F}(r,\theta)=-mg\left(\frac{R^{2}}{r^{2}}\right)(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}),
+        \]
+        where $R$ is Earth's radius, $g$ is the acceleration due to gravity at Earth's surface, and
+        $r$ and $\theta$ are polar coordinates in the plane of the orbit, with the origin at Earth's
+        center.
 
-  \begin{alist}
-    \item % (a)
-    Find the eccentricity required to make the perigee and apogee distances equal to
-    $R\gamma_{1}$ and $R\gamma_{2}$, respectively, where $1<\gamma_{1}<\gamma_{2}$.
+        \begin{alist}
+          \item % (a)
+            Find the eccentricity required to make the perigee and apogee distances equal to
+            $R\gamma_{1}$ and $R\gamma_{2}$, respectively, where $1<\gamma_{1}<\gamma_{2}$.
 
-    \item % (b)
-    Find the initial conditions
-    \[
-      r(0)=r_{0},\quad r'(0)=r_{0}',\text{\; and \;}\theta(0)=\theta_{0},\quad \theta'(0)=\theta_{0}'
-    \]
-    required to make the initial point the perigee, and the motion along the orbit in the direction
-    of increasing $\theta$. \hint{Use the results of Exercise~\ref{exer:6.4.2}.}
-  \end{alist}
+          \item % (b)
+            Find the initial conditions
+            \[
+              r(0)=r_{0},\quad r'(0)=r_{0}',\text{\; and \;}\theta(0)=\theta_{0},\quad \theta'(0)=\theta_{0}'
+            \]
+            required to make the initial point the perigee, and the motion along the orbit in the
+            direction of increasing $\theta$. \hint{Use the results of Exercise~\ref{exer:6.4.2}.}
+        \end{alist}
 
   \item\label{exer:6.4.4} An object with mass $m$ moves in a spiral orbit $r=c\theta^{2}$ under a
         central force
-  \[
-    {\bf F}(r,\theta)=f(r)(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}).
-  \]
-  Find $f$.
+        \[
+          {\bf F}(r,\theta)=f(r)(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}).
+        \]
+        Find $f$.
 
   \item\label{exer:6.4.5} An object with mass $m$ moves in the orbit $r=r_{0}e^{\gamma\theta}$ under
         a central force
-  \[
-    {\bf F}(r,\theta)=f(r)(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}).
-  \]
-  Find $f$.
+        \[
+          {\bf F}(r,\theta)=f(r)(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}).
+        \]
+        Find $f$.
 
   \item\label{exer:6.4.6} Suppose an object with mass $m$ moves under the central force
-  \[
-    {\bf F}(r,\theta)=-\frac{mk}{r^{3}}(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}),
-  \]
-  with
-  \[
-    r(0)=r_{0},\quad r'(0)=r_{0}',\text{\; and \;}\theta(0)=\theta_{0},\quad \theta'(0)=\theta_{0}',
-  \]
-  where $h=r_{0}^{2}\theta_{0}'\ne0$.
-  \begin{alist}
-    \item % (a)
-    Set up a second order initial value problem for $u=1/r$ as a function of~$\theta$.
+        \[
+          {\bf F}(r,\theta)=-\frac{mk}{r^{3}}(\cos\theta\,{\bf i}+\sin\theta\,{\bf j}),
+        \]
+        with
+        \[
+          r(0)=r_{0},\quad r'(0)=r_{0}',\text{\; and \;}\theta(0)=\theta_{0},\quad \theta'(0)=\theta_{0}',
+        \]
+        where $h=r_{0}^{2}\theta_{0}'\ne0$.
+        \begin{alist}
+          \item % (a)
+            Set up a second order initial value problem for $u=1/r$ as a function of~$\theta$.
 
-    \item % (b)
-    Determine $r=r(\theta)$ if (i) $h^{2}<k$;\; (ii) $h^{2}=k$;\; (iii) $h^{2}>k$.
-  \end{alist}
+          \item % (b)
+            Determine $r=r(\theta)$ if (i) $h^{2}<k$;\; (ii) $h^{2}=k$;\; (iii) $h^{2}>k$.
+        \end{alist}
 \end{exerciselist}

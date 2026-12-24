@@ -645,10 +645,10 @@ Where indicated by \Cex, graph the surface $u=u(x,y)$, $0\le x\le a$, $0\le y\le
   \item\label{exer:12.3.2} $u_{xx}+u_{yy}=0,\quad0<x<2,\quad0<y<3$,\\ $u(x,0)=x^{2}(2-x),\quad u(x,3)=0,\quad0\le x\le2$,\\ $u(0,y)=0,\quad u(2,y)=0,\quad0\le y\le3$
 
   \item\label{exer:12.3.3} \Cex $u_{xx}+u_{yy}=0,\quad0<x<2,\quad0<y<2$,\\ $u(x,0)= \left\{
-  \begin{array}{cl}
-    x,   & 0\le x\le1, \\
-    2-x, & 1\le x\le2,
-  \end{array}\right. \quad u(x,2)=0,\quad0\le x\le2$,\\ $u(0,y)=0,\quad u(2,y)=0,\quad0\le y\le2$
+        \begin{array}{cl}
+          x,   & 0\le x\le1, \\
+          2-x, & 1\le x\le2,
+        \end{array}\right. \quad u(x,2)=0,\quad0\le x\le2$,\\ $u(0,y)=0,\quad u(2,y)=0,\quad0\le y\le2$
 
   \item\label{exer:12.3.4} $u_{xx}+u_{yy}=0,\quad0<x<\pi,\quad0<y<1$,\\ $u(x,0)=x\sin x,\quad u(x,1)=0,\quad0\le x\le\pi$,\\ $u(0,y)=0,\quad u(\pi,y)=0,\quad0\le y\le1$
 
@@ -697,20 +697,20 @@ graph the surface $u=u(x,y)$, $0\le x\le a$, $0\le y\le b$.}
   \item\label{exer:12.3.22} $u_{y}(x,0)=0,\quad u(x,b)=f(x),\quad0<x<a,\\ u_{x}(0,y)=0,\quad u_{x}(a,y)=0,\quad0<y<b$ \\ $a=\pi$,\quad $b=1$,\quad $f(x)=x^{2}(x-\pi)^{2}$
 
   \item\label{exer:12.3.23} \Cex $u_{y}(x,0)=f(x),\quad u(x,b)=0,\quad0<x<a,\\ u(0,y)=0,\quad u(a,y)=0,\quad0<y<b$ \\ $a=\pi$,\quad $b=1$,\quad $f(x)= \left\{
-  \begin{array}{cl}
-    x,     & 0\le x\le\frac{\pi}{2},  \\
-    \pi-x, & \frac{\pi}{2}\le x\le\pi
-  \end{array}\right.$
+        \begin{array}{cl}
+          x,     & 0\le x\le\frac{\pi}{2},  \\
+          \pi-x, & \frac{\pi}{2}\le x\le\pi
+        \end{array}\right.$
 
   \item\label{exer:12.3.24} $u(x,0)=0,\quad u(x,b)=0,\quad0<x<a,\\ u_{x}(0,y)=0,\quad u(a,y)=g(y),\quad0<y<b$ \\ $a=1$,\quad $b=1$,\quad $g(y)=y(y^{3}-2y^{2}+1)$
 
   \item\label{exer:12.3.25} \Cex $u_{y}(x,0)=0,\quad u(x,b)=0,\quad0<x<a,\\ u_{x}(0,y)=0,\quad u(a,y)=g(y),\quad0<y<b$ \\ $a=2$,\quad $b=2$,\quad $g(y)=4-y^{2}$
 
   \item\label{exer:12.3.26} $u(x,0)=0,\quad u(x,b)=0,\quad0<x<a,\\ u_{x}(0,y)=0,\quad u_{x}(a,y)=g(y),\quad0<y<b$ \\ $a=1$, $b=4$, $g(y)= \left\{
-  \begin{array}{cl}
-    y,   & 0\le y\le2, \\
-    4-y, & 2\le y\le4
-  \end{array}\right.$
+        \begin{array}{cl}
+          y,   & 0\le y\le2, \\
+          4-y, & 2\le y\le4
+        \end{array}\right.$
 
   \item\label{exer:12.3.27} $u(x,0)=0,\quad u_{y}(x,b)=0,\quad0<x<a,\\ u_{x}(0,y)=g(y),\quad u_{x}(a,y)=0,\quad0<y<b$ \\ $a=1$,\quad $b=\pi$,\quad $g(y)=y^{2}(3\pi-2y)$
 
@@ -735,88 +735,91 @@ for general $a$ and $f$. Then solve the boundary value problem for the specified
   \item\label{exer:12.3.34} $u_{y}(x,0)=f(x),\quad0<x<a$,\\ $u(0,y)=0,\quad u_{x}(a,y)=0,\quad y>0$ \\ $a=5$,\quad $f(x)=x(5-x)$
 
   \item\label{exer:12.3.35} Define the formal solution of the Dirichlet problem
-  \[
-    \begin{array}{c}
-      u_{xx}+u_{yy}=0,\quad0<x<a,\quad0<y<b,                  \\
-      u(x,0)=f_{0}(x),\quad u(x,b)=f_{1}(x),\quad0\le x\le a, \\
-      u(0,y)=g_{0}(y),\quad u(a,y)=g_{1}(y),\quad0\le y\le b
-    \end{array}
-  \]
+        \[
+          \begin{array}{c}
+            u_{xx}+u_{yy}=0,\quad0<x<a,\quad0<y<b,                  \\
+            u(x,0)=f_{0}(x),\quad u(x,b)=f_{1}(x),\quad0\le x\le a, \\
+            u(0,y)=g_{0}(y),\quad u(a,y)=g_{1}(y),\quad0\le y\le b
+          \end{array}
+        \]
 
   \item\label{exer:12.3.36} Show that the Neumann Problem
-  \[
-    \begin{array}{c}
-      u_{xx}+u_{yy}=0,\quad0<x<a,\quad0<y<b,                          \\
-      u_{y}(x,0)=f_{0}(x),\quad u_{y}(x,b)=f_{1}(x),\quad0\le x\le a, \\
-      u_{x}(0,y)=g_{0}(y),\quad u_{x}(a,y)=g_{1}(y),\quad0\le y\le b
-    \end{array}
-  \]
-  has no solution unless
-  \[
-    \int_{0}^{a}\bigl(f_{1}(x)-f_{0}(x)\bigr)\,dx + \int_{0}^{b}\bigl(g_{1}(y)-g_{0}(y)\bigr)\,dy=0.
-  \]
-  In this case it has infinitely many formal solutions. Find them.
+        \[
+          \begin{array}{c}
+            u_{xx}+u_{yy}=0,\quad0<x<a,\quad0<y<b,                          \\
+            u_{y}(x,0)=f_{0}(x),\quad u_{y}(x,b)=f_{1}(x),\quad0\le x\le a, \\
+            u_{x}(0,y)=g_{0}(y),\quad u_{x}(a,y)=g_{1}(y),\quad0\le y\le b
+          \end{array}
+        \]
+        has no solution unless
+        \[
+          \int_{0}^{a}\bigl(f_{1}(x)-f_{0}(x)\bigr)\,dx + \int_{0}^{b}\bigl(g_{1}(y)-g_{0}(y)\bigr)\,dy=0.
+        \]
+        In this case it has infinitely many formal solutions. Find them.
 
   \item\label{exer:12.3.37} In this exercise take it as given that the infinite series
         $\sum_{n=1}^{\infty}n^{p}e^{-qn}$ converges for all $p$ if $q>0$, and, where appropriate,
         use the comparison test for absolute convergence of an infinite series.
 
-  Let
-  \[
-    u(x,y)=\sum_{n=1}^{\infty}\alpha_{n}\frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\sin\frac{n\pi x}{a},
-  \]
-  where
-  \[
-    \alpha_{n}=\frac{2}{a}\int_{0}^{a}f(x)\sin\frac{n\pi x}{a}\,dx
-  \]
-  and $f$ is piecewise smooth on $[0,a]$.
+        Let
+        \[
+          u(x,y)=\sum_{n=1}^{\infty}\alpha_{n}\frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\sin\frac{n\pi x}{a},
+        \]
+        where
+        \[
+          \alpha_{n}=\frac{2}{a}\int_{0}^{a}f(x)\sin\frac{n\pi x}{a}\,dx
+        \]
+        and $f$ is piecewise smooth on $[0,a]$.
 
-  \begin{alist}
-    \item % (a)
-    Verify the approximations
-    \[
-      \frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\approx e^{-n\pi y/a},\quad y<b, \tag{A}
-    \]
-    and
-    \[
-      \frac{\cosh n\pi(b-y)/a}{\sinh n\pi b/a}\approx e^{-n\pi y/a},\quad y<b \tag{B}
-    \]
-    for large $n$.
+        \begin{alist}
+          \item % (a)
+            Verify the approximations
+            \[
+              \frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\approx e^{-n\pi y/a},\quad y<b, \tag{A}
+            \]
+            and
+            \[
+              \frac{\cosh n\pi(b-y)/a}{\sinh n\pi b/a}\approx e^{-n\pi y/a},\quad y<b \tag{B}
+            \]
+            for large $n$.
 
-    \item % (b)
-    Use (A) to show that $u$ is defined for $(x,y)$ such that $0<y<b$.
+          \item % (b)
+            Use (A) to show that $u$ is defined for $(x,y)$ such that $0<y<b$.
 
-    \item % (c)
-    For fixed $y$ in $(0,b)$, use (A) and Theorem~\ref{thmtype:12.1.2} with $z=x$ to show that
-    \[
-      u_{x}(x,y)=\frac{\pi}{a}\sum_{n=1}^{\infty}n\alpha_{n}\frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\cos\frac{n\pi x}{a},\quad-\infty<x<\infty.
-    \]
+          \item % (c)
+            For fixed $y$ in $(0,b)$, use (A) and Theorem~\ref{thmtype:12.1.2} with $z=x$ to show
+            that
+            \[
+              u_{x}(x,y)=\frac{\pi}{a}\sum_{n=1}^{\infty}n\alpha_{n}\frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\cos\frac{n\pi x}{a},\quad-\infty<x<\infty.
+            \]
 
-    \item % (d)
-    Starting from the result of \part{c}, use (A) and Theorem~\ref{thmtype:12.1.2} with $z=x$ to
-    show that, for a fixed $y$ in $(0,b)$,
-    \[
-      u_{xx}(x,y)=-\frac{\pi^{2}}{a^{2}}\sum_{n=1}^{\infty}n^{2}\alpha_{n}\frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\sin\frac{n\pi x}{a},\quad-\infty<x<\infty.
-    \]
+          \item % (d)
+            Starting from the result of \part{c}, use (A) and Theorem~\ref{thmtype:12.1.2} with
+            $z=x$ to show that, for a fixed $y$ in $(0,b)$,
+            \[
+              u_{xx}(x,y)=-\frac{\pi^{2}}{a^{2}}\sum_{n=1}^{\infty}n^{2}\alpha_{n}\frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\sin\frac{n\pi x}{a},\quad-\infty<x<\infty.
+            \]
 
-    \item % (e)
-    For fixed but arbitrary $x$, use (B) and Theorem~\ref{thmtype:12.1.2} with $z=y$ to show that
-    \[
-      u_{y}(x,y)=-\frac{\pi}{a}\sum_{n=1}^{\infty}n\alpha_{n}\frac{\cosh n\pi(b-y)/a}{\sinh n\pi b/a}\sin\frac{n\pi x}{a}
-    \]
-    if $0<y_{0}<y<b$, where $y_{0}$ is an arbitrary number in $(0,b)$. Then argue that since $y_{0}$
-    can be chosen arbitrarily small, the conclusion holds for all $y$ in $(0,b)$.
+          \item % (e)
+            For fixed but arbitrary $x$, use (B) and Theorem~\ref{thmtype:12.1.2} with $z=y$ to show
+            that
+            \[
+              u_{y}(x,y)=-\frac{\pi}{a}\sum_{n=1}^{\infty}n\alpha_{n}\frac{\cosh n\pi(b-y)/a}{\sinh n\pi b/a}\sin\frac{n\pi x}{a}
+            \]
+            if $0<y_{0}<y<b$, where $y_{0}$ is an arbitrary number in $(0,b)$. Then argue that since
+            $y_{0}$ can be chosen arbitrarily small, the conclusion holds for all $y$ in $(0,b)$.
 
-    \item % (f)
-    Starting from the result of \part{e}, use (A) and Theorem~\ref{thmtype:12.1.2} to show that
-    \[
-      u_{yy}(x,y)=\frac{\pi^{2}}{a^{2}}\sum_{n=1}^{\infty}n^{2}\alpha_{n}\frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\sin\frac{n\pi x}{a},\quad0<y<b.
-    \]
+          \item % (f)
+            Starting from the result of \part{e}, use (A) and Theorem~\ref{thmtype:12.1.2} to show
+            that
+            \[
+              u_{yy}(x,y)=\frac{\pi^{2}}{a^{2}}\sum_{n=1}^{\infty}n^{2}\alpha_{n}\frac{\sinh n\pi(b-y)/a}{\sinh n\pi b/a}\sin\frac{n\pi x}{a},\quad0<y<b.
+            \]
 
-    \item % (g)
-    Conclude that $u$ satisfies Laplace's equation for all $(x,y)$ such that $0<y<b$.
-  \end{alist}
+          \item % (g)
+            Conclude that $u$ satisfies Laplace's equation for all $(x,y)$ such that $0<y<b$.
+        \end{alist}
 
-  By repeatedly applying the arguments in \part{c}--\part{f}, it can be shown that $u$ can be
-  differentiated term by term any number of times with respect to $x$ and/or $y$ if $0<y<b$.
+        By repeatedly applying the arguments in \part{c}--\part{f}, it can be shown that $u$ can be
+        differentiated term by term any number of times with respect to $x$ and/or $y$ if $0<y<b$.
 \end{exerciselist}

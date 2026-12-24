@@ -200,16 +200,16 @@ Figure~\ref{figure:2.4.2} shows a direction field and integral curves for \eqref
   \label{example:2.4.3} \liststart
   \begin{alist}
     \item % (a)
-    Solve
-    \begin{equation}
-      \label{eq:2.4.9}x^{2}y'=y^{2}+xy-x^{2}.
-    \end{equation}
+      Solve
+      \begin{equation}
+        \label{eq:2.4.9}x^{2}y'=y^{2}+xy-x^{2}.
+      \end{equation}
 
     \item % (b)
-    Solve the initial value problem
-    \begin{equation}
-      \label{eq:2.4.10}x^{2}y'=y^{2}+xy-x^{2},\quad y(1)=2.
-    \end{equation}
+      Solve the initial value problem
+      \begin{equation}
+        \label{eq:2.4.10}x^{2}y'=y^{2}+xy-x^{2},\quad y(1)=2.
+      \end{equation}
   \end{alist}
 \end{example}
 
@@ -378,37 +378,37 @@ and graph the solution.}
   \item\label{exer:2.4.13} \CGex $y'-y=xy^{1/2},\quad y(0)=4$
 
   \item\label{exer:2.4.14} You may have noticed that the logistic equation
-  \[
-    P'=aP(1-\alpha P)
-  \]
-  from Verhulst's model for population growth can be written in Bernoulli form as
-  \[
-    P'-aP=-a\alpha P^{2}.
-  \]
-  This isn't particularly interesting, since the logistic equation is separable, and therefore
-  solvable by the method studied in Section~2.2. So let's consider a more complicated model, where
-  $a$ is a positive constant and $\alpha$ is a positive continuous function of $t$ on $[0,\infty)$.
-  The equation for this model is
-  \[
-    P'-aP=-a\alpha(t)P^{2},
-  \]
-  a non-separable Bernoulli equation.
-  \begin{alist}
-    \item % (a)
-    Assuming that $P(0)=P_{0}>0$, find $P$ for $t>0$. \hint{Express your result in terms of the
-    integral $\int_{0}^{t}\alpha(\tau)e^{a\tau}\,d\tau$.}
+        \[
+          P'=aP(1-\alpha P)
+        \]
+        from Verhulst's model for population growth can be written in Bernoulli form as
+        \[
+          P'-aP=-a\alpha P^{2}.
+        \]
+        This isn't particularly interesting, since the logistic equation is separable, and therefore
+        solvable by the method studied in Section~2.2. So let's consider a more complicated model,
+        where $a$ is a positive constant and $\alpha$ is a positive continuous function of $t$ on
+        $[0,\infty)$. The equation for this model is
+        \[
+          P'-aP=-a\alpha(t)P^{2},
+        \]
+        a non-separable Bernoulli equation.
+        \begin{alist}
+          \item % (a)
+            Assuming that $P(0)=P_{0}>0$, find $P$ for $t>0$. \hint{Express your result in terms of
+            the integral $\int_{0}^{t}\alpha(\tau)e^{a\tau}\,d\tau$.}
 
-    \item % (b)
-    Verify that your result reduces to the known results for the Malthusian model where $\alpha=0$,
-    and the Verhulst model where $\alpha$ is a nonzero constant.
+          \item % (b)
+            Verify that your result reduces to the known results for the Malthusian model where
+            $\alpha=0$, and the Verhulst model where $\alpha$ is a nonzero constant.
 
-    \item % (c)
-    Assuming that
-    \[
-      \lim_{t\to\infty}e^{-at}\int_{0}^{t}\alpha(\tau)e^{a\tau}\,d\tau=L
-    \]
-    exists (finite or infinite), find $\lim_{t\to\infty}P(t)$.
-  \end{alist}
+          \item % (c)
+            Assuming that
+            \[
+              \lim_{t\to\infty}e^{-at}\int_{0}^{t}\alpha(\tau)e^{a\tau}\,d\tau=L
+            \]
+            exists (finite or infinite), find $\lim_{t\to\infty}P(t)$.
+        \end{alist}
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:2.4.15}--\ref{exer:2.4.18} solve the equation explicitly.}
@@ -433,8 +433,7 @@ plot a direction field and some integral curves on the indicated rectangular reg
 
   \item\label{exer:2.4.20} \CGex $xyy'=x^{2}+2y^{2};\quad\{-4\le x\le4,-4\le y\le4\}$
 
-  \item\label{exer:2.4.21} \CGex
-        $y'=\dst\frac{2y^{2}+x^{2}e^{-(y/x)^{2}}}{2xy}; \quad\{-8\le x\le8,-8\le y\le8\}$
+  \item\label{exer:2.4.21} \CGex $y'=\dst\frac{2y^{2}+x^{2}e^{-(y/x)^{2}}}{2xy}; \quad\{-8\le x\le8,-8\le y\le8\}$
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:2.4.22}--\ref{exer:2.4.27} solve the initial value problem.}
@@ -475,106 +474,108 @@ implicitly.}
   \item\label{exer:2.4.34} $y'=\dst\frac{x^{3}+x^{2}y+3y^{3}}{x^{3}+3xy^{2}}$
 
   \item\label{exer:2.4.35} \Lex
-  \begin{alist}
-    \item % (a)
-    Find a solution of the initial value problem
-    \[
-      x^{2}y'=y^{2}+xy-4x^{2},\quad y(-1)=0 \tag{A}
-    \]
-    on the interval $(-\infty,0)$. Verify that this solution is actually valid on
-    $(-\infty,\infty)$.
+        \begin{alist}
+          \item % (a)
+            Find a solution of the initial value problem
+            \[
+              x^{2}y'=y^{2}+xy-4x^{2},\quad y(-1)=0 \tag{A}
+            \]
+            on the interval $(-\infty,0)$. Verify that this solution is actually valid on
+            $(-\infty,\infty)$.
 
-    \item % (b)
-    Use Theorem~\ref{thmtype:2.3.1} to show that (A) has a unique solution on $(-\infty,0)$.
+          \item % (b)
+            Use Theorem~\ref{thmtype:2.3.1} to show that (A) has a unique solution on $(-\infty,0)$.
 
-    \item % (c)
-    Plot a direction field for the differential equation in (A) on a square
-    \[
-      \{-r\le x\le r,-r\le y\le r\},
-    \]
-    where $r$ is any positive number. Graph the solution you obtained in \part{a} on this field.
+          \item % (c)
+            Plot a direction field for the differential equation in (A) on a square
+            \[
+              \{-r\le x\le r,-r\le y\le r\},
+            \]
+            where $r$ is any positive number. Graph the solution you obtained in \part{a} on this
+            field.
 
-    \item % (d)
-    Graph other solutions of (A) that are defined on $(-\infty,\infty)$.
+          \item % (d)
+            Graph other solutions of (A) that are defined on $(-\infty,\infty)$.
 
-    \item % (e)
-    Graph other solutions of (A) that are defined only on intervals of the form $(-\infty,a)$, where
-    $a$ is a finite positive number.
-  \end{alist}
+          \item % (e)
+            Graph other solutions of (A) that are defined only on intervals of the form
+            $(-\infty,a)$, where $a$ is a finite positive number.
+        \end{alist}
 
   \item\label{exer:2.4.36} \Lex
-  \begin{alist}
-    \item % (a)
-    Solve the equation
-    \[
-      xyy'=x^{2}-xy+y^{2}\tag{A}
-    \]
-    implicitly.
+        \begin{alist}
+          \item % (a)
+            Solve the equation
+            \[
+              xyy'=x^{2}-xy+y^{2}\tag{A}
+            \]
+            implicitly.
 
-    \item % (b)
-    Plot a direction field for (A) on a square
-    \[
-      \{0\le x\le r,0\le y\le r\}
-    \]
-    where $r$ is any positive number.
+          \item % (b)
+            Plot a direction field for (A) on a square
+            \[
+              \{0\le x\le r,0\le y\le r\}
+            \]
+            where $r$ is any positive number.
 
-    \item % (c)
-    Let $K$ be a positive integer. (You may have to try several choices for $K$.) Graph solutions of
-    the initial value problems
-    \[
-      xyy'=x^{2}-xy+y^{2},\quad y(r/2)=\frac{kr}{K},
-    \]
-    for $k=1$, $2$, \dots, $K$. Based on your observations, find conditions on the positive numbers
-    $x_{0}$ and $y_{0}$ such that the initial value problem
-    \[
-      xyy'=x^{2}-xy+y^{2},\quad y(x_{0})=y_{0}, \tag{B}
-    \]
-    has a unique solution (i) on $(0,\infty)$ or (ii) only on an interval $(a,\infty)$, where $a>0$?
+          \item % (c)
+            Let $K$ be a positive integer. (You may have to try several choices for $K$.) Graph
+            solutions of the initial value problems
+            \[
+              xyy'=x^{2}-xy+y^{2},\quad y(r/2)=\frac{kr}{K},
+            \]
+            for $k=1$, $2$, \dots, $K$. Based on your observations, find conditions on the positive
+            numbers $x_{0}$ and $y_{0}$ such that the initial value problem
+            \[
+              xyy'=x^{2}-xy+y^{2},\quad y(x_{0})=y_{0}, \tag{B}
+            \]
+            has a unique solution (i) on $(0,\infty)$ or (ii) only on an interval $(a,\infty)$,
+            where $a>0$?
 
-    \item % (d)
-    What can you say about the graph of the solution of (B) as $x\to\infty$? (Again, assume that
-    $x_{0}>0$ and $y_{0}>0$.)
-  \end{alist}
+          \item % (d)
+            What can you say about the graph of the solution of (B) as $x\to\infty$? (Again, assume
+            that $x_{0}>0$ and $y_{0}>0$.)
+        \end{alist}
 
   \item\label{exer:2.4.37} \Lex
-  \begin{alist}
-    \item % (a)
-    Solve the equation
-    \[
-      y'=\frac{2y^{2}-xy+2x^{2}}{xy+2x^{2}}\tag{A}
-    \]
-    implicitly.
+        \begin{alist}
+          \item % (a)
+            Solve the equation
+            \[
+              y'=\frac{2y^{2}-xy+2x^{2}}{xy+2x^{2}}\tag{A}
+            \]
+            implicitly.
 
-    \item % (b)
-    Plot a direction field for (A) on a square
-    \[
-      \{-r\le x\le r,-r\le y\le r\}
-    \]
-    where $r$ is any positive number. By graphing solutions of (A), determine necessary and
-    sufficient conditions on $(x_{0},y_{0})$ such that (A) has a solution on (i) $(-\infty,0)$ or
-    (ii) $(0,\infty)$ such that $y(x_{0})=y_{0}$.
-  \end{alist}
+          \item % (b)
+            Plot a direction field for (A) on a square
+            \[
+              \{-r\le x\le r,-r\le y\le r\}
+            \]
+            where $r$ is any positive number. By graphing solutions of (A), determine necessary and
+            sufficient conditions on $(x_{0},y_{0})$ such that (A) has a solution on (i)
+            $(-\infty,0)$ or (ii) $(0,\infty)$ such that $y(x_{0})=y_{0}$.
+        \end{alist}
 
   \item\label{exer:2.4.38} \Lex Follow the instructions of Exercise~\ref{exer:2.4.37} for the
         equation
-  \[
-    y'=\frac{xy+x^{2}+y^{2}}{xy}.
-  \]
+        \[
+          y'=\frac{xy+x^{2}+y^{2}}{xy}.
+        \]
 
   \item\label{exer:2.4.39} \Lex Pick any nonlinear homogeneous equation $y'=q(y/x)$ you like, and
         plot direction fields on the square $\{-r\le x\le r,\ -r\le y\le r\}$, where $r>0$. What
         happens to the direction field as you vary $r$? Why?
 
   \item\label{exer:2.4.40} Prove: If $ad-bc\ne0$, the equation
-  \[
-    y'=\frac{ax+by+\alpha}{cx+dy+\beta}
-  \]
-  can be transformed into the homogeneous nonlinear equation
-  \[
-    \frac{dY}{dX}=\frac{aX+bY}{cX+dY}
-  \]
-  by the substitution $x=X-X_{0}$, $y=Y-Y_{0}$, where $X_{0}$ and $Y_{0}$ are suitably chosen
-  constants.
+        \[
+          y'=\frac{ax+by+\alpha}{cx+dy+\beta}
+        \]
+        can be transformed into the homogeneous nonlinear equation
+        \[
+          \frac{dY}{dX}=\frac{aX+bY}{cX+dY}
+        \]
+        by the substitution $x=X-X_{0}$, $y=Y-Y_{0}$, where $X_{0}$ and $Y_{0}$ are suitably chosen
+        constants.
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:2.4.41}-\ref{exer:2.4.43} use a method suggested by
@@ -617,27 +618,28 @@ the substitution $y=uy_{1}$ transforms the given equation into a separable equat
   \medskip
 
   \item\label{exer:2.4.52} Solve the initial value problem
-  \[
-    y'+\frac{2}{x}y=\frac{3x^{2}y^{2}+6xy+2}{x^{2}(2xy+3)},\quad y(2)=2.
-  \]
+        \[
+          y'+\frac{2}{x}y=\frac{3x^{2}y^{2}+6xy+2}{x^{2}(2xy+3)},\quad y(2)=2.
+        \]
 
   \item\label{exer:2.4.53} Solve the initial value problem
-  \[
-    y'+\frac{3}{x}y=\frac{3x^{4}y^{2}+10x^{2}y+6}{x^{3}(2x^{2}y+5)},\quad y(1)=1.
-  \]
+        \[
+          y'+\frac{3}{x}y=\frac{3x^{4}y^{2}+10x^{2}y+6}{x^{3}(2x^{2}y+5)},\quad y(1)=1.
+        \]
 
   \item\label{exer:2.4.54} Prove: If $y$ is a solution of a homogeneous nonlinear equation
         $y'=q(y/x)$, so is $y_{1}=y(ax)/a$, where $a$ is any nonzero constant.
 
   \item\label{exer:2.4.55} A \term{generalized}
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Riccati/}{\emph{Riccati equation}}
-  is of the form
-  \[
-    y'=P(x)+Q(x)y+R(x)y^{2}. \tag{A}
-  \]
-  (If $R\equiv-1$, (A) is a
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Riccati/}{\emph{Riccati equation}}.) Let $y_{1}$ be a known solution and $y$ an arbitrary solution of (A).
-  Let $z=y-y_{1}$. Show that $z$ is a solution of a Bernoulli equation with $n=2$.
+        \href{https://mathshistory.st-andrews.ac.uk/Biographies/Riccati/}{\emph{Riccati equation}}
+        is of the form
+        \[
+          y'=P(x)+Q(x)y+R(x)y^{2}. \tag{A}
+        \]
+        (If $R\equiv-1$, (A) is a
+        \href{https://mathshistory.st-andrews.ac.uk/Biographies/Riccati/}{\emph{Riccati equation}}.)
+        Let $y_{1}$ be a known solution and $y$ an arbitrary solution of (A). Let $z=y-y_{1}$. Show
+        that $z$ is a solution of a Bernoulli equation with $n=2$.
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:2.4.56}--\ref{exer:2.4.59}, given that $y_{1}$ is a solution of

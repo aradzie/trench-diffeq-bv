@@ -292,12 +292,12 @@ where $K$ is a constant independent of $n$.
 There are two sources of error (not counting roundoff) in Euler's method:
 \begin{numberlist}
   \item % (1)
-  The error committed in approximating the integral curve by the tangent line \eqref{eq:3.1.2} over
-  the interval $[x_{i},x_{i+1}]$.
+    The error committed in approximating the integral curve by the tangent line \eqref{eq:3.1.2}
+    over the interval $[x_{i},x_{i+1}]$.
 
   \item % (2)
-  The error committed in replacing $y(x_{i})$ by $y_{i}$ in \eqref{eq:3.1.2} and using
-  \eqref{eq:3.1.4} rather than \eqref{eq:3.1.2} to compute $y_{i+1}$.
+    The error committed in replacing $y(x_{i})$ by $y_{i}$ in \eqref{eq:3.1.2} and using
+    \eqref{eq:3.1.4} rather than \eqref{eq:3.1.2} to compute $y_{i+1}$.
 \end{numberlist}
 
 Euler's method assumes that $y_{i+1}$ defined in \eqref{eq:3.1.3} is an approximation to
@@ -744,96 +744,96 @@ these exercises is to familiarize you with the computational procedure of Euler'
 
   \item\label{exer:3.1.6} \Cex Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$
         to find approximate values of the solution of the initial value problem
-  \[
-    y'+3y=7e^{4x},\quad y(0)=2
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the values of
-  the exact solution $y=e^{4x}+e^{-3x}$, which can be obtained by the method of Section~2.1. Present
-  your results in a table like Table~\ref{table:3.1.1}.
+        \[
+          y'+3y=7e^{4x},\quad y(0)=2
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the
+        values of the exact solution $y=e^{4x}+e^{-3x}$, which can be obtained by the method of
+        Section~2.1. Present your results in a table like Table~\ref{table:3.1.1}.
 
   \item\label{exer:3.1.7} \Cex Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$
         to find approximate values of the solution of the initial value problem
-  \[
-    y'+\frac{2}{x}y=\frac{3}{x^{3}}+1,\quad y(1)=1
-  \]
-  at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Compare these approximate values with the values of
-  the exact solution
-  \[
-    y=\frac{1}{3x^{2}}(9\ln x+x^{3}+2),
-  \]
-  which can be obtained by the method of Section~2.1. Present your results in a table like
-  Table~\ref{table:3.1.1}.
+        \[
+          y'+\frac{2}{x}y=\frac{3}{x^{3}}+1,\quad y(1)=1
+        \]
+        at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Compare these approximate values with the
+        values of the exact solution
+        \[
+          y=\frac{1}{3x^{2}}(9\ln x+x^{3}+2),
+        \]
+        which can be obtained by the method of Section~2.1. Present your results in a table like
+        Table~\ref{table:3.1.1}.
 
   \item\label{exer:3.1.8} \Cex Use Euler's method with step sizes $h=0.05$, $h=0.025$, and
         $h=0.0125$ to find approximate values of the solution of the initial value problem
-  \[
-    y'=\frac{y^{2}+xy-x^{2}}{x^{2}},\quad y(1)=2
-  \]
-  at $x=1.0$, $1.05$, $1.10$, $1.15$, \dots, $1.5$. Compare these approximate values with the values
-  of the exact solution
-  \[
-    y=\frac{x(1+x^{2}/3)}{1-x^{2}/3}
-  \]
-  obtained in Example~\ref{example:2.4.3}. Present your results in a table like
-  Table~\ref{table:3.1.1}.
+        \[
+          y'=\frac{y^{2}+xy-x^{2}}{x^{2}},\quad y(1)=2
+        \]
+        at $x=1.0$, $1.05$, $1.10$, $1.15$, \dots, $1.5$. Compare these approximate values with the
+        values of the exact solution
+        \[
+          y=\frac{x(1+x^{2}/3)}{1-x^{2}/3}
+        \]
+        obtained in Example~\ref{example:2.4.3}. Present your results in a table like
+        Table~\ref{table:3.1.1}.
 
   \item\label{exer:3.1.9} \Cex In Example~\ref{example:2.2.3} it was shown that
-  \[
-    y^{5}+y=x^{2}+x-4
-  \]
-  is an implicit solution of the initial value problem
-  \[
-    y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
-  \]
-  Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate values of
-  the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$. Present your results in tabular
-  form. To check the error in these approximate values, construct another table of values of the
-  residual
-  \[
-    R(x,y)=y^{5}+y-x^{2}-x+4
-  \]
-  for each value of $(x,y)$ appearing in the first table.
+        \[
+          y^{5}+y=x^{2}+x-4
+        \]
+        is an implicit solution of the initial value problem
+        \[
+          y'=\frac{2x+1}{5y^{4}+1},\quad y(2)=1. \tag{A}
+        \]
+        Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
+        values of the solution of (A) at $x=2.0$, $2.1$, $2.2$, $2.3$, \dots, $3.0$. Present your
+        results in tabular form. To check the error in these approximate values, construct another
+        table of values of the residual
+        \[
+          R(x,y)=y^{5}+y-x^{2}-x+4
+        \]
+        for each value of $(x,y)$ appearing in the first table.
 
   \item\label{exer:3.1.10} \Cex You can see from Example~\ref{example:2.5.1} that
-  \[
-    x^{4}y^{3}+x^{2}y^{5}+2xy=4
-  \]
-  is an implicit solution of the initial value problem
-  \[
-    y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
-  \]
-  Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate values of
-  the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Present your results in tabular
-  form. To check the error in these approximate values, construct another table of values of the
-  residual
-  \[
-    R(x,y)=x^{4}y^{3}+x^{2}y^{5}+2xy-4
-  \]
-  for each value of $(x,y)$ appearing in the first table.
+        \[
+          x^{4}y^{3}+x^{2}y^{5}+2xy=4
+        \]
+        is an implicit solution of the initial value problem
+        \[
+          y'=-\frac{4x^{3}y^{3}+2xy^{5}+2y}{3x^{4}y^{2}+5x^{2}y^{4}+2x},\quad y(1)=1. \tag{A}
+        \]
+        Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate
+        values of the solution of (A) at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$. Present your
+        results in tabular form. To check the error in these approximate values, construct another
+        table of values of the residual
+        \[
+          R(x,y)=x^{4}y^{3}+x^{2}y^{5}+2xy-4
+        \]
+        for each value of $(x,y)$ appearing in the first table.
 
   \item\label{exer:3.1.11} \Cex Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$
         to find approximate values of the solution of the initial value problem
-  \[
-    (3y^{2}+4y)y'+2x+\cos x=0,\quad y(0)=1;\mbox{\; (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.13})}
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$.
+        \[
+          (3y^{2}+4y)y'+2x+\cos x=0,\quad y(0)=1;\mbox{\; (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.13})}
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$.
 
   \item\label{exer:3.1.12} \Cex Use Euler's method with step sizes $h=0.1$, $h=0.05$, and $h=0.025$
         to find approximate values of the solution of the initial value problem
-  \[
-    y'+\frac{(y+1)(y-1)(y-2)}{x+1}=0,\quad y(1)=0 \mbox{\; (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.14})}
-  \]
-  at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$.
+        \[
+          y'+\frac{(y+1)(y-1)(y-2)}{x+1}=0,\quad y(1)=0 \mbox{\; (Exercise~2.2.~\hspace*{-3pt}\ref{exer:2.2.14})}
+        \]
+        at $x=1.0$, $1.1$, $1.2$, $1.3$, \dots, $2.0$.
 
   \item\label{exer:3.1.13} \Cex Use Euler's method and the Euler semilinear method with step sizes
         $h=0.1$, $h=0.05$, and $h=0.025$ to find approximate values of the solution of the initial
         value problem
-  \[
-    y'+3y=7e^{-3x},\quad y(0)=6
-  \]
-  at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the values of
-  the exact solution $y=e^{-3x}(7x+6)$, which can be obtained by the method of Section~2.1. Do you
-  notice anything special about the results? Explain.
+        \[
+          y'+3y=7e^{-3x},\quad y(0)=6
+        \]
+        at $x=0$, $0.1$, $0.2$, $0.3$, \dots, $1.0$. Compare these approximate values with the
+        values of the exact solution $y=e^{-3x}(7x+6)$, which can be obtained by the method of
+        Section~2.1. Do you notice anything special about the results? Explain.
 \end{exerciselist}
 
 \exercisetext{The linear initial value problems in Exercises~\ref{exer:3.1.14}--\ref{exer:3.1.19}
@@ -877,43 +877,45 @@ given initial value problem at 11 equally spaced points (including the endpoints
   \item\label{exer:3.1.22} \Cex $\dst{y'+2y=\frac{x^{2}}{1+y^{2}},\quad y(2)=1}$; \;
         $h=0.1,0.05,0.025$ on $[2,3]$
 
-  \item\label{exer:3.1.23} \textsc{Numerical Quadrature.} The fundamental theorem of calculus says that
-        if $f$ is continuous on a closed interval $[a,b]$ then it has an antiderivative $F$ such
-        that $F'(x)=f(x)$ on $[a,b]$ and
-  \[
-    \int_{a}^{b}f(x)\,dx=F(b)-F(a). \tag{A}
-  \]
-  This solves the problem of evaluating a definite integral if the integrand $f$ has an
-  antiderivative that can be found and evaluated easily. However, if $f$ doesn't have this property,
-  (A) doesn't provide a useful way to evaluate the definite integral. In this case we must resort to
-  approximate methods. There's a class of such methods called \term{numerical
-  quadrature}, where the approximation takes the form
-  \[
-    \int_{a}^{b}f(x)\,dx\approx\sum_{i=0}^{n}c_{i}f(x_{i}), \tag{B}
-  \]
-  where $a=x_{0}<x_{1}<\cdots<x_{n}=b$ are suitably chosen points and $c_{0}$, $c_{1}$, \dots,
-  $c_{n}$ are suitably chosen constants. We call (B) a \term{quadrature formula}.
-  \begin{alist}
-    \item % (a)
-    Derive the quadrature formula
-    \[
-      \int_{a}^{b}f(x)\,dx\approx h\sum_{i=0}^{n-1}f(a+ih)\mbox{\quad(where $h=(b-a)/n$)}\tag{C}
-    \]
-    by applying Euler's method to the initial value problem
-    \[
-      y'=f(x),\quad y(a)=0.
-    \]
+  \item\label{exer:3.1.23} \textsc{Numerical Quadrature.} The fundamental theorem of calculus says
+        that if $f$ is continuous on a closed interval $[a,b]$ then it has an antiderivative $F$
+        such that $F'(x)=f(x)$ on $[a,b]$ and
+        \[
+          \int_{a}^{b}f(x)\,dx=F(b)-F(a). \tag{A}
+        \]
+        This solves the problem of evaluating a definite integral if the integrand $f$ has an
+        antiderivative that can be found and evaluated easily. However, if $f$ doesn't have this
+        property, (A) doesn't provide a useful way to evaluate the definite integral. In this case
+        we must resort to approximate methods. There's a class of such methods called
+        \term{numerical quadrature}, where the approximation takes the form
+        \[
+          \int_{a}^{b}f(x)\,dx\approx\sum_{i=0}^{n}c_{i}f(x_{i}), \tag{B}
+        \]
+        where $a=x_{0}<x_{1}<\cdots<x_{n}=b$ are suitably chosen points and $c_{0}$, $c_{1}$, \dots,
+        $c_{n}$ are suitably chosen constants. We call (B) a \term{quadrature formula}.
+        \begin{alist}
+          \item % (a)
+            Derive the quadrature formula
+            \[
+              \int_{a}^{b}f(x)\,dx\approx h\sum_{i=0}^{n-1}f(a+ih)\mbox{\quad(where $h=(b-a)/n$)}\tag{C}
+            \]
+            by applying Euler's method to the initial value problem
+            \[
+              y'=f(x),\quad y(a)=0.
+            \]
 
-    \item % (b)
-    The quadrature formula (C) is sometimes called \term{the left rectangle rule}. Draw
-    a figure that justifies this terminology.
+          \item % (b)
+            The quadrature formula (C) is sometimes called \term{the left rectangle rule}. Draw
+            a figure that justifies this terminology.
 
-    \item % (c)
-    \Lex For several choices of $a$, $b$, and $A$, apply (C) to $f(x)=A$ with
-    $n=10,20,40,80,160,320$. Compare your results with the exact answers and explain what you find.
+          \item % (c)
+            \Lex For several choices of $a$, $b$, and $A$, apply (C) to $f(x)=A$ with
+            $n=10,20,40,80,160,320$. Compare your results with the exact answers and explain what
+            you find.
 
-    \item % (d)
-    \Lex For several choices of $a$, $b$, $A$, and $B$, apply (C) to $f(x)=A+Bx$ with $n=10$, $20$,
-    $40$, $80$, $160$, $320$. Compare your results with the exact answers and explain what you find.
-  \end{alist}
+          \item % (d)
+            \Lex For several choices of $a$, $b$, $A$, and $B$, apply (C) to $f(x)=A+Bx$ with
+            $n=10$, $20$, $40$, $80$, $160$, $320$. Compare your results with the exact answers and
+            explain what you find.
+        \end{alist}
 \end{exerciselist}

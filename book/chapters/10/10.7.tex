@@ -96,18 +96,18 @@ variation of parameters discussed in Sections~5.7 and 9.4 for scalar linear equa
   \label{example:10.7.1} \liststart
   \begin{alist}
     \item % (a)
-    Find a particular solution of the system
-    \begin{equation}
-      \label{eq:10.7.3}{\bf y}'=\twobytwo1221{\bf y}+\left[
-      \begin{array}{c}
-        2e^{4t} \\
-        e^{4t}
-      \end{array}\right],
-    \end{equation}
-    which we considered in Example~\ref{example:10.2.1}.
+      Find a particular solution of the system
+      \begin{equation}
+        \label{eq:10.7.3}{\bf y}'=\twobytwo1221{\bf y}+\left[
+        \begin{array}{c}
+          2e^{4t} \\
+          e^{4t}
+        \end{array}\right],
+      \end{equation}
+      which we considered in Example~\ref{example:10.2.1}.
 
     \item % (b)
-    Find the general solution of \eqref{eq:10.7.3}.
+      Find the general solution of \eqref{eq:10.7.3}.
   \end{alist}
 \end{example}
 
@@ -414,18 +414,18 @@ is a particular solution of \eqref{eq:10.7.7}.
   \label{example:10.7.4} \liststart
   \begin{alist}
     \item % (a)
-    Find a particular solution of
-    \begin{equation}
-      \label{eq:10.7.8}{\bf y}'=\threebythree2{-1}{-1}10{-1}1{-1}0{\bf y}+\left[
-      \begin{array}{c}
-        e^{t}  \\
-        0      \\
-        e^{-t}
-      \end{array}\right].
-    \end{equation}
+      Find a particular solution of
+      \begin{equation}
+        \label{eq:10.7.8}{\bf y}'=\threebythree2{-1}{-1}10{-1}1{-1}0{\bf y}+\left[
+        \begin{array}{c}
+          e^{t}  \\
+          0      \\
+          e^{-t}
+        \end{array}\right].
+      \end{equation}
 
     \item % (b)
-    Find the general solution of \eqref{eq:10.7.8}.
+      Find the general solution of \eqref{eq:10.7.8}.
   \end{alist}
 \end{example}
 
@@ -726,73 +726,74 @@ that $Y$ is a fundamental matrix for the complementary system.}
   \item\label{exer:10.7.21} Prove Theorem~\ref{thmtype:10.7.1}.
 
   \item\label{exer:10.7.22}
-  \begin{alist}
-    \item % (a)
-    Convert the scalar equation
-    \[
-      P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y=F(t) \tag{A}
-    \]
-    into an equivalent $n\times n$ system
-    \[
-      {\bf y}'=A(t){\bf y}+{\bf f}(t). \tag{B}
-    \]
+    \begin{alist}
+      \item % (a)
+        Convert the scalar equation
+        \[
+          P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y=F(t) \tag{A}
+        \]
+        into an equivalent $n\times n$ system
+        \[
+          {\bf y}'=A(t){\bf y}+{\bf f}(t). \tag{B}
+        \]
 
-    \item % (b)
-    Suppose (A) is normal on an interval $(a,b)$ and $\{y_{1},y_{2},\dots,y_{n}\}$ is a fundamental
-    set of solutions of
-    \[
-      P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y=0 \tag{C}
-    \]
-    on $(a,b)$. Find a corresponding fundamental matrix $Y$ for
-    \[
-      {\bf y}'=A(t){\bf y}\tag{D}
-    \]
-    on $(a,b)$ such that
-    \[
-      y=c_{1}y_{1}+c_{2}y_{2}+\cdots+c_{n}y_{n}
-    \]
-    is a solution of (C) if and only if ${\bf y}=Y{\bf c}$ with
-    \[
-      {\bf c}=\left[
-      \begin{array}{c}
-        c_{1}  \\
-        c_{2}  \\
-        \vdots \\
-        c_{n}
-      \end{array}\right]
-    \]
-    is a solution of (D).
+      \item % (b)
+        Suppose (A) is normal on an interval $(a,b)$ and $\{y_{1},y_{2},\dots,y_{n}\}$ is a
+        fundamental set of solutions of
+        \[
+          P_{0}(t)y^{(n)}+P_{1}(t)y^{(n-1)}+\cdots+P_{n}(t)y=0 \tag{C}
+        \]
+        on $(a,b)$. Find a corresponding fundamental matrix $Y$ for
+        \[
+          {\bf y}'=A(t){\bf y}\tag{D}
+        \]
+        on $(a,b)$ such that
+        \[
+          y=c_{1}y_{1}+c_{2}y_{2}+\cdots+c_{n}y_{n}
+        \]
+        is a solution of (C) if and only if ${\bf y}=Y{\bf c}$ with
+        \[
+          {\bf c}=\left[
+          \begin{array}{c}
+            c_{1}  \\
+            c_{2}  \\
+            \vdots \\
+            c_{n}
+          \end{array}\right]
+        \]
+        is a solution of (D).
 
-    \item % (c)
-    Let $y_{p}=u_{1}y_{1}+u_{2}y_{2}+\cdots+u_{n}y_{n}$ be a particular solution of (A), obtained by
-    the method of variation of parameters for scalar equations as given in Section~9.4, and define
-    \[
-      {\bf u}=\left[
-      \begin{array}{c}
-        u_{1}  \\
-        u_{2}  \\
-        \vdots \\
-        u_{n}
-      \end{array}\right].
-    \]
-    Show that ${\bf y}_{p}=Y{\bf u}$ is a solution of (B).
+      \item % (c)
+        Let $y_{p}=u_{1}y_{1}+u_{2}y_{2}+\cdots+u_{n}y_{n}$ be a particular solution of (A),
+        obtained by the method of variation of parameters for scalar equations as given in
+        Section~9.4, and define
+        \[
+          {\bf u}=\left[
+          \begin{array}{c}
+            u_{1}  \\
+            u_{2}  \\
+            \vdots \\
+            u_{n}
+          \end{array}\right].
+        \]
+        Show that ${\bf y}_{p}=Y{\bf u}$ is a solution of (B).
 
-    \item % (d)
-    Let ${\bf y}_{p}=Y{\bf u}$ be a particular solution of (B), obtained by the method of variation
-    of parameters for systems as given in this section. Show that
-    $y_{p}=u_{1}y_{1}+u_{2}y_{2}+\cdots+u_{n}y_{n}$ is a solution of (A).
-  \end{alist}
+      \item % (d)
+        Let ${\bf y}_{p}=Y{\bf u}$ be a particular solution of (B), obtained by the method of
+        variation of parameters for systems as given in this section. Show that
+        $y_{p}=u_{1}y_{1}+u_{2}y_{2}+\cdots+u_{n}y_{n}$ is a solution of (A).
+    \end{alist}
 
   \item\label{exer:10.7.23} Suppose the $n\times n$ matrix function $A$ and the $n$--vector function
         ${\bf f}$ are continuous on $(a,b)$. Let $t_{0}$ be in $(a,b)$, let ${\bf k}$ be an
         arbitrary constant vector, and let $Y$ be a fundamental matrix for the homogeneous system
         ${\bf y}'=A(t){\bf y}$. Use variation of parameters to show that the solution of the initial
         value problem
-  \[
-    {\bf y}'=A(t){\bf y}+{\bf f}(t),\quad{\bf y}(t_{0})={\bf k}
-  \]
-  is
-  \[
-    {\bf y}(t)=Y(t)\left(Y^{-1}(t_{0}){\bf k}+\int_{t_{0}}^{t}Y^{-1}(s){\bf f}(s)\,ds\right).
-  \]
+        \[
+          {\bf y}'=A(t){\bf y}+{\bf f}(t),\quad{\bf y}(t_{0})={\bf k}
+        \]
+        is
+        \[
+          {\bf y}(t)=Y(t)\left(Y^{-1}(t_{0}){\bf k}+\int_{t_{0}}^{t}Y^{-1}(s){\bf f}(s)\,ds\right).
+        \]
 \end{exerciselist}

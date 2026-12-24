@@ -101,30 +101,30 @@ $y$, and for finding an integrating factor in this case.
   Then:
   \begin{alist}
     \item % (a)
-    If $(M_{y}-N_{x})/N$ is independent of $y$ on $R$ and we define
-    \[
-      p(x)=\frac{M_{y}-N_{x}}{N}
-    \]
-    then
-    \begin{equation}
-      \label{eq:2.6.10}\mu(x)=\pm e^{\int p(x)\,dx}
-    \end{equation}
-    is an integrating factor for
-    \begin{equation}
-      \label{eq:2.6.11}M(x,y)\,dx+N(x,y)\,dy=0
-    \end{equation}
-    on $R$.
+      If $(M_{y}-N_{x})/N$ is independent of $y$ on $R$ and we define
+      \[
+        p(x)=\frac{M_{y}-N_{x}}{N}
+      \]
+      then
+      \begin{equation}
+        \label{eq:2.6.10}\mu(x)=\pm e^{\int p(x)\,dx}
+      \end{equation}
+      is an integrating factor for
+      \begin{equation}
+        \label{eq:2.6.11}M(x,y)\,dx+N(x,y)\,dy=0
+      \end{equation}
+      on $R$.
 
     \item % (b)
-    If $(N_{x}-M_{y})/M$ is independent of $x$ on $R$ and we define
-    \[
-      q(y)=\frac{N_{x}-M_{y}}{M},
-    \]
-    then
-    \begin{equation}
-      \label{eq:2.6.12}\mu(y)=\pm e^{\int q(y)\,dy}
-    \end{equation}
-    is an integrating factor for \eqref{eq:2.6.11} on $R$.
+      If $(N_{x}-M_{y})/M$ is independent of $x$ on $R$ and we define
+      \[
+        q(y)=\frac{N_{x}-M_{y}}{M},
+      \]
+      then
+      \begin{equation}
+        \label{eq:2.6.12}\mu(y)=\pm e^{\int q(y)\,dy}
+      \end{equation}
+      is an integrating factor for \eqref{eq:2.6.11} on $R$.
   \end{alist}
 \end{theorem}
 
@@ -446,51 +446,51 @@ Figure~\ref{figure:2.6.4} shows a direction field and some integral curves for \
 \exercises
 \begin{exerciselist}
   \item\label{exer:2.6.1}
-  \begin{alist}
-    \item % (a)
-    Verify that $\mu(x,y)=y$ is an integrating factor for
-    \[
-      y\,dx+\left(2x+\frac{1}{y}\right)\,dy=0 \tag{A}
-    \]
-    on any open rectangle that does not intersect the $x$ axis or, equivalently, that
-    \[
-      y^{2}\,dx+(2xy+1)\,dy=0 \tag{B}
-    \]
-    is exact on any such rectangle.
+    \begin{alist}
+      \item % (a)
+        Verify that $\mu(x,y)=y$ is an integrating factor for
+        \[
+          y\,dx+\left(2x+\frac{1}{y}\right)\,dy=0 \tag{A}
+        \]
+        on any open rectangle that does not intersect the $x$ axis or, equivalently, that
+        \[
+          y^{2}\,dx+(2xy+1)\,dy=0 \tag{B}
+        \]
+        is exact on any such rectangle.
 
-    \item % (b)
-    Verify that $y\equiv0$ is a solution of (B), but not of (A).
+      \item % (b)
+        Verify that $y\equiv0$ is a solution of (B), but not of (A).
 
-    \item % (b)
-    Show that
-    \[
-      y(xy+1)=c \tag{C}
-    \]
-    is an implicit solution of (B), and explain why every differentiable function $y=y(x)$ other
-    than $y\equiv0$ that satisfies (C) is also a solution of~(A).
-  \end{alist}
+      \item % (b)
+        Show that
+        \[
+          y(xy+1)=c \tag{C}
+        \]
+        is an implicit solution of (B), and explain why every differentiable function $y=y(x)$ other
+        than $y\equiv0$ that satisfies (C) is also a solution of~(A).
+    \end{alist}
 
   \item\label{exer:2.6.2}
-  \begin{alist}
-    \item % (a)
-    Verify that $\mu(x,y)=1/(x-y)^{2}$ is an integrating factor for
-    \[
-      -y^{2}\,dx+x^{2}\,dy=0 \tag{A}
-    \]
-    on any open rectangle that does not intersect the line $y=x$ or, equivalently, that
-    \[
-      -\frac{y^{2}}{(x-y)^{2}}\,dx+\frac{x^{2}}{(x-y)^{2}}\,dy=0 \tag{B}
-    \]
-    is exact on any such rectangle.
+    \begin{alist}
+      \item % (a)
+        Verify that $\mu(x,y)=1/(x-y)^{2}$ is an integrating factor for
+        \[
+          -y^{2}\,dx+x^{2}\,dy=0 \tag{A}
+        \]
+        on any open rectangle that does not intersect the line $y=x$ or, equivalently, that
+        \[
+          -\frac{y^{2}}{(x-y)^{2}}\,dx+\frac{x^{2}}{(x-y)^{2}}\,dy=0 \tag{B}
+        \]
+        is exact on any such rectangle.
 
-    \item % (b)
-    Use Theorem~\ref{thmtype:2.5.1} to show that
-    \[
-      \frac{xy}{(x-y)}=c \tag{C}
-    \]
-    is an implicit solution of (B), and explain why it's also an implicit solution of (A). \item % (b)
-    Verify that $y=x$ is a solution of (A), even though it can't be obtained from (C).
-  \end{alist}
+      \item % (b)
+        Use Theorem~\ref{thmtype:2.5.1} to show that
+        \[
+          \frac{xy}{(x-y)}=c \tag{C}
+        \]
+        is an implicit solution of (B), and explain why it's also an implicit solution of (A). \item % (b)
+        Verify that $y=x$ is a solution of (A), even though it can't be obtained from (C).
+    \end{alist}
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:2.6.3}--\ref{exer:2.6.16} find an integrating factor that is a
@@ -565,51 +565,51 @@ rectangular region.}
 
   \item\label{exer:2.6.28} Suppose $a$, $b$, $c$, and $d$ are constants such that $ad-bc\ne0$, and
         let $m$ and $n$ be arbitrary real numbers. Show that
-  \[
-    (ax^{m}y+by^{n+1})\,dx+(cx^{m+1}+dxy^{n})\,dy=0
-  \]
-  has an integrating factor $\mu(x,y)=x^{\alpha}y^{\beta}$.
+        \[
+          (ax^{m}y+by^{n+1})\,dx+(cx^{m+1}+dxy^{n})\,dy=0
+        \]
+        has an integrating factor $\mu(x,y)=x^{\alpha}y^{\beta}$.
 
   \item\label{exer:2.6.29} Suppose $M$, $N$, $M_{y}$, and $N_{x}$ are continuous for all $(x,y)$,
         and $\mu=\mu(x,y)$ is an integrating factor for
-  \[
-    M(x,y)\,dx+N(x,y)\,dy=0. \tag{A}
-  \]
-  Assume that $\mu_{x}$ and $\mu_{y}$ are continuous for all $(x,y)$, and suppose $y=y(x)$ is a
-  differentiable function such that $\mu(x,y(x))=0$ and $\mu_{x}(x,y(x))\ne0$ for all $x$ in some
-  interval $I$. Show that $y$ is a solution of (A) on $I$.
+        \[
+          M(x,y)\,dx+N(x,y)\,dy=0. \tag{A}
+        \]
+        Assume that $\mu_{x}$ and $\mu_{y}$ are continuous for all $(x,y)$, and suppose $y=y(x)$ is
+        a differentiable function such that $\mu(x,y(x))=0$ and $\mu_{x}(x,y(x))\ne0$ for all $x$ in
+        some interval $I$. Show that $y$ is a solution of (A) on $I$.
 
   \item\label{exer:2.6.30} According to Theorem~\ref{thmtype:2.1.2}, the general solution of the
         linear nonhomogeneous equation
-  \[
-    y'+p(x)y=f(x) \tag{A}
-  \]
-  is
-  \[
-    y=y_{1}(x)\left(c+\int f(x)/y_{1}(x)\,dx\right), \tag{B}
-  \]
-  where $y_{1}$ is any nontrivial solution of the complementary equation $y'+p(x)y=0$. In this
-  exercise we obtain this conclusion in a different way. You may find it instructive to apply the
-  method suggested here to solve some of the exercises in Section~2.1.
-  \begin{alist}
-    \item % (a)
-    Rewrite (A) as
-    \[
-      [p(x)y-f(x)]\,dx+\,dy=0, \tag{C}
-    \]
-    and show that $\mu=\pm e^{\int p(x)\,dx}$ is an integrating factor for (C).
+        \[
+          y'+p(x)y=f(x) \tag{A}
+        \]
+        is
+        \[
+          y=y_{1}(x)\left(c+\int f(x)/y_{1}(x)\,dx\right), \tag{B}
+        \]
+        where $y_{1}$ is any nontrivial solution of the complementary equation $y'+p(x)y=0$. In this
+        exercise we obtain this conclusion in a different way. You may find it instructive to apply
+        the method suggested here to solve some of the exercises in Section~2.1.
+        \begin{alist}
+          \item % (a)
+            Rewrite (A) as
+            \[
+              [p(x)y-f(x)]\,dx+\,dy=0, \tag{C}
+            \]
+            and show that $\mu=\pm e^{\int p(x)\,dx}$ is an integrating factor for (C).
 
-    \item % (b)
-    Multiply (A) through by $\mu=\pm e^{\int p(x)\,dx}$ and verify that the resulting equation can
-    be rewritten as
-    \[
-      (\mu(x)y)'=\mu(x)f(x).
-    \]
-    Then integrate both sides of this equation and solve for $y$ to show that the general solution
-    of (A) is
-    \[
-      y=\frac{1}{\mu(x)}\left(c+\int f(x)\mu(x)\,dx\right).
-    \]
-    Why is this form of the general solution equivalent to (B)?
-  \end{alist}
+          \item % (b)
+            Multiply (A) through by $\mu=\pm e^{\int p(x)\,dx}$ and verify that the resulting
+            equation can be rewritten as
+            \[
+              (\mu(x)y)'=\mu(x)f(x).
+            \]
+            Then integrate both sides of this equation and solve for $y$ to show that the general
+            solution of (A) is
+            \[
+              y=\frac{1}{\mu(x)}\left(c+\int f(x)\mu(x)\,dx\right).
+            \]
+            Why is this form of the general solution equivalent to (B)?
+        \end{alist}
 \end{exerciselist}

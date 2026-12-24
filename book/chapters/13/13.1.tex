@@ -154,34 +154,34 @@ show that $\{z_{1},z_{2}\}$ is linearly dependent if $B_{2}(z_{1})=B_{2}(z_{2})=
   or all false.
   \begin{alist}
     \item % (a)
-    There's a fundamental set $\{z_{1},z_{2}\}$ of solutions of $Ly=0$ such that
-    \begin{equation}
-      \label{eq:13.1.8}B_{1}(z_{1})B_{2}(z_{2})-B_{1}(z_{2})B_{2}(z_{1})\ne0.
-    \end{equation}
+      There's a fundamental set $\{z_{1},z_{2}\}$ of solutions of $Ly=0$ such that
+      \begin{equation}
+        \label{eq:13.1.8}B_{1}(z_{1})B_{2}(z_{2})-B_{1}(z_{2})B_{2}(z_{1})\ne0.
+      \end{equation}
 
     \item % (b)
-    If $\{y_{1},y_{2}\}$ is a fundamental set of solutions of $Ly=0$ then
-    \begin{equation}
-      \label{eq:13.1.9}B_{1}(y_{1})B_{2}(y_{2})-B_{1}(y_{2})B_{2}(y_{1})\ne0.
-    \end{equation}
+      If $\{y_{1},y_{2}\}$ is a fundamental set of solutions of $Ly=0$ then
+      \begin{equation}
+        \label{eq:13.1.9}B_{1}(y_{1})B_{2}(y_{2})-B_{1}(y_{2})B_{2}(y_{1})\ne0.
+      \end{equation}
 
     \item % (c)
-    For each continuous $F$ and pair of constants $(k_{1},k_{2})$, the boundary value problem
-    \[
-      Ly=F,\quad B_{1}(y)=k_{1},\quad B_{2}(y)=k_{2}
-    \]
-    has a unique solution.
+      For each continuous $F$ and pair of constants $(k_{1},k_{2})$, the boundary value problem
+      \[
+        Ly=F,\quad B_{1}(y)=k_{1},\quad B_{2}(y)=k_{2}
+      \]
+      has a unique solution.
 
     \item % (d)
-    The homogeneous boundary value problem
-    \begin{equation}
-      \label{eq:13.1.10}Ly=0,\quad B_{1}(y)=0,\quad B_{2}(y)=0
-    \end{equation}
-    has only the trivial solution $y=0$.
+      The homogeneous boundary value problem
+      \begin{equation}
+        \label{eq:13.1.10}Ly=0,\quad B_{1}(y)=0,\quad B_{2}(y)=0
+      \end{equation}
+      has only the trivial solution $y=0$.
 
     \item % (e)
-    The homogeneous equation $Ly=0$ has linearly independent solutions $z_{1}$ and $z_{2}$ such that
-    $B_{1}(z_{1})=0$ and $B_{2}(z_{2})=0$.
+      The homogeneous equation $Ly=0$ has linearly independent solutions $z_{1}$ and $z_{2}$ such
+      that $B_{1}(z_{1})=0$ and $B_{2}(z_{2})=0$.
   \end{alist}
 \end{theorem}
 
@@ -630,9 +630,9 @@ proof.
 \begin{exerciselist}
   \item\label{exer:13.1.1} Verify that $B_{1}$ and $B_{2}$ are linear operators; that is, if $c_{1}$
         and $c_{2}$ are constants then
-  \[
-    B_{i}(c_{1}y_{1}+c_{2}y_{2})=c_{1}B_{i}(y_{1})+c_{2}B_{i}(y_{2}),\quad i=1,2.
-  \]
+        \[
+          B_{i}(c_{1}y_{1}+c_{2}y_{2})=c_{1}B_{i}(y_{1})+c_{2}B_{i}(y_{2}),\quad i=1,2.
+        \]
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:13.1.2}--\ref{exer:13.1.7} solve the boundary value problem.}
@@ -652,38 +652,38 @@ proof.
         Example~\ref{example:13.1.5})
 
   \item\label{exer:13.1.8} State a condition on $F$ such that the boundary value problem
-  \[
-    y''=F(x),\quad y(0)=0,\quad y(1)-y'(1)=0
-  \]
-  has a solution, and find all solutions.
+        \[
+          y''=F(x),\quad y(0)=0,\quad y(1)-y'(1)=0
+        \]
+        has a solution, and find all solutions.
 
   \item\label{exer:13.1.9}
-  \begin{alist}
-    \item % (a)
-    State a condition on $a$ and $b$ such that the boundary value problem
-    \begin{equation}
-      y''+y=F(x),\quad y(a)=0,\quad y(b)=0\tag{A}
-    \end{equation}
-    has a unique solution for every continuous $F$, and find the solution by the method used to
-    prove Theorem~\ref{thmtype:13.1.3}
+    \begin{alist}
+      \item % (a)
+        State a condition on $a$ and $b$ such that the boundary value problem
+        \begin{equation}
+          y''+y=F(x),\quad y(a)=0,\quad y(b)=0\tag{A}
+        \end{equation}
+        has a unique solution for every continuous $F$, and find the solution by the method used to
+        prove Theorem~\ref{thmtype:13.1.3}
 
-    \item % (b)
-    In the case where $a$ and $b$ don't satisfy the condition you gave for \part{a}, state necessary
-    and sufficient conditions on $F$ such that (A) has a solution, and find all solutions by the method used to
-    prove Theorem~\ref{thmtype:13.1.4}.
-  \end{alist}
+      \item % (b)
+        In the case where $a$ and $b$ don't satisfy the condition you gave for \part{a}, state
+        necessary and sufficient conditions on $F$ such that (A) has a solution, and find all
+        solutions by the method used to prove Theorem~\ref{thmtype:13.1.4}.
+    \end{alist}
 
   \item\label{exer:13.1.10} Follow the instructions in Exercise~\ref{exer:13.1.9} for the boundary
         value problem
-  \[
-    y''+y=F(x),\quad y(a)=0,\quad y'(b)=0.
-  \]
+        \[
+          y''+y=F(x),\quad y(a)=0,\quad y'(b)=0.
+        \]
 
   \item\label{exer:13.1.11} Follow the instructions in Exercise~\ref{exer:13.1.9} for the boundary
         value problem
-  \[
-    y''+y=F(x),\quad y'(a)=0,\quad y'(b)=0.
-  \]
+        \[
+          y''+y=F(x),\quad y'(a)=0,\quad y'(b)=0.
+        \]
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:13.1.12}--\ref{exer:13.1.15} find a formula for the solution of
@@ -716,10 +716,10 @@ Theorem~\ref{thmtype:13.1.4}.}
 
   \item\label{exer:13.1.20} Let $\{z_{1},z_{2}\}$ be a fundamental set of solutions of $Ly=0$. Given
         that the homogeneous boundary value problem
-  \[
-    Ly=0,\quad B_{1}(y)=0,\quad B_{2}(y)=0
-  \]
-  has a nontrivial solution, express it explicitly in terms of $z_{1}$ and $z_{2}$.
+        \[
+          Ly=0,\quad B_{1}(y)=0,\quad B_{2}(y)=0
+        \]
+        has a nontrivial solution, express it explicitly in terms of $z_{1}$ and $z_{2}$.
 
   \item\label{exer:13.1.21} If the boundary value problem has a solution for every continuous $F$,
         then find the Green's function for the problem and use it to write an explicit formula for
@@ -727,52 +727,53 @@ Theorem~\ref{thmtype:13.1.4}.}
         continuous $F$, find a necessary and sufficient condition on $F$ for the problem to have a
         solution, and find all solutions. Assume that $a<b$.
 
-  \begin{alist}
-    \item % (a)
-    $y''=F(x)$, \quad $y(a)=0$,\quad $y(b)=0$
+        \begin{alist}
+          \item % (a)
+            $y''=F(x)$, \quad $y(a)=0$,\quad $y(b)=0$
 
-    \item % (b)
-    $y''=F(x)$, \quad $y(a)=0$,\quad $y'(b)=0$
+          \item % (b)
+            $y''=F(x)$, \quad $y(a)=0$,\quad $y'(b)=0$
 
-    \item % (c)
-    $y''=F(x)$, \quad $y'(a)=0$,\quad $y(b)=0$
+          \item % (c)
+            $y''=F(x)$, \quad $y'(a)=0$,\quad $y(b)=0$
 
-    \item % (d)
-    $y''=F(x)$, \quad $y'(a)=0$,\quad $y'(b)=0$
-  \end{alist}
+          \item % (d)
+            $y''=F(x)$, \quad $y'(a)=0$,\quad $y'(b)=0$
+        \end{alist}
 
   \item\label{exer:13.1.22} Find the Green's function for the boundary value problem
-  \begin{equation}
-    y''=F(x),\quad y(0)-2y'(0)=0,\quad y(1)+2y'(1)=0.\tag{A}
-  \end{equation}
-  Then use the Green's function to solve (A) with \part{a} $F(x)=1$, \part{b} $F(x)=x$, and \part{c}
-  $F(x)=x^{2}$.
+        \begin{equation}
+          y''=F(x),\quad y(0)-2y'(0)=0,\quad y(1)+2y'(1)=0.\tag{A}
+        \end{equation}
+        Then use the Green's function to solve (A) with \part{a} $F(x)=1$, \part{b} $F(x)=x$, and
+        \part{c} $F(x)=x^{2}$.
 
   \item\label{exer:13.1.23} Find the Green's function for the boundary value problem
-  \begin{equation}
-    x^{2}y''+xy'+(x^{2}-1/4)y=F(x),\quad y(\pi/2)=0,\quad y(\pi)=0,\tag{A}
-  \end{equation}
-  given that
-  \[
-    y_{1}(x)=\frac{\cos x}{\sqrt{x}}\text{\; and\; \; }y_{2}(x)=\frac{\sin x}{\sqrt{x}}
-  \]
-  are solutions of the complementary equation. Then use the Green's function to solve (A) with
-  \part{a} $F(x)=x^{3/2}$ and \part{b} $F(x)=x^{5/2}$.
+        \begin{equation}
+          x^{2}y''+xy'+(x^{2}-1/4)y=F(x),\quad y(\pi/2)=0,\quad y(\pi)=0,\tag{A}
+        \end{equation}
+        given that
+        \[
+          y_{1}(x)=\frac{\cos x}{\sqrt{x}}\text{\; and\; \; }y_{2}(x)=\frac{\sin x}{\sqrt{x}}
+        \]
+        are solutions of the complementary equation. Then use the Green's function to solve (A) with
+        \part{a} $F(x)=x^{3/2}$ and \part{b} $F(x)=x^{5/2}$.
 
   \item\label{exer:13.1.24} Find the Green's function for the boundary value problem
-  \begin{equation}
-    x^{2}y''-2xy'+2y=F(x),\quad y(1)=0,\quad y(2)=0,\tag{A}
-  \end{equation}
-  given that $\{x,x^{2}\}$ is a fundamental set of solutions of the complementary equation. Then use
-  the Green's function to solve (A) with \part{a} $F(x)=2x^{3}$ and \part{b} $F(x)~=~6x^{4}$.
+        \begin{equation}
+          x^{2}y''-2xy'+2y=F(x),\quad y(1)=0,\quad y(2)=0,\tag{A}
+        \end{equation}
+        given that $\{x,x^{2}\}$ is a fundamental set of solutions of the complementary equation.
+        Then use the Green's function to solve (A) with \part{a} $F(x)=2x^{3}$ and \part{b}
+        $F(x)~=~6x^{4}$.
 
   \item\label{exer:13.1.25} Find the Green's function for the boundary value problem
-  \begin{equation}
-    x^{2}y''+xy'-y=F(x),\quad y(1)-2y'(1)=0,\quad y'(2)=0,\tag{A}
-  \end{equation}
-  given that $\{x,1/x\}$ is a fundamental set of solutions of the complementary equation. Then use
-  the Green's function to solve (A) with \part{a} $F(x)=1$, \part{b} $F(x)=x^{2}$, and \part{c}
-  $F(x)=x^{3}$.
+        \begin{equation}
+          x^{2}y''+xy'-y=F(x),\quad y(1)-2y'(1)=0,\quad y'(2)=0,\tag{A}
+        \end{equation}
+        given that $\{x,1/x\}$ is a fundamental set of solutions of the complementary equation. Then
+        use the Green's function to solve (A) with \part{a} $F(x)=1$, \part{b} $F(x)=x^{2}$, and
+        \part{c} $F(x)=x^{3}$.
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:13.1.26}--\ref{exer:13.1.30} find necessary and sufficient
@@ -797,19 +798,19 @@ unique solution for every continuous $F$, and find the Green's function.}
 
   \item\label{exer:13.1.31} Find necessary and sufficient conditions on $\alpha$, $\beta$, $\rho$,
         and $\delta$ for the boundary value problem
-  \begin{equation}
-    y''-y=F(x),\quad\alpha y(a)+\beta y'(a)=0,\quad \rho y(b)+\delta y'(b)=0\tag{A}
-  \end{equation}
-  to have a unique solution for every continuous $F$, and find the Green's function for (A). Assume
-  that $a<b$.
+        \begin{equation}
+          y''-y=F(x),\quad\alpha y(a)+\beta y'(a)=0,\quad \rho y(b)+\delta y'(b)=0\tag{A}
+        \end{equation}
+        to have a unique solution for every continuous $F$, and find the Green's function for (A).
+        Assume that $a<b$.
 
   \item\label{exer:13.1.32} Show that the assumptions of Theorem~\ref{thmtype:13.1.3} imply that the
         unique solution of
-  \[
-    Ly=F,\quad B_{1}(y)=k_{1},\quad B_{2}(y)=k_{2}
-  \]
-  is
-  \[
-    y=\int_{a}^{b}G(x,t)F(t)\,dt+\frac{k_{2}}{B_{2}(y_{1})}y_{1}+\frac{k_{1}}{B_{1}(y_{2})}y_{2}.
-  \]
+        \[
+          Ly=F,\quad B_{1}(y)=k_{1},\quad B_{2}(y)=k_{2}
+        \]
+        is
+        \[
+          y=\int_{a}^{b}G(x,t)F(t)\,dt+\frac{k_{2}}{B_{2}(y_{1})}y_{1}+\frac{k_{1}}{B_{1}(y_{2})}y_{2}.
+        \]
 \end{exerciselist}

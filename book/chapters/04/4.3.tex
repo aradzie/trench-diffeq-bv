@@ -410,8 +410,8 @@ properties:
         $t>0$; that is, it ``escapes'' Earth. (Is it really so obvious that
         $\lim_{t\to\infty}y(t)=\infty$ in this case? For a proof, see Exercise~\ref{exer:4.3.20}.)
 
-  \item If $0\le v_{0}<v_{e}$ then $v(t)$ decreases to zero and becomes negative. Therefore the vehicle
-        attains a maximum altitude $y_{m}$ and falls back to Earth.
+  \item If $0\le v_{0}<v_{e}$ then $v(t)$ decreases to zero and becomes negative. Therefore the
+        vehicle attains a maximum altitude $y_{m}$ and falls back to Earth.
 \end{numberlist}
 
 Since (\ref{eq:4.3.20}) is second order, we can't solve it by methods discussed so far. However,
@@ -503,9 +503,9 @@ influence of gravity.
         resistive force with magnitude proportional to the speed. Let $y=y(t)$ be the altitude of
         the object at time $t$, with $y(0)=y_{0}$. Use the results of Example~\ref{example:4.3.1} to
         show that
-  \[
-    y(t)=y_{0}+\frac{m}{k}(v_{0}-v-gt).
-  \]
+        \[
+          y(t)=y_{0}+\frac{m}{k}(v_{0}-v-gt).
+        \]
 
   \item\label{exer:4.3.9} An object with mass $m$ is launched vertically upward with initial
         velocity $v_{0}$ from Earth's surface ($y_{0}=0$) in a medium that exerts a resistive force
@@ -515,7 +515,7 @@ influence of gravity.
   \item\label{exer:4.3.10} An object weighing 256 lb is dropped from rest in a medium that exerts a
         resistive force with magnitude proportional to the square of the speed. The magnitude of the
         resisting force is 1 lb when $|v|=4\
-\mbox{ft/s}$. Find $v$ for $t>0$, and find its terminal velocity.
+        \mbox{ft/s}$. Find $v$ for $t>0$, and find its terminal velocity.
 
   \item\label{exer:4.3.11} An object with mass $m$ is given an initial velocity $v_{0}\le0$ in a
         medium that exerts a resistive force with magnitude proportional to the square of the speed.
@@ -525,82 +525,84 @@ influence of gravity.
         velocity $v_{0}$ in a medium that exerts a resistive force with magnitude proportional to
         the square of the speed.
 
-  \begin{alist}
-    \item % (a)
-    Find the time $T$ when the object reaches its maximum altitude.
+        \begin{alist}
+          \item % (a)
+            Find the time $T$ when the object reaches its maximum altitude.
 
-    \item % (b)
-    Use the result of Exercise~\ref{exer:4.3.11} to find the velocity of the object for $t>T$.
-  \end{alist}
+          \item % (b)
+            Use the result of Exercise~\ref{exer:4.3.11} to find the velocity of the object for
+            $t>T$.
+        \end{alist}
 
   \item\label{exer:4.3.13} \Lex An object with mass $m$ is given an initial velocity $v_{0}\le0$ in
         a medium that exerts a resistive force of the form $a|v|/(1+|v|)$, where $a$ is a positive
         constant.
 
-  \begin{alist}
-    \item % (a)
-    Set up a differential equation for the speed of the object.
+        \begin{alist}
+          \item % (a)
+            Set up a differential equation for the speed of the object.
 
-    \item % (b)
-    Use your favorite numerical method to solve the equation you found in \part{a}, to convince
-    yourself that there's a unique number $a_{0}$ such that $\lim_{t\to\infty}s(t)=\infty$ if
-    $a\le a_{0}$ and $\lim_{t\to\infty}s(t)$ exists (finite) if $a>a_{0}$. (We say that $a_{0}$ is
-    the \term{bifurcation value} of $a$.) Try to find $a_{0}$ and
-    $\lim_{t\to\infty}s(t)$ in the case where $a>a_{0}$. \hint{See Exercise~\ref{exer:4.3.14}.}
-  \end{alist}
+          \item % (b)
+            Use your favorite numerical method to solve the equation you found in \part{a}, to
+            convince yourself that there's a unique number $a_{0}$ such that
+            $\lim_{t\to\infty}s(t)=\infty$ if $a\le a_{0}$ and $\lim_{t\to\infty}s(t)$ exists
+            (finite) if $a>a_{0}$. (We say that $a_{0}$ is the \term{bifurcation value} of $a$.) Try
+            to find $a_{0}$ and $\lim_{t\to\infty}s(t)$ in the case where $a>a_{0}$. \hint{See
+            Exercise~\ref{exer:4.3.14}.}
+        \end{alist}
 
   \item\label{exer:4.3.14} An object of mass $m$ falls in a medium that exerts a resistive force
         $f=f(s)$, where $s=|v|$ is the speed of the object. Assume that $f(0)=0$ and $f$ is strictly
         increasing and differentiable on $(0,\infty)$.
-  \begin{alist}
-    \item % (a)
-    Write a differential equation for the speed $s=s(t)$ of the object. Take it as given that all
-    solutions of this equation with $s(0)\ge0$ are defined for all $t>0$ (which makes good sense on
-    physical grounds).
+        \begin{alist}
+          \item % (a)
+            Write a differential equation for the speed $s=s(t)$ of the object. Take it as given
+            that all solutions of this equation with $s(0)\ge0$ are defined for all $t>0$ (which
+            makes good sense on physical grounds).
 
-    \item % (b)
-    Show that if $\lim_{s\to\infty}f(s)\le mg$ then $\lim_{t\to\infty}s(t)=\infty$.
+          \item % (b)
+            Show that if $\lim_{s\to\infty}f(s)\le mg$ then $\lim_{t\to\infty}s(t)=\infty$.
 
-    \item % (c)
-    Show that if $\lim_{s\to\infty}f(s)>mg$ then $\lim_{t\to\infty}s(t)=s_{T}$ (terminal speed),
-    where $f(s_{T})=mg$. \hint{Use Theorem~\ref{thmtype:2.3.1}}.
-  \end{alist}
+          \item % (c)
+            Show that if $\lim_{s\to\infty}f(s)>mg$ then $\lim_{t\to\infty}s(t)=s_{T}$ (terminal
+            speed), where $f(s_{T})=mg$. \hint{Use Theorem~\ref{thmtype:2.3.1}}.
+        \end{alist}
 
   \item\label{exer:4.3.15} A 100-g mass with initial velocity $v_{0}\le0$ falls in a medium that
         exerts a resistive force proportional to the fourth power of the speed. The resistance is
         $.1$ N if the speed is 3 m/s.
 
-  \begin{alist}
-    \item % (a)
-    Set up the initial value problem for the velocity $v$ of the mass for $t>0$.
+        \begin{alist}
+          \item % (a)
+            Set up the initial value problem for the velocity $v$ of the mass for $t>0$.
 
-    \item % (b)
-    Use Exercise~\ref{exer:4.3.14}(c) to determine the terminal velocity of the object.
+          \item % (b)
+            Use Exercise~\ref{exer:4.3.14}(c) to determine the terminal velocity of the object.
 
-    \item % (c)
-    \Cex To confirm your answer to \part{b}, use one of the numerical methods studied in Chapter~3
-    to compute approximate solutions on $[0,1]$ (seconds) of the initial value problem of \part{a},
-    with initial values $v_{0}=0$, $-2$, $-4$, \dots, $-12$. Present your results in graphical form
-    similar to Figure~\ref{figure:4.3.3}.
-  \end{alist}
+          \item % (c)
+            \Cex To confirm your answer to \part{b}, use one of the numerical methods studied in
+            Chapter~3 to compute approximate solutions on $[0,1]$ (seconds) of the initial value
+            problem of \part{a}, with initial values $v_{0}=0$, $-2$, $-4$, \dots, $-12$. Present
+            your results in graphical form similar to Figure~\ref{figure:4.3.3}.
+        \end{alist}
 
   \item\label{exer:4.3.16} A 64-lb object with initial velocity $v_{0}\le0$ falls through a dense
         fluid that exerts a resistive force proportional to the square root of the speed. The
         resistance is $64$ lb if the speed is 16 ft/s.
 
-  \begin{alist}
-    \item % (a)
-    Set up the initial value problem for the velocity $v$ of the mass for $t>0$.
+        \begin{alist}
+          \item % (a)
+            Set up the initial value problem for the velocity $v$ of the mass for $t>0$.
 
-    \item % (b)
-    Use Exercise~\ref{exer:4.3.14}(c) to determine the terminal velocity of the object.
+          \item % (b)
+            Use Exercise~\ref{exer:4.3.14}(c) to determine the terminal velocity of the object.
 
-    \item % (c)
-    \Cex To confirm your answer to \part{b}, use one of the numerical methods studied in Chapter~3
-    to compute approximate solutions on $[0,4]$ (seconds) of the initial value problem of \part{a},
-    with initial values $v_{0}=0$, $-5$, $-10$, \dots, $-30$. Present your results in graphical form
-    similar to Figure~\ref{figure:4.3.3}.
-  \end{alist}
+          \item % (c)
+            \Cex To confirm your answer to \part{b}, use one of the numerical methods studied in
+            Chapter~3 to compute approximate solutions on $[0,4]$ (seconds) of the initial value
+            problem of \part{a}, with initial values $v_{0}=0$, $-5$, $-10$, \dots, $-30$. Present
+            your results in graphical form similar to Figure~\ref{figure:4.3.3}.
+        \end{alist}
 \end{exerciselist}
 
 \exercisetext{In Exercises \ref{exer:4.3.17}-\ref{exer:4.3.20}, assume that the force due to gravity
@@ -615,36 +617,38 @@ is given by Newton's law of gravitation. Take the upward direction to be positiv
         ft/s$^{2}$. Find the escape velocity in miles/s.
 
   \item\label{exer:4.3.19}
-  \begin{alist}
-    \item % (a)
-    Show that Eqn.~(\ref{eq:4.3.23}) can be rewritten as
-    \[
-      v^{2}=\frac{h-y}{y+R}v^{2}_{e}+v_{0}^{2}.
-    \]
+    \begin{alist}
+      \item % (a)
+        Show that Eqn.~(\ref{eq:4.3.23}) can be rewritten as
+        \[
+          v^{2}=\frac{h-y}{y+R}v^{2}_{e}+v_{0}^{2}.
+        \]
 
-    \item % (b)
-    Show that if $v_{0}=\rho v_{e}$ with $0\le\rho<1$, then the maximum altitude $y_{m}$ attained by
-    the space vehicle is
-    \[
-      y_{m}=\frac{h+R\rho^{2}}{1-\rho^{2}}.
-    \]
+      \item % (b)
+        Show that if $v_{0}=\rho v_{e}$ with $0\le\rho<1$, then the maximum altitude $y_{m}$
+        attained by the space vehicle is
+        \[
+          y_{m}=\frac{h+R\rho^{2}}{1-\rho^{2}}.
+        \]
 
-    \item % (c)
-    By requiring that $v(y_{m})=0$, use Eqn.~(\ref{eq:4.3.22}) to deduce that if $v_{0}<v_{e}$ then
-    \[
-      |v|=v_{e}\left[\frac{(1-\rho^{2})(y_{m}-y)}{y+R}\right]^{1/2},
-    \]
-    where $y_{m}$ and $\rho$ are as defined in \part{b} and $y\ge h$.
+      \item % (c)
+        By requiring that $v(y_{m})=0$, use Eqn.~(\ref{eq:4.3.22}) to deduce that if $v_{0}<v_{e}$
+        then
+        \[
+          |v|=v_{e}\left[\frac{(1-\rho^{2})(y_{m}-y)}{y+R}\right]^{1/2},
+        \]
+        where $y_{m}$ and $\rho$ are as defined in \part{b} and $y\ge h$.
 
-    \item % (d)
-    Deduce from \part{c} that if $v_{0}<v_{e}$, the vehicle takes equal times to climb from $y=h$ to
-    $y=y_{m}$ and to fall back from $y=y_{m}$ to $y=h$.
-  \end{alist}
+      \item % (d)
+        Deduce from \part{c} that if $v_{0}<v_{e}$, the vehicle takes equal times to climb from
+        $y=h$ to $y=y_{m}$ and to fall back from $y=y_{m}$ to $y=h$.
+    \end{alist}
 
   \item\label{exer:4.3.20} In the situation considered in the discussion of escape velocity, show
         that $\lim_{t\to\infty}y(t)=\infty$ if $v(t)>0$ for all $t>0$.
 
-  \hint{Use a proof by contradiction. Assume that there's a number $y_{m}$ such that $y(t)\le y_{m}$
-  for all $t>0$. Deduce from this that there's positive number $\alpha$ such that $y''(t)\le-\alpha$
-  for all $t\ge0$. Show that this contradicts the assumption that $v(t)>0$ for all $t>0$.}
+        \hint{Use a proof by contradiction. Assume that there's a number $y_{m}$ such that
+        $y(t)\le y_{m}$ for all $t>0$. Deduce from this that there's positive number $\alpha$ such
+        that $y''(t)\le-\alpha$ for all $t\ge0$. Show that this contradicts the assumption that
+        $v(t)>0$ for all $t>0$.}
 \end{exerciselist}

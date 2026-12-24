@@ -35,14 +35,14 @@ set of all values of $x$ for which it converges forms an interval.
   exactly one of these statements is true:
   \begin{rmlist}
     \item % (i)
-    The power series converges only for $x=x_{0}$.
+      The power series converges only for $x=x_{0}$.
 
     \item % (ii)
-    The power series converges for all values of $x$.
+      The power series converges for all values of $x$.
 
     \item % (iii)
-    There's a positive number $R$ such that the power series converges if $|x-x_{0}|<R$ and diverges
-    if $|x-x_{0}|>R$.
+      There's a positive number $R$ such that the power series converges if $|x-x_{0}|<R$ and
+      diverges if $|x-x_{0}|>R$.
   \end{rmlist}
 \end{theorem}
 
@@ -212,20 +212,20 @@ Theorem~\ref{thmtype:7.1.5}.
   \label{thmtype:7.1.6} \liststart
   \begin{alist}
     \item % (a)
-    If
-    \[
-      \sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}=\sum_{n=0}^{\infty}b_{n}(x-x_{0})^{n}
-    \]
-    for all $x$ in an open interval that contains $x_{0}$, then $a_{n}=b_{n}$ for $n=0$, $1$, $2$,
-    \dots.
+      If
+      \[
+        \sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}=\sum_{n=0}^{\infty}b_{n}(x-x_{0})^{n}
+      \]
+      for all $x$ in an open interval that contains $x_{0}$, then $a_{n}=b_{n}$ for $n=0$, $1$, $2$,
+      \dots.
 
     \item % (b)
-    If
-    \[
-      \sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}=0
-    \]
-    for all $x$ in an open interval that contains $x_{0}$, then $a_{n}=0$ for $n=0$, $1$, $2$,
-    \dots.
+      If
+      \[
+        \sum_{n=0}^{\infty}a_{n}(x-x_{0})^{n}=0
+      \]
+      for all $x$ in an open interval that contains $x_{0}$, then $a_{n}=0$ for $n=0$, $1$, $2$,
+      \dots.
   \end{alist}
 \end{theorem}
 
@@ -423,19 +423,19 @@ Maclaurin series for $e^{x}$ and $e^{-x}$.
   on an open interval $I$ that contains the origin.
   \begin{alist}
     \item % (a)
-    Express
-    \[
-      (2-x)y''+2y
-    \]
-    as a power series in $x$ on $I$.
+      Express
+      \[
+        (2-x)y''+2y
+      \]
+      as a power series in $x$ on $I$.
 
     \item % (b)
-    Use the result of \part{a} to find necessary and sufficient conditions on the coefficients
-    $\{a_{n}\}$ for $y$ to be a solution of the homogeneous equation
-    \begin{equation}
-      \label{eq:7.1.13}(2-x)y''+2y=0
-    \end{equation}
-    on $I$.
+      Use the result of \part{a} to find necessary and sufficient conditions on the coefficients
+      $\{a_{n}\}$ for $y$ to be a solution of the homogeneous equation
+      \begin{equation}
+        \label{eq:7.1.13}(2-x)y''+2y=0
+      \end{equation}
+      on $I$.
   \end{alist}
 \end{example}
 
@@ -533,91 +533,92 @@ since the summation in \eqref{eq:7.1.22} begins with $n=1$, while those in \eqre
   \item\label{exer:7.1.1} For each power series use Theorem~\ref{thmtype:7.1.3} to find the radius
         of convergence $R$. If $R>0$, find the open interval of convergence.
 
-  \begin{columns}{2}
-    \part{a} $\dst{\sum_{n=1}^{\infty}\frac{(-1)^{n}}{2^{n}n}(x-1)^{n}}$ & \part{b} $\dst{\sum_{n=0}^{\infty}2^{n}n(x-2)^{n}}$                         \\
-    \part{c} $\dst{\sum_{n=0}^{\infty}\frac{n!}{9^{n}}x^{n}}$            & \part{d} $\dst{\sum_{n=0}^{\infty}\frac{n(n+1)}{16^{n}}(x-2)^{n}}$          \\
-    \part{e} $\dst{\sum_{n=0}^{\infty}(-1)^{n}\frac{7^{n}}{n!}x^{n}}$    & \part{f} $\dst{\sum_{n=0}^{\infty}\frac{3^{n}}{4^{n+1}(n+1)^{2}}(x+7)^{n}}$
-  \end{columns}
+        \begin{columns}{2}
+          \part{a} $\dst{\sum_{n=1}^{\infty}\frac{(-1)^{n}}{2^{n}n}(x-1)^{n}}$ & \part{b} $\dst{\sum_{n=0}^{\infty}2^{n}n(x-2)^{n}}$                         \\
+          \part{c} $\dst{\sum_{n=0}^{\infty}\frac{n!}{9^{n}}x^{n}}$            & \part{d} $\dst{\sum_{n=0}^{\infty}\frac{n(n+1)}{16^{n}}(x-2)^{n}}$          \\
+          \part{e} $\dst{\sum_{n=0}^{\infty}(-1)^{n}\frac{7^{n}}{n!}x^{n}}$    & \part{f} $\dst{\sum_{n=0}^{\infty}\frac{3^{n}}{4^{n+1}(n+1)^{2}}(x+7)^{n}}$
+        \end{columns}
 
   \item\label{exer:7.1.2} Suppose there's an integer $M$ such that $b_{m}\ne0$ for $m\ge M$, and
-  \[
-    \lim_{m\to\infty}\left|\frac{b_{m+1}}{b_{m}}\right|=L,
-  \]
-  where $0\le L\le\infty$. Show that the radius of convergence of
-  \[
-    \sum_{m=0}^{\infty}b_{m}(x-x_{0})^{2m}
-  \]
-  is $R=1/\sqrt{L}$, which is interpreted to mean that $R=0$ if $L=\infty$ or $R=\infty$ if $L=0$.
-  \hint{Apply Theorem~\ref{thmtype:7.1.3} to the series $\sum_{m=0}^{\infty}b_{m}z^{m}$ and then
-  let $z=(x-x_{0})^{2}$.}
+        \[
+          \lim_{m\to\infty}\left|\frac{b_{m+1}}{b_{m}}\right|=L,
+        \]
+        where $0\le L\le\infty$. Show that the radius of convergence of
+        \[
+          \sum_{m=0}^{\infty}b_{m}(x-x_{0})^{2m}
+        \]
+        is $R=1/\sqrt{L}$, which is interpreted to mean that $R=0$ if $L=\infty$ or $R=\infty$ if
+        $L=0$. \hint{Apply Theorem~\ref{thmtype:7.1.3} to the series $\sum_{m=0}^{\infty}b_{m}z^{m}$
+        and then let $z=(x-x_{0})^{2}$.}
 
   \item\label{exer:7.1.3} For each power series, use the result of Exercise~\ref{exer:7.1.2} to find
         the radius of convergence $R$. If $R>0$, find the open interval of convergence.
 
-  \begin{columns}{2}
-    \part{a} $\dst{\sum_{m=0}^{\infty}(-1)^{m}(3m+1)(x-1)^{2m+1}}$           & \part{b} $\dst{\sum_{m=0}^{\infty} (-1)^{m}\frac{m(2m+1)}{2^{m}}(x+2)^{2m}}$ \\
-    \part{c} $\dst{\sum_{m=0}^{\infty}\frac{m!}{(2m)!}(x-1)^{2m}}$           & \part{d} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{m!}{9^{m}}(x+8)^{2m}}$       \\
-    \part{e} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{(2m-1)}{3^{m}}x^{2m+1}}$ & \part{f} $\dst{\sum_{m=0}^{\infty}(x-1)^{2m}}$
-  \end{columns}
+        \begin{columns}{2}
+          \part{a} $\dst{\sum_{m=0}^{\infty}(-1)^{m}(3m+1)(x-1)^{2m+1}}$           & \part{b} $\dst{\sum_{m=0}^{\infty} (-1)^{m}\frac{m(2m+1)}{2^{m}}(x+2)^{2m}}$ \\
+          \part{c} $\dst{\sum_{m=0}^{\infty}\frac{m!}{(2m)!}(x-1)^{2m}}$           & \part{d} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{m!}{9^{m}}(x+8)^{2m}}$       \\
+          \part{e} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{(2m-1)}{3^{m}}x^{2m+1}}$ & \part{f} $\dst{\sum_{m=0}^{\infty}(x-1)^{2m}}$
+        \end{columns}
 
   \item\label{exer:7.1.4} Suppose there's an integer $M$ such that $b_{m}\ne0$ for $m\ge M$, and
-  \[
-    \lim_{m\to\infty}\left|\frac{b_{m+1}}{b_{m}}\right|=L,
-  \]
-  where $0\le L\le\infty$. Let $k$ be a positive integer. Show that the radius of convergence of
-  \[
-    \sum_{m=0}^{\infty}b_{m}(x-x_{0})^{km}
-  \]
-  is $R=1/\sqrt[k]{L}$, which is interpreted to mean that $R=0$ if $L=\infty$ or $R=\infty$ if
-  $L=0$. \hint{Apply Theorem~\ref{thmtype:7.1.3} to the series $\sum_{m=0}^{\infty}b_{m}z^{m}$ and
-  then let $z=(x-x_{0})^{k}$.}
+        \[
+          \lim_{m\to\infty}\left|\frac{b_{m+1}}{b_{m}}\right|=L,
+        \]
+        where $0\le L\le\infty$. Let $k$ be a positive integer. Show that the radius of convergence
+        of
+        \[
+          \sum_{m=0}^{\infty}b_{m}(x-x_{0})^{km}
+        \]
+        is $R=1/\sqrt[k]{L}$, which is interpreted to mean that $R=0$ if $L=\infty$ or $R=\infty$ if
+        $L=0$. \hint{Apply Theorem~\ref{thmtype:7.1.3} to the series $\sum_{m=0}^{\infty}b_{m}z^{m}$
+        and then let $z=(x-x_{0})^{k}$.}
 
   \item\label{exer:7.1.5} For each power series use the result of Exercise~\ref{exer:7.1.4} to find
         the radius of convergence $R$. If $R>0$, find the open interval of convergence.
 
-  \begin{columns}{2}
-    \part{a} $\dst{\sum_{m=0}^{\infty}\frac{(-1)^{m}}{(27)^{m}}(x-3)^{3m+2}}$ & \part{b} $\dst{\sum_{m=1}^{\infty}\frac{x^{7m+6}}{m}}$                       \\
-    \part{c} $\dst{\sum_{m=0}^{\infty}\frac{9^{m}(m+1)}{(m+2)}(x-3)^{4m+2}}$  & \part{d} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{2^{m}}{m!}x^{4m+3}}$         \\
-    \part{e} $\dst{\sum_{m=0}^{\infty}\frac{m!}{(26)^{m}}(x+1)^{4m+3}}$       & \part{f} $\dst{\sum_{m=1}^{\infty}\frac{(-1)^{m}}{8^{m}m(m+1)}(x-1)^{3m+1}}$
-  \end{columns}
+        \begin{columns}{2}
+          \part{a} $\dst{\sum_{m=0}^{\infty}\frac{(-1)^{m}}{(27)^{m}}(x-3)^{3m+2}}$ & \part{b} $\dst{\sum_{m=1}^{\infty}\frac{x^{7m+6}}{m}}$                       \\
+          \part{c} $\dst{\sum_{m=0}^{\infty}\frac{9^{m}(m+1)}{(m+2)}(x-3)^{4m+2}}$  & \part{d} $\dst{\sum_{m=0}^{\infty}(-1)^{m}\frac{2^{m}}{m!}x^{4m+3}}$         \\
+          \part{e} $\dst{\sum_{m=0}^{\infty}\frac{m!}{(26)^{m}}(x+1)^{4m+3}}$       & \part{f} $\dst{\sum_{m=1}^{\infty}\frac{(-1)^{m}}{8^{m}m(m+1)}(x-1)^{3m+1}}$
+        \end{columns}
 
   \item\label{exer:7.1.6} \Lex Graph $y=\sin x$ and the Taylor polynomial
-  \[
-    T_{2M+1}(x)=\sum_{n=0}^{M}\frac{(-1)^{n}x^{2n+1}}{(2n+1)!}
-  \]
-  on the interval $(-2\pi,2\pi)$ for $M=1$, $2$, $3$, \dots, until you find a value of $M$ for which
-  there's no perceptible difference between the two graphs.
+        \[
+          T_{2M+1}(x)=\sum_{n=0}^{M}\frac{(-1)^{n}x^{2n+1}}{(2n+1)!}
+        \]
+        on the interval $(-2\pi,2\pi)$ for $M=1$, $2$, $3$, \dots, until you find a value of $M$ for
+        which there's no perceptible difference between the two graphs.
 
   \item\label{exer:7.1.7} \Lex Graph $y=\cos x$ and the Taylor polynomial
-  \[
-    T_{2M}(x)=\sum_{n=0}^{M}\frac{(-1)^{n}x^{2n}}{(2n)!}
-  \]
-  on the interval $(-2\pi,2\pi)$ for $M=1$, $2$, $3$, \dots, until you find a value of $M$ for which
-  there's no perceptible difference between the two graphs.
+        \[
+          T_{2M}(x)=\sum_{n=0}^{M}\frac{(-1)^{n}x^{2n}}{(2n)!}
+        \]
+        on the interval $(-2\pi,2\pi)$ for $M=1$, $2$, $3$, \dots, until you find a value of $M$ for
+        which there's no perceptible difference between the two graphs.
 
   \item\label{exer:7.1.8} \Lex Graph $y=1/(1-x)$ and the Taylor polynomial
-  \[
-    T_{N}(x)=\sum_{n=0}^{N}x^{n}
-  \]
-  on the interval $[0,.95]$ for $N=1$, $2$, $3$, \dots, until you find a value of $N$ for which
-  there's no perceptible difference between the two graphs. Choose the scale on the $y$-axis so that
-  $0\le y\le20$.
+        \[
+          T_{N}(x)=\sum_{n=0}^{N}x^{n}
+        \]
+        on the interval $[0,.95]$ for $N=1$, $2$, $3$, \dots, until you find a value of $N$ for
+        which there's no perceptible difference between the two graphs. Choose the scale on the
+        $y$-axis so that $0\le y\le20$.
 
   \item\label{exer:7.1.9} \Lex Graph $y=\cosh x$ and the Taylor polynomial
-  \[
-    T_{2M}(x)=\sum_{n=0}^{M}\frac{x^{2n}}{(2n)!}
-  \]
-  on the interval $(-5,5)$ for $M=1$, $2$, $3$, \dots, until you find a value of $M$ for which
-  there's no perceptible difference between the two graphs. Choose the scale on the $y$-axis so that
-  $0\le y\le75$.
+        \[
+          T_{2M}(x)=\sum_{n=0}^{M}\frac{x^{2n}}{(2n)!}
+        \]
+        on the interval $(-5,5)$ for $M=1$, $2$, $3$, \dots, until you find a value of $M$ for which
+        there's no perceptible difference between the two graphs. Choose the scale on the $y$-axis
+        so that $0\le y\le75$.
 
   \item\label{exer:7.1.10} \Lex Graph $y=\sinh x$ and the Taylor polynomial
-  \[
-    T_{2M+1}(x)=\sum_{n=0}^{M}\frac{x^{2n+1}}{(2n+1)!}
-  \]
-  on the interval $(-5,5)$ for $M=0$, $1$, $2$, \dots, until you find a value of $M$ for which
-  there's no perceptible difference between the two graphs. Choose the scale on the $y$-axis so
-  that~$-75~\le~y\le~75$.
+        \[
+          T_{2M+1}(x)=\sum_{n=0}^{M}\frac{x^{2n+1}}{(2n+1)!}
+        \]
+        on the interval $(-5,5)$ for $M=0$, $1$, $2$, \dots, until you find a value of $M$ for which
+        there's no perceptible difference between the two graphs. Choose the scale on the $y$-axis
+        so that~$-75~\le~y\le~75$.
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:7.1.11}--\ref{exer:7.1.15}, express the given function as a
@@ -638,57 +639,60 @@ power series $\sum_{n=0}^{\infty}b_{n}x^{n}$ if $y(x)=\sum_{n=0}^{\infty}a_{n}x^
 
   \item\label{exer:7.1.16} Suppose $y(x)=\sum_{n=0}^{\infty}a_{n}(x+1)^{n}$ on an open interval that
         contains $x_{0}~=~-1$. Find a power series in $x+1$ for
-  \[
-    xy''+(4+2x)y'+(2+x)y.
-  \]
+        \[
+          xy''+(4+2x)y'+(2+x)y.
+        \]
 
   \item\label{exer:7.1.17} Suppose $y(x)=\sum_{n=0}^{\infty}a_{n}(x-2)^{n}$ on an open interval that
         contains $x_{0}~=~2$. Find a power series in $x-2$ for
-  \[
-    x^{2}y''+2xy'-3xy.
-  \]
+        \[
+          x^{2}y''+2xy'-3xy.
+        \]
 
   \item\label{exer:7.1.18} \Lex Do the following experiment for various choices of real numbers
         $a_{0}$ and $a_{1}$.
-  \begin{alist}
-    \item % (a)
-    Use differential equations software to solve the initial value problem
-    \[
-      (2-x)y''+2y=0,\quad y(0)=a_{0},\quad y'(0)=a_{1},
-    \]
-    numerically on $(-1.95,1.95)$. Choose the most accurate method your software package provides.
-    (See Section~10.1 for a brief discussion of one such method.)
+        \begin{alist}
+          \item % (a)
+            Use differential equations software to solve the initial value problem
+            \[
+              (2-x)y''+2y=0,\quad y(0)=a_{0},\quad y'(0)=a_{1},
+            \]
+            numerically on $(-1.95,1.95)$. Choose the most accurate method your software package
+            provides. (See Section~10.1 for a brief discussion of one such method.)
 
-    \item % (b)
-    For $N=2$, $3$, $4$, \dots, compute $a_{2}$, \dots, $a_{N}$ from Eqn.\eqref{eq:7.1.18} and graph
-    \[
-      T_{N}(x)=\sum_{n=0}^{N}a_{n}x^{n}
-    \]
-    and the solution obtained in \part{a} on the same axes. Continue increasing $N$ until it's
-    obvious that there's no point in continuing. (This sounds vague, but you'll know when to stop.)
-  \end{alist}
+          \item % (b)
+            For $N=2$, $3$, $4$, \dots, compute $a_{2}$, \dots, $a_{N}$ from Eqn.\eqref{eq:7.1.18}
+            and graph
+            \[
+              T_{N}(x)=\sum_{n=0}^{N}a_{n}x^{n}
+            \]
+            and the solution obtained in \part{a} on the same axes. Continue increasing $N$ until
+            it's obvious that there's no point in continuing. (This sounds vague, but you'll know
+            when to stop.)
+        \end{alist}
 
   \item\label{exer:7.1.19} \Lex Follow the directions of Exercise~\ref{exer:7.1.18} for the initial
         value problem
-  \[
-    (1+x)y''+2(x-1)^{2}y'+3y=0,\quad y(1)=a_{0},\quad y'(1)=a_{1},
-  \]
-  on the interval $(0,2)$. Use Eqns.~\eqref{eq:7.1.24} and \eqref{eq:7.1.25} to compute $\{a_{n}\}$.
+        \[
+          (1+x)y''+2(x-1)^{2}y'+3y=0,\quad y(1)=a_{0},\quad y'(1)=a_{1},
+        \]
+        on the interval $(0,2)$. Use Eqns.~\eqref{eq:7.1.24} and \eqref{eq:7.1.25} to compute
+        $\{a_{n}\}$.
 
   \item\label{exer:7.1.20} Suppose the series $\sum_{n=0}^{\infty}a_{n}x^{n}$ converges on an open
         interval $(-R,R)$, let $r$ be an arbitrary real number, and define
-  \[
-    y(x)=x^{r}\sum_{n=0}^{\infty}a_{n}x^{n}=\sum_{n=0}^{\infty}a_{n}x^{n+r}
-  \]
-  on $(0,R)$. Use Theorem~\ref{thmtype:7.1.4} and the rule for differentiating the product of two
-  functions to show that
-  \begin{align*}
-    y'(x)      & = \dst{\sum_{n=0}^{\infty}(n+r)a_{n}x^{n+r-1}}, \\[10pt]
-    y''(x)     & = \dst{\sum_{n=0}^{\infty}(n+r)(n+r-1)a_{n}x^{n+r-2}}, \\
-               & \vdots \\
-    y^{(k)}(x) & = \dst{\sum_{n=0}^{\infty}(n+r)(n+r-1)\cdots(n+r-k+1)a_{n}x^{n+r-k}}
-  \end{align*}
-  on $(0,R)$
+        \[
+          y(x)=x^{r}\sum_{n=0}^{\infty}a_{n}x^{n}=\sum_{n=0}^{\infty}a_{n}x^{n+r}
+        \]
+        on $(0,R)$. Use Theorem~\ref{thmtype:7.1.4} and the rule for differentiating the product of
+        two functions to show that
+        \begin{align*}
+          y'(x)      & = \dst{\sum_{n=0}^{\infty}(n+r)a_{n}x^{n+r-1}}, \\[10pt]
+          y''(x)     & = \dst{\sum_{n=0}^{\infty}(n+r)(n+r-1)a_{n}x^{n+r-2}}, \\
+                     & \vdots \\
+          y^{(k)}(x) & = \dst{\sum_{n=0}^{\infty}(n+r)(n+r-1)\cdots(n+r-k+1)a_{n}x^{n+r-k}}
+        \end{align*}
+        on $(0,R)$
 \end{exerciselist}
 
 \exercisetext{In Exercises~\ref{exer:7.1.21}--\ref{exer:7.1.26} let $y$ be as defined in

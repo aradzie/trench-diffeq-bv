@@ -25,21 +25,21 @@ where $f$ has jump discontinuities. The next theorem motivates our definition. W
   $[0,\infty)$ with these properties:
   \begin{alist}
     \item % (a)
-    $y(0)=k_{0}$ and $y'(0)=k_{1}$.
+      $y(0)=k_{0}$ and $y'(0)=k_{1}$.
 
     \item % (b)
-    $y$ and $y'$ are continuous on $[0,\infty)$.
+      $y$ and $y'$ are continuous on $[0,\infty)$.
 
     \item % (c)
-    $y''$ is defined on every open subinterval of $[0,\infty)$ that does not contain any of the
-    points $t_{1}$, \dots, $t_{n}$, and
-    \[
-      ay''+by'+cy=f(t)
-    \]
-    on every such subinterval.
+      $y''$ is defined on every open subinterval of $[0,\infty)$ that does not contain any of the
+      points $t_{1}$, \dots, $t_{n}$, and
+      \[
+        ay''+by'+cy=f(t)
+      \]
+      on every such subinterval.
 
     \item % (d)
-    $y''$ has limits from the right and left at $t_{1}$, \dots, $t_{n}$.
+      $y''$ has limits from the right and left at $t_{1}$, \dots, $t_{n}$.
   \end{alist}
 \end{theorem}
 
@@ -418,135 +418,136 @@ the initial value problem. Where indicated by \CGex, graph the solution.}
   \item\label{exer:8.5.20} $\dst{y''+2y'+2y=\left\{\begin{array}{rl}1,&0\le t<2\pi,\\t,&2\pi\le t<3\pi,\\-1,&t\ge3\pi,\end{array}\right.\; y(0)=2,\quad y'(0)=-1}$
 
   \item\label{exer:8.5.21} Solve the initial value problem
-  \[
-    y''=f(t),\quad y(0)=0,\quad y'(0)=0,
-  \]
-  where
-  \[
-    f(t)=m+1,\quad m\le t<m+1,\quad m=0,1,2,\dots.
-  \]
+        \[
+          y''=f(t),\quad y(0)=0,\quad y'(0)=0,
+        \]
+        where
+        \[
+          f(t)=m+1,\quad m\le t<m+1,\quad m=0,1,2,\dots.
+        \]
 
   \item\label{exer:8.5.22} Solve the given initial value problem and find a formula that does not
         involve step functions and represents $y$ on each interval of continuity of $f$.
-  \begin{alist}
-    \item % (a)
-    $y''+y=f(t),\quad y(0)=0,\quad y'(0)=0$;
+        \begin{alist}
+          \item % (a)
+            $y''+y=f(t),\quad y(0)=0,\quad y'(0)=0$;
 
-    $f(t)=m+1,\quad m\pi\le t<(m+1)\pi,\quad m=0,1,2,\dots$.
+            $f(t)=m+1,\quad m\pi\le t<(m+1)\pi,\quad m=0,1,2,\dots$.
 
-    \item % (b)
-    $y''+y=f(t),\quad y(0)=0,\quad y'(0)=0$;
+          \item % (b)
+            $y''+y=f(t),\quad y(0)=0,\quad y'(0)=0$;
 
-    $f(t)=(m+1)t,\quad2m\pi\le t<2(m+1)\pi,\quad m=0,1,2,\dots$ \hint{You'll need the formula}
-    \[
-      1+2+\cdots+m=\frac{m(m+1)}{2}.
-    \]
+            $f(t)=(m+1)t,\quad2m\pi\le t<2(m+1)\pi,\quad m=0,1,2,\dots$ \hint{You'll need the
+            formula}
+            \[
+              1+2+\cdots+m=\frac{m(m+1)}{2}.
+            \]
 
-    \item % (c)
-    $y''+y=f(t),\quad y(0)=0,\quad y'(0)=0$;
+          \item % (c)
+            $y''+y=f(t),\quad y(0)=0,\quad y'(0)=0$;
 
-    $f(t)=(-1)^{m},\quad m\pi\le t<(m+1)\pi,\quad m=0,1,2,\dots$.
+            $f(t)=(-1)^{m},\quad m\pi\le t<(m+1)\pi,\quad m=0,1,2,\dots$.
 
-    \item % (d)
-    $y''-y=f(t),\quad y(0)=0,\quad y'(0)=0$;
+          \item % (d)
+            $y''-y=f(t),\quad y(0)=0,\quad y'(0)=0$;
 
-    $f(t)=m+1,\quad m\le t<(m+1),\quad m=0,1,2,\dots$.
+            $f(t)=m+1,\quad m\le t<(m+1),\quad m=0,1,2,\dots$.
 
-    \hint{You will need the formula \[1+r+\cdots+r^{m}=\frac{1-r^{m+1}}{1-r}\;(r\ne1).\]}
+            \hint{You will need the formula \[1+r+\cdots+r^{m}=\frac{1-r^{m+1}}{1-r}\;(r\ne1).\]}
 
-    \item % (e)
-    $y''+2y'+2y=f(t),\quad y(0)=0,\quad y'(0)=0$;
+          \item % (e)
+            $y''+2y'+2y=f(t),\quad y(0)=0,\quad y'(0)=0$;
 
-    $f(t)=(m+1)(\sin t+2\cos t),\quad2m\pi\le t<2(m+1)\pi,\quad m=0,1,2,\dots$.
+            $f(t)=(m+1)(\sin t+2\cos t),\quad2m\pi\le t<2(m+1)\pi,\quad m=0,1,2,\dots$.
 
-    (See the hint in \part{d}.)
+            (See the hint in \part{d}.)
 
-    \item % (f)
-    $y''-3y'+2y=f(t),\quad y(0)=0,\quad y'(0)=0$;
+          \item % (f)
+            $y''-3y'+2y=f(t),\quad y(0)=0,\quad y'(0)=0$;
 
-    $f(t)=m+1,\quad m\le t<m+1,\quad m=0,1,2,\dots$.
+            $f(t)=m+1,\quad m\le t<m+1,\quad m=0,1,2,\dots$.
 
-    (See the hints in \part{b} and \part{d}.)
-  \end{alist}
+            (See the hints in \part{b} and \part{d}.)
+        \end{alist}
 
   \item\label{exer:8.5.23}
-  \begin{alist}
-    \item % (a)
-    Let $g$ be continuous on $(\alpha,\beta)$ and differentiable on the $(\alpha,t_{0})$ and
-    $(t_{0},\beta)$. Suppose $A=\lim_{t\to t_{0}-}g'(t)$ and $B=\lim_{t\to t_{0}+}g'(t)$ both exist.
-    Use the mean value theorem to show that
-    \[
-      \lim_{t\to t_{0}-}\frac{g(t)-g(t_{0})}{t-t_{0}}=A\quad\mbox{ and }\quad \lim_{t\to t_{0}+}\frac{g(t)-g(t_{0})}{t-t_{0}}=B.
-    \]
+    \begin{alist}
+      \item % (a)
+        Let $g$ be continuous on $(\alpha,\beta)$ and differentiable on the $(\alpha,t_{0})$ and
+        $(t_{0},\beta)$. Suppose $A=\lim_{t\to t_{0}-}g'(t)$ and $B=\lim_{t\to t_{0}+}g'(t)$ both
+        exist. Use the mean value theorem to show that
+        \[
+          \lim_{t\to t_{0}-}\frac{g(t)-g(t_{0})}{t-t_{0}}=A\quad\mbox{ and }\quad \lim_{t\to t_{0}+}\frac{g(t)-g(t_{0})}{t-t_{0}}=B.
+        \]
 
-    \item % (b)
-    Conclude from \part{a} that $g'(t_{0})$ exists and $g'$ is continuous at $t_{0}$ if $A=B$.
+      \item % (b)
+        Conclude from \part{a} that $g'(t_{0})$ exists and $g'$ is continuous at $t_{0}$ if $A=B$.
 
-    \item % (c)
-    Conclude from \part{a} that if $g$ is differentiable on $(\alpha,\beta)$ then $g'$ can't have a
-    jump discontinuity on $(\alpha,\beta)$.
-  \end{alist}
+      \item % (c)
+        Conclude from \part{a} that if $g$ is differentiable on $(\alpha,\beta)$ then $g'$ can't
+        have a jump discontinuity on $(\alpha,\beta)$.
+    \end{alist}
 
   \item\label{exer:8.5.24}
-  \begin{alist}
-    \item % (a)
-    Let $a$, $b$, and $c$ be constants, with $a\ne0$. Let $f$ be piecewise continuous on an interval
-    $(\alpha,\beta)$, with a single jump discontinuity at a point $t_{0}$ in $(\alpha,\beta)$.
-    Suppose $y$ and $y'$ are continuous on $(\alpha,\beta)$ and $y''$ on $(\alpha,t_{0})$ and
-    $(t_{0},\beta)$. Suppose also that
-    \[
-      ay''+by'+cy=f(t) \tag{A}
-    \]
-    on $(\alpha,t_{0})$ and $(t_{0},\beta)$. Show that
-    \[
-      y''(t_{0}+)-y''(t_{0}-)=\frac{f(t_{0}+)-f(t_{0}-)}{a}\ne0.
-    \]
+    \begin{alist}
+      \item % (a)
+        Let $a$, $b$, and $c$ be constants, with $a\ne0$. Let $f$ be piecewise continuous on an
+        interval $(\alpha,\beta)$, with a single jump discontinuity at a point $t_{0}$ in
+        $(\alpha,\beta)$. Suppose $y$ and $y'$ are continuous on $(\alpha,\beta)$ and $y''$ on
+        $(\alpha,t_{0})$ and $(t_{0},\beta)$. Suppose also that
+        \[
+          ay''+by'+cy=f(t) \tag{A}
+        \]
+        on $(\alpha,t_{0})$ and $(t_{0},\beta)$. Show that
+        \[
+          y''(t_{0}+)-y''(t_{0}-)=\frac{f(t_{0}+)-f(t_{0}-)}{a}\ne0.
+        \]
 
-    \item % (b)
-    Use \part{a} and Exercise~\ref{exer:8.5.23}\part{c} to show that (A) does not have solutions on
-    any interval $(\alpha,\beta)$ that contains a jump discontinuity of $f$.
-  \end{alist}
+      \item % (b)
+        Use \part{a} and Exercise~\ref{exer:8.5.23}\part{c} to show that (A) does not have solutions
+        on any interval $(\alpha,\beta)$ that contains a jump discontinuity of $f$.
+    \end{alist}
 
   \item\label{exer:8.5.25} Suppose $P_{0}$, $P_{1}$, and $P_{2}$ are continuous and $P_{0}$ has no
         zeros on an open interval $(a,b)$, and that $F$ has a jump discontinuity at a point $t_{0}$
         in $(a,b)$. Show that the differential equation
-  \[
-    P_{0}(t)y''+P_{1}(t)y'+P_{2}(t)y=F(t)
-  \]
-  has no solutions on $(a,b)$.\hint{Generalize the result of Exercise~\ref{exer:8.5.24} and use
-  Exercise~\ref{exer:8.5.23}\part{c}.}
+        \[
+          P_{0}(t)y''+P_{1}(t)y'+P_{2}(t)y=F(t)
+        \]
+        has no solutions on $(a,b)$.\hint{Generalize the result of Exercise~\ref{exer:8.5.24} and
+        use Exercise~\ref{exer:8.5.23}\part{c}.}
 
   \item\label{exer:8.5.26} Let $0=t_{0}<t_{1}<\cdots<t_{n}$. Suppose $f_{m}$ is continuous on
         $[t_{m},\infty)$ for $m=0,\dots,n$. Let
-  \[
-    f(t)= \left\{
-    \begin{array}{cl}
-      f_{m}(t), & t_{m}\le t<t_{m+1},\quad m=0,\dots,n-1, \\
-      f_{n}(t), & t\ge t_{n}.
-    \end{array}\right.
-  \]
-  Show that the solution of
-  \[
-    ay''+by'+cy=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1},
-  \]
-  as defined following Theorem~8.5.1, is given by
-  \[
-    y=\left\{
-    \begin{array}{cl}
-      z_{0}(t),                & 0\le t<t_{1},       \\[1\jot]
-      z_{0}(t)+z_{1}(t),       & t_{1}\le t<t_{2},   \\
-                               & \vdots              \\
-      z_{0}+\cdots+z_{n-1}(t), & t_{n-1}\le t<t_{n}, \\[1\jot]
-      z_{0}+\cdots+z_{n}(t),   & t\ge t_{n},
-    \end{array}\right.
-  \]
-  where $z_{0}$ is the solution of
-  \[
-    az''+bz'+cz=f_{0}(t),\quad z(0)=k_{0},\quad z'(0)=k_{1}
-  \]
-  and $z_{m}$ is the solution of
-  \[
-    az''+bz'+cz=f_{m}(t)-f_{m-1}(t),\quad z(t_{m})=0,\quad z'(t_{m})=0
-  \]
-  for $m=1,\dots,n$.
+        \[
+          f(t)= \left\{
+          \begin{array}{cl}
+            f_{m}(t), & t_{m}\le t<t_{m+1},\quad m=0,\dots,n-1, \\
+            f_{n}(t), & t\ge t_{n}.
+          \end{array}\right.
+        \]
+        Show that the solution of
+        \[
+          ay''+by'+cy=f(t),\quad y(0)=k_{0},\quad y'(0)=k_{1},
+        \]
+        as defined following Theorem~8.5.1, is given by
+        \[
+          y=\left\{
+          \begin{array}{cl}
+            z_{0}(t),                & 0\le t<t_{1},       \\[1\jot]
+            z_{0}(t)+z_{1}(t),       & t_{1}\le t<t_{2},   \\
+                                     & \vdots              \\
+            z_{0}+\cdots+z_{n-1}(t), & t_{n-1}\le t<t_{n}, \\[1\jot]
+            z_{0}+\cdots+z_{n}(t),   & t\ge t_{n},
+          \end{array}\right.
+        \]
+        where $z_{0}$ is the solution of
+        \[
+          az''+bz'+cz=f_{0}(t),\quad z(0)=k_{0},\quad z'(0)=k_{1}
+        \]
+        and $z_{m}$ is the solution of
+        \[
+          az''+bz'+cz=f_{m}(t)-f_{m-1}(t),\quad z(t_{m})=0,\quad z'(t_{m})=0
+        \]
+        for $m=1,\dots,n$.
 \end{exerciselist}

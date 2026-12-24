@@ -610,30 +610,30 @@ solutions. Give explicit formulas for the coefficients.}
   \item\label{exer:7.7.40} $4x^{2}(1+x^{2})y''+4x(2+x^{2})y'-(15+x^{2})y=0$
 
   \item\label{exer:7.7.41}
-  \begin{alist}
-    \item % (a)
-    Under the assumptions of Theorem~\ref{thmtype:7.7.1}, show that
-    \[
-      y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}
-    \]
-    and
-    \[
-      y_{2}=x^{r_{2}}\sum_{n=0}^{k-1}a_{n}(r_{2})x^{n}+C\left(y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}\right)
-    \]
-    are linearly independent. \hint{Show that if $c_{1}$ and $c_{2}$ are constants such that
-    $c_{1}y_{1}+c_{2}y_{2}\equiv0$ on an interval $(0,\rho)$,
-    then \[x^{-r_{2}}(c_{1}y_{1}(x)+c_{2}y_{2}(x))=0,\quad0<x<\rho.\] Then let $x\to0+$ to conclude
-    that $c_{2}$=0.}
+    \begin{alist}
+      \item % (a)
+        Under the assumptions of Theorem~\ref{thmtype:7.7.1}, show that
+        \[
+          y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}
+        \]
+        and
+        \[
+          y_{2}=x^{r_{2}}\sum_{n=0}^{k-1}a_{n}(r_{2})x^{n}+C\left(y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}\right)
+        \]
+        are linearly independent. \hint{Show that if $c_{1}$ and $c_{2}$ are constants such that
+        $c_{1}y_{1}+c_{2}y_{2}\equiv0$ on an interval $(0,\rho)$,
+        then \[x^{-r_{2}}(c_{1}y_{1}(x)+c_{2}y_{2}(x))=0,\quad0<x<\rho.\] Then let $x\to0+$ to conclude
+        that $c_{2}$=0.}
 
-    \item % (b)
-    Use the result of \part{a} to complete the proof of Theorem~\ref{thmtype:7.7.1}.
-  \end{alist}
+      \item % (b)
+        Use the result of \part{a} to complete the proof of Theorem~\ref{thmtype:7.7.1}.
+    \end{alist}
 
   \item\label{exer:7.7.42} Find a fundamental set of Frobenius solutions of Bessel's equation
-  \[
-    x^{2}y''+xy'+(x^{2}-\nu^{2})y=0
-  \]
-  in the case where $\nu$ is a positive integer.
+        \[
+          x^{2}y''+xy'+(x^{2}-\nu^{2})y=0
+        \]
+        in the case where $\nu$ is a positive integer.
 
   \item\label{exer:7.7.43} Prove Theorem~\ref{thmtype:7.7.2}.
 
@@ -644,94 +644,94 @@ solutions. Give explicit formulas for the coefficients.}
         and only if $p_{2}(r_{2}+2\ell)=0$ for some integer $\ell$ in $\{0,1,\dots,k-1\}$.
 
   \item\label{exer:7.7.46} Let
-  \[
-    Ly=\alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{1}x)y
-  \]
-  and define
-  \[
-    p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}.
-  \]
-  Show that if
-  \[
-    p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})
-  \]
-  where $r_{1}-r_{2}=k$, a positive integer, then $Ly=0$ has the solutions
-  \[
-    y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
-  \]
-  and
-  \begin{align*}
-    y_{2} & = x^{r_{2}}\sum_{n=0}^{k-1}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j-k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n} \\[10pt]
-          & \quad {}-\frac{1}{k!(k-1)!}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{k}\left(y_{1}\ln x-x^{r_{1}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}\left(\sum_{j=1}^{n}\frac{2j+k}{j(j+k)}\right)x^{n}\right).
-  \end{align*}
+        \[
+          Ly=\alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{1}x)y
+        \]
+        and define
+        \[
+          p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}.
+        \]
+        Show that if
+        \[
+          p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})
+        \]
+        where $r_{1}-r_{2}=k$, a positive integer, then $Ly=0$ has the solutions
+        \[
+          y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n}
+        \]
+        and
+        \begin{align*}
+          y_{2} & = x^{r_{2}}\sum_{n=0}^{k-1}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j-k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}x^{n} \\[10pt]
+                & \quad {}-\frac{1}{k!(k-1)!}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{k}\left(y_{1}\ln x-x^{r_{1}}\sum_{n=1}^{\infty}\frac{(-1)^{n}}{n!\prod_{j=1}^{n}(j+k)}\left(\frac{\gamma_{1}}{\alpha_{0}}\right)^{n}\left(\sum_{j=1}^{n}\frac{2j+k}{j(j+k)}\right)x^{n}\right).
+        \end{align*}
 
   \item\label{exer:7.7.47} Let
-  \[
-    Ly=\alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{2}x^{2})y
-  \]
-  and define
-  \[
-    p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}.
-  \]
-  Show that if
-  \[
-    p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})
-  \]
-  where $r_{1}-r_{2}=2k$, an even positive integer, then $Ly=0$ has the solutions
-  \[
-    y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j+k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m}
-  \]
-  and
-  \begin{align*}
-    y_{2} & = x^{r_{2}}\sum_{m=0}^{k-1}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j-k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m} \\[10pt]
-          & \quad {}-\frac{2}{4^{k}k!(k-1)!}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{k}\left(y_{1}\ln x-\frac{x^{r_{1}}}{2}\sum_{m=1}^{\infty}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j+k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}\left(\sum_{j=1}^{m}\frac{2j+k}{j(j+k)}\right)x^{2m}\right).
-  \end{align*}
+        \[
+          Ly=\alpha_{0}x^{2}y''+\beta_{0}xy'+(\gamma_{0}+\gamma_{2}x^{2})y
+        \]
+        and define
+        \[
+          p_{0}(r)=\alpha_{0}r(r-1)+\beta_{0}r+\gamma_{0}.
+        \]
+        Show that if
+        \[
+          p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2})
+        \]
+        where $r_{1}-r_{2}=2k$, an even positive integer, then $Ly=0$ has the solutions
+        \[
+          y_{1}=x^{r_{1}}\sum_{m=0}^{\infty}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j+k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m}
+        \]
+        and
+        \begin{align*}
+          y_{2} & = x^{r_{2}}\sum_{m=0}^{k-1}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j-k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}x^{2m} \\[10pt]
+                & \quad {}-\frac{2}{4^{k}k!(k-1)!}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{k}\left(y_{1}\ln x-\frac{x^{r_{1}}}{2}\sum_{m=1}^{\infty}\frac{(-1)^{m}}{4^{m}m!\prod_{j=1}^{m}(j+k)}\left(\frac{\gamma_{2}}{\alpha_{0}}\right)^{m}\left(\sum_{j=1}^{m}\frac{2j+k}{j(j+k)}\right)x^{2m}\right).
+        \end{align*}
 
   \item\label{exer:7.7.48} Let $L$ be as in Exercises~7.5.~\hspace*{-3pt}\ref{exer:7.5.57} and
         7.5.~\hspace*{-3pt}\ref{exer:7.5.58}, and suppose the indicial polynomial of $Ly=0$ is
-  \[
-    p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2}),
-  \]
-  with $k=r_{1}-r_{2}$, where $k$ is a positive integer. Define $a_{0}(r)=1$ for all $r$. If $r$ is
-  a real number such that $p_{0}(n+r)$ is nonzero for all positive integers $n$, define
-  \[
-    a_{n}(r)=-\frac{1}{p_{0}(n+r)}\sum_{j=1}^{n}p_{j}(n+r-j)a_{n-j}(r),\,n\ge1,
-  \]
-  and let
-  \[
-    y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}.
-  \]
-  Define
-  \[
-    a_{n}(r_{2})=-\frac{1}{p_{0}(n+r_{2})}\sum_{j=1}^{n}p_{j}(n+r_{2}-j)a_{n-j}(r_{2})\mbox{ if }n\ge1\mbox{ and }n\ne k,
-  \]
-  and let $a_{k}(r_{2})$ be arbitrary.
-  \begin{alist}
-    \item % (a)
-    Conclude from Exercise~7.6.~\hspace*{-3pt}.\ref{exer:7.6.66} that
-    \[
-      L\left(y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}\right)=k\alpha_{0}x^{r_{1}}.
-    \]
+        \[
+          p_{0}(r)=\alpha_{0}(r-r_{1})(r-r_{2}),
+        \]
+        with $k=r_{1}-r_{2}$, where $k$ is a positive integer. Define $a_{0}(r)=1$ for all $r$. If
+        $r$ is a real number such that $p_{0}(n+r)$ is nonzero for all positive integers $n$, define
+        \[
+          a_{n}(r)=-\frac{1}{p_{0}(n+r)}\sum_{j=1}^{n}p_{j}(n+r-j)a_{n-j}(r),\,n\ge1,
+        \]
+        and let
+        \[
+          y_{1}=x^{r_{1}}\sum_{n=0}^{\infty}a_{n}(r_{1})x^{n}.
+        \]
+        Define
+        \[
+          a_{n}(r_{2})=-\frac{1}{p_{0}(n+r_{2})}\sum_{j=1}^{n}p_{j}(n+r_{2}-j)a_{n-j}(r_{2})\mbox{ if }n\ge1\mbox{ and }n\ne k,
+        \]
+        and let $a_{k}(r_{2})$ be arbitrary.
+        \begin{alist}
+          \item % (a)
+            Conclude from Exercise~7.6.~\hspace*{-3pt}.\ref{exer:7.6.66} that
+            \[
+              L\left(y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}\right)=k\alpha_{0}x^{r_{1}}.
+            \]
 
-    \item % (b)
-    Conclude from Exercise~7.5.~\hspace*{-3pt}.\ref{exer:7.5.57} that
-    \[
-      L\left(x^{r_{2}}\sum_{n=0}^{\infty}a_{n}(r_{2})x^{n}\right)=Ax^{r_{1}},
-    \]
-    where
-    \[
-      A=\sum_{j=1}^{k}p_{j}(r_{1}-j)a_{k-j}(r_{2}).
-    \]
+          \item % (b)
+            Conclude from Exercise~7.5.~\hspace*{-3pt}.\ref{exer:7.5.57} that
+            \[
+              L\left(x^{r_{2}}\sum_{n=0}^{\infty}a_{n}(r_{2})x^{n}\right)=Ax^{r_{1}},
+            \]
+            where
+            \[
+              A=\sum_{j=1}^{k}p_{j}(r_{1}-j)a_{k-j}(r_{2}).
+            \]
 
-    \item % (c)
-    Show that $y_{1}$ and
-    \[
-      y_{2}=x^{r_{2}}\sum_{n=0}^{\infty}a_{n}(r_{2})x^{n}-\frac{A}{k\alpha_{0}}\left(y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}\right)
-    \]
-    form a fundamental set of Frobenius solutions of $Ly=0$.
+          \item % (c)
+            Show that $y_{1}$ and
+            \[
+              y_{2}=x^{r_{2}}\sum_{n=0}^{\infty}a_{n}(r_{2})x^{n}-\frac{A}{k\alpha_{0}}\left(y_{1}\ln x+x^{r_{1}}\sum_{n=1}^{\infty}a_{n}'(r_{1})x^{n}\right)
+            \]
+            form a fundamental set of Frobenius solutions of $Ly=0$.
 
-    \item % (d)
-    Show that choosing the arbitrary quantity $a_{k}(r_{2})$ to be nonzero merely adds a multiple of
-    $y_{1}$ to $y_{2}$. Conclude that we may as well take $a_{k}(r_{2})~=~0$.
-  \end{alist}
+          \item % (d)
+            Show that choosing the arbitrary quantity $a_{k}(r_{2})$ to be nonzero merely adds a
+            multiple of $y_{1}$ to $y_{2}$. Conclude that we may as well take $a_{k}(r_{2})~=~0$.
+        \end{alist}
 \end{exerciselist}

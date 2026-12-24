@@ -506,7 +506,7 @@ it.}
   \item\label{exer:5.5.25} $y''-6y'+10y=-e^{3x}(6\cos x+4\sin x),\quad y(0)=2,\quad y'(0)=7$
 
   \item\label{exer:5.5.26}
-        $y''-3y'+2y=e^{3x}\left[21\cos x-(11+10x)\sin x\right], \;y(0)=0,\quad y'(0)=6$
+    $y''-3y'+2y=e^{3x}\left[21\cos x-(11+10x)\sin x\right], \;y(0)=0,\quad y'(0)=6$
 \end{exerciselist}
 
 \exercisetext{In Exercises \ref{exer:5.5.27}--\ref{exer:5.5.32} use the principle of superposition
@@ -538,175 +538,178 @@ graph the solution.}
   \item\label{exer:5.5.35} \CGex $y''+4y=e^{x}(11+15x)+8\cos2x-12\sin2x,\quad y(0)=3,\;y'(0)=5$
 
   \item\label{exer:5.5.36}
-  \begin{alist}
-    \item % (a)
-    Verify that if
-    \[
-      y_{p}=A(x)\cos\omega x+B(x)\sin\omega x
-    \]
-    where $A$ and $B$ are twice differentiable, then
-    \begin{align*}
-      y_{p}'  & = (A'+\omega B)\cos\omega x+(B'-\omega A)\sin\omega x\mbox{ and} \\
-      y_{p}'' & = (A''+2\omega B'-\omega^{2}A)\cos\omega x+(B''-2\omega A'-\omega^{2}B)\sin\omega x.
-    \end{align*}
+    \begin{alist}
+      \item % (a)
+        Verify that if
+        \[
+          y_{p}=A(x)\cos\omega x+B(x)\sin\omega x
+        \]
+        where $A$ and $B$ are twice differentiable, then
+        \begin{align*}
+          y_{p}'  & = (A'+\omega B)\cos\omega x+(B'-\omega A)\sin\omega x\mbox{ and} \\
+          y_{p}'' & = (A''+2\omega B'-\omega^{2}A)\cos\omega x+(B''-2\omega A'-\omega^{2}B)\sin\omega x.
+        \end{align*}
 
-    \item % (b)
-    Use the results of \part{a} to verify that
-    \begin{align*}
-      ay_{p}''+by_{p}'+cy_{p} & = \left[(c-a\omega^{2})A+b\omega B+2a\omega B'+bA'+aA''\right]\cos\omega x+ \\[2\jot]
-                              & \quad \left[-b\omega A+(c-a\omega^{2})B-2a\omega A'+bB'+aB''\right]\sin\omega x.
-    \end{align*}
+      \item % (b)
+        Use the results of \part{a} to verify that
+        \begin{align*}
+          ay_{p}''+by_{p}'+cy_{p} & = \left[(c-a\omega^{2})A+b\omega B+2a\omega B'+bA'+aA''\right]\cos\omega x+ \\[2\jot]
+                                  & \quad \left[-b\omega A+(c-a\omega^{2})B-2a\omega A'+bB'+aB''\right]\sin\omega x.
+        \end{align*}
 
-    \item % (c)
-    Use the results of \part{a} to verify that
-    \[
-      y_{p}''+\omega^{2}y_{p}=(A''+2\omega B')\cos\omega x+ (B''-2\omega A')\sin\omega x.
-    \]
+      \item % (c)
+        Use the results of \part{a} to verify that
+        \[
+          y_{p}''+\omega^{2}y_{p}=(A''+2\omega B')\cos\omega x+ (B''-2\omega A')\sin\omega x.
+        \]
 
-    \item % (d)
-    Prove Theorem~\ref{thmtype:5.5.2}.
-  \end{alist}
+      \item % (d)
+        Prove Theorem~\ref{thmtype:5.5.2}.
+    \end{alist}
 
   \item\label{exer:5.5.37} Let $a$, $b$, $c$, and $\omega$ be constants, with $a\ne0$ and
         $\omega>0$, and let
-  \[
-    P(x)=p_{0}+p_{1}x+\cdots+p_{k}x^{k}\mbox{\quad and \quad}Q(x)=q_{0}+q_{1}x+\cdots+q_{k}x^{k},
-  \]
-  where at least one of the coefficients $p_{k}$, $q_{k}$ is nonzero, so $k$ is the larger of the
-  degrees of $P$ and~$Q$.
-  \begin{alist}
-    \item % (a)
-    Show that if $\cos\omega x$ and $\sin\omega x$ are not solutions of the complementary equation
-    \[
-      ay''+by'+cy=0,
-    \]
-    then there are polynomials
-    \[
-      A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k}\mbox{\quad and \quad}B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k}\tag{A}
-    \]
-    such that
-    \[
-      \begin{array}{lcl}
-        \quad(c-a\omega^{2})A+b\omega B+2a\omega B'+bA'+aA'' & = & P\phantom{.} \\[2\jot]
-        -b\omega A+(c-a\omega^{2})B-2a\omega A'+bB'+aB''     & = & Q,
-      \end{array}
-    \]
-    where $(A_{k},B_{k})$, $(A_{k-1},B_{k-1})$, \dots,$(A_{0},B_{0})$ can be computed successively
-    by solving the systems
-    \[
-      \begin{array}{lcl}
-        \phantom{-}(c-a\omega^{2})A_{k}+b\omega B_{k} & = & p_{k}\phantom{.} \\[2\jot]
-        -b\omega A_{k}+(c-a\omega^{2})B_{k}           & = & q_{k},
-      \end{array}
-    \]
-    and, if $1\le r\le k$,
-    \[
-      \begin{array}{lcl}
-        \phantom{-}(c-a\omega^{2})A_{k-r}+b\omega B_{k-r} & = & p_{k-r}+\cdots\phantom{.} \\[2\jot]
-        -b\omega A_{k-r}+(c-a\omega^{2})B_{k-r}           & = & q_{k-r}+\cdots,
-      \end{array}
-    \]
-    where the terms indicated by ``$\cdots$'' depend upon the previously computed coefficients with
-    subscripts greater than $k-r$. Conclude from this and Exercise~\ref{exer:5.5.36}\part{b} that
-    \[
-      y_{p}=A(x)\cos\omega x+B(x)\sin\omega x \tag{B}
-    \]
-    is a particular solution of
-    \[
-      ay''+by'+cy=P(x)\cos\omega x+Q(x)\sin\omega x.
-    \]
+        \[
+          P(x)=p_{0}+p_{1}x+\cdots+p_{k}x^{k}\mbox{\quad and \quad}Q(x)=q_{0}+q_{1}x+\cdots+q_{k}x^{k},
+        \]
+        where at least one of the coefficients $p_{k}$, $q_{k}$ is nonzero, so $k$ is the larger of
+        the degrees of $P$ and~$Q$.
+        \begin{alist}
+          \item % (a)
+            Show that if $\cos\omega x$ and $\sin\omega x$ are not solutions of the complementary
+            equation
+            \[
+              ay''+by'+cy=0,
+            \]
+            then there are polynomials
+            \[
+              A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k}\mbox{\quad and \quad}B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k}\tag{A}
+            \]
+            such that
+            \[
+              \begin{array}{lcl}
+                \quad(c-a\omega^{2})A+b\omega B+2a\omega B'+bA'+aA'' & = & P\phantom{.} \\[2\jot]
+                -b\omega A+(c-a\omega^{2})B-2a\omega A'+bB'+aB''     & = & Q,
+              \end{array}
+            \]
+            where $(A_{k},B_{k})$, $(A_{k-1},B_{k-1})$, \dots,$(A_{0},B_{0})$ can be computed
+            successively by solving the systems
+            \[
+              \begin{array}{lcl}
+                \phantom{-}(c-a\omega^{2})A_{k}+b\omega B_{k} & = & p_{k}\phantom{.} \\[2\jot]
+                -b\omega A_{k}+(c-a\omega^{2})B_{k}           & = & q_{k},
+              \end{array}
+            \]
+            and, if $1\le r\le k$,
+            \[
+              \begin{array}{lcl}
+                \phantom{-}(c-a\omega^{2})A_{k-r}+b\omega B_{k-r} & = & p_{k-r}+\cdots\phantom{.} \\[2\jot]
+                -b\omega A_{k-r}+(c-a\omega^{2})B_{k-r}           & = & q_{k-r}+\cdots,
+              \end{array}
+            \]
+            where the terms indicated by ``$\cdots$'' depend upon the previously computed
+            coefficients with subscripts greater than $k-r$. Conclude from this and
+            Exercise~\ref{exer:5.5.36}\part{b} that
+            \[
+              y_{p}=A(x)\cos\omega x+B(x)\sin\omega x \tag{B}
+            \]
+            is a particular solution of
+            \[
+              ay''+by'+cy=P(x)\cos\omega x+Q(x)\sin\omega x.
+            \]
 
-    \item % (b)
-    Conclude from Exercise~\ref{exer:5.5.36}\part{c} that the equation
-    \[
-      a(y''+\omega^{2}y)=P(x)\cos\omega x+Q(x)\sin\omega x \tag{C}
-    \]
-    does not have a solution of the form (B) with $A$ and $B$ as in (A). Then show that there are
-    polynomials
-    \[
-      A(x)=A_{0}x+A_{1}x^{2}+\cdots+A_{k}x^{k+1}\mbox{\quad and \quad}B(x)=B_{0}x+B_{1}x^{2}+\cdots+B_{k}x^{k+1}
-    \]
-    such that
-    \[
-      \begin{array}{rcl}
-        a(A''+2\omega B') & = & P  \\[2\jot]
-        a(B''-2\omega A') & = & Q,
-      \end{array}
-    \]
-    where the pairs $(A_{k},B_{k})$, $(A_{k-1},B_{k-1})$, \dots, $(A_{0},B_{0})$ can be computed
-    successively as follows:
-    \begin{align*}
-      A_{k} & = -\frac{q_{k}}{2a\omega(k+1)} \\[2\jot]
-      B_{k} & = \phantom{-}{\frac{p_{k}}{2a\omega(k+1)}},
-    \end{align*}
-    and, if $k\ge1$,
-    \begin{align*}
-      A_{k-j} & = -\frac{1}{2\omega}\left[\frac{q_{k-j}}{a(k-j+1)}-(k-j+2)B_{k-j+1}\right] \\[2\jot]
-      B_{k-j} & = \phantom{-}{\frac{1}{2\omega}}\left[\frac{p_{k-j}}{a(k-j+1)}-(k-j+2)A_{k-j+1}\right]
-    \end{align*}
-    for $1\le j\le k$. Conclude that (B) with this choice of the polynomials $A$ and $B$ is a
-    particular solution of (C).
-  \end{alist}
+          \item % (b)
+            Conclude from Exercise~\ref{exer:5.5.36}\part{c} that the equation
+            \[
+              a(y''+\omega^{2}y)=P(x)\cos\omega x+Q(x)\sin\omega x \tag{C}
+            \]
+            does not have a solution of the form (B) with $A$ and $B$ as in (A). Then show that
+            there are polynomials
+            \[
+              A(x)=A_{0}x+A_{1}x^{2}+\cdots+A_{k}x^{k+1}\mbox{\quad and \quad}B(x)=B_{0}x+B_{1}x^{2}+\cdots+B_{k}x^{k+1}
+            \]
+            such that
+            \[
+              \begin{array}{rcl}
+                a(A''+2\omega B') & = & P  \\[2\jot]
+                a(B''-2\omega A') & = & Q,
+              \end{array}
+            \]
+            where the pairs $(A_{k},B_{k})$, $(A_{k-1},B_{k-1})$, \dots, $(A_{0},B_{0})$ can be
+            computed successively as follows:
+            \begin{align*}
+              A_{k} & = -\frac{q_{k}}{2a\omega(k+1)} \\[2\jot]
+              B_{k} & = \phantom{-}{\frac{p_{k}}{2a\omega(k+1)}},
+            \end{align*}
+            and, if $k\ge1$,
+            \begin{align*}
+              A_{k-j} & = -\frac{1}{2\omega}\left[\frac{q_{k-j}}{a(k-j+1)}-(k-j+2)B_{k-j+1}\right] \\[2\jot]
+              B_{k-j} & = \phantom{-}{\frac{1}{2\omega}}\left[\frac{p_{k-j}}{a(k-j+1)}-(k-j+2)A_{k-j+1}\right]
+            \end{align*}
+            for $1\le j\le k$. Conclude that (B) with this choice of the polynomials $A$ and $B$ is
+            a particular solution of (C).
+        \end{alist}
 
   \item\label{exer:5.5.38} Show that Theorem~\ref{thmtype:5.5.1} implies the next theorem:
-  \begin{statement}
-    Suppose $a\ne0$, $\omega$ is a positive number, and $P$ and $Q$ are polynomials, at least one nonzero. Let
-    $k$ be the larger of the degrees of $P$ and $Q$. Then the equation \[ay''+by'+cy=e^{\lambda
-    x}\left(P(x)\cos\omega x+Q(x)\sin\omega x\right)\] has a particular
-    solution \[y_{p}=e^{\lambda x}\left(A(x)\cos\omega x+B(x)\sin\omega x\right),
-    \tag{A}\]
-    where \[A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k}\mbox{\quad and \quad}B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k},\]
-    provided that $e^{\lambda x}\cos\omega x$ and $e^{\lambda x}\sin\omega x$ are not solutions
-    of the complementary equation. The equation \[a\left[y''-2\lambda
-    y'+(\lambda^{2}+\omega^{2})y\right]= e^{\lambda x}\left(P(x)\cos\omega x+Q(x)\sin\omega
-    x\right)\] (for which $e^{\lambda x}\cos\omega x$ and $e^{\lambda x}\sin\omega x$ are
-    solutions of the complementary equation) has a particular solution of the form (A),
-    where \[A(x)=A_{0}x+A_{1}x^{2}+\cdots+A_{k}x^{k+1}\mbox{\quad and \quad}B(x)=B_{0}x+B_{1}x^{2}+\cdots+B_{k}x^{k+1}.\]
-  \end{statement}
+        \begin{statement}
+          Suppose $a\ne0$, $\omega$ is a positive number, and $P$ and $Q$ are polynomials, at least one nonzero. Let
+          $k$ be the larger of the degrees of $P$ and $Q$. Then the equation \[ay''+by'+cy=e^{\lambda
+          x}\left(P(x)\cos\omega x+Q(x)\sin\omega x\right)\] has a particular
+          solution \[y_{p}=e^{\lambda x}\left(A(x)\cos\omega x+B(x)\sin\omega x\right),
+          \tag{A}\]
+          where \[A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k}\mbox{\quad and \quad}B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k},\]
+          provided that $e^{\lambda x}\cos\omega x$ and $e^{\lambda x}\sin\omega x$ are not solutions
+          of the complementary equation. The equation \[a\left[y''-2\lambda
+          y'+(\lambda^{2}+\omega^{2})y\right]= e^{\lambda x}\left(P(x)\cos\omega x+Q(x)\sin\omega
+          x\right)\] (for which $e^{\lambda x}\cos\omega x$ and $e^{\lambda x}\sin\omega x$ are
+          solutions of the complementary equation) has a particular solution of the form (A),
+          where \[A(x)=A_{0}x+A_{1}x^{2}+\cdots+A_{k}x^{k+1}\mbox{\quad and \quad}B(x)=B_{0}x+B_{1}x^{2}+\cdots+B_{k}x^{k+1}.\]
+        \end{statement}
 
   \item\label{exer:5.5.39} This exercise presents a method for evaluating the integral
-  \[
-    y=\int e^{\lambda x}\left(P(x)\cos\omega x+Q(x)\sin\omega x\right)\,dx
-  \]
-  where $\omega\ne0$ and
-  \[
-    P(x)=p_{0}+p_{1}x+\cdots+p_{k}x^{k},\quad Q(x)=q_{0}+q_{1}x+\cdots+q_{k}x^{k}.
-  \]
-  \begin{alist}
-    \item % (a)
-    Show that $y=e^{\lambda x}u$, where
-    \[
-      u'+\lambda u=P(x)\cos\omega x+Q(x)\sin\omega x. \tag{A}
-    \]
+        \[
+          y=\int e^{\lambda x}\left(P(x)\cos\omega x+Q(x)\sin\omega x\right)\,dx
+        \]
+        where $\omega\ne0$ and
+        \[
+          P(x)=p_{0}+p_{1}x+\cdots+p_{k}x^{k},\quad Q(x)=q_{0}+q_{1}x+\cdots+q_{k}x^{k}.
+        \]
+        \begin{alist}
+          \item % (a)
+            Show that $y=e^{\lambda x}u$, where
+            \[
+              u'+\lambda u=P(x)\cos\omega x+Q(x)\sin\omega x. \tag{A}
+            \]
 
-    \item % (b)
-    Show that (A) has a particular solution of the form
-    \[
-      u_{p}=A(x)\cos\omega x+B(x)\sin\omega x,
-    \]
-    where
-    \[
-      A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k},\quad B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k},
-    \]
-    and the pairs of coefficients $(A_{k},B_{k})$, $(A_{k-1},B_{k-1})$, \dots,$(A_{0},B_{0})$ can be
-    computed successively as the solutions of pairs of equations obtained by equating the
-    coefficients of $x^{r}\cos\omega x$ and $x^{r}\sin\omega x$ for $r=k$, $k-1$, \dots, $0$.
+          \item % (b)
+            Show that (A) has a particular solution of the form
+            \[
+              u_{p}=A(x)\cos\omega x+B(x)\sin\omega x,
+            \]
+            where
+            \[
+              A(x)=A_{0}+A_{1}x+\cdots+A_{k}x^{k},\quad B(x)=B_{0}+B_{1}x+\cdots+B_{k}x^{k},
+            \]
+            and the pairs of coefficients $(A_{k},B_{k})$, $(A_{k-1},B_{k-1})$,
+            \dots,$(A_{0},B_{0})$ can be computed successively as the solutions of pairs of
+            equations obtained by equating the coefficients of $x^{r}\cos\omega x$ and
+            $x^{r}\sin\omega x$ for $r=k$, $k-1$, \dots, $0$.
 
-    \item % (c)
-    Conclude that
-    \[
-      \int e^{\lambda x}\left(P(x)\cos\omega x+Q(x)\sin\omega x\right)\,dx =e^{\lambda x}\left(A(x)\cos\omega x+B(x)\sin\omega x\right)+c,
-    \]
-    where $c$ is a constant of integration.
-  \end{alist}
+          \item % (c)
+            Conclude that
+            \[
+              \int e^{\lambda x}\left(P(x)\cos\omega x+Q(x)\sin\omega x\right)\,dx =e^{\lambda x}\left(A(x)\cos\omega x+B(x)\sin\omega x\right)+c,
+            \]
+            where $c$ is a constant of integration.
+        \end{alist}
 
   \item\label{exer:5.5.40} Use the method of Exercise~\ref{exer:5.5.39} to evaluate the integral.
 
-  \begin{columns}{2}
-    \part{a} $\int x^{2}\cos x\,dx$      & \part{b} $\int x^{2}e^{x}\cos x\,dx$                       \\[2\jot]
-    \part{c} $\int xe^{-x}\sin2x\,dx$    & \part{d} $\int x^{2}e^{-x}\sin x\,dx$                      \\[2\jot]
-    \part{e} $\int x^{3}e^{x}\sin x\,dx$ & \part{f} $\int e^{x}\left[x\cos x-(1+3x)\sin x\right]\,dx$ \\[2\jot]
-  \end{columns}
+        \begin{columns}{2}
+          \part{a} $\int x^{2}\cos x\,dx$      & \part{b} $\int x^{2}e^{x}\cos x\,dx$                       \\[2\jot]
+          \part{c} $\int xe^{-x}\sin2x\,dx$    & \part{d} $\int x^{2}e^{-x}\sin x\,dx$                      \\[2\jot]
+          \part{e} $\int x^{3}e^{x}\sin x\,dx$ & \part{f} $\int e^{x}\left[x\cos x-(1+3x)\sin x\right]\,dx$ \\[2\jot]
+        \end{columns}
 
-\part{g} $\int e^{-x}\left[(1+x^{2})\cos x+(1-x^{2})\sin x\right]\,dx$
+        \part{g} $\int e^{-x}\left[(1+x^{2})\cos x+(1-x^{2})\sin x\right]\,dx$
 \end{exerciselist}

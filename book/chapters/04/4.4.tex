@@ -50,8 +50,9 @@ is continuously differentiable for all $y$ and $q=q(y,v)$ is continuously differ
 $(y,v)$. We begin with the following statements:
 
 \begin{itemize}
-  \item \textbf{Statement 1.} If $y_{0}$ and $v_{0}$ are arbitrary real numbers then \eqref{eq:4.4.5}
-        has a unique solution on a maximal interval containing $0$ such that $y(0)=y_{0}$ and $y'(0)=v_{0}$.
+  \item \textbf{Statement 1.} If $y_{0}$ and $v_{0}$ are arbitrary real numbers then
+        \eqref{eq:4.4.5} has a unique solution on a maximal interval containing $0$ such that
+        $y(0)=y_{0}$ and $y'(0)=v_{0}$.
 
   \item \textbf{Statement 2.} If $y=y(t)$ is a solution of \eqref{eq:4.4.5} and $\tau$ is any
         constant then $y_{1}=y(t-\tau)$ is also a solution of \eqref{eq:4.4.5}, and $y$ and
@@ -688,108 +689,133 @@ damping.}
   \end{columns}
 
   \item\label{exer:4.4.19} \Lex The
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Van_der_Pol/}{\emph{van der Pol equation}}
-  \[
-    y''-\mu(1-y^{2})y'+y=0, \tag{A}
-  \]
-  where $\mu$ is a positive constant and $y$ is electrical current (Section~6.3), arises in the study of an electrical circuit whose resistive properties depend upon the current. The damping term \\ $-\mu(1-y^{2})y'$ injects energy if $|y|<1$ and dissipates energy if $|y|>1$. It can be shown that van der Pol's equation has exactly one closed trajectory, which is called a \term{limit cycle}. Trajectories inside the limit cycle spiral outward to it, while trajectories outside the limit cycle spiral inward to it (Figure~\ref{figure:4.4.16}). Use your favorite differential equations software to verify this for $\mu=.5,1,1.5,2$. Use a grid with $-4<y<4$ and $-4<v<4$.
+        \href{https://mathshistory.st-andrews.ac.uk/Biographies/Van_der_Pol/}{\emph{van der Pol
+        equation}}
+        \[
+          y''-\mu(1-y^{2})y'+y=0, \tag{A}
+        \]
+        where $\mu$ is a positive constant and $y$ is electrical current (Section~6.3), arises in the study of an electrical circuit whose resistive properties depend upon the current. The damping term \\ $-\mu(1-y^{2})y'$ injects energy if $|y|<1$ and dissipates energy if $|y|>1$. It can be shown that van der Pol's equation has exactly one closed trajectory, which is called a \term{limit cycle}. Trajectories inside the limit cycle spiral outward to it, while trajectories outside the limit cycle spiral inward to it (Figure~\ref{figure:4.4.16}). Use your favorite differential equations software to verify this for $\mu=.5,1,1.5,2$. Use a grid with $-4<y<4$ and $-4<v<4$.
 
-  \begin{figure}[H]
-    \centering
-    \drawing{fig040416}
-    \caption{Trajectories of van der Pol's equation}
-    \label{figure:4.4.16}
-  \end{figure}
+        \begin{figure}[H]
+          \centering
+          \drawing{fig040416}
+          \caption{Trajectories of van der Pol's equation}
+          \label{figure:4.4.16}
+        \end{figure}
 
   \item\label{exer:4.4.20} \Lex
-  \href{https://mathshistory.st-andrews.ac.uk/Biographies/Rayleigh/}{\emph{Rayleigh's equation}},
-  \[
-    y''-\mu(1-(y')^{2}/3)y'+y=0
-  \]
-  also has a limit cycle. Follow the directions of Exercise~\ref{exer:4.4.19} for this equation.
+        \href{https://mathshistory.st-andrews.ac.uk/Biographies/Rayleigh/}{\emph{Rayleigh's
+        equation}},
+        \[
+          y''-\mu(1-(y')^{2}/3)y'+y=0
+        \]
+        also has a limit cycle. Follow the directions of Exercise~\ref{exer:4.4.19} for this
+        equation.
 
-  \item\label{exer:4.4.21} In connection with Eqn~\eqref{eq:4.4.15}, suppose $y(0)=0$ and $y'(0)=v_{0}$, where $0<v_{0}<v_{c}$.
-  \begin{alist}
-    \item % (a)
-    Let $T_{1}$ be the time required for $y$ to increase from zero to $y_{\max}=2\sin^{-1}(v_{0}/v_{c})$. Show that
-    \[
-      \frac{dy}{dt}=\sqrt{v_{0}^{2}-v_{c}^{2}\sin^{2}y/2},\quad0\le t<T_{1}. \tag{A}
-    \]
+  \item\label{exer:4.4.21} In connection with Eqn~\eqref{eq:4.4.15}, suppose $y(0)=0$ and
+        $y'(0)=v_{0}$, where $0<v_{0}<v_{c}$.
+        \begin{alist}
+          \item % (a)
+            Let $T_{1}$ be the time required for $y$ to increase from zero to
+            $y_{\max}=2\sin^{-1}(v_{0}/v_{c})$. Show that
+            \[
+              \frac{dy}{dt}=\sqrt{v_{0}^{2}-v_{c}^{2}\sin^{2}y/2},\quad0\le t<T_{1}. \tag{A}
+            \]
 
-    \item % (b)
-    Separate variables in (A) and show that
-    \[
-      T_{1}=\int_{0}^{y_{\max}}\frac{du}{\sqrt{v_{0}^{2}-v_{c}^{2}\sin^{2}u/2}}\tag{B}
-    \]
+          \item % (b)
+            Separate variables in (A) and show that
+            \[
+              T_{1}=\int_{0}^{y_{\max}}\frac{du}{\sqrt{v_{0}^{2}-v_{c}^{2}\sin^{2}u/2}}\tag{B}
+            \]
 
-    \item % (c)
-    Substitute $\sin u/2=(v_{0}/v_{c})\sin\theta$ in (B) to obtain
-    \[
-      T_{1}=2\int_{0}^{\pi/2}\frac{d\theta}{\sqrt{v_{c}^{2}-v_{0}^{2}\sin^{2}\theta}}. \tag{C}
-    \]
+          \item % (c)
+            Substitute $\sin u/2=(v_{0}/v_{c})\sin\theta$ in (B) to obtain
+            \[
+              T_{1}=2\int_{0}^{\pi/2}\frac{d\theta}{\sqrt{v_{c}^{2}-v_{0}^{2}\sin^{2}\theta}}. \tag{C}
+            \]
 
-    \item % (d)
-    Conclude from symmetry that the time required for $(y(t),v(t))$ to traverse the trajectory
-    \[
-      v^{2}=v_{0}^{2}-v_{c}^{2}\sin^{2}y/2
-    \]
-    is $T=4T_{1}$, and that consequently $y(t+T)=y(t)$ and $v(t+T)=v(t)$; that is, the oscillation is periodic with period $T$.
+          \item % (d)
+            Conclude from symmetry that the time required for $(y(t),v(t))$ to traverse the
+            trajectory
+            \[
+              v^{2}=v_{0}^{2}-v_{c}^{2}\sin^{2}y/2
+            \]
+            is $T=4T_{1}$, and that consequently $y(t+T)=y(t)$ and $v(t+T)=v(t)$; that is, the
+            oscillation is periodic with period $T$.
 
-    \item % (e)
-    Show that if $v_{0}=v_{c}$, the integral in (C) is improper and diverges to $\infty$. Conclude from this that $y(t)<\pi$ for all $t$ and $\lim_{t\to\infty}y(t)=\pi$.
-  \end{alist}
+          \item % (e)
+            Show that if $v_{0}=v_{c}$, the integral in (C) is improper and diverges to $\infty$.
+            Conclude from this that $y(t)<\pi$ for all $t$ and $\lim_{t\to\infty}y(t)=\pi$.
+        \end{alist}
 
   \item\label{exer:4.4.22} Give a direct definition of an unstable equilibrium of $y''+p(y)=0$.
 
-  \item\label{exer:4.4.23} Let $p$ be continuous for all $y$ and $p(0)=0$. Suppose there's a positive number $\rho$ such that $p(y)>0$ if $0<y\le\rho$ and $p(y)<0$ if $-\rho\le y<0$. For $0<r\le\rho$ let
-  \[
-    \alpha(r)=\min\left\{\int_{0}^{r}p(x)\,dx,\ \int_{-r}^{0}|p(x)|\,dx\right\} \mbox{\quad and \quad}\beta(r)=\max\left\{\int_{0}^{r}p(x)\,dx,\ \int_{-r}^{0}|p(x)|\,dx\right\}.
-  \]
-  Let $y$ be the solution of the initial value problem
-  \[
-    y''+p(y)=0,\quad y(0)=y_{0},\quad y'(0)=v_{0},
-  \]
-  and define $c(y_{0},v_{0})=v_{0}^{2}+2\int_{0}^{y_{0}}p(x)\,dx$.
-  \begin{alist}
-    \item % (a)
-    Show that
-    \[
-      0<c(y_{0},v_{0}) \le v_{0}^{2}+2\beta(|y_{0}|)\mbox{\quad if \quad}0<|y_{0}|\le\rho.
-    \]
+  \item\label{exer:4.4.23} Let $p$ be continuous for all $y$ and $p(0)=0$. Suppose there's a
+        positive number $\rho$ such that $p(y)>0$ if $0<y\le\rho$ and $p(y)<0$ if $-\rho\le y<0$.
+        For $0<r\le\rho$ let
+        \[
+          \alpha(r)=\min\left\{\int_{0}^{r}p(x)\,dx,\ \int_{-r}^{0}|p(x)|\,dx\right\} \mbox{\quad and \quad}\beta(r)=\max\left\{\int_{0}^{r}p(x)\,dx,\ \int_{-r}^{0}|p(x)|\,dx\right\}.
+        \]
+        Let $y$ be the solution of the initial value problem
+        \[
+          y''+p(y)=0,\quad y(0)=y_{0},\quad y'(0)=v_{0},
+        \]
+        and define $c(y_{0},v_{0})=v_{0}^{2}+2\int_{0}^{y_{0}}p(x)\,dx$.
+        \begin{alist}
+          \item % (a)
+            Show that
+            \[
+              0<c(y_{0},v_{0}) \le v_{0}^{2}+2\beta(|y_{0}|)\mbox{\quad if \quad}0<|y_{0}|\le\rho.
+            \]
 
-    \item % (b)
-    Show that
-    \[
-      v^{2}+2\int_{0}^{y}p(x)\,dx=c(y_{0},v_{0}),\quad t>0.
-    \]
+          \item % (b)
+            Show that
+            \[
+              v^{2}+2\int_{0}^{y}p(x)\,dx=c(y_{0},v_{0}),\quad t>0.
+            \]
 
-    \item % (c)
-    Conclude from \part{b} that if $c(y_{0},v_{0})<2\alpha(r)$ then $|y|<r$, $t>0$.
+          \item % (c)
+            Conclude from \part{b} that if $c(y_{0},v_{0})<2\alpha(r)$ then $|y|<r$, $t>0$.
 
-    \item % (d)
-    Given $0<\epsilon\le\sqrt{2}\rho$, let $\delta>0$ be chosen so that $\delta\le\rho$ and
-    \[
-      \delta^{2}+2\beta(\delta)<\min\left\{\epsilon^{2}/2,2\alpha(\epsilon/\sqrt{2}) \right\}.
-    \]
-    Show that if $\sqrt{y_{0}^{2}+v_{0}^{2}}<\delta$ then $\sqrt{y^{2}+v^{2}}<\epsilon$ for $t>0$, which implies that $\overline{y}=0$ is a stable equilibrium of $y''+p(y)=0$.
+          \item % (d)
+            Given $0<\epsilon\le\sqrt{2}\rho$, let $\delta>0$ be chosen so that $\delta\le\rho$ and
+            \[
+              \delta^{2}+2\beta(\delta)<\min\left\{\epsilon^{2}/2,2\alpha(\epsilon/\sqrt{2}) \right\}.
+            \]
+            Show that if $\sqrt{y_{0}^{2}+v_{0}^{2}}<\delta$ then $\sqrt{y^{2}+v^{2}}<\epsilon$ for
+            $t>0$, which implies that $\overline{y}=0$ is a stable equilibrium of $y''+p(y)=0$.
 
-    \item % (e)
-    Now let $p$ be continuous for all $y$ and $p(\overline{y})=0$, where $\overline{y}$ is not necessarily zero. Suppose there's a positive number $\rho$ such that $p(y)>0$ if $\overline{y}<y\le\overline{y}+\rho$ and $p(y)<0$ if $\overline{y}-\rho\le y<\overline{y}$. Show that $\overline{y}$ is a stable equilibrium of $y''+p(y)=0$.
-  \end{alist}
+          \item % (e)
+            Now let $p$ be continuous for all $y$ and $p(\overline{y})=0$, where $\overline{y}$ is
+            not necessarily zero. Suppose there's a positive number $\rho$ such that $p(y)>0$ if
+            $\overline{y}<y\le\overline{y}+\rho$ and $p(y)<0$ if
+            $\overline{y}-\rho\le y<\overline{y}$. Show that $\overline{y}$ is a stable equilibrium
+            of $y''+p(y)=0$.
+        \end{alist}
 
   \item\label{exer:4.4.24} Let $p$ be continuous for all $y$.
-  \begin{alist}
-    \item % (a)
-    Suppose $p(0)=0$ and there's a positive number $\rho$ such that $p(y)<0$ if $0<y\le\rho$. Let $\epsilon$ be any number such that $0<\epsilon<\rho$. Show that if $y$ is the solution of the initial value problem
-    \[
-      y''+p(y)=0,\quad y(0)=y_{0},\quad y'(0)=0
-    \]
-    with $0<y_{0}<\epsilon$, then $y(t)\ge\epsilon$ for some $t>0$. Conclude that $\overline{y}=0$ is an unstable equilibrium of $y''+p(y)=0$. \hint{Let $k=\min_{y_{0}\le x\le\epsilon}\left(-p(x)\right)$, which is positive. Show that if $y(t)<\epsilon$ for $0\le t<T$ then $kT^{2}<2(\epsilon-y_{0})$.}
+        \begin{alist}
+          \item % (a)
+            Suppose $p(0)=0$ and there's a positive number $\rho$ such that $p(y)<0$ if
+            $0<y\le\rho$. Let $\epsilon$ be any number such that $0<\epsilon<\rho$. Show that if $y$
+            is the solution of the initial value problem
+            \[
+              y''+p(y)=0,\quad y(0)=y_{0},\quad y'(0)=0
+            \]
+            with $0<y_{0}<\epsilon$, then $y(t)\ge\epsilon$ for some $t>0$. Conclude that
+            $\overline{y}=0$ is an unstable equilibrium of $y''+p(y)=0$. \hint{Let
+            $k=\min_{y_{0}\le x\le\epsilon}\left(-p(x)\right)$, which is positive. Show that if
+            $y(t)<\epsilon$ for $0\le t<T$ then $kT^{2}<2(\epsilon-y_{0})$.}
 
-    \item % (b)
-    Now let $p(\overline{y})=0$, where $\overline{y}$ isn't necessarily zero. Suppose there's a positive number $\rho$ such that $p(y)<0$ if $\overline{y}<y\le\overline{y}+\rho$. Show that $\overline{y}$ is an unstable equilibrium of $y''+p(y)=0$.
+          \item % (b)
+            Now let $p(\overline{y})=0$, where $\overline{y}$ isn't necessarily zero. Suppose
+            there's a positive number $\rho$ such that $p(y)<0$ if
+            $\overline{y}<y\le\overline{y}+\rho$. Show that $\overline{y}$ is an unstable
+            equilibrium of $y''+p(y)=0$.
 
-    \item % (c)
-    Modify your proofs of \part{a} and \part{b} to show that if there's a positive number $\rho$ such that $p(y)>0$ if $\overline{y}-\rho\le y<\overline{y}$, then $\overline{y}$ is an unstable equilibrium of $y''+p(y)=0$.
-  \end{alist}
+          \item % (c)
+            Modify your proofs of \part{a} and \part{b} to show that if there's a positive number
+            $\rho$ such that $p(y)>0$ if $\overline{y}-\rho\le y<\overline{y}$, then $\overline{y}$
+            is an unstable equilibrium of $y''+p(y)=0$.
+        \end{alist}
 \end{exerciselist}

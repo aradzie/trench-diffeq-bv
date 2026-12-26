@@ -78,6 +78,7 @@ export type PageContext = {
   /** The section or chapter, such as "2.1"; or the name of another page. */
   name: string;
   math: MathRenderer;
+  equations: Map<string, string>;
   source: SourceCleaner;
   references: References;
   /** The number of an example, a theorem, a figure or a table. */
@@ -234,6 +235,7 @@ export class PageRenderer {
     const id = ids.length > 0 ? ` id="${ids[0]}"` : "";
     const anchors = ids.slice(1).map((id) => `<span id="${id}"></span>`);
     const html = this.context.math.render(tex, true, this.context.references);
+    for (const label of ids) this.context.equations.set(label, html);
     return `<span class="equation"${id}${this.source(tex)}>${anchors.join("")}${html}</span>`;
   }
 

@@ -309,6 +309,7 @@ td.left {
   margin: 0;
 }
 
+.referenced,
 .equation:target,
 .exercise:target,
 .example:target,
@@ -555,4 +556,47 @@ footer {
   .sidebar {
     display: none;
   }
+}
+
+a[interestfor] {
+  interest-delay-start: 250ms;
+  interest-delay-end: 150ms;
+}
+
+/* Keep native dismissal active while highlighting an equation in place. */
+.equation-preview:empty {
+  display: none;
+}
+
+.equation-preview {
+  position-area: top;
+  position-try-fallbacks: flip-block, --short-preview, --short-preview flip-block;
+  position-visibility: anchors-visible;
+  inset: auto;
+  margin: 8px;
+  width: max-content;
+  max-width: calc(100% - 16px);
+  max-height: none;
+  overflow: auto;
+  color: var(--text);
+  padding: 0.75rem 1rem;
+  background: var(--page);
+  border: 1px solid var(--rule);
+  border-radius: 0.4rem;
+  box-shadow: 0 3px 14px #0002;
+}
+
+.equation-preview .katex-display {
+  margin: 0;
+  width: max-content;
+}
+
+.equation-preview .katex-tag {
+  display: none;
+}
+
+/* Only scroll tall groups after trying the full equation above and below. */
+@position-try --short-preview {
+  max-height: calc(100% - 16px);
+  min-height: min(10rem, 40vh);
 }

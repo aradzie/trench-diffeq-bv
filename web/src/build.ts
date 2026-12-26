@@ -145,6 +145,7 @@ class Site {
   /** All the pages, in reading order. */
   private pages = new Map<string, Page>();
   private labels = new Map<string, { number: string; page: string }>();
+  private equations = new Map<string, string>();
   private math = new MathRenderer(mathMacros());
   private source = new SourceCleaner(mathMacros());
   private figures = new Set<string>();
@@ -202,6 +203,7 @@ class Site {
     return new PageRenderer({
       name,
       math: this.math,
+      equations: this.equations,
       source: this.source,
       references: this.references(name),
       numberOf: (node) => numbers!.nodes.get(node)!,
@@ -310,6 +312,22 @@ class Site {
     return this.fill("index", renderer, "William F. Trench", title, body);
   }
 
+  /** Embed only equations linked from other pages, once per target on this page. */
+  private withPreviews(text: string) {
+    const previews = new Map<string, string>();
+    // Both the prose renderer and KaTeX produce links to equations.
+    const links = /<a [^>]*href="([\w.-]+\.html)?#(eq:[^"]+)"/g;
+    text = text.replace(links, (match, page, label) => {
+      if (page) {
+        const equation = this.equations.get(label);
+        if (!equation) throw new Error(`Missing preview for ${label}`);
+        previews.set(label, `<template id="preview-${label}">${equation}</template>`);
+      }
+      return `${match} interestfor="equation-preview"`;
+    });
+    return text.replace("</body>", () => [...previews.values(), "</body>"].join("\n"));
+  }
+
   build() {
     finish();
     const html = new Map([...this.pages].map(([name, page]) => [name, this.buildPage(page)]));
@@ -319,8 +337,12 @@ class Site {
     finish();
 
     mkdirSync(join(OUT, "figures"), { recursive: true });
-    for (const [name, text] of html) writeFileSync(join(OUT, `${name}.html`), text);
-    for (const name of ["style.css", "formulas.js"]) copyFileSync(join(WEB, name), join(OUT, name));
+    for (const [name, text] of html) {
+      writeFileSync(join(OUT, `${name}.html`), this.withPreviews(text));
+    }
+    for (const name of ["style.css", "formulas.js", "interestfor.js", "previews.js"]) {
+      copyFileSync(join(WEB, name), join(OUT, name));
+    }
     const katex = join(WEB, "node_modules/katex/dist");
     copyFileSync(join(katex, "katex.min.css"), join(OUT, "katex.css"));
     // The style sheet has older font formats too, but browsers load the first that they know.

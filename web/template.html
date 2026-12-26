@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="katex.css" />
     <link rel="stylesheet" href="style.css" />
     <script src="formulas.js" defer></script>
+    <script src="interestfor.js" defer></script>
+    <script src="previews.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
@@ -37,6 +39,7 @@
         Selected formulas are copied as TeX; Ctrl+click a formula to copy it alone.
       </footer>
     </main>
+    <div id="equation-preview" class="equation-preview" popover="hint" role="tooltip"></div>
     <script>
       // On narrow screens the contents start collapsed above the text.
       if (matchMedia("(max-width: 60rem)").matches) {
